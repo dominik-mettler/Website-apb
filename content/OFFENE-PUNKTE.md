@@ -12,6 +12,13 @@
 - Arealentwicklung Zürcherstrasse: 281 (MFH Zürcherstrasse) und 347 (Gewerbebau Tolackerstrasse) bleiben getrennt und sind gegenseitig verlinkt.
   Weitere Etappe (kleineres MFH, Zürcherstrasse 16) ist in der Baueingabe – später als eigenes Projekt mit 'areal' ergänzen; 281 hat noch ältere Angaben.
 - Thomas’ Liste mit Verbesserungen und Fragen: ausstehend.
+- **Kundenstimmen (Wunsch Thomas, 14.12.2026):** bisherige Bauherrschaften rückwärts-chronologisch anfragen – kurzes Zitat
+  mit Name und Funktion, schriftliche Einwilligung. Vorgeschlagene Darstellung: Zitat auf der jeweiligen Projektseite (mit Projektbezug)
+  plus Auswahl auf Startseite/Themenseiten; im CMS als Feld pro Projekt. Achtung öffentliche Bauherrschaften: Behördenmitglieder/Verwaltung
+  dürfen sich wegen Neutralität im Beschaffungswesen oft nicht öffentlich für Anbieter aussprechen → vorher fragen, ggf. nur Sachaussage
+  oder Referenzauskunft. Ergänzend: Google-Bewertungen (Unternehmensprofil).
+- **Ideen aus fremdem Vorschau-Entwurf (Re-Athlete Media, 14.12.2026):** FAQ-Block «Gut zu wissen» (gut für Suche und KI), mobile Fixleiste
+  Anrufen/E-Mail, Budgetrahmen im Text. Deren Kundenstimmen waren nur Platzhalter.
 
 ## Material
 - Referenzblatt Schulhaus Pünt (341): Platzhalter (GV/GF, Kosten, Termine) ausfüllen und «Vogelperspektive» ersetzen – das Luftbild ist ein Fremdfoto ohne Nutzungsrecht
