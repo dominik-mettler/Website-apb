@@ -19,6 +19,11 @@
   oder Referenzauskunft. Ergänzend: Google-Bewertungen (Unternehmensprofil).
 - **Farbvarianten (später umsetzen, als umschaltbare Varianten):** OG dunkel (heute) · A Hell/Papier (#f4f2ed / Text #1a1917 / Akzent #d94a1f)
   · B Beton/Sand (#d9d4ca / #1f1d1a / #c2451c) · C Anthrazit/Salbei (#1b1f1e / #e8ebe7 / Akzent #9fb8a0 oder apb-Orange). Kontraste geprüft (siehe Chat 14.12.2026).
+- **UI-Feinschliff, 10 Details (Video von Dominik, 14.12.2026, berkan.ki) – bei Gelegenheit auf der ganzen Seite prüfen:**
+  1. verschachtelte Rundungen: innerer Radius = äusserer Radius − Abstand · 2. halbtransparente Rahmen (z. B. rgba statt fixer Grauton)
+  3. Farben in OKLCH (gleichmässige Helligkeit) · 4. Verläufe in OKLCH (kein graues «Loch» in der Mitte) · 5. Strichstärke der Icons = Schriftgewicht
+  6. feiner, halbtransparenter Rand um Bilder (Bildkante gegen Hintergrund) · 7. Übergänge mit leichter Unschärfe · 8. Dark Mode: Ebenen über hellere Flächen statt Schatten
+  9. 100vh auf dem Handy vermeiden (dvh/svh) · 10. Karussell-Ränder ausblenden (Maske) und Freisteller-Bilder mit weissem Hintergrund ins Layout einbetten.
 - **Ideen aus fremdem Vorschau-Entwurf (Re-Athlete Media, 14.12.2026):** FAQ-Block «Gut zu wissen» (gut für Suche und KI), mobile Fixleiste
   Anrufen/E-Mail, Budgetrahmen im Text. Deren Kundenstimmen waren nur Platzhalter.
 
