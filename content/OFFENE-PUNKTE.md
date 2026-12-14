@@ -17,6 +17,8 @@
   plus Auswahl auf Startseite/Themenseiten; im CMS als Feld pro Projekt. Achtung öffentliche Bauherrschaften: Behördenmitglieder/Verwaltung
   dürfen sich wegen Neutralität im Beschaffungswesen oft nicht öffentlich für Anbieter aussprechen → vorher fragen, ggf. nur Sachaussage
   oder Referenzauskunft. Ergänzend: Google-Bewertungen (Unternehmensprofil).
+- **Farbvarianten (später umsetzen, als umschaltbare Varianten):** OG dunkel (heute) · A Hell/Papier (#f4f2ed / Text #1a1917 / Akzent #d94a1f)
+  · B Beton/Sand (#d9d4ca / #1f1d1a / #c2451c) · C Anthrazit/Salbei (#1b1f1e / #e8ebe7 / Akzent #9fb8a0 oder apb-Orange). Kontraste geprüft (siehe Chat 14.12.2026).
 - **Ideen aus fremdem Vorschau-Entwurf (Re-Athlete Media, 14.12.2026):** FAQ-Block «Gut zu wissen» (gut für Suche und KI), mobile Fixleiste
   Anrufen/E-Mail, Budgetrahmen im Text. Deren Kundenstimmen waren nur Platzhalter.
 
