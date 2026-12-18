@@ -1718,5 +1718,5 @@ li.aus .cms-thumb img { opacity: .3; filter: grayscale(1); }
 .views button[aria-pressed="true"], .tabs button[aria-selected="true"] { box-shadow: none; }
 @media (max-width: 860px), (pointer: coarse) {
   .site-footer .col a { display: inline-block; padding: 3px 0; }
-  .p-pn a, .p-crumbs a { display: inline-block; padding-block: 3px; }
+  .p-pn a { padding-block: 3px; } .p-crumbs nav a { display: inline-block; padding-block: 3px; }
 }

@@ -652,7 +652,7 @@
       '<div class="p-body"><div class="p-intro"><p class="sub rv">' + esc(p.sub) + '</p><p class="lead rv" style="--d:.1s">' + esc(p.text) + "</p>" +
       (areal.length ? '<p class="p-areal rv" style="--d:.15s">Teil der <b>' + esc(p.areal) + '</b> <span>– ebenfalls auf diesem Areal:</span> ' + areal.map(function (q) { return '<a href="' + url(q) + '">' + esc(q.name) + "</a>"; }).join(", ") + "</p>" : "") +
       '<div class="p-cats rv" style="--d:.2s">' + p.cats.map(function (c) { return '<a class="chip" href="projekte.html#thema=' + c + '">' + catLabel[c] + "</a>"; }).join("") + "</div></div>" +
-      '<aside class="facts rv"><dl>' + p.facts.map(function (f) { return "<div><dt>" + esc(f[0]) + "</dt><dd>" + esc(f[1]) + "</dd></div>"; }).join("") + "</dl>" +
+      '<aside class="facts rv"><dl>' + p.facts.map(function (f) { return "<div><dt>" + esc(f[0]) + "</dt><dd>" + esc(f[1]).replace(/(\d )m([23])\b/g, function (a, b, c) { return b + "m" + (c === "2" ? "²" : "³"); }) + "</dd></div>"; }).join("") + "</dl>" +
         (p.quellen && p.quellen.length ? '<div class="p-quellen"><span class="eyebrow">' + (D.lang === "en" ? "Sources" : "Nachweise") + '</span><ul>' + p.quellen.map(function (q) { return '<li><a href="' + esc(q[1]) + '" target="_blank" rel="noopener">' + esc(q[0]) + " ↗</a></li>"; }).join("") + "</ul></div>" : "") +
       '<div class="mini-map map" id="mini-map" aria-label="Standort auf der Karte"></div><button type="button" class="btn-3d" id="p3d"><span aria-hidden="true">3D</span>Umgebung in 3D ansehen<i aria-hidden="true">→</i></button></aside></div>' +
       (gal ? '<div class="gallery' + (n > 4 ? " lead-wide" : "") + '">' + gal + "</div>" : "") + "</div>" +

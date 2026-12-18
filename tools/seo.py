@@ -1,3 +1,4 @@
+import re
 """Suchmaschinen-Optimierung (nach build.py und englisch.py ausführen):
 - eigene, fertig gerenderte Projektseiten (DE + EN) mit Titel, Beschreibung, Inhalt, Bildern und strukturierten Daten
 - Open Graph / Twitter-Vorschau, og:url, og:locale, Brotkrumen (JSON-LD) auf allen Seiten
@@ -114,7 +115,7 @@ def projektseite(lang, p, vorlage):
              '<p class="eyebrow">%s %s · %s</p>' % (L('Projekt', 'Project'), E(p['nr']), E(' · '.join(cat.get(c, c) for c in p['cats']))),
              '<h1>%s <span>%s</span></h1>' % (E(p['name']), E(p['ort'])), '<p class="lead">%s</p>' % E(p.get('sub', '')), '<p>%s</p>' % E(text),
              '<img src="%s" alt="%s" width="800" height="533" loading="lazy">' % (E(bild(p, 1, False).replace(BASE, ('../' if not de else ''))), E(p['name'] + ', ' + p['ort'])),
-             '<dl>' + ''.join('<dt>%s</dt><dd>%s</dd>' % (E(a), E(v)) for a, v in p['facts']) + '</dl>',
+             '<dl>' + ''.join('<dt>%s</dt><dd>%s</dd>' % (E(a), re.sub(r'(\d )m([23])\b', lambda m: m.group(1) + 'm' + ('²' if m.group(2) == '2' else '³'), E(v))) for a, v in p['facts']) + '</dl>',
              ('<ul>' + ''.join('<li><a href="%s">%s</a></li>' % (E(u), E(t)) for t, u in p['quellen']) + '</ul>') if p.get('quellen') else '']
     for t, x in p.get('desc') or []:
         teile.append(('<h2>%s</h2>' % E(t) if t else '') + '<p>%s</p>' % E(x))
