@@ -397,7 +397,7 @@ svg[viewBox="0 0 16 16"][stroke] * { vector-effect: non-scaling-stroke; stroke-w
 /* ---------- CTA band ---------- */
 .cta { display: grid; grid-template-columns: repeat(12, minmax(0,1fr)); gap: var(--gap); align-items: end; }
 .cta h2 { grid-column: 1 / span 8; min-width: 0; }
-.cta .display { font-size: clamp(40px, 6vw, 104px); overflow-wrap: anywhere; hyphens: auto; }
+.cta .display { font-size: clamp(40px, 6vw, 104px); overflow-wrap: break-word; hyphens: manual; }
 .cta .cta-act { grid-column: 9 / -1; display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
 .big-link { font-size: clamp(22px, 2.2vw, 34px); letter-spacing: -.03em; font-weight: 500; border-bottom: 1.5px solid currentColor; transition: color .3s; }
 .big-link:hover { color: var(--accent); }
