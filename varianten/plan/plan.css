@@ -1,0 +1,136 @@
+/* Variante «Plan» – die Website als Architekturzeichnung
+   Papier, Graphit, Bleistift, Raster; apb-Orange nur als Schnittmarke. Schrift: Schibsted Grotesk + ISO-3098-Normschrift für Masse. */
+@font-face { font-family: "Schibsted"; src: url("fonts/schibsted-grotesk.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: "Normschrift"; src: url("fonts/osifont.woff2") format("woff2"); font-display: swap; }
+:root {
+  --papier: #ffffff; --graphit: #23262b; --bleistift: #6d737b; --raster: #dfe2e6; --hauch: #f3f4f5; --schnitt: #f15d30;
+  --rand: clamp(10px, 1.6vw, 22px); --pad: clamp(18px, 3.4vw, 52px);
+  --f: "Schibsted", "Helvetica Neue", Arial, sans-serif; --n: "Normschrift", "Schibsted", sans-serif;
+}
+* { box-sizing: border-box; }
+html { background: var(--hauch); }
+body { margin: 0; font-family: var(--f); color: var(--graphit); font-size: 17px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--schnitt); outline-offset: 3px; }
+img { max-width: 100%; display: block; }
+
+/* Blatt mit Planrahmen */
+.blatt { margin: var(--rand); background: var(--papier); border: 1.5px solid var(--graphit); min-height: calc(100svh - 2 * var(--rand)); position: relative; }
+.blatt::before { content: ""; position: absolute; inset: 7px; border: .5px solid var(--raster); pointer-events: none; }
+
+.kopf { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 22px var(--pad); border-bottom: .5px solid var(--raster); position: relative; }
+.logo img { width: clamp(150px, 15vw, 210px); height: auto; }
+.kopf nav { display: flex; gap: clamp(14px, 2.4vw, 36px); font-size: 15.5px; }
+.kopf nav a { text-decoration: none; padding: 4px 0; border-bottom: 1px solid transparent; }
+.kopf nav a:hover { border-color: var(--graphit); }
+
+/* Hero */
+.hero { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(24px, 4vw, 64px); padding: clamp(36px, 6vw, 96px) var(--pad) clamp(28px, 4vw, 56px); align-items: end; }
+.hero h1 { font-size: clamp(46px, 6.4vw, 108px); line-height: 1; font-weight: 700; letter-spacing: -.035em; margin: 0; }
+.lead { font-size: clamp(18px, 1.45vw, 22px); line-height: 1.5; color: var(--graphit); max-width: 31em; margin: clamp(22px, 3vw, 40px) 0 0; }
+
+.zeichnung { margin: 0; }
+.zeichnung-flaeche { position: relative; aspect-ratio: 3 / 2; border: .5px solid var(--raster); background: #fff; overflow: hidden; }
+.zeichnung-flaeche img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; transition: opacity .7s ease, transform .9s cubic-bezier(.2,.7,.1,1); }
+.z-schnitt { opacity: 0; transform: translateY(2%); }
+[data-schnitt="an"] .z-grundriss { opacity: 0; transform: translateY(-2%); }
+[data-schnitt="an"] .z-schnitt { opacity: 1; transform: none; }
+.schnittlinie { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.schnittlinie line { stroke: var(--schnitt); stroke-width: .35; stroke-dasharray: 3 1 .6 1; vector-effect: non-scaling-stroke; stroke-width: 1.6px; stroke-dashoffset: 0; }
+.zeichnung.zeichnen .schnittlinie line { animation: ziehen 1.4s cubic-bezier(.6,0,.2,1) both .3s; stroke-dasharray: 1000; }
+@keyframes ziehen { from { stroke-dashoffset: 1000; } to { stroke-dashoffset: 0; } }
+[data-schnitt="an"] .schnittlinie, [data-schnitt="an"] .schnittmarke { opacity: 0; }
+.schnittmarke { position: absolute; top: calc(54% - 15px); width: 30px; height: 30px; border-radius: 50%; border: 1.6px solid var(--schnitt); color: var(--schnitt); display: grid; place-items: center; font-family: var(--n); font-size: 15px; background: #fff; transition: opacity .4s; }
+.schnittmarke.l { left: 1.2%; } .schnittmarke.r { right: 1.2%; }
+
+.plankopf { display: grid; grid-template-columns: 1fr auto; gap: 14px 24px; align-items: end; border: .5px solid var(--raster); border-top: 0; padding: 12px 14px; }
+.plankopf dl { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px 18px; margin: 0; }
+.plankopf dt { font-family: var(--n); font-size: 11.5px; color: var(--bleistift); letter-spacing: .02em; }
+.plankopf dd { margin: 0; font-size: 14px; line-height: 1.35; }
+.schalter { font: inherit; font-size: 14.5px; padding: 9px 16px; border: 1.5px solid var(--schnitt); color: var(--graphit); background: #fff; border-radius: 999px; cursor: pointer; white-space: nowrap; }
+.schalter:hover { background: var(--schnitt); color: #fff; }
+.schalter[aria-pressed="true"] { background: var(--graphit); border-color: var(--graphit); color: #fff; }
+
+/* Kennzahlen als Massketten */
+.kennzahlen { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; padding: 0 var(--pad) clamp(40px, 6vw, 88px); }
+.masskette { position: relative; padding: 28px 18px 0; }
+.masskette::before { content: ""; position: absolute; left: 0; right: 0; top: 12px; height: 1px; background: var(--graphit); transform-origin: left; }
+.masskette::after { content: ""; position: absolute; left: -5px; top: 7px; width: 10px; height: 10px; border-left: 1px solid var(--graphit); transform: skewX(-45deg); }
+.masskette:last-child { box-shadow: inset -1px 0 0 0 transparent; }
+.masskette:last-child .mass::after { content: ""; position: absolute; right: -5px; top: -21px; width: 10px; height: 10px; border-left: 1px solid var(--graphit); transform: skewX(-45deg); }
+.mass { display: block; position: relative; font-family: var(--n); font-size: clamp(22px, 2.3vw, 34px); line-height: 1.1; }
+.was { display: block; color: var(--bleistift); font-size: 14px; margin-top: 6px; max-width: 18em; }
+.kennzahlen.zeichnen .masskette::before { animation: masslinie 1s cubic-bezier(.6,0,.2,1) both; }
+.kennzahlen.zeichnen .masskette:nth-child(2)::before { animation-delay: .15s; } .kennzahlen.zeichnen .masskette:nth-child(3)::before { animation-delay: .3s; } .kennzahlen.zeichnen .masskette:nth-child(4)::before { animation-delay: .45s; }
+@keyframes masslinie { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+/* Abschnitte */
+section + section { border-top: .5px solid var(--raster); }
+.abschnitt-kopf { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 12px clamp(24px, 4vw, 64px); align-items: end; margin-bottom: clamp(22px, 3vw, 40px); }
+h2 { font-size: clamp(30px, 3.4vw, 54px); line-height: 1.02; letter-spacing: -.03em; font-weight: 700; margin: 0; }
+.abschnitt-kopf p { margin: 0; color: var(--bleistift); max-width: 36em; }
+.verzeichnis, .blaetter, .ablauf { padding: clamp(40px, 6vw, 96px) var(--pad); }
+
+.filter { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 6px; }
+.filter button { font: inherit; font-size: 14px; padding: 6px 13px; border-radius: 999px; border: 1px solid var(--raster); background: #fff; color: var(--graphit); cursor: pointer; }
+.filter button[aria-pressed="true"] { border-color: var(--graphit); background: var(--graphit); color: #fff; }
+
+.pv-raster { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(24px, 4vw, 64px); align-items: start; }
+table { width: 100%; border-collapse: collapse; font-size: 15.5px; }
+th { text-align: left; font-family: var(--n); font-weight: 400; font-size: 12px; color: var(--bleistift); padding: 0 10px 10px 0; border-bottom: 1px solid var(--graphit); }
+td { padding: 11px 10px 11px 0; border-bottom: .5px solid var(--raster); vertical-align: top; }
+td.nr, td.jahr { font-family: var(--n); font-size: 14.5px; } .r, td.jahr { text-align: right; }
+tbody tr { cursor: pointer; }
+tbody tr:hover td, tbody tr.an td { background: var(--hauch); }
+tbody tr td:first-child { padding-left: 6px; }
+td a { text-decoration: none; } td a:hover { text-decoration: underline; text-decoration-color: var(--schnitt); text-underline-offset: 3px; }
+.pv-vorschau { position: sticky; top: 24px; border: .5px solid var(--raster); aspect-ratio: 3 / 2; display: grid; background: #fff; }
+.pv-vorschau img { width: 100%; height: 100%; object-fit: contain; }
+.pv-vorschau span { position: absolute; left: 10px; bottom: 8px; font-family: var(--n); font-size: 12px; color: var(--bleistift); }
+
+/* Blätter: ausgewählte Arbeiten als Planblatt (Foto + Plan) */
+.blaetter h2 { margin-bottom: clamp(22px, 3vw, 40px); }
+.blaetter-liste { display: grid; gap: clamp(28px, 4vw, 56px); }
+.blatt-a { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); border: .5px solid var(--raster); text-decoration: none; }
+.blatt-a:nth-child(even) { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+.blatt-a:nth-child(even) .ba-foto { order: 2; }
+.ba-foto { aspect-ratio: 3 / 2; overflow: hidden; background: var(--hauch); }
+.ba-foto img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s cubic-bezier(.2,.7,.1,1); }
+.blatt-a:hover .ba-foto img { transform: scale(1.02); }
+.ba-text { display: grid; grid-template-rows: auto 1fr auto; border-left: .5px solid var(--raster); }
+.blatt-a:nth-child(even) .ba-text { border-left: 0; border-right: .5px solid var(--raster); }
+.ba-plan { background: #fff; padding: 12px; aspect-ratio: 3 / 2; } .ba-plan img { width: 100%; height: 100%; object-fit: contain; }
+.ba-titel { padding: 18px 18px 6px; } .ba-titel h3 { font-size: clamp(22px, 2vw, 30px); letter-spacing: -.02em; line-height: 1.1; margin: 0; } .ba-titel p { margin: 6px 0 0; color: var(--bleistift); font-size: 15px; }
+.ba-fakten { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 0; border-top: .5px solid var(--raster); }
+.ba-fakten div { padding: 9px 18px; border-bottom: .5px solid var(--raster); } .ba-fakten div:nth-child(odd) { border-right: .5px solid var(--raster); }
+.ba-fakten dt { font-family: var(--n); font-size: 11.5px; color: var(--bleistift); } .ba-fakten dd { margin: 2px 0 0; font-size: 14px; line-height: 1.35; }
+
+/* Ablauf nach SIA (echte Reihenfolge – Nummern tragen Information) */
+.phasen { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); border-top: 1px solid var(--graphit); }
+.phasen li { padding: 16px 16px 0 0; position: relative; }
+.phasen li::before { content: ""; position: absolute; left: 0; top: -6px; width: 1px; height: 11px; background: var(--graphit); }
+.ph { font-family: var(--n); font-size: 30px; line-height: 1; display: block; margin-bottom: 10px; }
+.phasen b { display: block; font-weight: 600; font-size: 17px; } .phasen small { display: block; color: var(--bleistift); font-size: 14.5px; margin-top: 4px; line-height: 1.45; }
+
+/* Plankopf als Seitenfuss */
+.plankopf-fuss { display: grid; grid-template-columns: 2fr repeat(5, minmax(0, 1fr)); border-top: 1.5px solid var(--graphit); }
+.pk-feld { padding: 14px 16px 16px; border-left: .5px solid var(--raster); font-size: 14.5px; line-height: 1.45; } .pk-feld:first-child { border-left: 0; }
+.pk-feld.gross img { width: min(220px, 100%); height: auto; margin-top: 8px; }
+.pk-l { display: block; font-family: var(--n); font-size: 11.5px; color: var(--bleistift); margin-bottom: 4px; }
+.pk-feld a { text-decoration: none; } .pk-feld a:hover { text-decoration: underline; }
+
+@media (max-width: 960px) {
+  .hero, .abschnitt-kopf, .pv-raster { grid-template-columns: 1fr; }
+  .kennzahlen { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 28px; }
+  .plankopf dl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pv-vorschau { display: none; }
+  .blatt-a, .blatt-a:nth-child(even) { grid-template-columns: 1fr; } .blatt-a:nth-child(even) .ba-foto { order: 0; }
+  .ba-text, .blatt-a:nth-child(even) .ba-text { border: 0; border-top: .5px solid var(--raster); }
+  .phasen { grid-template-columns: 1fr; border-top: 0; border-left: 1px solid var(--graphit); } .phasen li { padding: 0 0 18px 18px; } .phasen li::before { top: 4px; left: -6px; width: 11px; height: 1px; }
+  .plankopf-fuss { grid-template-columns: 1fr 1fr; } .pk-feld.gross { grid-column: 1 / -1; } .pk-feld { border-left: 0; border-top: .5px solid var(--raster); }
+  .kopf { flex-wrap: wrap; } td.nutzung, th.nutzung { display: none; }
+}
+@media (max-width: 560px) { .plankopf { grid-template-columns: 1fr; } .kennzahlen { grid-template-columns: 1fr; } td.ort, th.ort { display: none; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+.pv-mehr { margin-top: 16px; font: inherit; font-size: 15px; padding: 9px 16px; border-radius: 999px; border: 1px solid var(--graphit); background: #fff; color: var(--graphit); cursor: pointer; }
+.pv-mehr:hover { background: var(--graphit); color: #fff; }
