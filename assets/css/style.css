@@ -1699,8 +1699,8 @@ li.aus .cms-thumb img { opacity: .3; filter: grayscale(1); }
 
 /* Karussell «Ausgewählte Arbeiten»: Ränder weich ausblenden, wo es weitergeht (statt hart abgeschnittener Bilder) */
 .rail-track { --fl: 0px; --fr: 0px; -webkit-mask-image: linear-gradient(to right, transparent 0, #000 var(--fl), #000 calc(100% - var(--fr)), transparent 100%); mask-image: linear-gradient(to right, transparent 0, #000 var(--fl), #000 calc(100% - var(--fr)), transparent 100%); }
-.rail-track.mehr-links { --fl: clamp(48px, 7vw, 140px); }
-.rail-track.mehr-rechts { --fr: clamp(48px, 7vw, 140px); }
+.rail-track.mehr-links { --fl: clamp(20px, 2.5vw, 48px); }
+.rail-track.mehr-rechts { --fr: clamp(20px, 2.5vw, 48px); }
 
 /* Bildschirmhöhe auf dem Handy: svh/dvh statt vh (sonst springt das Layout, wenn die Adresszeile ein-/ausblendet) */
 @supports (height: 1svh) {

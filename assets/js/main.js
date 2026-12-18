@@ -344,6 +344,8 @@
         var w = rail.clientWidth / rail.scrollWidth;
         bar.style.width = w * 100 + "%";
         bar.style.transform = "translateX(" + (max ? (rail.scrollLeft / max) * (1 / w - 1) * 100 : 0) + "%)";
+        rail.classList.toggle("mehr-links", rail.scrollLeft > 4);          // Ränder weich ausblenden, wo es weitergeht
+        rail.classList.toggle("mehr-rechts", rail.scrollLeft < max - 4);
       };
       rail.addEventListener("scroll", upd, { passive: true }); window.addEventListener("resize", upd); upd();
       $$(".rail-btns button").forEach(function (b) {
