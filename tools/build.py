@@ -281,7 +281,7 @@ home = f'''
 
 <section class="section stone">
   <div class="wrap two-col" style="align-items:end">
-    <div class="l"><div class="media rv-img" style="aspect-ratio:4/3"><img src="assets/img/atelier.jpg" alt="Atelier im Turicum-Gebäude in Uster" loading="lazy"></div></div>
+    <div class="l"><div class="media rv-img" style="aspect-ratio:4/3"><img src="assets/img/atelier.webp" srcset="assets/img/atelier-s.webp 900w, assets/img/atelier.webp 1800w" sizes="(max-width: 860px) 100vw, 50vw" alt="Atelier im Turicum-Gebäude in Uster" loading="lazy"></div></div>
     <div class="r">
       <span class="eyebrow rv">Karriere</span>
       <h2 class="h2" data-split style="margin-top:18px">Ambition.<br>Profession.<br>Begeisterung.</h2>
@@ -538,7 +538,7 @@ buero = f'''
 
 <section class="section" id="atelier">
   <div class="wrap atelier">
-    <div class="media rv-img"><img src="assets/img/atelier.jpg" alt="Atelier von apb architekten im Turicum-Gebäude, Uster" loading="lazy"></div>
+    <div class="media rv-img"><img src="assets/img/atelier.webp" srcset="assets/img/atelier-s.webp 900w, assets/img/atelier.webp 1800w" sizes="(max-width: 860px) 100vw, 50vw" alt="Atelier von apb architekten im Turicum-Gebäude, Uster" loading="lazy"></div>
     <div class="txt">
       <span class="eyebrow rv">Atelier</span>
       <h2 class="h2" data-split style="margin-top:18px">Turicum-Gebäude,<br>Uster</h2>

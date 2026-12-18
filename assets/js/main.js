@@ -687,13 +687,14 @@
     });
 
     if (window.apbTimelapse) window.apbTimelapse(root); else setTimeout(function () { if (window.apbTimelapse) window.apbTimelapse(root); }, 300);
-    withLeaflet(function () {
-      var mm = makeMap($("#mini-map"), { center: p.geo, zoom: p.geoExakt ? 15 : 13, threeD: false });
+    var mmEl = $("#mini-map");
+    if (mmEl) new IntersectionObserver(function (es, ob) { if (!es[0].isIntersecting) return; ob.disconnect(); withLeaflet(function () {
+      var mm = makeMap(mmEl, { center: p.geo, zoom: p.geoExakt ? 15 : 13, threeD: false });
       if (mm) {
         projectMarkers(mm, [p]);
         mm.setView(p.geo, p.geoExakt ? 15 : 13);
       }
-    });
+    }); }, { rootMargin: "600px" }).observe(mmEl);
     var b3 = $("#p3d"); if (b3) b3.addEventListener("click", function () { open3d({ focus: p }); });
     betMenu(root);
     observe(root);
