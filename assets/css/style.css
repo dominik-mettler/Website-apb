@@ -157,9 +157,8 @@ body.menu-open .menu li a { transform: none; }
 .btn.light:hover { background: var(--accent); color: #fff; }
 .link { display: inline-flex; align-items: center; gap: 10px; font-weight: 500; border-bottom: 1.5px solid currentColor; padding-bottom: 3px; transition: gap .35s var(--ease), color .3s; }
 .link:hover { gap: 16px; color: var(--accent); }
-.arr { display: inline-block; width: 18px; height: 10px; position: relative; flex: none; }
-.arr::before { content: ""; position: absolute; left: 0; right: 1px; top: 50%; height: 1.5px; background: currentColor; transform: translateY(-50%); }
-.arr::after { content: ""; position: absolute; right: 1px; top: 50%; width: 7px; height: 7px; border-top: 1.5px solid currentColor; border-right: 1.5px solid currentColor; transform: translateY(-50%) rotate(45deg); }
+.arr { display: inline-block; width: 30px; height: 10px; position: relative; flex: none; background: currentColor; -webkit-mask: var(--arr) center / contain no-repeat; mask: var(--arr) center / contain no-repeat;
+  --arr: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 20'%3E%3Cpath d='M0 15.25h59M47 4l12.5 11.25' stroke='%23000' stroke-width='1.5' fill='none'/%3E%3C/svg%3E"); }
 
 /* ---------- Sections ---------- */
 .section { padding: clamp(72px, 8.5vw, 136px) 0; }
