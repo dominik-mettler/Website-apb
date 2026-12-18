@@ -93,3 +93,4 @@ Jede freigegebene Version steht in `versions.txt` (Name + Commit) und bleibt dau
 | v33 – Potenzial-Tool: Generator, Entwerfen, Axo-Präsentation, PDF, Anfrage | https://dominik-mettler.github.io/Website-apb/v33/ |
 | v34 – Potenzial: bebaute Parzellen (Ersatzneubau oder Aufstockung), alle Uster-Zonen | https://dominik-mettler.github.io/Website-apb/v34/ |
 | v36 – CMS-Testversion: Projekte, Medien, Zuschnitt, Startseite, Veröffentlichen | https://dominik-mettler.github.io/Website-apb/v36/ |
+| v37 – Zwischenstand vor Gestaltungs-Varianten | https://dominik-mettler.github.io/Website-apb/v37/ |

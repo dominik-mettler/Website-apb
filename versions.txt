@@ -33,3 +33,4 @@ v32        0c61075  Variante A + 3D Modell-Look mit Projektvolumen, Fachplaner e
 v33        914b510  Variante A + Potenzial-Tool (Generator, Entwerfen, Axo-Präsentation, PDF, Anfrage)
 v34        b89fffa  Variante A + Potenzial: bebaute Parzellen (Ersatzneubau / Aufstockung), alle Uster-Zonen
 v36        5d80996  Variante A + CMS-Testversion (Projekte, Medien, Zuschnitt, Startseite, Veröffentlichen)
+v37        ccd1e74  Zwischenstand vor Gestaltungs-Varianten (Typografie, Handy-Höhen, Karussell, CMS mit Englisch)
