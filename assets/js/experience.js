@@ -341,7 +341,7 @@
       if (typeof n === "string") {
         var r = RES[n], p = D.projects.filter(function (x) { return x.id === r.p; })[0];
         root.innerHTML = '<div class="finder-res"><span class="eyebrow">Unsere Empfehlung</span><h3>' + r.t + "</h3><p>" + r.d + '</p><ul class="ticks">' + r.l.map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ul>" +
-          '<div class="acts"><a class="btn" href="kontakt.html#' + r.k + '">Anfrage stellen<span class="arr"></span></a><a class="btn ghost" href="' + r.a + '">Mehr dazu</a>' + (p ? '<a class="btn ghost" href="' + url(p) + '">Referenz: ' + esc(p.name) + "</a>" : "") + "</div>" +
+          '<div class="acts"><a class="btn" href="kontakt.html#' + r.k + '">Anfrage stellen<span class="arr"></span></a><a class="btn ghost" href="' + r.a + '">Mehr dazu</a>' + (p ? '<a class="btn ghost" href="' + url(p) + '">' + (D.lang === "en" ? "Reference: " : "Referenz: ") + esc(p.name) + "</a>" : "") + "</div>" +
           '<button type="button" class="finder-back">Nochmals von vorne</button></div>';
         $(".finder-back", root).addEventListener("click", function () { path = []; render(); });
         return;
