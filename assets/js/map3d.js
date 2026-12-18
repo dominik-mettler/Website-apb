@@ -133,12 +133,24 @@
       layers.luft = viewer.imageryLayers.addImageryProvider(wmts("ch.swisstopo.swissimage-product", "jpeg", 20));
       layers.av = viewer.imageryLayers.addImageryProvider(wmts("ch.kantone.cadastralwebmap-farbe", "png", 20));
       layers.luft.show = false;
+      function avHoehe() {
+        var h = viewer.camera.positionCartographic.height - 450, f = Math.max(0, Math.min(1, (7000 - h) / 4000));
+        layers.av.alpha = modus === "modell" ? 0.32 * f : 1;
+      }
+      viewer.camera.percentageChanged = 0.05;
+      viewer.camera.changed.addEventListener(function () { if (modus === "modell") { avHoehe(); sc.requestRender(); } });
       // Projektgebäude in apb-Orange. Grundriss aus der amtlichen Vermessung (tools/projekt_volumen.py).
       // Bestehende Gebäude im swisstopo-Modell werden eingefärbt; Neubauten (fehlen im Modell, Stand 2013/14) als Volumen ergänzt.
       var fokusBox = null, ersetzt = false;
       // Bestand ausblenden (z. B. Gebäude auf einer untersuchten Parzelle): [lonMin, lonMax, latMin, latMax]
       var ausblend = null;
-      function setzeAusblenden(b) { ausblend = b ? "(${Longitude} > " + b[0] + " && ${Longitude} < " + b[1] + " && ${Latitude} > " + b[2] + " && ${Latitude} < " + b[3] + ")" : null; if (tileset) { tileset.style = gebStil(); sc.requestRender(); } }
+      var ausPoly = null;
+      function imPoly(x, y, r) { var c = false; for (var i = 0, j = r.length - 1; i < r.length; j = i++) if ((r[i][1] > y) !== (r[j][1] > y) && x < (r[j][0] - r[i][0]) * (y - r[i][1]) / (r[j][1] - r[i][1]) + r[i][0]) c = !c; return c; }
+      function setzeAusblenden(b) {
+        ausPoly = b && Array.isArray(b[0]) ? b : null;
+        ausblend = b && !ausPoly ? "(${Longitude} > " + b[0] + " && ${Longitude} < " + b[1] + " && ${Latitude} > " + b[2] + " && ${Latitude} < " + b[3] + ")" : null;
+        if (tileset) { tileset.style = gebStil(); sc.requestRender(); }
+      }
       setzeAusblenden(opts.ausblenden);
       api.ausblenden = setzeAusblenden;
       if (focus && focus.vol && focus.vol.length) {
@@ -182,7 +194,7 @@
         layers.luft.show = m === "luft";
         layers.av.show = m !== "luft";
         layers.av.saturation = 0;
-        layers.av.alpha = m === "modell" ? 0.32 : 1;
+        avHoehe();
         layers.av.contrast = m === "modell" ? 0.9 : 1.25;
         layers.av.brightness = m === "modell" ? 1.25 : 1;
         sc.globe.enableLighting = m !== "luft";
@@ -198,7 +210,12 @@
         }
         if (ausblend) st.show = st.show === "true" ? "!" + ausblend : "(" + st.show + ") && !" + ausblend;
         st.color.conditions.push(["true", basis]);
-        return new Cesium.Cesium3DTileStyle(st);
+        var stil = new Cesium.Cesium3DTileStyle(st);
+        if (ausPoly) {
+          var grund = new Cesium.Expression(st.show), r = ausPoly;
+          stil.show = { evaluate: function (f) { return grund.evaluate(f) && !imPoly(+f.getProperty("Longitude"), +f.getProperty("Latitude"), r); } };
+        }
+        return stil;
       }
       terrainReady = Cesium.CesiumTerrainProvider.fromUrl("https://3d.geo.admin.ch/ch.swisstopo.terrain.3d/v1/", { requestVertexNormals: true });
       terrainReady.then(function (t) { if (viewer) { viewer.terrainProvider = t; sc.requestRender(); } }).catch(function () {});
@@ -228,13 +245,25 @@
         entities[p.id] = viewer.entities.add({
           id: "p-" + p.id, position: Cesium.Cartesian3.fromDegrees(p.geo[1], p.geo[0]),
           point: { pixelSize: isF ? 18 : 12, color: isF ? Cesium.Color.fromCssColorString("#f15d30") : col, outlineColor: Cesium.Color.fromCssColorString("#0c0c0b"), outlineWidth: 2,
-                   heightReference: Cesium.HeightReference.CLAMP_TO_GROUND, disableDepthTestDistance: Number.POSITIVE_INFINITY },
+                   heightReference: Cesium.HeightReference.CLAMP_TO_GROUND, disableDepthTestDistance: Number.POSITIVE_INFINITY,
+                   scaleByDistance: isF ? undefined : new Cesium.NearFarScalar(3000, 1, 40000, 0.75), translucencyByDistance: isF ? undefined : new Cesium.NearFarScalar(8000, 1, 45000, 0.6),
+                   distanceDisplayCondition: focus && !isF ? new Cesium.DistanceDisplayCondition(0, 9000) : undefined },
           label: { text: p.name, font: "500 14px Inter, Helvetica, Arial, sans-serif", fillColor: Cesium.Color.WHITE, outlineColor: Cesium.Color.BLACK, outlineWidth: 3,
                    style: Cesium.LabelStyle.FILL_AND_OUTLINE, pixelOffset: new Cesium.Cartesian2(0, isF && p.vol ? -70 : -22), heightReference: Cesium.HeightReference.CLAMP_TO_GROUND,
                    disableDepthTestDistance: Number.POSITIVE_INFINITY, distanceDisplayCondition: new Cesium.DistanceDisplayCondition(0, isF ? 1e5 : 4500) }
         });
         entities[p.id].apb = p;
       });
+      if (!opts.ohneProjekte && !focus) {
+        var orte = {};
+        list.forEach(function (p) { if (!p.geo || !p.ort) return; var k = p.ort.split(",")[0].trim(), o = orte[k] || (orte[k] = { n: 0, la: 0, lo: 0 }); o.n++; o.la += p.geo[0]; o.lo += p.geo[1]; });
+        Object.keys(orte).forEach(function (k) { var o = orte[k];
+          viewer.entities.add({ position: Cesium.Cartesian3.fromDegrees(o.lo / o.n, o.la / o.n),
+            label: { text: k, font: "600 15px Inter, Helvetica, Arial, sans-serif", fillColor: Cesium.Color.fromCssColorString("#26251f"), outlineColor: Cesium.Color.fromCssColorString("#f7f4ee"), outlineWidth: 5,
+              style: Cesium.LabelStyle.FILL_AND_OUTLINE, pixelOffset: new Cesium.Cartesian2(0, 18), heightReference: Cesium.HeightReference.CLAMP_TO_GROUND,
+              disableDepthTestDistance: Number.POSITIVE_INFINITY, distanceDisplayCondition: new Cesium.DistanceDisplayCondition(4500, 80000) } });
+        });
+      }
       if (!opts.ohneProjekte) entities.atelier = viewer.entities.add({
         position: Cesium.Cartesian3.fromDegrees(8.695723, 47.348162),
         point: { pixelSize: 14, color: Cesium.Color.fromCssColorString("#f15d30"), outlineColor: Cesium.Color.WHITE, outlineWidth: 3, heightReference: Cesium.HeightReference.CLAMP_TO_GROUND, disableDepthTestDistance: Number.POSITIVE_INFINITY },
@@ -306,8 +335,9 @@
       else if (focus) { fly(focus, true); card(focus); }
       else {
         var c = opts.center || [47.30, 8.69], z = opts.zoom || 10;
-        var alt = Math.max(600, Math.min(30000, 22000000 / Math.pow(2, z)));
-        viewer.camera.setView({ destination: Cesium.Cartesian3.fromDegrees(c[1], c[0] - alt * 0.75 / 111000, alt), orientation: { heading: 0, pitch: Cesium.Math.toRadians(-45), roll: 0 } });
+        var alt = Math.max(600, Math.min(16000, 12000000 / Math.pow(2, z)));
+        viewer.camera.setView({ destination: Cesium.Cartesian3.fromDegrees(c[1], c[0] - alt * 1.0 / 111000, alt), orientation: { heading: 0, pitch: Cesium.Math.toRadians(-40), roll: 0 } });
+        avHoehe();
       }
       sc.requestRender();
     }).catch(function () {

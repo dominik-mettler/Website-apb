@@ -37,3 +37,8 @@
 - Texte/Fotos Entwürfe 339 Pfungen, Rooswis, Doppel-EFH Fuchsgasse (falls online)
 - Pläne als PDF mit schwarzen Linien, 3D-Modell (glTF/IFC) eines Projekts, Raum-Foto-Zuordnung für interaktive Pläne
 - Gegenlesen der englischen Version durch eine englischsprachige Person
+
+## Werkzeuge für später (gemerkt 18.12.2026)
+- HyperFrames (HeyGen, Open Source): Webseite/HTML als MP4 rendern – für Rundgang-Video einer Variante oder Insta-Reels. Nur bei Bedarf.
+- OmniBridge: Claude arbeitet direkt in Archicad (JSON-API + Tapir-Add-on, getestet mit Archicad 29). Braucht lokale Claude-Code-Session auf dem Archicad-PC, nicht Cloud. Community-Projekt: nur an Kopien testen.
+- Photoshop-Steuerung analog nur lokal; einfache Bildbearbeitung geht auch über Adobe-Konnektor.

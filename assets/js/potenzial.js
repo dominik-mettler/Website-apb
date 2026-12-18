@@ -73,8 +73,14 @@
 
   /* ---------- Daten ---------- */
   function suche(q) {
-    var u = "https://api3.geo.admin.ch/rest/services/api/SearchServer?type=locations&origins=address,parcel&sr=4326&limit=8&searchText=" + encodeURIComponent(q);
-    return json(u).then(function (r) { return (r.results || []).map(function (x) { return { label: x.attrs.label.replace(/<[^>]+>/g, ""), lat: x.attrs.lat, lon: x.attrs.lon, art: x.attrs.origin }; }); });
+    var u = "https://api3.geo.admin.ch/rest/services/api/SearchServer?type=locations&origins=address,parcel&sr=4326&limit=20&searchText=" + encodeURIComponent(q);
+    var w = q.toLowerCase().split(/[\s,]+/).filter(Boolean);
+    return json(u).then(function (r) {
+      return (r.results || []).map(function (x, i) {
+        var l = x.attrs.label.replace(/<[^>]+>/g, ""), t = l.toLowerCase().split(/[\s,]+/);
+        return { label: l, lat: x.attrs.lat, lon: x.attrs.lon, art: x.attrs.origin, s: w.filter(function (a) { return t.indexOf(a) >= 0; }).length * 100 - i };
+      }).sort(function (a, b) { return b.s - a.s; }).slice(0, 8);
+    });
   }
   function parzelleAn(lat, lon) {
     var g = lon + "," + lat, ext = (lon - .001) + "," + (lat - .001) + "," + (lon + .001) + "," + (lat + .001);
@@ -359,7 +365,7 @@
           ds.entities.add({ polyline: { positions: C.Cartesian3.fromDegreesArray(llArr(l.coordinates)), width: 2, material: new C.PolylineDashMaterialProperty({ color: C.Color.fromCssColorString("#e5484d") }), clampToGround: true } })._pzArbeit = 1; });
       });
       var bb = (k.bf || k.ring).map(function (p) { return wgs(p[0], p[1]); });
-      window.APB3D.ausblenden([Math.min.apply(null, bb.map(function (q) { return q[0]; })), Math.max.apply(null, bb.map(function (q) { return q[0]; })), Math.min.apply(null, bb.map(function (q) { return q[1]; })), Math.max.apply(null, bb.map(function (q) { return q[1]; }))]);
+      window.APB3D.ausblenden(bb);
       window.APB3D.flyTo(cw[1], cw[0], Math.max(110, Math.min(520, Math.sqrt(a.re.LandRegistryArea) * 3.2)));
       window.APB3D.boden(cw[0], cw[1]).then(function (h) { bodenH = h; if (letzte) zeigeVolumen(letzte.v, letzte.mix, letzte.opt); });
     });
