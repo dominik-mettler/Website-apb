@@ -15,6 +15,15 @@
   var MIX = { "2.5": 0.30, "3.5": 0.40, "4.5": 0.25, "5.5": 0.05 };
   var GH = 3.0;                       // Geschosshöhe [m] (Annahme)
   var EFF = 0.78;                     // Hauptnutzfläche / Geschossfläche (Annahme, Spänner)
+  function ivhb(g) { return /IVHB/.test((g || {}).stand || "") && !/vor IVHB/.test(g.stand); }
+  // Fläche eines Dach-/Attikageschosses als Anteil der Grundfläche. Harmonisiert: Attika nur an den Traufseiten um ½ Höhe zurück (§ 275 Abs. 4 PBG), Kniestock bis 1.5 m (Abs. 2)
+  function dachAnteil(z, dach, g) {
+    if (dach === "attika" && (z.attika || z.dg)) return ivhb(g) ? Math.round((TIEFE - GH) / TIEFE * 100) / 100 : 0.6;
+    if (dach === "sattel" && z.dg) return ivhb(g) ? 0.65 : 0.55;
+    return 0;
+  }
+  // § 255 Abs. 3 PBG (alt Abs. 2): Dach-, Attika- und Untergeschosse zählen nur, soweit sie je Geschoss GF max ÷ zulässige Vollgeschosse übersteigen. Baumassenziffer: alles Oberirdische zählt.
+  function dgFrei(z, k) { if (z.bmz) return 0; if (k.baufeldModus || z.uez) return Infinity; var vg = z.vg || k.geschosse; return vg && k.gf ? k.gf / vg : 0; }
 
   function t(de, en) { return EN && en ? en : de; }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
@@ -165,8 +174,13 @@
       });
       k.gf = summe; k.teilzonen = teile2; k.dichte = t("anteilig aus ", "weighted from ") + teile2.length + t(" Zonen", " zones");
     }
+    if (k.gf && !z.bmz && (z.attika || z.dg) && k.geschosse) {
+      var dA = dachAnteil(z, z.dachform === "sattel" || /Giebel/i.test((a.gem || {}).dach || "") ? "sattel" : "attika", a.gem), fr = dgFrei(z, k);
+      k.dgPlus = Math.min(fr, k.gf / (z.vg || k.geschosse) * dA); k.dgAnteil = dA;
+      if (z.ug && fr !== Infinity) k.ugFrei = fr;
+    }
     if (k.gf) {
-      k.hnf = k.gf * EFF;
+      k.hnf = (k.gf + (k.dgPlus || 0)) * EFF;
       var nwf = NWF[standard], schnitt = 0; Object.keys(MIX).forEach(function (t2) { schnitt += MIX[t2] * nwf[t2]; });
       k.whg = Math.max(1, Math.floor(k.hnf / schnitt)); k.schnitt = schnitt;
       if (k.geschosse) k.fuss = k.gf / k.geschosse;
@@ -184,6 +198,7 @@
     laenge: t("Gebäudelänge: längere Seite des kleinsten Rechtecks, welches das Gebäude umschliesst. Die BZO begrenzt sie je Zone; bei Arealüberbauungen ist oft mehr möglich.", "Building length: longer side of the smallest enclosing rectangle; limited per zone."),
     abstand: t("Grenzabstand: Mindestabstand des Gebäudes zur Parzellengrenze. Viele Gemeinden unterscheiden einen grossen Grundabstand vor der Hauptwohnseite (meist gegen Süden) und einen kleinen an den übrigen Seiten. Bei langen Fassaden kommt ein Mehrlängenzuschlag dazu. Grundlage: §§ 260 ff. PBG, ABV und BZO.", "Boundary distance: §§ 260 ff. PBG and municipal code; larger distance in front of the main (south) facade."),
     gruen: t("Grünflächenziffer: Mindestanteil der Grundstücksfläche, der als natürliche oder bepflanzte Fläche erhalten bleiben muss (keine Gebäude, Plätze oder Abstellflächen). Grundlage: PBG, Wert aus der BZO.", "Minimum share of green space on the plot."),
+    dgfrei: t("Im Kanton Zürich zählen Dach-, Attika- und Untergeschosse nur an die Ausnützung, soweit sie je Geschoss die Fläche übersteigen, die sich bei gleichmässiger Verteilung der zulässigen Geschossfläche auf die Vollgeschosse ergibt (§ 255 Abs. 3 PBG, bisher Abs. 2). Ein Attika- oder Dachgeschoss über voll ausgenützten Vollgeschossen kommt damit in aller Regel anrechnungsfrei dazu. Das gilt nicht bei der Baumassenziffer (dort zählt das ganze oberirdische Volumen).", "In Zurich, attic and basement floors only count towards the floor area ratio above the per-storey share (§ 255 para. 3 PBG)."),
     gf: t("Maximale Geschossfläche: aus Dichteziffer und Grundstücksfläche abgeleitet. Das ist das zentrale Mass für das Potenzial der Parzelle – Arealüberbauungs- oder Gewerbeboni sind nicht eingerechnet.", "Maximum floor area derived from the density ratio and plot area."),
     baufeld: t("Baufeld: Fläche, auf der ein Gebäude stehen darf – Parzelle abzüglich Grenzabstände, Vorzone zur Strasse (Annahme 6 m) und Flächen vor Baulinien. Vereinfachte Ersteinschätzung (ohne Mehrlängenzuschlag, Näherbaurechte oder Gebäudeabstände zu Nachbarn).", "Permitted building envelope (simplified)."),
     whg: t("Wohnungsschätzung: Hauptnutzfläche rund 78 % der Geschossfläche, geteilt durch die mittlere Wohnungsgrösse des gewählten Ausbaustandards (Mix 2.5 / 3.5 / 4.5 / 5.5 Zi.). Mindestflächen nach dem Wohnungs-Bewertungs-System (WBS) des Bundesamts für Wohnungswesen.", "Estimate based on usable area and average unit size."),
@@ -232,18 +247,21 @@
     if (R) rows.push([t("Zulässiges Baufeld", "Permitted envelope"), "ca. " + zahl(R.flaeche) + " m²", "calc", t("Parzelle minus Grenzabstand ", "Plot minus boundary distance ") + (z.ga_k ? zahl(z.ga_k, 1) + " m" : "–") + (z.ga_g ? t(" / gross ", " / large ") + zahl(z.ga_g, 1) + t(" m vor südorientierten Grenzen", " m in front of south-facing boundaries") : "") + t(", Vorzone zur Strasse, hinter Baulinien (ÖREB)", ", forecourt to the street, behind building lines (PLR)")]);
     rows.push([t("Vorzone zur Strasse", "Street forecourt"), (z.vorzone != null ? z.vorzone : VORZONE) + " m", "ann", t("Abstand des Gebäudes zur Strassengrenze (Zugang, Vorplatz); Baulinien gehen vor", "building lines take precedence")]);
     rows.push([t("Gebäudetiefe", "Building depth"), TIEFE + " m · " + t("Punkthaus ", "point block ") + PUNKT + " × " + PUNKT + " m", "ann", t("Startwerte des Generators, im Entwurf veränderbar", "generator start values")]);
-    rows.push([t("Dach-/Attikageschoss", "Attic storey"), "60 % (Attika) / 55 % (DG)", "ann", t("Anteil der Geschossfläche des darunterliegenden Geschosses", "share of the storey below")]);
+    var neu = ivhb(g);
+    rows.push([t("Dach-/Attikageschoss", "Attic storey"), (neu ? Math.round((TIEFE - GH) / TIEFE * 100) + " % (Attika) / 65 % (DG)" : "60 % (Attika) / 55 % (DG)"), "ann", neu ? t("Harmonisierte BZO: Attika nur an den Traufseiten um ½ Höhe zurückversetzt (§ 275 Abs. 4 PBG), Kniestock bis 1.5 m (§ 275 Abs. 2 PBG)", "harmonised code: attic set back by half its height on the eaves sides only (§ 275 para. 4 PBG)") : t("Anteil der Geschossfläche des darunterliegenden Geschosses (BZO vor der Harmonisierung)", "share of the storey below")]);
+    if (k.dgPlus) rows.push([t("Dach/Attika anrechnungsfrei", "Attic not counted"), t("bis ", "up to ") + (isFinite(dgFrei(z, k)) ? zahl(dgFrei(z, k)) + " m² " + t("je Geschoss", "per storey") + " (" + zahl(k.gf) + " ÷ " + (z.vg || k.geschosse) + " VG)" : t("ohne Ziffer frei", "free")), "calc", t("§ 255 Abs. 3 PBG: Dach-, Attika- und Untergeschosse zählen nur, soweit sie je Geschoss die gleichmässig auf die Vollgeschosse verteilte Ausnützung übersteigen (BRGE I Nr. 0093/2022)", "§ 255 para. 3 PBG: attic and basement floors count only above the per-storey share of the permitted floor area")]);
     rows.push([t("Hauptnutzfläche", "Usable area"), "GF × " + Math.round(EFF * 100) + " %", "ann", t("Abzug für Wände, Erschliessung, Technik", "deduction for walls, circulation")]);
     var nw = NWF[standard];
     rows.push([t("Wohnungsgrössen", "Unit sizes"), "2.5: " + nw["2.5"] + " · 3.5: " + nw["3.5"] + " · 4.5: " + nw["4.5"] + " · 5.5: " + nw["5.5"] + " m²", "ann", t("Ausbaustandard ", "Standard ") + standard + t("; Mindestflächen gemäss WBS 2015 (BWO), Werte bis zur Kalibrierung mit apb-Studien vorläufig", "; minima per WBS 2015")]);
     rows.push([t("Wohnungsmix (Start)", "Unit mix (start)"), "30 / 40 / 25 / 5 %", "ann", t("einstellbar", "adjustable")]);
     if (v && v.bestandN) rows.push([t("Aufstockung", "Extension"), t("Bestand ca. ", "Existing approx. ") + zahl(v.gf - v.neuGF) + " m² + " + zahl(v.fuss) + " m² × (" + (v.n - v.bestandN) + (v.dg ? " + " + v.dg : "") + ") = " + zahl(v.gf) + " m²", "calc", t("Bestandesfläche aus GWR (Grundfläche × Geschosse); zulässige Zusatzgeschosse aus Vollgeschosszahl, Höhe und Ausnützung", "existing area from the federal register")]);
-    else if (v) rows.push([t("Gewähltes Volumen", "Selected massing"), zahl(v.fuss) + " m² × (" + v.n + (v.dg ? " + " + v.dg : "") + ") = " + zahl(v.gf) + " m²", "calc", Math.round(v.aus * 100) + t(" % der zulässigen Geschossfläche", " % of permitted floor area")]);
+    else if (v) rows.push([t("Gewähltes Volumen", "Selected massing"), zahl(v.fuss) + " m² × (" + v.n + (v.dg ? " + " + v.dg : "") + ") = " + zahl(v.gf) + " m²", "calc", t("anrechenbar ", "chargeable ") + zahl(v.agf || v.gf) + " m² = " + Math.round(v.aus * 100) + t(" % der zulässigen Geschossfläche", " % of permitted floor area") + (v.dgFrei > 1 ? t("; davon nicht anrechenbar im Dach/Attika ", "; not chargeable in attic ") + zahl(v.dgFrei) + " m²" : "")]);
+    if (z.mlz && z.mlz[0]) rows.push([t("Mehrlängenzuschlag", "Extra-length surcharge"), Math.round(z.mlz[0] * 100) / 100 === 0.33 ? "⅓" : String(z.mlz[0]).replace("0.25", "¼").replace("0.2", "⅕"), "bzo", t("der Fassadenlänge über ", "of facade length beyond ") + (z.mlz[1] || 12) + " m" + (z.mlz_max ? ", max. +" + z.mlz_max + " m" : "") + (z.ga_max ? t(", Abstand höchstens ", ", distance max. ") + z.ga_max + " m" : "") + t(" – im Generator je Fassade geprüft (ABV §§ 21 ff.)", " – checked per facade")]);
     return rows;
   }
   var NICHT_BERUECKSICHTIGT = [
     t("Boni für Arealüberbauung oder Gewerbe (nur als Hinweis)", "Bonuses for special development or commercial use (note only)"),
-    t("Mehrlängenzuschlag beim Grenzabstand, Näherbaurechte, Gebäudeabstände zu Nachbarbauten", "Extra-length surcharge, proximity rights, distances to neighbouring buildings"),
+    t("Näherbaurechte, Gebäudeabstände zu Nachbarbauten (§ 274 PBG), Mehrlängenzuschlag in Gemeinden ohne erfasste Werte", "Proximity rights, distances to neighbouring buildings"),
     t("Kernzonen, Zonen für öffentliche Bauten, Gestaltungs- und Sondernutzungspläne", "Core zones, public building zones, design plans"),
     t("Lärmgrenzwerte, Parkierung, Gewässer- und Waldabstand (nur als ÖREB-Hinweis)", "Noise limits, parking, water and forest distances (PLR note only)"),
     t("Gestaltungsvorschriften (Dachform, Materialien, Einordnung) und Ermessensentscheide der Baubehörde", "Design rules and discretionary decisions of the authority")
@@ -287,6 +305,7 @@
       werte += zeile(t("Grünflächenziffer", "Green space ratio"), z.gfz_gruen ? "min. " + Math.round(z.gfz_gruen * 100) + " %" : "", "", INFO.gruen, "bzo");
       werte += '<div class="pz-sep"></div>';
       werte += zeile(t("Geschossfläche max.", "Max. floor area"), k.gf ? "ca. " + zahl(k.gf) + " m²" : "", k.bm ? t("Baumasse ", "Building volume ") + zahl(k.bm) + " m³ ÷ " + GH + " m" : "", INFO.gf, "calc");
+      werte += zeile(t("+ Dach/Attika", "+ attic"), k.dgPlus ? "ca. " + zahl(k.dgPlus) + " m²" : "", k.dgPlus ? t("nicht anrechenbar (§ 255 Abs. 3 PBG) – zusätzlich zur Geschossfläche", "not chargeable (§ 255 para. 3 PBG) – on top of the floor area") : "", INFO.dgfrei, "calc");
       werte += zeile(t("Baufeld", "Building envelope"), k.bfA ? "ca. " + zahl(k.bfA) + " m²" : t("nicht berechenbar", "not computable"), k.fuss && k.bfA ? (k.fuss <= k.bfA ? t("Fussabdruck ", "Footprint ") + zahl(k.fuss) + " m² " + t("passt", "fits") : t("Fussabdruck ", "Footprint ") + zahl(k.fuss) + " m² > " + t("Baufeld – Höhe/Länge begrenzt", "envelope – limited by height/length")) : "", INFO.baufeld, "calc");
       werte += zeile(t("Wohnungen", "Apartments"), k.whg ? "ca. " + k.whg : "", k.whg ? t("Ø ", "avg ") + zahl(k.schnitt) + " m² NWF · " + t("Ausbaustandard ", "standard ") + standard + " · HNF ≈ " + Math.round(EFF * 100) + " % GF" : "", INFO.whg, "ann");
       if (k.teilzonen) werte += '<p class="pz-hint warn">' + t("Die Parzelle liegt in mehreren Zonen: ", "The plot lies in several zones: ") + k.teilzonen.map(function (x) { return esc(x.code) + " " + zahl(x.anteil) + " m²" + (x.erfasst ? " → " + zahl(x.gf) + " m² GF" : t(" (nicht erfasst / keine Bauzone: 0)", " (not covered: 0)")); }).join(" · ") + t(". Geschossfläche anteilig gerechnet; Höhe, Geschosse und Abstände nach der Hauptzone ", ". Floor area weighted; height and distances per main zone ") + esc(a.zoneKey || "") + ".</p>";
@@ -457,6 +476,28 @@
       }
       return true;
     };
+    // Mehrlängenzuschlag (ABV §§ 21 ff., BZO): Fassade länger als die zuschlagsfreie Länge -> grösserer Abstand vor dieser Fassade, rechtwinklig gemessen
+    if (z.mlz && z.mlz[0]) {
+      var imRaster = R.passt;
+      R.zuschlag = function (F, gross) { var m = (gross && z.mlz_g) || z.mlz, x = Math.max(0, (F - (m[1] || 12)) * m[0]); return z.mlz_max ? Math.min(x, z.mlz_max) : x; };
+      R.passt = function (p) {
+        if (!imRaster(p)) return false;
+        var u = [Math.cos(p.ang), Math.sin(p.ang)], w = [-u[1], u[0]];
+        return [[w, u, p.L, p.T / 2], [[-w[0], -w[1]], u, p.L, p.T / 2], [u, w, p.T, p.L / 2], [[-u[0], -u[1]], w, p.T, p.L / 2]].every(function (f) {
+          var n = f[0], tg = f[1], F = f[2], off = f[3];
+          return kanten.every(function (e) {
+            if (e.strasse || e.n[0] * n[0] + e.n[1] * n[1] < 0.7) return true;
+            var gross = !!z.ga_g && e.d === z.ga_g, x = R.zuschlag(F, gross); if (!x) return true;
+            var soll = z.ga_max ? Math.min(e.d + x, Math.max(z.ga_max, e.d)) : e.d + x;
+            for (var s2 = -F / 2; s2 <= F / 2 + 1e-6; s2 += Math.max(1, F / 8)) {
+              var q = [p.c[0] + n[0] * off + tg[0] * s2, p.c[1] + n[1] * off + tg[1] * s2];
+              if (distSeg(q, e.a, e.b) < soll - 0.05) return false;
+            }
+            return true;
+          });
+        });
+      };
+    }
     var sz = Math.max(3, Math.ceil(Math.sqrt(anz / 450)));      // höchstens ca. 450 Stützpunkte
     var zc = null;
     R.zellen = function () { if (zc) return zc; zc = []; for (var j2 = 0; j2 < R.ny; j2 += sz) for (var i2 = 0; i2 < R.nx; i2 += sz) if (R.m[j2 * R.nx + i2]) zc.push([R.x0 + i2 * R.h, R.y0 + j2 * R.h]); return zc; };
@@ -493,14 +534,15 @@
     if (!k.baufeldModus && k.gf) { var aG = Math.floor((k.gf - gfE) / fp + 1e-6); if (aG < add) add = aG; if (aG <= 0) grenzen.push([aG, t("die Ausnützung ist mit heute ca. ", "the density is used up with approx. ") + zahl(gfE) + t(" m² von ", " m² of ") + zahl(k.gf) + t(" m² ausgeschöpft", " m²")]); }
     add = Math.max(0, add);
     var teil = obb(h.ring), abstandOk = R ? R.passt(teil) : true;
-    var steil = z.dachform === "sattel", dgA = steil ? (z.dg ? 0.55 : 0) : ((z.attika || z.dg) ? 0.6 : 0);
-    var nurDach = !add && dgA && nE <= vgZ && (!k.gf || k.baufeldModus || k.gf - gfE >= fp * dgA);
+    var steil = z.dachform === "sattel", dgA = dachAnteil(z, steil ? "sattel" : "attika", a.gem), frei = dgFrei(z, k);
+    function anrD(nn) { return nn >= vgZ ? Math.max(0, fp * dgA - frei) : fp * dgA; }
+    var nurDach = !add && dgA && nE <= vgZ && (!k.gf || k.baufeldModus || k.gf - gfE >= anrD(nE));
     if (!add && dgA && nE > vgZ) grenzen.push([0, t("der Bestand hat bereits mehr Geschosse (", "the building already has more storeys (") + nE + t(", inkl. Dach-/Untergeschosse) als zulässig", ") than permitted")]);
     var res = { moeglich: add > 0 || nurDach, add: add, nurDach: nurDach, grenzen: grenzen.filter(function (g) { return g[0] <= 0; }).map(function (g) { return g[1]; }), gfE: gfE, abstandOk: abstandOk, h: h };
     if (res.moeglich) {
       var v = { typ: "aufstockung", name: nurDach ? (steil ? t("Dachgeschoss ausbauen (Steildach)", "Attic conversion (pitched roof)") : t("Dachaufbau (Attika)", "Roof extension (attic)")) : t("Aufstockung +", "Extension +") + add + t(" Geschoss" + (add > 1 ? "e" : ""), " storey" + (add > 1 ? "s" : "")),
         teile: [teil], bestandN: nE, n: nE + add, dach: steil ? "sattel" : (dgA ? "attika" : "flach"), fest: true, score: null };
-      v.fuss = teil.L * teil.T; v.dg = dgA && (!k.gf || k.baufeldModus || k.gf - gfE - add * fp >= fp * dgA) ? dgA : 0;
+      v.fuss = teil.L * teil.T; v.dg = dgA && (!k.gf || k.baufeldModus || k.gf - gfE - add * fp >= anrD(nE + add)) ? dgA : 0;
       v.gf = gfE + v.fuss * (add + v.dg); v.neuGF = v.fuss * (add + v.dg); v.aus = k.gf && !k.baufeldModus ? Math.min(1.2, v.gf / k.gf) : 1;
       res.v = v;
     }
@@ -544,12 +586,29 @@
   function abstandTeile(p, q) { var a = ecken(p), b = ecken(q), d = 1e9; a.forEach(function (x) { d = Math.min(d, distRing(x, b)); }); b.forEach(function (x) { d = Math.min(d, distRing(x, a)); }); var ov = a.some(function (x) { return innen(b, x[0], x[1]); }) || b.some(function (x) { return innen(a, x[0], x[1]); }); return ov ? -1 : d; }
   function bewerten(v, a, k, R) {
     var z = a.zone || {}, nMax = Math.max(1, Math.min(z.vg || 99, Math.floor((k.hoehe || GH * 3) / GH)));
-    v.fuss = v.teile.reduce(function (s, p) { return s + p.L * p.T; }, 0);
-    var dgA = (v.dach === "attika" && (z.attika || z.dg)) ? 0.6 : (v.dach === "sattel" && z.dg ? 0.55 : 0);
-    if (!v.fest) v.n = Math.max(1, Math.min(nMax, Math.floor(k.gf / v.fuss - dgA + 1e-9)));
+    function fl() { return v.teile.reduce(function (s, p) { return s + p.L * p.T; }, 0); }
+    var dgA = dachAnteil(z, v.dach, a.gem), frei = dgFrei(z, k);
+    v.fuss = fl();
+    if (!v.fest) {
+      // Grundfläche so bemessen, dass alle zulässigen Vollgeschosse gebaut werden (Dach/Attika darüber anrechnungsfrei, § 255 Abs. 3 PBG)
+      var ziel = k.gf / (nMax + (frei ? 0 : dgA));
+      if (v.fuss > ziel * 1.02 && /^(zeile|punkt|villa)$/.test(v.typ)) {
+        var f = ziel / v.fuss;
+        v.teile = v.teile.map(function (p) {
+          var q = { c: p.c, L: p.L, T: p.T, ang: p.ang };
+          if (p.L > p.T * 1.15) q.L = Math.max(Math.max(p.T, 10), Math.round(p.L * f * 2) / 2);
+          else { var sq = Math.sqrt(f); q.L = Math.max(10, Math.round(p.L * sq * 2) / 2); q.T = Math.max(10, Math.round(p.T * sq * 2) / 2); }
+          return q;
+        });
+        v.fuss = fl();
+      }
+      v.n = Math.max(1, Math.min(nMax, Math.floor(k.gf / v.fuss - (frei ? 0 : dgA) + 1e-9)));
+    }
     v.nMax = nMax;
-    v.dg = (v.n >= nMax && k.gf >= v.fuss * (v.n + dgA)) || v.fest ? dgA : 0;
-    v.gf = v.fuss * (v.n + v.dg); v.aus = Math.min(1.2, v.gf / k.gf);
+    var anrDG = v.n >= nMax ? Math.max(0, v.fuss * dgA - frei) : v.fuss * dgA;
+    v.dg = dgA && (v.fest || v.n * v.fuss + anrDG <= k.gf * 1.0001) ? dgA : 0;
+    v.gf = v.fuss * (v.n + v.dg); v.agf = v.fuss * v.n + (v.dg ? anrDG : 0); v.dgFrei = v.dg ? v.fuss * v.dg - anrDG : 0;
+    v.aus = Math.min(1.2, v.agf / k.gf);
     var alle = []; v.teile.forEach(function (p) { ecken(p).forEach(function (q) { alle.push(q); }); });
     var cy = alle.reduce(function (s, q) { return s + q[1]; }, 0) / alle.length;
     var bfy = R.zellen().map(function (q) { return q[1]; }), y0 = Math.min.apply(null, bfy), y1 = Math.max.apply(null, bfy);
@@ -591,16 +650,20 @@
     function maxLaenge(c, T, ang, Lmin, Lcap) { for (var L = Lcap; L >= Lmin; L -= 2) { var p = { c: c, L: L, T: T, ang: ang }; if (R.passt(p)) return p; } return null; }
     var villa = [];
     if (k.gf < 1400) {
-      var nV = Math.max(1, Math.min(z.vg || 99, Math.floor((k.hoehe || GH * 3) / GH))), dgV = (dach === "attika" && (z.attika || z.dg)) ? 0.6 : (dach === "sattel" && z.dg ? 0.55 : 0);
+      var nV = Math.max(1, Math.min(z.vg || 99, Math.floor((k.hoehe || GH * 3) / GH))), dgV = dgFrei(z, k) ? 0 : dachAnteil(z, dach, a.gem);
       var zielF = Math.min(PUNKT * PUNKT, k.gf / (nV + dgV));
       for (var f = 1; f >= 0.55; f -= 0.075) {                 // vom Ziel-Fussabdruck schrittweise kleiner
         var T0 = Math.max(9, Math.min(13, Math.sqrt(zielF * f / 1.25))), L0 = Math.max(T0, Math.min(T0 * 1.6, zielF * f / T0));
         if (L0 * T0 >= 80) villa.push([Math.round(L0 * 2) / 2, Math.round(T0 * 2) / 2]);
       }
     }
-    for (var deg = -60; deg <= 90; deg += 15) {
-      var ang = deg * Math.PI / 180, riegel = [];
-      zellen.forEach(function (c) { var p = maxLaenge(c, TIEFE, ang, 14, Lmax); if (p) riegel.push(p); });
+    // Drehwinkel: 15°-Raster und die Richtungen der langen Parzellenkanten (schräge Parzellen)
+    var winkel = []; for (var dg0 = -60; dg0 <= 90; dg0 += 15) winkel.push(dg0);
+    k.ring.forEach(function (p, i) { var q = k.ring[(i + 1) % k.ring.length]; if (Math.hypot(q[0] - p[0], q[1] - p[1]) < 10) return; var w0 = Math.atan2(q[1] - p[1], q[0] - p[0]) * 180 / Math.PI; [w0, w0 + 90].forEach(function (w1) { w1 = ((w1 + 90) % 180 + 180) % 180 - 90; if (winkel.every(function (x) { return Math.abs(x - w1) > 4; })) winkel.push(Math.round(w1)); }); });
+    winkel.forEach(function (deg) {
+      var ang = deg * Math.PI / 180, riegel = [], TIEFE = 13;
+      // Gebäudetiefe 13 m; passt nichts, schmaler bis 10 m (Wohnen zweiseitig belichtet 10–14 m)
+      [13, 11.5, 10].some(function (T0) { TIEFE = T0; zellen.forEach(function (c) { var p = maxLaenge(c, T0, ang, 14, Lmax); if (p) riegel.push(p); }); return riegel.length; });
       riegel.sort(function (x, y) { return y.L - x.L || y.c[1] - x.c[1]; });
       riegel.slice(0, 6).forEach(function (r) {
         kand.push({ typ: "zeile", teile: [r] });
@@ -638,7 +701,7 @@
       if (villa.length) zellen.forEach(function (c) {
         for (var vi = 0; vi < villa.length; vi++) { var p = { c: c, L: villa[vi][0], T: villa[vi][1], ang: ang }; if (R.passt(p)) { kand.push({ typ: "villa", teile: [p] }); break; } }
       });
-    }
+    });
     var NAMEN = { zeile: t("Zeile / Riegel", "Row / slab"), punkt: t("Punkthaus", "Point block"), winkel: t("Winkel", "L-shape"), hof: t("Hof / U-Form", "Courtyard / U"), kombi: t("Riegel + Punkt", "Slab + point"), villa: t("Kleines MFH / Stadtvilla", "Small apartment house") };
     var beste = {};
     kand.forEach(function (v) { v.dach = dach; v.name = NAMEN[v.typ]; bewerten(v, a, k, R); if (v.ok && (!beste[v.typ] || v.score > beste[v.typ].score)) beste[v.typ] = v; });
