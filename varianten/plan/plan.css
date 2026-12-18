@@ -134,3 +134,17 @@ td a { text-decoration: none; } td a:hover { text-decoration: underline; text-de
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 .pv-mehr { margin-top: 16px; font: inherit; font-size: 15px; padding: 9px 16px; border-radius: 999px; border: 1px solid var(--graphit); background: #fff; color: var(--graphit); cursor: pointer; }
 .pv-mehr:hover { background: var(--graphit); color: #fff; }
+/* Röntgenblick: Foto über der Schnittlinie, Plan darunter */
+.zeichnung-flaeche { --cut: 0%; }
+.z-foto { object-fit: cover !important; clip-path: inset(0 0 calc(100% - var(--cut)) 0); }
+.zeichnung[data-schnitt="aus"] .z-grundriss { clip-path: inset(var(--cut) 0 0 0); background: #fff; }
+.zeichnung[data-schnitt="an"] .z-foto { opacity: 0; }
+.zeichnung-flaeche .schnittlinie { top: calc(var(--cut) - 54%); }
+.zeichnung-flaeche .schnittmarke { top: calc(var(--cut) - 15px); }
+.zeichnung-flaeche:not([style*="--cut"]) .schnittmarke, .zeichnung-flaeche[style*="--cut: 0.0%"] .schnittmarke { top: calc(54% - 15px); }
+.plankopf dl { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.gez dd { display: flex; align-items: center; gap: 8px; } .gez img { width: 30px; height: 30px; border-radius: 50%; object-fit: cover; flex: none; }
+@media (max-width: 960px) { .plankopf dl { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.pv-raster > table, .pv-mehr { grid-column: 1; } .pv-vorschau { grid-column: 2; grid-row: 1 / span 2; } .pv-mehr { justify-self: start; }
+.gez { grid-column: span 2; }
+@media (max-width: 960px) { .pv-vorschau { grid-column: auto; grid-row: auto; } }

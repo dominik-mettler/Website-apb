@@ -20,6 +20,10 @@
     sch.textContent = an ? "Grundriss zeigen" : "Schnitt A–A zeigen";
     $(".planname").textContent = an ? "Längsschnitt" : "Grundriss Erdgeschoss";
   });
+  // Röntgenblick: beim Scrollen fährt die Schnittlinie über den Plan und legt darüber das Foto des fertigen Baus frei
+  var fl = $(".zeichnung-flaeche");
+  function roentgen() { if (!fl || z.getAttribute("data-schnitt") === "an") return; var r = fl.getBoundingClientRect(), k = Math.min(1, Math.max(0, (innerHeight * .75 - r.top) / (r.height + innerHeight * .25))); fl.style.setProperty("--cut", (k * 100).toFixed(1) + "%"); }
+  addEventListener("scroll", roentgen, { passive: true }); roentgen();
   // ein einziger Zeichen-Moment beim Laden: Schnittlinie und Massketten
   requestAnimationFrame(function () { if (z) z.classList.add("zeichnen"); var k = $(".kennzahlen"); if (k) k.classList.add("zeichnen"); });
 
