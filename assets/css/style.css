@@ -1698,7 +1698,8 @@ li.aus .cms-thumb img { opacity: .3; filter: grayscale(1); }
 /* Rollende Jahreszahl (Chronik): Ziffernrahmen breiter als die eng gesetzte Ziffer, sonst wird sie seitlich abgeschnitten */
 .chron-year .dg { padding: 0 .06em; margin: 0 -.06em; }
 /* Lange Wörter (z. B. «Kirchgemeindehaus») auf dem Handy trennen statt abschneiden */
-.next-project .display, .p-hero h1, .hero-title h1 { hyphens: auto; -webkit-hyphens: auto; overflow-wrap: break-word; }
+.next-project .display, .p-hero h1, .hero-title h1 { hyphens: manual; -webkit-hyphens: manual; overflow-wrap: break-word; }
+@media (max-width: 380px) { .p-hero h1, .hero-title h1 { font-size: 36px; } }
 @media (max-width: 600px) { .next-project .display { font-size: clamp(34px, 10vw, 44px); } }
 
 /* Karussell «Ausgewählte Arbeiten»: Ränder weich ausblenden, wo es weitergeht (statt hart abgeschnittener Bilder) */
