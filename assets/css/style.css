@@ -1696,3 +1696,23 @@ li.aus .cms-thumb img { opacity: .3; filter: grayscale(1); }
 /* Lange Wörter (z. B. «Kirchgemeindehaus») auf dem Handy trennen statt abschneiden */
 .next-project .display, .p-hero h1, .hero-title h1 { hyphens: auto; -webkit-hyphens: auto; overflow-wrap: break-word; }
 @media (max-width: 600px) { .next-project .display { font-size: clamp(34px, 10vw, 44px); } }
+
+/* Karussell «Ausgewählte Arbeiten»: Ränder weich ausblenden, wo es weitergeht (statt hart abgeschnittener Bilder) */
+.rail-track { --fl: 0px; --fr: 0px; -webkit-mask-image: linear-gradient(to right, transparent 0, #000 var(--fl), #000 calc(100% - var(--fr)), transparent 100%); mask-image: linear-gradient(to right, transparent 0, #000 var(--fl), #000 calc(100% - var(--fr)), transparent 100%); }
+.rail-track.mehr-links { --fl: clamp(48px, 7vw, 140px); }
+.rail-track.mehr-rechts { --fr: clamp(48px, 7vw, 140px); }
+
+/* Bildschirmhöhe auf dem Handy: svh/dvh statt vh (sonst springt das Layout, wenn die Adresszeile ein-/ausblendet) */
+@supports (height: 1svh) {
+  .map { height: clamp(420px, 70svh, 760px); }
+  .next-project { height: clamp(320px, 52svh, 560px); }
+  .chron-side { height: calc(100svh - var(--head) - 40px); }
+  .map-split { height: clamp(480px, 74svh, 820px); }
+  .pz-dlg-in { max-height: calc(100dvh - 32px); }
+  .cms-dlg-in { max-height: 94dvh; } .cms-dlg-in.crop { height: min(820px, 92dvh); } .cms-md-bild img { max-height: 82dvh; }
+}
+@supports (height: 1svh) { @media (max-width: 860px) { .map-split .map { height: 60svh; } } @media (max-width: 900px) { .cms-liste { max-height: 40svh; } } }
+
+/* Dark Mode: Ebenen über hellere Fläche + feine Kante statt Schatten (Schatten sind auf fast Schwarz unsichtbar) */
+.cms-dlg-in { background: var(--stone-2); border: 1px solid var(--line); }
+.views button[aria-pressed="true"], .tabs button[aria-selected="true"] { box-shadow: none; }
