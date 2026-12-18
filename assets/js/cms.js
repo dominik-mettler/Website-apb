@@ -27,13 +27,54 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
 
   /* ---------- Entwurf ---------- */
   function speichern() { try { localStorage.setItem(KEY, JSON.stringify(DRAFT)); } catch (e) { meldung("Entwurf konnte im Browser nicht gespeichert werden (Speicher voll?).", true); } status(); }
+  function basisMerken() { try { localStorage.setItem(KEY + "-basis", JSON.stringify(PUB)); } catch (e) {} }
+  // Neue Bilder überleben Neuladen und Absturz: IndexedDB statt nur Arbeitsspeicher
+  var IDB = null;
+  function idb() {
+    if (!IDB) IDB = new Promise(function (res) { try { var q = indexedDB.open("apb-cms", 1); q.onupgradeneeded = function () { q.result.createObjectStore("dateien"); }; q.onsuccess = function () { res(q.result); }; q.onerror = function () { res(null); }; } catch (e) { res(null); } });
+    return IDB;
+  }
+  function idbTun(modus, fn) {
+    return idb().then(function (db) { if (!db) return null; return new Promise(function (res) { var t = db.transaction("dateien", modus), out = fn(t.objectStore("dateien")); t.oncomplete = function () { res(out); }; t.onerror = t.onabort = function () { res(null); }; }); });
+  }
+  function dateienLaden() {
+    return idbTun("readonly", function (st) { return { k: st.getAllKeys(), v: st.getAll() }; }).then(function (o) {
+      if (!o) return; o.k.result.forEach(function (pfad, i) { UPL[pfad] = o.v.result[i]; window.APB_BLOB[pfad.replace(/-orig\.(jpg|png)$/, "")] = URL.createObjectURL(o.v.result[i]); });
+    }).catch(function () {});
+  }
+  function dateienLeeren() { return idbTun("readwrite", function (st) { st.clear(); }); }
+  // Wurde inzwischen veröffentlicht (z. B. von jemand anderem oder das automatische Englisch)? Unberührtes nachführen, eigene Änderungen behalten.
+  function nachfuehren(alt, neu, ziel) {
+    var konflikt = [], J = JSON.stringify;
+    ["projekte", "neu"].forEach(function (g) {
+      var a = alt[g] || {}, n = neu[g] || {}, z = ziel[g] = ziel[g] || {};
+      Object.keys(Object.assign({}, a, n, z)).forEach(function (id) {
+        if (J(z[id]) === J(a[id])) { if (n[id] === undefined) delete z[id]; else z[id] = clone(n[id]); }
+        else if (J(n[id]) !== J(a[id])) konflikt.push(id);
+      });
+    });
+    ["startseite", "seiten"].forEach(function (g) {
+      var a = alt[g] || {}, n = neu[g] || {}, z = ziel[g] = ziel[g] || {};
+      Object.keys(Object.assign({}, a, n, z)).forEach(function (k) {
+        if (J(z[k]) === J(a[k])) { if (n[k] === undefined) delete z[k]; else z[k] = clone(n[k]); }
+        else if (J(n[k]) !== J(a[k])) konflikt.push(g === "startseite" ? "Startseite" : "Startseiten-Blöcke");
+      });
+    });
+    return konflikt;
+  }
   function laden() {
     return fetch("assets/data/cms.json?t=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }).then(function (j) {
       PUB = Object.assign({ projekte: {}, neu: {}, startseite: {}, seiten: {} }, j);
-      var lokal = null; try { lokal = JSON.parse(localStorage.getItem(KEY) || "null"); } catch (e) {}
+      var lokal = null, basis = null; try { lokal = JSON.parse(localStorage.getItem(KEY) || "null"); basis = JSON.parse(localStorage.getItem(KEY + "-basis") || "null"); } catch (e) {}
       DRAFT = lokal || clone(PUB);
-      if (lokal) enUebernehmen(PUB, DRAFT);
       ["projekte", "neu", "startseite", "seiten"].forEach(function (k) { if (!DRAFT[k]) DRAFT[k] = {}; });
+      if (lokal && basis && JSON.stringify(basis) !== JSON.stringify(PUB)) {
+        var k = nachfuehren(basis, PUB, DRAFT);
+        speichern(); setTimeout(function () { meldung(k.length ? "Inzwischen wurde veröffentlicht. Achtung, auch anderswo geändert: " + k.map(function (id) { return byId[id] ? id + " " + byId[id].name : id; }).join(", ") + " – hier gilt deine Fassung." : "Entwurf auf den neuesten veröffentlichten Stand nachgeführt.", !!k.length); }, 300);
+      }
+      if (lokal) enUebernehmen(PUB, DRAFT);
+      basisMerken();
+      return dateienLaden();
     });
   }
   function istNeu(id) { return !!(DRAFT.neu || {})[id]; }
@@ -95,7 +136,19 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
   }
   var mt = null;
   function meldung(t, fehler) { var m = $(".cms-meldung", root); m.textContent = t; m.hidden = false; m.classList.toggle("fehler", !!fehler); clearTimeout(mt); mt = setTimeout(function () { m.hidden = true; }, fehler ? 9000 : 4000); }
-  window.addEventListener("beforeunload", function (e) { if (Object.keys(UPL).length) { e.preventDefault(); e.returnValue = ""; } });
+  window.addEventListener("beforeunload", function (e) { tippenSichern(); if (Object.keys(UPL).length && !window.indexedDB) { e.preventDefault(); e.returnValue = ""; } });
+  // Texte schon beim Tippen sichern (nicht erst beim Verlassen des Feldes)
+  var tippT = null, tippEl = null;
+  function tippenSichern() { if (tippEl) { clearTimeout(tippT); var t = tippEl; tippEl = null; t.dispatchEvent(new Event("change")); } }
+  document.addEventListener("input", function (e) {
+    var t = e.target; if (!t.closest(".cms, .cms-dlg") || !t.matches("textarea, input:not([type]), input[type=text], input[type=number]") || t.matches("[data-tok], [data-geo-q]")) return;
+    if (tippEl && tippEl !== t) tippenSichern(); tippEl = t; clearTimeout(tippT); tippT = setTimeout(tippenSichern, 700);
+  });
+  document.addEventListener("visibilitychange", function () { if (document.hidden) tippenSichern(); });
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return; var d = $$(".cms-dlg").pop(); if (!d) return;
+    var x = $("[data-abbr], .cms-dlg-x", d); if (x) { e.preventDefault(); x.click(); }
+  });
   function zeichnen() {
     $$(".cms-tabs button", root).forEach(function (b) { b.setAttribute("aria-selected", b.dataset.tab === tab); });
     ({ projekte: projekteTab, medien: medienTab, startseite: startTab, veroeffentlichen: pubTab })[tab]();
@@ -149,7 +202,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
       return true;
     });
     $(".cms-liste ul", body).innerHTML = ids.map(function (id) {
-      var b = wert(id, "bilder")[0];
+      var b = wert(id, "bilder").filter(function (x) { return !x.aus; })[0];
       return '<li><button type="button" data-id="' + id + '" aria-current="' + (id === aktuell) + '">' + (b ? '<img src="' + esc(bildUrl(b.src, true)) + '" alt="" loading="lazy">' : '<span class="cms-noimg"></span>') +
         "<span><b>" + esc(wert(id, "name")) + "</b><small>" + esc(id) + " · " + esc(wert(id, "ort") || "") + (wert(id, "year") ? " · " + wert(id, "year") : "") + "</small></span>" +
         (istNeu(id) ? '<i class="tag neu">neu</i>' : geaendert(id) ? '<i class="tag">geändert</i>' : "") + (ov(id).versteckt ? '<i class="tag aus">aus</i>' : "") + "</button></li>";
@@ -182,7 +235,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
         feld("Kategorien", '<div class="cms-chips">' + D.cats.map(function (c) { return '<button type="button" class="cms-chip" data-cat="' + c[0] + '" aria-pressed="' + (cats.indexOf(c[0]) > -1) + '">' + esc(c[1]) + "</button>"; }).join("") + "</div>", 2) +
         feld("Sichtbarkeit", '<label class="cms-chk"><input type="checkbox" data-k="sel"' + (wert(id, "sel") ? " checked" : "") + '> In «Auswahl» zeigen</label><label class="cms-chk"><input type="checkbox" data-k="versteckt"' + (o.versteckt ? " checked" : "") + "> Projekt auf der Website ausblenden</label>", 2) +
         "</div>") +
-      sek("Fotos", '<p class="cms-hilfe">Ziehen zum Sortieren – das erste Bild ist das Titelbild. Bildunterschrift nur bei Innenaufnahmen (Raum benennen). Neue Fotos werden zugeschnitten (3:2 quer oder 4:5 hoch).</p><ul class="cms-bilder raster"></ul>' +
+      sek("Fotos", '<p class="cms-hilfe">Ziehen zum Sortieren – das erste sichtbare Bild ist das Titelbild. Bildunterschrift nur bei Innenaufnahmen (Raum benennen). Neue Fotos werden zugeschnitten (3:2 quer oder 4:5 hoch).</p><ul class="cms-bilder raster"></ul>' +
         '<label class="cms-drop"><input type="file" accept="image/jpeg,image/png,image/webp" multiple hidden data-upload="foto"><b>Fotos hinzufügen</b><span>hierher ziehen oder klicken</span></label>') +
       sek("Pläne", '<p class="cms-hilfe">Pläne werden nie zugeschnitten. Auswahl: Situation, 1–2 Grundrisse, 1–2 Schnitte, 1–2 Ansichten – ohne Planbeschriftung.</p><ul class="cms-plaene raster"></ul>' +
         '<label class="cms-drop"><input type="file" accept="image/jpeg,image/png,image/webp" multiple hidden data-upload="plan"><b>Pläne hinzufügen</b><span>als Bild (JPG/PNG), hierher ziehen oder klicken</span></label>') +
@@ -253,9 +306,9 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
   function feld(l, h, breit) { return '<label class="cms-feld' + (breit ? " breit" : "") + '"><span>' + l + "</span>" + h + "</label>"; }
 
   function bilderListe(id) {
-    var ul = $(".cms-bilder", body), b = wert(id, "bilder");
+    var ul = $(".cms-bilder", body), b = wert(id, "bilder"), titel = b.findIndex(function (x) { return !x.aus; });
     ul.innerHTML = b.map(function (x, i) {
-      return '<li data-i="' + i + '" class="' + (x.aus ? "aus" : "") + '"><div class="cms-thumb"><img src="' + esc(bildUrl(x.src, true)) + '" alt="" loading="lazy">' + (i === 0 && !x.aus ? '<i class="tag">Titelbild</i>' : "") + (UPL[x.src + "-orig.jpg"] ? '<i class="tag neu">neu</i>' : "") + "</div>" +
+      return '<li data-i="' + i + '" class="' + (x.aus ? "aus" : "") + '"><div class="cms-thumb"><img src="' + esc(bildUrl(x.src, true)) + '" alt="" loading="lazy">' + (i === titel ? '<i class="tag">Titelbild</i>' : "") + (UPL[x.src + "-orig.jpg"] ? '<i class="tag neu">neu</i>' : "") + "</div>" +
         '<input class="cms-in" placeholder="Bildunterschrift (optional)" value="' + esc(x.cap || "") + '" data-cap="' + i + '">' +
         '<div class="cms-mini"><button type="button" data-schieb="-1" title="nach vorne">←</button><button type="button" data-schieb="1" title="nach hinten">→</button><button type="button" data-crop="' + i + '">Zuschneiden</button><button type="button" data-aus="' + i + '">' + (x.aus ? "Einblenden" : "Ausblenden") + "</button></div></li>";
     }).join("") || '<li class="cms-leer">Noch keine Fotos.</li>';
@@ -308,7 +361,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
 
   /* ---------- Hochladen + Zuschneiden ---------- */
   function neuerPfad(id, art) { return "assets/img/cms/" + id + "/" + (art === "plan" ? "plan-" : "") + Date.now().toString(36) + Math.random().toString(36).slice(2, 5); }
-  function ablegen(stem, blob, endung) { UPL[stem + endung] = blob; window.APB_BLOB[stem] = URL.createObjectURL(blob); status(); }
+  function ablegen(stem, blob, endung) { UPL[stem + endung] = blob; window.APB_BLOB[stem] = URL.createObjectURL(blob); idbTun("readwrite", function (st) { st.put(blob, stem + endung); }); status(); }
   function hochladen(id, art, files) {
     if (!files.length) return;
     var reihe = files.slice();
@@ -495,22 +548,60 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
   }
 
   /* ================= Veröffentlichen ================= */
-  function token() { try { return sessionStorage.getItem(TOKEN_KEY) || ""; } catch (e) { return ""; } }
+  function token() { try { return sessionStorage.getItem(TOKEN_KEY) || localStorage.getItem(TOKEN_KEY) || ""; } catch (e) { return ""; } }
+  function gemerkt() { try { return !!localStorage.getItem(TOKEN_KEY); } catch (e) { return false; } }
+  // Prüfung vor dem Veröffentlichen: Fehler sperren das Veröffentlichen, Hinweise nicht
+  function pruefen() {
+    var out = [], sichtbar = function (id) { return !ov(id).versteckt && (byId[id] || istNeu(id)); };
+    function f(stufe, id, t) { out.push({ stufe: stufe, id: id, t: t }); }
+    alleIds().filter(function (id) { return geaendert(id) && !ov(id).versteckt; }).forEach(function (id) {
+      var n = wert(id, "name"), bi = wert(id, "bilder").filter(function (x) { return !x.aus; }), fa = wert(id, "facts") || [], de = wert(id, "desc") || [];
+      if (!String(n || "").trim()) f("fehler", id, "Name fehlt.");
+      if (!bi.length) f("fehler", id, "Kein sichtbares Foto – mindestens ein Titelbild nötig (oder Projekt ausblenden).");
+      if (istNeu(id) && n === "Neues Projekt") f("fehler", id, "Name ist noch «Neues Projekt».");
+      if (!(wert(id, "cats") || []).length) f("hinweis", id, "Keine Kategorie – erscheint in keinem Themenfilter.");
+      if (wert(id, "status") === "Realisiert" && !wert(id, "year")) f("hinweis", id, "Realisiert, aber ohne Jahr – fehlt in der Zeitachse.");
+      if (!String(wert(id, "ort") || "").trim()) f("hinweis", id, "Ort fehlt.");
+      if (istNeu(id) && !wert(id, "geo")) f("hinweis", id, "Kein Standort – erscheint nicht auf der Karte.");
+      if (fa.some(function (z) { return !!z[0] !== !!z[1]; })) f("hinweis", id, "Fakten-Zeile ohne Bezeichnung oder Wert – wird weggelassen.");
+      if (de.some(function (z) { return z[0] && !z[1]; })) f("hinweis", id, "Beschrieb-Abschnitt ohne Text – wird weggelassen.");
+      if ((wert(id, "quellen") || []).some(function (z) { return z[1] && !/^https:\/\//.test(z[1]); })) f("hinweis", id, "Nachweis ohne https-Adresse – wird weggelassen.");
+    });
+    var st = DRAFT.startseite || {};
+    [["hero", "Startbilder", HERO_STD], ["leiste", "Projektauswahl-Leiste", LEISTE_STD]].forEach(function (x) {
+      (st[x[0]] || x[2]).forEach(function (id) {
+        if (!sichtbar(id)) f("fehler", null, x[1] + ": «" + (wert(id, "name") || id) + "» ist ausgeblendet oder gelöscht.");
+        else if (!wert(id, "bilder").some(function (b) { return !b.aus; })) f("fehler", null, x[1] + ": «" + wert(id, "name") + "» hat kein sichtbares Foto.");
+      });
+    });
+    if ((st.hero || HERO_STD).length < 3) f("hinweis", null, "Startbilder: weniger als 3 Projekte.");
+    return out;
+  }
   function pubTab() {
     var ids = alleIds().filter(geaendert), u = Object.keys(UPL);
     var st = JSON.stringify(DRAFT.startseite || {}) !== JSON.stringify(PUB.startseite || {}), se = JSON.stringify(DRAFT.seiten || {}) !== JSON.stringify(PUB.seiten || {});
+    var pr = pruefen(), fehler = pr.filter(function (x) { return x.stufe === "fehler"; }).length, offen = ids.length || st || se;
     body.innerHTML = '<div class="cms-pub"><div class="cms-ed-kopf"><div><span class="eyebrow">Veröffentlichen</span><h2>Entwurf prüfen und online stellen</h2></div></div>' +
       sek("Änderungen im Entwurf", (ids.length || st || se ? "<ul class=\"cms-aend\">" + ids.map(function (id) { return "<li><b>" + esc(wert(id, "name")) + "</b> <small>" + esc(id) + (istNeu(id) ? " · neu" : "") + (ov(id).versteckt ? " · ausgeblendet" : "") + "</small></li>"; }).join("") +
         (st ? "<li><b>Startseite</b> <small>Startbilder / Auswahl-Leiste</small></li>" : "") + (se ? "<li><b>Startseite</b> <small>Blöcke</small></li>" : "") + "</ul>" : '<p class="cms-hilfe">Keine Änderungen – alles ist veröffentlicht.</p>') +
-        (u.length ? '<p class="cms-hilfe">' + u.length + " neue Bilddatei(en) werden mitgeschickt. Sie liegen nur in diesem Browser-Fenster – vor dem Schliessen veröffentlichen.</p>" : "")) +
-      sek("Zugang zu GitHub", '<p class="cms-hilfe">Veröffentlichen schreibt einen Commit ins Repository; GitHub baut die Seite danach in rund 3 Minuten neu. Dafür braucht es einen persönlichen Zugangsschlüssel (Fine-grained Token) mit Zugriff nur auf <b>' + REPO.owner + "/" + REPO.name + '</b> und der Berechtigung <b>Contents: Read and write</b> – erstellen unter GitHub → Settings → Developer settings → Fine-grained tokens. Der Schlüssel bleibt nur in diesem Browser-Tab (sessionStorage) und wird nirgends gespeichert.</p>' +
-        '<div class="cms-reihe"><input class="cms-in" type="password" autocomplete="off" placeholder="github_pat_…" data-tok value="' + esc(token()) + '"><button type="button" class="cms-btn ghost" data-tok-ok>Übernehmen</button></div>') +
-      sek("Aktion", '<div class="cms-reihe"><button type="button" class="cms-btn" data-pub' + (ids.length || st || se ? "" : " disabled") + '>Jetzt veröffentlichen</button><button type="button" class="cms-btn ghost" data-exp>Entwurf als Datei sichern</button>' +
+        (u.length ? '<p class="cms-hilfe">' + u.length + " neue Bilddatei(en) werden mitgeschickt. Sie sind in diesem Browser gesichert, bis sie veröffentlicht sind – aber nur hier, nicht auf anderen Geräten.</p>" : "")) +
+      (offen ? sek("Prüfung", pr.length ? '<ul class="cms-pruef">' + pr.map(function (x) { return '<li class="' + x.stufe + '"><i>' + (x.stufe === "fehler" ? "Fehler" : "Hinweis") + "</i><span>" + (x.id ? '<button type="button" class="cms-link" data-zu="' + esc(x.id) + '">' + esc(wert(x.id, "name") || x.id) + "</button> " : "") + esc(x.t) + "</span></li>"; }).join("") + "</ul>" +
+        (fehler ? '<p class="cms-hilfe">Fehler zuerst beheben – sonst würde die Website unvollständig.</p>' : "") : '<p class="cms-ok">✓ Alles in Ordnung.</p>') : "") +
+      sek("Zugang zu GitHub", '<p class="cms-hilfe">Veröffentlichen schreibt einen Commit ins Repository; GitHub baut die Seite danach in rund 3 Minuten neu. Dafür braucht es einen persönlichen Zugangsschlüssel (Fine-grained Token) mit Zugriff nur auf <b>' + REPO.owner + "/" + REPO.name + '</b> und der Berechtigung <b>Contents: Read and write</b> – erstellen unter GitHub → Settings → Developer settings → Fine-grained tokens. Der Schlüssel bleibt in diesem Browser-Tab – ausser Sie wählen «auf diesem Gerät merken» (nur auf dem eigenen, gesperrten Arbeitsgerät).</p>' +
+        '<div class="cms-reihe"><input class="cms-in" type="password" autocomplete="off" placeholder="github_pat_…" data-tok value="' + esc(token()) + '"><button type="button" class="cms-btn ghost" data-tok-ok>Übernehmen</button></div>' +
+        '<label class="cms-chk"><input type="checkbox" data-tok-merk' + (gemerkt() ? " checked" : "") + '> auf diesem Gerät merken</label>') +
+      sek("Aktion", '<div class="cms-reihe"><button type="button" class="cms-btn" data-pub' + (offen && !fehler ? "" : " disabled") + '>Jetzt veröffentlichen</button><button type="button" class="cms-btn ghost" data-exp>Entwurf als Datei sichern</button>' +
         '<label class="cms-btn ghost">Entwurf laden<input type="file" accept="application/json" hidden data-imp></label><button type="button" class="cms-btn ghost" data-weg-alle>Ganzen Entwurf verwerfen</button></div><div class="cms-pub-log" aria-live="polite"></div>') + "</div>";
-    $("[data-tok-ok]", body).addEventListener("click", function () { try { sessionStorage.setItem(TOKEN_KEY, $("[data-tok]", body).value.trim()); } catch (e) {} meldung("Schlüssel für diesen Tab übernommen."); });
+    function tokSetzen() {
+      var v = $("[data-tok]", body).value.trim(), m = $("[data-tok-merk]", body).checked;
+      try { sessionStorage.setItem(TOKEN_KEY, v); if (m && v) localStorage.setItem(TOKEN_KEY, v); else localStorage.removeItem(TOKEN_KEY); } catch (e) {}
+      meldung(v ? (m ? "Schlüssel auf diesem Gerät gemerkt." : "Schlüssel für diesen Tab übernommen.") : "Schlüssel entfernt.");
+    }
+    $("[data-tok-ok]", body).addEventListener("click", tokSetzen); $("[data-tok-merk]", body).addEventListener("change", tokSetzen);
+    $$("[data-zu]", body).forEach(function (b) { b.addEventListener("click", function () { aktuell = b.dataset.zu; tab = "projekte"; zeichnen(); }); });
     $("[data-exp]", body).addEventListener("click", function () { var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(DRAFT, null, 2)], { type: "application/json" })); a.download = "cms-entwurf-" + new Date().toISOString().slice(0, 10) + ".json"; a.click(); if (u.length) meldung("Hinweis: neue Bilder sind in der Datei nicht enthalten.", true); });
     $("[data-imp]", body).addEventListener("change", function (e) { var f = e.target.files[0]; if (!f) return; f.text().then(function (t) { try { var j = JSON.parse(t); if (!j.projekte) throw 0; DRAFT = j; speichern(); meldung("Entwurf geladen."); pubTab(); } catch (x) { meldung("Datei ist kein CMS-Entwurf.", true); } }); });
-    $("[data-weg-alle]", body).addEventListener("click", function () { if (!confirm("Den ganzen Entwurf verwerfen? Veröffentlichte Inhalte bleiben unverändert.")) return; DRAFT = clone(PUB); UPL = {}; speichern(); pubTab(); });
+    $("[data-weg-alle]", body).addEventListener("click", function () { if (!confirm("Den ganzen Entwurf verwerfen? Veröffentlichte Inhalte bleiben unverändert.")) return; DRAFT = clone(PUB); UPL = {}; dateienLeeren(); speichern(); pubTab(); });
     $("[data-pub]", body).addEventListener("click", veroeffentlichen);
   }
   function gh(pfad, opt) {
@@ -527,12 +618,18 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
     // nur Bilder mitschicken, die im Entwurf noch verwendet werden
     var benutzt = {}; alleIds().forEach(function (id) { wert(id, "bilder").concat(wert(id, "plaene")).forEach(function (x) { benutzt[x.src] = 1; }); });
     var dateien = Object.keys(UPL).filter(function (p) { return benutzt[p.replace(/-orig\.(jpg|png)$/, "")]; });
-    var aus = clone(DRAFT); aus._hinweis = PUB._hinweis || "Änderungen aus dem CMS (cms.html)."; aus.version = 1; aus.stand = new Date().toISOString();
+    var aus = clone(DRAFT), remote = null; aus._hinweis = PUB._hinweis || "Änderungen aus dem CMS (cms.html)."; aus.version = 1; aus.stand = new Date().toISOString();
+    if (pruefen().some(function (x) { return x.stufe === "fehler"; })) { meldung("Zuerst die Fehler unter «Prüfung» beheben.", true); return; }
     knopf.disabled = true; log.innerHTML = ""; l("Verbinde mit GitHub …");
     var basis, baum;
-    // zuerst den aktuellen Stand holen: inzwischen automatisch erzeugtes Englisch nicht überschreiben
+    // zuerst den aktuellen Stand holen: inzwischen Veröffentlichtes (anderer Browser, automatisches Englisch) nicht überschreiben
     gh("/contents/assets/data/cms.json?ref=" + encodeURIComponent(REPO.branch)).then(function (j) {
-      try { enUebernehmen(JSON.parse(decodeURIComponent(escape(atob(String(j.content || "").replace(/\s/g, ""))))), aus); } catch (e) {}
+      try { remote = JSON.parse(decodeURIComponent(escape(atob(String(j.content || "").replace(/\s/g, ""))))); } catch (e) { return; }
+      if (JSON.stringify(remote) !== JSON.stringify(PUB)) {
+        var k = nachfuehren(PUB, remote, aus);
+        l(k.length ? "Achtung: inzwischen auch anderswo geändert – deine Fassung gilt: " + k.join(", ") : "Inzwischen Veröffentlichtes übernommen.");
+      }
+      enUebernehmen(remote, aus);
     }, function () {})
       .then(function () { return gh("/git/ref/heads/" + encodeURIComponent(REPO.branch)); }).then(function (r) { basis = r.object.sha; return gh("/git/commits/" + basis); })
       .then(function (c) { baum = c.tree.sha; l(dateien.length ? dateien.length + " Bild(er) hochladen …" : "Änderungen vorbereiten …");
@@ -541,7 +638,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
       .then(function (t) { return gh("/git/commits", { method: "POST", body: { message: "CMS: Inhalte aktualisiert (" + anzahlAenderungen() + " Änderungen" + (dateien.length ? ", " + dateien.length + " Bilder" : "") + ")", tree: t.sha, parents: [basis] } }); })
       .then(function (c) { return gh("/git/refs/heads/" + encodeURIComponent(REPO.branch), { method: "PATCH", body: { sha: c.sha } }).then(function () { return c; }); })
       .then(function (c) {
-        PUB = clone(aus); DRAFT = clone(aus); UPL = {}; speichern();
+        PUB = clone(aus); DRAFT = clone(aus); UPL = {}; dateienLeeren(); speichern(); basisMerken();
         l("Veröffentlicht (Commit " + c.sha.slice(0, 7) + "). GitHub baut die Seite jetzt neu und übersetzt neue Texte ins Englische – in rund 3 Minuten ist alles online. Das Englisch erscheint danach im CMS (Seite neu laden) und kann dort korrigiert werden.");
         log.insertAdjacentHTML("beforeend", '<p><a href="https://github.com/' + REPO.owner + "/" + REPO.name + '/actions" target="_blank" rel="noopener">Fortschritt auf GitHub ansehen ↗</a></p>');
         meldung("Veröffentlicht. Die Seite ist in rund 3 Minuten aktualisiert.");

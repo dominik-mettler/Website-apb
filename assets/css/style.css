@@ -1681,6 +1681,12 @@ li.aus .cms-thumb img { opacity: .3; filter: grayscale(1); }
 .cms-bloecke li.aus b { color: var(--mute); text-decoration: line-through; }
 .cms-aend { margin: 0; padding-left: 18px; display: grid; gap: 4px; } .cms-aend small { color: var(--mute); }
 .cms-pub-log { margin-top: 14px; font-size: 13.5px; } .cms-pub-log p { margin: 2px 0; } .cms-pub-log a { color: var(--accent); }
+.cms-pruef { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; } .cms-pruef li { display: flex; gap: 10px; align-items: baseline; font-size: 14px; }
+.cms-pruef i { font-style: normal; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; padding: 2px 7px; border: 1px solid currentColor; flex: none; }
+.cms-pruef .fehler i { color: var(--accent); } .cms-pruef .hinweis i { color: var(--mute); }
+.cms-link { background: none; border: 0; padding: 0; color: inherit; font: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.cms-ok { color: var(--ink-2); margin: 0; }
+.cms-pub .cms-reihe + .cms-chk { margin-top: 10px; }
 .cms-vorschau-badge { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); z-index: 9999; background: var(--accent); color: #fff; padding: 9px 16px; border-radius: 999px; font-size: 13px; box-shadow: 0 8px 24px rgba(0,0,0,.3); pointer-events: none; }
 @media (max-width: 900px) {
   .cms-split { grid-template-columns: 1fr; height: auto; } .cms-liste { border-right: 0; max-height: 40vh; }
