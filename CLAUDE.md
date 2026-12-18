@@ -10,3 +10,4 @@
 - Nur behaupten, was auf der Live-Seite geprüft ist.
 - Routinearbeit (Bauen, Prüfskripte, Screenshots auswerten, einfache Suchen) an Subagenten mit `model: "sonnet"` geben; Gestaltung und Entscheide selbst.
 - Antworten kurz halten; Bilder/Ausgaben sparsam (Kontext).
+- Code knapp: nur Nötiges, keine Kommentare, die den Code wiederholen; gezielt ändern statt Dateien neu schreiben; grosse Dateien nur abschnittsweise lesen.
