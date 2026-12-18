@@ -24,6 +24,7 @@
   3. Farben in OKLCH (gleichmässige Helligkeit) · 4. Verläufe in OKLCH (kein graues «Loch» in der Mitte) · 5. Strichstärke der Icons = Schriftgewicht
   6. feiner, halbtransparenter Rand um Bilder (Bildkante gegen Hintergrund) · 7. Übergänge mit leichter Unschärfe · 8. Dark Mode: Ebenen über hellere Flächen statt Schatten
   9. 100vh auf dem Handy vermeiden (dvh/svh) · 10. Karussell-Ränder ausblenden (Maske) und Freisteller-Bilder mit weissem Hintergrund ins Layout einbetten.
+  → Stand 18.12.2026: 4, 5, 6, 7 umgesetzt (weichere Abdunklungen, Icons 1,5px, Bildkante, Unschärfe nur bei Text). 2, 8, 9 waren schon erledigt; 1, 3, 10 bewusst weggelassen (Seite eckig, OKLCH ohne sichtbaren Gewinn, angeschnittenes Karussellbild ist gewollt).
 - **Ideen aus fremdem Vorschau-Entwurf (Re-Athlete Media, 14.12.2026):** FAQ-Block «Gut zu wissen» (gut für Suche und KI), mobile Fixleiste
   Anrufen/E-Mail, Budgetrahmen im Text. Deren Kundenstimmen waren nur Platzhalter.
 
