@@ -1,8 +1,12 @@
 # Website apb architekten ag
 
-Verbindliche Regeln für Inhalte, Bilder, Pläne und Grafiken: `tools/REGELN-PROJEKTE.md` – vor jeder Arbeit lesen.
-
-Wichtigste Dauerregel: **Text in Grafiken nie nachzeichnen** – Schrift bestimmen und mit der echten Schrift setzen.
+- Regeln für Inhalte, Bilder, Pläne, Grafiken: `tools/REGELN-PROJEKTE.md` (vor Inhaltsarbeit lesen). Text in Grafiken nie nachzeichnen – echte Schrift setzen.
+- Offene Punkte, Merkliste, Entscheide: `content/OFFENE-PUNKTE.md` (dort festhalten, was später gebraucht wird).
+- Bauen: `python3 tools/projekte_einbauen.py && HOME_VARIANT=A python3 tools/build.py && python3 tools/englisch.py && python3 tools/seo.py`. Push nur auf `claude/apb-website-redesign-jmiwyv`; GitHub baut die Seite neu.
+- Gestaltungs-Varianten liegen unter `varianten/` (Hauptseite bleibt unverändert).
 
 ## Zusammenarbeit – gilt immer
-Ideen und Wünsche von Dominik zuerst kritisch prüfen (architektonisch, gestalterisch, technisch, Aufwand/Nutzen) und Bedenken oder bessere Alternativen offen ansprechen, bevor gebaut wird. Lieber kurz diskutieren als blind umsetzen – seine Ideen können gut sein, sind aber kein Muss.
+- Ideen von Dominik zuerst kritisch prüfen (architektonisch, gestalterisch, technisch, Aufwand/Nutzen) und Bedenken offen ansprechen, bevor gebaut wird.
+- Nur behaupten, was auf der Live-Seite geprüft ist.
+- Routinearbeit (Bauen, Prüfskripte, Screenshots auswerten, einfache Suchen) an Subagenten mit `model: "sonnet"` geben; Gestaltung und Entscheide selbst.
+- Antworten kurz halten; Bilder/Ausgaben sparsam (Kontext).
