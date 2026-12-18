@@ -42,3 +42,4 @@
 - HyperFrames (HeyGen, Open Source): Webseite/HTML als MP4 rendern – für Rundgang-Video einer Variante oder Insta-Reels. Nur bei Bedarf.
 - OmniBridge: Claude arbeitet direkt in Archicad (JSON-API + Tapir-Add-on, getestet mit Archicad 29). Braucht lokale Claude-Code-Session auf dem Archicad-PC, nicht Cloud. Community-Projekt: nur an Kopien testen.
 - Photoshop-Steuerung analog nur lokal; einfache Bildbearbeitung geht auch über Adobe-Konnektor.
+- Projektbeschriebe fehlen (nur Kurztext, Datenblatt nur Platzhalter): 016, 245, 275, 299, 312, 318, 320, 321, 326, 334, 344 – Texte von apb nötig

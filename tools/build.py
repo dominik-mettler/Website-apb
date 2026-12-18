@@ -102,6 +102,7 @@ def page(fn, cur, title, desc, body, pg, dark=False, leaflet=False, extra_head='
 </body>
 </html>
 '''
+    doc = doc.replace('Alle 39 Projekte', 'Alle %d Projekte' % len(_dat['projects']))
     open(os.path.join(OUT, fn), 'w').write(doc)
 
 def cta(title, label='Kontakt aufnehmen', stone=False):
