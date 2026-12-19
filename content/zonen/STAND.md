@@ -4,7 +4,7 @@ Erzeugt von `tools/zonen_stand.py`. Reihenfolge: apb-Orte und Nachbarn, Bezirke 
 
 Status: **geprüft** = Abstände/Längen aus BZO-Text mit Seitenbeleg (`tools/zonen_belege_pruefen.py`) und Stichprobe ok · **erfasst** = Kennwerte aus dem kantonalen Datensatz (Dichte, Geschosse, Höhen; keine Abstände/Längen) · **unsicher** = abweichende Werte im Datensatz oder Stichprobe ohne Treffer · **fehlt** = keine Dichte.
 
-Zählung: erfasst 14, fehlt 4, geprüft 141, unsicher 1
+Zählung: erfasst 12, fehlt 4, geprüft 143, unsicher 1
 
 | Gemeinde | Bezirk | Status | Daten | Wohnzonen mit Dichte | mit Abstand | unsicher | Stichprobe | Quelle | Laufend |
 |---|---|---|---|---|---|---|---|---|---|
@@ -88,8 +88,8 @@ Zählung: erfasst 14, fehlt 4, geprüft 141, unsicher 1
 | Stammheim | Andelfingen | **geprüft** | kt+bzo | 6/9 | 8 | 1 | 2/2 | [Bauordnung Stammheim (Stand: März 2024)](https://oerebdocs.zh.ch/getDoc?docid=16715) | Kant. Nutzungszonen / Stat. WaG (OeA 27.03.-26.05.2026) (Vorpruefung / oeffentliche Auflag |
 | Thalheim an der Thur | Andelfingen | **geprüft** | kt+bzo | 3/5 | 5 | 1 | 2/2 | [Bauordnung Gemeinde Thalheim an der Thur (Stand 02.07.2016)](https://oerebdocs.zh.ch/getDoc?docid=12144) | Teilrevision Nutzungsplanung (Genehmigung, 5.10.2026) |
 | Truttikon | Andelfingen | **geprüft** | kt+bzo | 3/4 | 4 | 0 | 2/2 | [Bauordnung Gemeinde Truttikon (Stand 30.08.2017)](https://oerebdocs.zh.ch/getDoc?docid=12418) |  |
-| Trüllikon | Andelfingen | **erfasst** | kt | 5/6 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Trüllikon (Stand 24.06.2010)](https://oerebdocs.zh.ch/getDoc?docid=12295) | Teilrevision BZO Windenergie (Festsetzung, 17.6.2025) |
-| Volken | Andelfingen | **erfasst** | kt | 1/1 | 0 | 0 | 1/1 | [Bauordnung Gemeinde Volken (Stand 05.04.2019)](https://oerebdocs.zh.ch/getDoc?docid=12417) | Teilrevision Nutzungsplanung (Genehmigung, 12.10.2026) |
+| Trüllikon | Andelfingen | **geprüft** | kt+bzo | 5/6 | 5 | 0 | 2/2 | [Bauordnung Gemeinde Trüllikon (Stand 24.06.2010)](https://oerebdocs.zh.ch/getDoc?docid=12295) | Teilrevision BZO Windenergie (Festsetzung, 17.6.2025) |
+| Volken | Andelfingen | **geprüft** | kt+bzo | 1/1 | 1 | 0 | 1/1 | [Bauordnung Gemeinde Volken (Stand 05.04.2019)](https://oerebdocs.zh.ch/getDoc?docid=12417) | Teilrevision Nutzungsplanung (Genehmigung, 12.10.2026) |
 | Bachenbülach | Bülach | **geprüft** | kt+bzo | 6/7 | 6 | 1 | 2/2 | [Bauordnung Gemeinde Bachenbülach (Stand 26. Juli 2017)](https://oerebdocs.zh.ch/getDoc?docid=6380) | Teilrevision BZO, Genehmigung vom 14.10.2026 (Genehmigung, 14.10.2026) |
 | Bassersdorf | Bülach | **geprüft** | kt+bzo | 7/8 | 8 | 0 | 2/2 | [Bauordnung Gemeinde Bassersdorf (Stand 20.06.2022)](https://oerebdocs.zh.ch/getDoc?docid=5390) | Kant. Nutzungszonen/stat. WaG (öff. Auflage 03.10 - 02.12.2025) (Vorpruefung / oeffentlich |
 | Bülach | Bülach | **geprüft** | kt+bzo | 11/17 | 15 | 0 | 2/2 | [Bauordnung Gemeinde Bülach (Stand 08.02.2021)](https://oerebdocs.zh.ch/getDoc?docid=6576) | Teilrevision Umzonung Region. Sportpark Erachfeld, Genehmigung vom 04.03.2025 (Genehmigung |

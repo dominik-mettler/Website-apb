@@ -1175,12 +1175,24 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - WG/2.0: Belege ok
 - WG/3.0: Belege ok
 
+## Trüllikon (BFS 40)
+
+- K1: Belege ok
+- K2: Belege ok
+- W1: Belege ok
+- W2: Belege ok
+- WG2: Belege ok
+
 ## Truttikon (BFS 41)
 
 - KI: Belege ok
 - KII: Belege ok
 - W1: Belege ok
 - W2: Belege ok
+
+## Volken (BFS 43)
+
+- K: Belege ok
 
 ## Hedingen (ZH) (BFS 5)
 
