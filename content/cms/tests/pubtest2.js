@@ -18,7 +18,8 @@ const ok = (n, c) => { console.log((c ? 'OK  ' : 'FAIL') + ' ' + n); if (!c) pro
   // 1. Veröffentlichen -> läuft -> fertig -> online
   await p.click('[data-id="333-kff"]'); await p.click('[data-k="sel"]'); await p.waitForTimeout(200);
   await publizieren();
-  ok('Balken: läuft', /aktualisiert/.test(await p.textContent('.cms-lauf')) && await p.isVisible('.cms-lauf.laeuft'));
+  await p.waitForSelector('.cms-lauf.laeuft', {timeout: 5000}).catch(() => {});
+  ok('Balken: läuft',/aktualisiert/.test(await p.textContent('.cms-lauf')) && await p.isVisible('.cms-lauf.laeuft'));
   mock.runs[0].status = 'completed'; mock.runs[0].conclusion = 'success'; liveAus = false;
   await p.waitForSelector('.cms-lauf.ok', {timeout: 25000});
   ok('Balken: online + Live ansehen', /online/.test(await p.textContent('.cms-lauf')) && !!(await p.$('.cms-lauf a[href="index.html"]')));
