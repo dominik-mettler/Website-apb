@@ -1094,12 +1094,6 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 
 - K: Belege ok
 
-## Bachs (BFS 81)
-
-- W2: Belege ok
-- WG2: Belege ok
-- K: Belege ok
-
 ## Dällikon (BFS 84)
 
 - K: Belege ok

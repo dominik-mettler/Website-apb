@@ -4,7 +4,7 @@ Erzeugt von `tools/zonen_stand.py`. Reihenfolge: apb-Orte und Nachbarn, Bezirke 
 
 Status: **geprüft** = Abstände/Längen aus BZO-Text mit Seitenbeleg (`tools/zonen_belege_pruefen.py`) und Stichprobe ok · **erfasst** = Kennwerte aus dem kantonalen Datensatz (Dichte, Geschosse, Höhen; keine Abstände/Längen) · **unsicher** = abweichende Werte im Datensatz oder Stichprobe ohne Treffer · **fehlt** = keine Dichte.
 
-Zählung: erfasst 57, fehlt 4, geprüft 87, unsicher 12
+Zählung: erfasst 56, fehlt 4, geprüft 89, unsicher 11
 
 | Gemeinde | Bezirk | Status | Daten | Wohnzonen mit Dichte | mit Abstand | unsicher | Stichprobe | Quelle | Laufend |
 |---|---|---|---|---|---|---|---|---|---|
@@ -100,8 +100,8 @@ Zählung: erfasst 57, fehlt 4, geprüft 87, unsicher 12
 | Glattfelden | Bülach | **geprüft** | kt+bzo | 6/7 | 6 | 0 | 2/2 | [Bauordnung Gemeinde Glattfelden (Stand 02.09.2026)](https://oerebdocs.zh.ch/getDoc?docid=8932) | Nichtgenehmigung vom 25. Oktober 2016 (Einzonung Strick) (Genehmigung, 25.10.2016) |
 | Hochfelden | Bülach | **geprüft** | kt+bzo | 4/5 | 4 | 0 | 2/2 | [Bauordnung Gemeinde Hochfelden (Stand 15.07.2021)](https://oerebdocs.zh.ch/getDoc?docid=7862) | oeffentliche_Auflage (1 Flächen) |
 | Höri | Bülach | **geprüft** | kt+bzo | 5/7 | 7 | 0 | 2/2 | [Bauordnung Gemeinde Höri (Stand 31.03.2023)](https://oerebdocs.zh.ch/getDoc?docid=8901) |  |
-| Hüntwangen | Bülach | **erfasst** | kt | 4/5 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Hüntwangen (Stand 22.09.2017)](https://oerebdocs.zh.ch/getDoc?docid=11613) |  |
-| Kloten | Bülach | **unsicher** | kt | 14/15 | 0 | 1 | 2/2 | [Bauordnung Stadt Kloten (Stand 02.02.2019)](https://oerebdocs.zh.ch/getDoc?docid=5484) | Teilrevision Chasern (Festsetzung vom 01. September 2026) (Festsetzung, 1.9.2026); Teilrev |
+| Hüntwangen | Bülach | **geprüft** | kt+bzo | 5/5 | 5 | 0 | 2/2 | [Bauordnung Gemeinde Hüntwangen (Stand 22.09.2017)](https://oerebdocs.zh.ch/getDoc?docid=11613) |  |
+| Kloten | Bülach | **geprüft** | kt+bzo | 14/15 | 15 | 1 | 2/2 | [Bauordnung Stadt Kloten (Stand 02.02.2019)](https://oerebdocs.zh.ch/getDoc?docid=5484) | Teilrevision Chasern (Festsetzung vom 01. September 2026) (Festsetzung, 1.9.2026); Teilrev |
 | Lufingen | Bülach | **geprüft** | kt+bzo | 4/5 | 5 | 0 | 2/2 | [Bauordnung Gemeinde Lufingen (Stand 15. Oktober 2024)](https://oerebdocs.zh.ch/getDoc?docid=11616) | Kantonale Nutzungszonen / Statische Waldgrenzen (Festsetzung, 16.11.2026) |
 | Nürensdorf | Bülach | **geprüft** | kt+bzo | 5/6 | 5 | 0 | 2/2 | [Bauordnung Gemeinde Nürensdorf (Stand 16.11.2022)](https://oerebdocs.zh.ch/getDoc?docid=7863) |  |
 | Oberembrach | Bülach | **geprüft** | kt+bzo | 4/6 | 5 | 1 | 2/2 | [Bauordnung Gemeinde Oberembrach (Stand 11.10.2024)](https://oerebdocs.zh.ch/getDoc?docid=6883) |  |

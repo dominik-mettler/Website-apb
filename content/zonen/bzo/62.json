@@ -1,0 +1,333 @@
+{
+ "bfs": 62,
+ "name": "Kloten",
+ "modus": "ergaenzen",
+ "docid": 5484,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=5484",
+ "stand": "Bau- und Zonenordnung Kloten vom 15.6.2013, Stand 2.2.2019 (docid 5484, in Kraft); altes Recht (Gebäudehöhe). Quartiererhaltungszone Q aus Teilrevision Hohrainli, genehmigt 18.4.2023 (docid 13391, in Kraft). Revisionen 2016/2018 (Kernzonenplan Egetswil, Feld, Off-Airportparking) betreffen Pläne/Nutzung, nicht die Grundmasse der Wohnzonen.",
+ "artikel": "Art. 19",
+ "grosser_abstand": "",
+ "areal": "Art. 40: Arealüberbauung in L2, W2–W5, WG2–WG5, Z4 (Bonus Ausnützung +10 %); Q: Art. 15g ab 3000 m² Arealfläche",
+ "gewerbe_bonus": "Art. 22: AZ-Gewerbebonus in WG-Zonen bei 1/3 bis 2/3 gewerblicher Nutzung (WG2a/b/WG3 +20 %, WG4/WG5 +10 %)",
+ "laufend": "Teilrevision IVHB/Steinacker (Festsetzung 4.6.2024, Referendum läuft, docid 15694; führt Fassadenhöhe ein); Teilrevision Chasern (Festsetzung 1.9.2026, docid 17559); Teilrevision Jugendhaus (öff. Auflage 25.6.–24.8.2026, docid 17826); Teilrevision Bahnhof Nord (öff. Auflage 2020, docid 13450); Festsetzung 17.3.2017 (docid 6389) – alle nicht übernommen.",
+ "zonen": {
+  "L2": {
+   "az": 0.33,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "attika": 1,
+   "gh": 8.1,
+   "firsthoehe": 5,
+   "ga_k": 4.5,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "ga_max": 9,
+   "artikel": "Art. 19, 54",
+   "seite": [
+    10,
+    17
+   ],
+   "beleg": "Art. 19 Grundmasse Wohnzonen L2 W2a W2b W2c W3 W4 W5 WG2a WG2b WG3 WG4 WG5: Ausnützungsziffer max. 33% 40% 50% 50% 65% 100% 120% 40% 50% 65% 100% 120%; Vollgeschosse 2 2 2 2 3 4 5 2 2 3 4 5; Anrechenbare Dachgeschosse 1 2 2 0 2 1 1 2 2 2 1 1; Gebäudehöhe max. (m) 8.1 8.1 8.1 8.1 11.4 14.7 18.0 8.1 8.1 11.4 14.7 18.0; Firsthöhe max. (m) 5 7 7 3.3 7 5 5 7 7 7 5 5; Grundgrenzabstand min. (m) 4.5 5 5 5 5 5 5 5 5 5 5 5; Mehrlängenzuschlag ab GL 12 12 12 12 12 12 12 12 12 14 14 14; Zuschlag 1/3; Bis max. Grenzabstand (m) 9 10 10 10 10 10 10 10 10 10 10 10; Art. 54: Fassaden von mehr als 12 m Länge, Grundabstand um 1/3 der Mehrlänge",
+   "hinweis": "Boni: Familienwohnungen +10 % (Art. 23), Arealüberbauung +10 % (Art. 40). Keine maximale Gebäudelänge in der Tabelle."
+  },
+  "W2a": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "attika": 1,
+   "gh": 8.1,
+   "firsthoehe": 7,
+   "ga_k": 5,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "ga_max": 10,
+   "artikel": "Art. 19, 54",
+   "seite": [
+    10,
+    17
+   ],
+   "beleg": "Art. 19 Grundmasse Wohnzonen L2 W2a W2b W2c W3 W4 W5 WG2a WG2b WG3 WG4 WG5: Ausnützungsziffer max. 33% 40% 50% 50% 65% 100% 120% 40% 50% 65% 100% 120%; Vollgeschosse 2 2 2 2 3 4 5 2 2 3 4 5; Anrechenbare Dachgeschosse 1 2 2 0 2 1 1 2 2 2 1 1; Gebäudehöhe max. (m) 8.1 8.1 8.1 8.1 11.4 14.7 18.0 8.1 8.1 11.4 14.7 18.0; Firsthöhe max. (m) 5 7 7 3.3 7 5 5 7 7 7 5 5; Grundgrenzabstand min. (m) 4.5 5 5 5 5 5 5 5 5 5 5 5; Mehrlängenzuschlag ab GL 12 12 12 12 12 12 12 12 12 14 14 14; Zuschlag 1/3; Bis max. Grenzabstand (m) 9 10 10 10 10 10 10 10 10 10 10 10; Art. 54: Fassaden von mehr als 12 m Länge, Grundabstand um 1/3 der Mehrlänge",
+   "hinweis": "Boni: Familienwohnungen +10 % (Art. 23), Arealüberbauung +10 % (Art. 40). Keine maximale Gebäudelänge in der Tabelle."
+  },
+  "W2b": {
+   "az": 0.5,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "attika": 1,
+   "gh": 8.1,
+   "firsthoehe": 7,
+   "ga_k": 5,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "ga_max": 10,
+   "artikel": "Art. 19, 54",
+   "seite": [
+    10,
+    17
+   ],
+   "beleg": "Art. 19 Grundmasse Wohnzonen L2 W2a W2b W2c W3 W4 W5 WG2a WG2b WG3 WG4 WG5: Ausnützungsziffer max. 33% 40% 50% 50% 65% 100% 120% 40% 50% 65% 100% 120%; Vollgeschosse 2 2 2 2 3 4 5 2 2 3 4 5; Anrechenbare Dachgeschosse 1 2 2 0 2 1 1 2 2 2 1 1; Gebäudehöhe max. (m) 8.1 8.1 8.1 8.1 11.4 14.7 18.0 8.1 8.1 11.4 14.7 18.0; Firsthöhe max. (m) 5 7 7 3.3 7 5 5 7 7 7 5 5; Grundgrenzabstand min. (m) 4.5 5 5 5 5 5 5 5 5 5 5 5; Mehrlängenzuschlag ab GL 12 12 12 12 12 12 12 12 12 14 14 14; Zuschlag 1/3; Bis max. Grenzabstand (m) 9 10 10 10 10 10 10 10 10 10 10 10; Art. 54: Fassaden von mehr als 12 m Länge, Grundabstand um 1/3 der Mehrlänge",
+   "hinweis": "Boni: Familienwohnungen +10 % (Art. 23), Arealüberbauung +10 % (Art. 40). Keine maximale Gebäudelänge in der Tabelle."
+  },
+  "W2c": {
+   "az": 0.5,
+   "vg": 2,
+   "dg": 0,
+   "ug": 1,
+   "attika": 1,
+   "gh": 8.1,
+   "firsthoehe": 3.3,
+   "ga_k": 5,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "ga_max": 10,
+   "artikel": "Art. 19, 54",
+   "seite": [
+    10,
+    17
+   ],
+   "beleg": "Art. 19 Grundmasse Wohnzonen L2 W2a W2b W2c W3 W4 W5 WG2a WG2b WG3 WG4 WG5: Ausnützungsziffer max. 33% 40% 50% 50% 65% 100% 120% 40% 50% 65% 100% 120%; Vollgeschosse 2 2 2 2 3 4 5 2 2 3 4 5; Anrechenbare Dachgeschosse 1 2 2 0 2 1 1 2 2 2 1 1; Gebäudehöhe max. (m) 8.1 8.1 8.1 8.1 11.4 14.7 18.0 8.1 8.1 11.4 14.7 18.0; Firsthöhe max. (m) 5 7 7 3.3 7 5 5 7 7 7 5 5; Grundgrenzabstand min. (m) 4.5 5 5 5 5 5 5 5 5 5 5 5; Mehrlängenzuschlag ab GL 12 12 12 12 12 12 12 12 12 14 14 14; Zuschlag 1/3; Bis max. Grenzabstand (m) 9 10 10 10 10 10 10 10 10 10 10 10; Art. 54: Fassaden von mehr als 12 m Länge, Grundabstand um 1/3 der Mehrlänge",
+   "hinweis": "Boni: Familienwohnungen +10 % (Art. 23), Arealüberbauung +10 % (Art. 40). Keine maximale Gebäudelänge in der Tabelle. Keine anrechenbaren Dachgeschosse, Firsthöhe nur 3.3 m."
+  },
+  "W3": {
+   "az": 0.65,
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "attika": 1,
+   "gh": 11.4,
+   "firsthoehe": 7,
+   "ga_k": 5,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "ga_max": 10,
+   "artikel": "Art. 19, 54",
+   "seite": [
+    10,
+    17
+   ],
+   "beleg": "Art. 19 Grundmasse Wohnzonen L2 W2a W2b W2c W3 W4 W5 WG2a WG2b WG3 WG4 WG5: Ausnützungsziffer max. 33% 40% 50% 50% 65% 100% 120% 40% 50% 65% 100% 120%; Vollgeschosse 2 2 2 2 3 4 5 2 2 3 4 5; Anrechenbare Dachgeschosse 1 2 2 0 2 1 1 2 2 2 1 1; Gebäudehöhe max. (m) 8.1 8.1 8.1 8.1 11.4 14.7 18.0 8.1 8.1 11.4 14.7 18.0; Firsthöhe max. (m) 5 7 7 3.3 7 5 5 7 7 7 5 5; Grundgrenzabstand min. (m) 4.5 5 5 5 5 5 5 5 5 5 5 5; Mehrlängenzuschlag ab GL 12 12 12 12 12 12 12 12 12 14 14 14; Zuschlag 1/3; Bis max. Grenzabstand (m) 9 10 10 10 10 10 10 10 10 10 10 10; Art. 54: Fassaden von mehr als 12 m Länge, Grundabstand um 1/3 der Mehrlänge",
+   "hinweis": "In den drei- bis fünfgeschossigen Wohnzonen gilt bis 14 m Bautiefe entlang von Baulinien/Strassen ein reduzierter Grundgrenzabstand von 3.5 m (Art. 56 Abs. 1). Boni: Familienwohnungen +10 % (Art. 23), Arealüberbauung +10 % (Art. 40). Keine maximale Gebäudelänge in der Tabelle."
+  },
+  "W4": {
+   "az": 1.0,
+   "vg": 4,
+   "dg": 1,
+   "ug": 1,
+   "attika": 1,
+   "gh": 14.7,
+   "firsthoehe": 5,
+   "ga_k": 5,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "ga_max": 10,
+   "artikel": "Art. 19, 54",
+   "seite": [
+    10,
+    17
+   ],
+   "beleg": "Art. 19 Grundmasse Wohnzonen L2 W2a W2b W2c W3 W4 W5 WG2a WG2b WG3 WG4 WG5: Ausnützungsziffer max. 33% 40% 50% 50% 65% 100% 120% 40% 50% 65% 100% 120%; Vollgeschosse 2 2 2 2 3 4 5 2 2 3 4 5; Anrechenbare Dachgeschosse 1 2 2 0 2 1 1 2 2 2 1 1; Gebäudehöhe max. (m) 8.1 8.1 8.1 8.1 11.4 14.7 18.0 8.1 8.1 11.4 14.7 18.0; Firsthöhe max. (m) 5 7 7 3.3 7 5 5 7 7 7 5 5; Grundgrenzabstand min. (m) 4.5 5 5 5 5 5 5 5 5 5 5 5; Mehrlängenzuschlag ab GL 12 12 12 12 12 12 12 12 12 14 14 14; Zuschlag 1/3; Bis max. Grenzabstand (m) 9 10 10 10 10 10 10 10 10 10 10 10; Art. 54: Fassaden von mehr als 12 m Länge, Grundabstand um 1/3 der Mehrlänge",
+   "hinweis": "In den drei- bis fünfgeschossigen Wohnzonen gilt bis 14 m Bautiefe entlang von Baulinien/Strassen ein reduzierter Grundgrenzabstand von 3.5 m (Art. 56 Abs. 1). Boni: Familienwohnungen +10 % (Art. 23), Arealüberbauung +10 % (Art. 40). Keine maximale Gebäudelänge in der Tabelle."
+  },
+  "W5": {
+   "az": 1.2,
+   "vg": 5,
+   "dg": 1,
+   "ug": 1,
+   "attika": 1,
+   "gh": 18,
+   "firsthoehe": 5,
+   "ga_k": 5,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "ga_max": 10,
+   "artikel": "Art. 19, 54",
+   "seite": [
+    10,
+    17
+   ],
+   "beleg": "Art. 19 Grundmasse Wohnzonen L2 W2a W2b W2c W3 W4 W5 WG2a WG2b WG3 WG4 WG5: Ausnützungsziffer max. 33% 40% 50% 50% 65% 100% 120% 40% 50% 65% 100% 120%; Vollgeschosse 2 2 2 2 3 4 5 2 2 3 4 5; Anrechenbare Dachgeschosse 1 2 2 0 2 1 1 2 2 2 1 1; Gebäudehöhe max. (m) 8.1 8.1 8.1 8.1 11.4 14.7 18.0 8.1 8.1 11.4 14.7 18.0; Firsthöhe max. (m) 5 7 7 3.3 7 5 5 7 7 7 5 5; Grundgrenzabstand min. (m) 4.5 5 5 5 5 5 5 5 5 5 5 5; Mehrlängenzuschlag ab GL 12 12 12 12 12 12 12 12 12 14 14 14; Zuschlag 1/3; Bis max. Grenzabstand (m) 9 10 10 10 10 10 10 10 10 10 10 10; Art. 54: Fassaden von mehr als 12 m Länge, Grundabstand um 1/3 der Mehrlänge",
+   "hinweis": "In den drei- bis fünfgeschossigen Wohnzonen gilt bis 14 m Bautiefe entlang von Baulinien/Strassen ein reduzierter Grundgrenzabstand von 3.5 m (Art. 56 Abs. 1). Boni: Familienwohnungen +10 % (Art. 23), Arealüberbauung +10 % (Art. 40). Keine maximale Gebäudelänge in der Tabelle."
+  },
+  "WG2a": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "attika": 1,
+   "gh": 8.1,
+   "firsthoehe": 7,
+   "ga_k": 5,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "ga_max": 10,
+   "gewerbe": true,
+   "artikel": "Art. 19, 54",
+   "seite": [
+    10,
+    17
+   ],
+   "beleg": "Art. 19 Grundmasse Wohnzonen L2 W2a W2b W2c W3 W4 W5 WG2a WG2b WG3 WG4 WG5: Ausnützungsziffer max. 33% 40% 50% 50% 65% 100% 120% 40% 50% 65% 100% 120%; Vollgeschosse 2 2 2 2 3 4 5 2 2 3 4 5; Anrechenbare Dachgeschosse 1 2 2 0 2 1 1 2 2 2 1 1; Gebäudehöhe max. (m) 8.1 8.1 8.1 8.1 11.4 14.7 18.0 8.1 8.1 11.4 14.7 18.0; Firsthöhe max. (m) 5 7 7 3.3 7 5 5 7 7 7 5 5; Grundgrenzabstand min. (m) 4.5 5 5 5 5 5 5 5 5 5 5 5; Mehrlängenzuschlag ab GL 12 12 12 12 12 12 12 12 12 14 14 14; Zuschlag 1/3; Bis max. Grenzabstand (m) 9 10 10 10 10 10 10 10 10 10 10 10; Art. 54: Fassaden von mehr als 12 m Länge, Grundabstand um 1/3 der Mehrlänge",
+   "hinweis": "Zusätzlicher Ausnützungsbonus für Gewerbe (Art. 22) und Familienwohnungen (Art. 23, nicht kumulierbar), Arealüberbauung +10 % (Art. 40). Keine Gebäudelänge begrenzt."
+  },
+  "WG2b": {
+   "az": 0.5,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "attika": 1,
+   "gh": 8.1,
+   "firsthoehe": 7,
+   "ga_k": 5,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "ga_max": 10,
+   "gewerbe": true,
+   "artikel": "Art. 19, 54",
+   "seite": [
+    10,
+    17
+   ],
+   "beleg": "Art. 19 Grundmasse Wohnzonen L2 W2a W2b W2c W3 W4 W5 WG2a WG2b WG3 WG4 WG5: Ausnützungsziffer max. 33% 40% 50% 50% 65% 100% 120% 40% 50% 65% 100% 120%; Vollgeschosse 2 2 2 2 3 4 5 2 2 3 4 5; Anrechenbare Dachgeschosse 1 2 2 0 2 1 1 2 2 2 1 1; Gebäudehöhe max. (m) 8.1 8.1 8.1 8.1 11.4 14.7 18.0 8.1 8.1 11.4 14.7 18.0; Firsthöhe max. (m) 5 7 7 3.3 7 5 5 7 7 7 5 5; Grundgrenzabstand min. (m) 4.5 5 5 5 5 5 5 5 5 5 5 5; Mehrlängenzuschlag ab GL 12 12 12 12 12 12 12 12 12 14 14 14; Zuschlag 1/3; Bis max. Grenzabstand (m) 9 10 10 10 10 10 10 10 10 10 10 10; Art. 54: Fassaden von mehr als 12 m Länge, Grundabstand um 1/3 der Mehrlänge",
+   "hinweis": "Zusätzlicher Ausnützungsbonus für Gewerbe (Art. 22) und Familienwohnungen (Art. 23, nicht kumulierbar), Arealüberbauung +10 % (Art. 40). Keine Gebäudelänge begrenzt."
+  },
+  "WG3": {
+   "az": 0.65,
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "attika": 1,
+   "gh": 11.4,
+   "firsthoehe": 7,
+   "ga_k": 5,
+   "mlz": [
+    0.3333,
+    14
+   ],
+   "ga_max": 10,
+   "gewerbe": true,
+   "artikel": "Art. 19, 54",
+   "seite": [
+    10,
+    17
+   ],
+   "beleg": "Art. 19 Grundmasse Wohnzonen L2 W2a W2b W2c W3 W4 W5 WG2a WG2b WG3 WG4 WG5: Ausnützungsziffer max. 33% 40% 50% 50% 65% 100% 120% 40% 50% 65% 100% 120%; Vollgeschosse 2 2 2 2 3 4 5 2 2 3 4 5; Anrechenbare Dachgeschosse 1 2 2 0 2 1 1 2 2 2 1 1; Gebäudehöhe max. (m) 8.1 8.1 8.1 8.1 11.4 14.7 18.0 8.1 8.1 11.4 14.7 18.0; Firsthöhe max. (m) 5 7 7 3.3 7 5 5 7 7 7 5 5; Grundgrenzabstand min. (m) 4.5 5 5 5 5 5 5 5 5 5 5 5; Mehrlängenzuschlag ab GL 12 12 12 12 12 12 12 12 12 14 14 14; Zuschlag 1/3; Bis max. Grenzabstand (m) 9 10 10 10 10 10 10 10 10 10 10 10; Art. 54: Fassaden von mehr als 14 m Länge, Grundabstand um 1/3 der Mehrlänge",
+   "hinweis": "In den drei- bis fünfgeschossigen Wohnzonen gilt bis 14 m Bautiefe entlang von Baulinien/Strassen ein reduzierter Grundgrenzabstand von 3.5 m (Art. 56 Abs. 1). Zusätzlicher Ausnützungsbonus für Gewerbe (Art. 22) und Familienwohnungen (Art. 23, nicht kumulierbar), Arealüberbauung +10 % (Art. 40). Keine Gebäudelänge begrenzt."
+  },
+  "WG4": {
+   "az": 1.0,
+   "vg": 4,
+   "dg": 1,
+   "ug": 2,
+   "attika": 1,
+   "gh": 14.7,
+   "firsthoehe": 5,
+   "ga_k": 5,
+   "mlz": [
+    0.3333,
+    14
+   ],
+   "ga_max": 10,
+   "gewerbe": true,
+   "artikel": "Art. 19, 54",
+   "seite": [
+    10,
+    17
+   ],
+   "beleg": "Art. 19 Grundmasse Wohnzonen L2 W2a W2b W2c W3 W4 W5 WG2a WG2b WG3 WG4 WG5: Ausnützungsziffer max. 33% 40% 50% 50% 65% 100% 120% 40% 50% 65% 100% 120%; Vollgeschosse 2 2 2 2 3 4 5 2 2 3 4 5; Anrechenbare Dachgeschosse 1 2 2 0 2 1 1 2 2 2 1 1; Gebäudehöhe max. (m) 8.1 8.1 8.1 8.1 11.4 14.7 18.0 8.1 8.1 11.4 14.7 18.0; Firsthöhe max. (m) 5 7 7 3.3 7 5 5 7 7 7 5 5; Grundgrenzabstand min. (m) 4.5 5 5 5 5 5 5 5 5 5 5 5; Mehrlängenzuschlag ab GL 12 12 12 12 12 12 12 12 12 14 14 14; Zuschlag 1/3; Bis max. Grenzabstand (m) 9 10 10 10 10 10 10 10 10 10 10 10; Art. 54: Fassaden von mehr als 14 m Länge, Grundabstand um 1/3 der Mehrlänge",
+   "hinweis": "In den drei- bis fünfgeschossigen Wohnzonen gilt bis 14 m Bautiefe entlang von Baulinien/Strassen ein reduzierter Grundgrenzabstand von 3.5 m (Art. 56 Abs. 1). Zusätzlicher Ausnützungsbonus für Gewerbe (Art. 22) und Familienwohnungen (Art. 23, nicht kumulierbar), Arealüberbauung +10 % (Art. 40). Keine Gebäudelänge begrenzt."
+  },
+  "WG5": {
+   "az": 1.2,
+   "vg": 5,
+   "dg": 1,
+   "ug": 2,
+   "attika": 1,
+   "gh": 18,
+   "firsthoehe": 5,
+   "ga_k": 5,
+   "mlz": [
+    0.3333,
+    14
+   ],
+   "ga_max": 10,
+   "gewerbe": true,
+   "artikel": "Art. 19, 54",
+   "seite": [
+    10,
+    17
+   ],
+   "beleg": "Art. 19 Grundmasse Wohnzonen L2 W2a W2b W2c W3 W4 W5 WG2a WG2b WG3 WG4 WG5: Ausnützungsziffer max. 33% 40% 50% 50% 65% 100% 120% 40% 50% 65% 100% 120%; Vollgeschosse 2 2 2 2 3 4 5 2 2 3 4 5; Anrechenbare Dachgeschosse 1 2 2 0 2 1 1 2 2 2 1 1; Gebäudehöhe max. (m) 8.1 8.1 8.1 8.1 11.4 14.7 18.0 8.1 8.1 11.4 14.7 18.0; Firsthöhe max. (m) 5 7 7 3.3 7 5 5 7 7 7 5 5; Grundgrenzabstand min. (m) 4.5 5 5 5 5 5 5 5 5 5 5 5; Mehrlängenzuschlag ab GL 12 12 12 12 12 12 12 12 12 14 14 14; Zuschlag 1/3; Bis max. Grenzabstand (m) 9 10 10 10 10 10 10 10 10 10 10 10; Art. 54: Fassaden von mehr als 14 m Länge, Grundabstand um 1/3 der Mehrlänge",
+   "hinweis": "In den drei- bis fünfgeschossigen Wohnzonen gilt bis 14 m Bautiefe entlang von Baulinien/Strassen ein reduzierter Grundgrenzabstand von 3.5 m (Art. 56 Abs. 1). Zusätzlicher Ausnützungsbonus für Gewerbe (Art. 22) und Familienwohnungen (Art. 23, nicht kumulierbar), Arealüberbauung +10 % (Art. 40). Keine Gebäudelänge begrenzt."
+  },
+  "K2": {
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 8.1,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "artikel": "Art. 10",
+   "seite": 7,
+   "beleg": "Grundmasse K Für Neubauten Vollgeschosse max. 2 Anrechenbare Dachgeschosse 2 Gebäudehöhe max. 8.1 m Anrechenbare Untergeschosse 1 Gebäudelänge max. 30 m Gebäudebreite max. 15 m Grenzabstand min. 3.5 m Gebäudeabstand min. 7 m",
+   "hinweis": "Nur für Neubauten; Lage und Form richten sich nach den Mantellinien im Kernzonenplan. Gebäudebreite max. 15 m, Gebäudeabstand min. 7 m; kein Mehrlängenzuschlag."
+  },
+  "Z4": {
+   "az": 1.2,
+   "vg": 4,
+   "dg": 1,
+   "ug": 2,
+   "attika": 1,
+   "gh": 14.7,
+   "firsthoehe": 3.5,
+   "ga_k": 5,
+   "mlz": [
+    0.3333,
+    14
+   ],
+   "ga_max": 12.5,
+   "wohnanteil_min": 0.33,
+   "artikel": "Art. 17",
+   "seite": 9,
+   "beleg": "Grundmasse Z4 Ausnützungsziffer max. 120% Bonus Arealüberbauungen Art. 40 10% Vollgeschosse max. 4 Anrechenbare Dachgeschosse max. 1 Attikageschosse max. 1 Anrechenbare Untergeschosse max. 2 Gebäudehöhe max. 14.7 m Firsthöhe max. 3.5 m Grundgrenzabstand mind. 5 m Zuschlag Mehrlänge ab 14 m Zuschlag Mehrlänge um 1/3 bis max. Grenzabstand 12.5 m",
+   "hinweis": "Mehrlängenzuschlag erst ab dem 2. Obergeschoss (Art. 54 Abs. 1). Reduzierter Grenzabstand 3.5 m bis 14 m Bautiefe entlang von Baulinien/Strassen (Art. 56)."
+  },
+  "Q": {
+   "ug": 1,
+   "attika": 0,
+   "ga_k": 5,
+   "docid": 13391,
+   "artikel": "Art. 15f",
+   "seite": 15,
+   "beleg": "Grundmasse Nachbarschaften I-IX: Attikageschoss 0; Anrechenbare Untergeschosse 1; Grenzabstand min. (m) 5.0; Freiflächenziffer min. 0.3",
+   "unsicher": true,
+   "hinweis": "Ausnützungsziffer und Gesamthöhe hängen von der «Nachbarschaft» (I–IX) im Quartiererhaltungszonenplan (Hohrainli) ab: AZ 160 % (I), 90 % (II, III, VIII), 80 % (IV, VI, IX), 100 % (V), 70 % (VII); Gesamthöhe 25.0 m (I), 17.5 m (II, III, V, VI, VIII), 14.5 m (IV, VII, IX). Arealüberbauungsbonus 20–90 % der bestehenden Geschossfläche (Art. 15g, ab 3000 m²). Keine Abstände zu Strassen und Wegen in Nachbarschaft I."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Q: AZ und Gesamthöhe je Nachbarschaft verschieden; nur gemeinsame Werte erfasst.",
+  "W3–W5/WG3–WG5/Z4: reduzierter Grenzabstand 3.5 m (Art. 56) nur im Hinweis, nicht als Grundwert.",
+  "Bauordnungs-Änderung vom 2.6.2021 (Mehrwertausgleich, Verfahren) im Text nicht geprüft; betrifft nach Hohrainli-Bericht den Mehrwertausgleich, nicht die Grundmasse."
+ ]
+}

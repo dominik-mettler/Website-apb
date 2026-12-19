@@ -13,7 +13,7 @@ Branch: `claude/busy-hypatia-n8acj7`. `assets/js/potenzial.js` ist **nicht** ge�
   aus dem ÖREB findet in **318 von 318** Fällen den Eintrag in `bzo.json`, mit derselben Logik wie `auswerten()` (`tools/zonen_stichprobe.py`).
   Im Werkzeug selbst (lokal, Login apb/apb110) geöffnet: 6 Parzellen in Zürich, Schwerzenbach, Wetzikon, Dietikon, Bauma und Uster.
   Gemeinde und Zone wurden erkannt, die Werte erscheinen im Rechenweg.
-- Stand je Gemeinde: `content/zonen/STAND.md`. Zählung: **76 geprüft, 66 erfasst, 14 unsicher, 4 fehlt** (160). Bezirke Horgen, Dietikon und Affoltern vollständig mit BZO-Werten, Bülach in Arbeit.
+- Stand je Gemeinde: `content/zonen/STAND.md`. Zählung: **89 geprüft, 56 erfasst, 11 unsicher, 4 fehlt** (160). Bezirke Horgen, Dietikon, Affoltern und Bülach vollständig mit BZO-Werten, Dielsdorf in Arbeit.
 
 ## Was geprüft ist und was nicht
 - **geprüft** (Status in STAND.md): BZO-Ergänzung mit Seitenbeleg. `tools/zonen_belege_pruefen.py` sucht jede Zahl auf der angegebenen
@@ -61,7 +61,7 @@ Branch: `claude/busy-hypatia-n8acj7`. `assets/js/potenzial.js` ist **nicht** ge�
   - Wädenswil: Die Codes W2A–C kommen doppelt vor und sind nicht erfasst.
 - **Stadt Zürich:** Erfasst ist nur die BZO 2016. In Rekursgebieten gilt noch die BZO 91/99. Kern- und Quartiererhaltungszonen sind nur mit Geschosszahl erfasst.
 - **4 Gemeinden ohne Dichte** im Kantonsdatensatz (Niederhasli, Regensberg, Rifferswil, Schleinikon) brauchen die BZO-Erfassung.
-- Übrige Gemeinden (Bezirke Andelfingen, Bülach, Dielsdorf, Winterthur): nur Kantonsdaten. Die Erfassung geht nach
+- Übrige Gemeinden (Bezirke Andelfingen, Dielsdorf, Winterthur): nur Kantonsdaten. Die Erfassung geht nach
   `content/zonen/ANLEITUNG-ERFASSUNG.md` weiter, etwa 3 Gemeinden pro Subagent-Lauf.
 
 ## Für die Potenzial-Session (Wissen / Änderungsvorschläge)
