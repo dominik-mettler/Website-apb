@@ -107,10 +107,15 @@ def laufend_text(bfs, proj, doks):
     return "; ".join(teile)
 
 
+HAND_L = {}
+
+
 def manuelle():
     spec = importlib.util.spec_from_file_location("bzo_daten", os.path.join(ROOT, "content", "potenzial", "bzo_daten.py"))
     m = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(m)
+    global HAND_L
+    HAND_L = getattr(m, "L", {}) or {}
     return m.G
 
 
@@ -205,8 +210,9 @@ def main():
             out[k] = g
     json.dump(out, open(os.path.join(ROOT, "assets", "data", "bzo.json"), "w"), ensure_ascii=False, separators=(",", ":"))
     pl = os.path.join(ROOT, "content", "potenzial", "bzo-laufend.json")
-    if os.path.exists(pl):
-        for k, g in json.load(open(pl)).items():
+    rev = HAND_L or (json.load(open(pl)) if os.path.exists(pl) else {})
+    if rev:
+        for k, g in rev.items():
             alt = laufend.get(k, {})
             laufend[k] = dict(g, bfs=out.get(k, {}).get("bfs", alt.get("bfs")), verfahren=g.get("verfahren") or g.get("stand", ""),
                               rechtsstand=g.get("rechtsstand", "festgesetzt"))
