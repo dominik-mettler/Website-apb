@@ -69,6 +69,8 @@ DATEN = {
   'team': [('Generalplanung, Architektur, Bauleitung', 'apb architekten ag, Uster'), ('Projektleitung', 'Thomas Schinkhof'), ('Bauingenieur', 'Suisseplan Ingenieure AG, Zürich'),
            ('Elektroingenieur', 'Elprom Partner AG, Dübendorf'), ('HLKS-Ingenieur', 'Schoch Reibenschuh AG, Volketswil'), ('Bauphysik', 'Wichser Bauphysik und Akustik AG, Zürich')],
  },
+ '261-swn': {'name': 'Schulanlage Wüeri Trakt B'},
+ '261-10-swn': {'name': 'Schulanlage Wüeri Erweiterung'},
  '319-sag': {
   'facts': [('Status', 'Realisiert'), ('Fertigstellung', 'Oktober 2023 (2. Etappe)'), ('Bearbeitung', 'SIA-Phasen 3.1 Vorprojekt bis 5.3 Inbetriebnahme'), ('Bauherr', 'Gemeinde Grüningen'),
             ('1. Etappe Neubau', '07/2017 – 10/2018, ca. 7.1 Mio. Fr. (BKP 1–9)'), ('2. Etappe Aufstockung', '04/2023 – 10/2023, ca. 3.9 Mio. Fr. (BKP 1–9)'),

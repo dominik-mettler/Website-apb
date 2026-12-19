@@ -132,6 +132,7 @@ for pid, d in DATEN.items():
     if 'team' in d: p['team'] = [list(x) for x in d['team']]
     if 'status' in d: p['status'] = d['status']
     if 'sub' in d: p['sub'] = d['sub']
+    if 'name' in d: p['name'] = d['name']
     if 'areal' in d: p['areal'] = d['areal']   # gleiche Arealentwicklung -> gegenseitig verlinkt
     if 'zeitachse' in d: p['tlYear'] = d['zeitachse']   # nur Einordnung in der Zeitachse, nicht auf der Projektseite
     if 'kurz' in d: p['text'] = d['kurz']

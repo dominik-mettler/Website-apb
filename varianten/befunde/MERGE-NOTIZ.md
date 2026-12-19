@@ -19,7 +19,9 @@ Basis: `claude/apb-website-redesign-jmiwyv` (5de7d06), darin schon gemergt: `cla
 - k11 Schreibweisen: Korrekturen zentral in tools/projekte_einbauen.py (FIX + Regeln: m²/m³, BKP 1–9, «Mio. Fr.», Pirmin Jung, St. Katharina, Pfäffikon, «Planerwahl 1. Rang»); 319 mit Status und Fertigstellung (daten.py); EN-Schlüssel in content/en/fakten.py nachgezogen.
 - k13 CMS Handy: Reiter umbrechen, Liste höher, Hinweis «oben» statt «links».
 
+## Nachtrag (Dominik ok, 19.12.2026)
+- k12: «Schulanlage Wüeri Trakt B» (261, 2007) und «Schulanlage Wüeri Erweiterung» (261-10, 2016), EN «Wing B» / «Extension» (daten.py, en/projekte.py, Name-Override in projekte_einbauen.py). Alte Adressen leiten weiter (seo.py, ALT).
+- k4: schmale Balken auf dem Handy bleiben so.
+
 ## Offen
-- k12 Wüeri: Namensvorschlag «Schulanlage Wüeri, Trakt B» (2007) / «… Erweiterung» (2016). Achtung: URL entsteht aus dem Namen.
-- k4: Balken bleiben auf dem Handy schmal (8 px, 31 Jahre auf 335 px); Chronik-Jahrknöpfe unverändert.
 - Nicht angefasst: M6, M7–M9, k1–k3, k14.

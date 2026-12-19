@@ -44,4 +44,3 @@
 - OmniBridge: Claude arbeitet direkt in Archicad (JSON-API + Tapir-Add-on, getestet mit Archicad 29). Braucht lokale Claude-Code-Session auf dem Archicad-PC, nicht Cloud. Community-Projekt: nur an Kopien testen.
 - Photoshop-Steuerung analog nur lokal; einfache Bildbearbeitung geht auch über Adobe-Konnektor.
 - Projektbeschriebe fehlen (nur Kurztext, Datenblatt nur Platzhalter): 016, 245, 275, 299, 312, 318, 320, 321, 326, 334, 344 – Texte von apb nötig
-- **Zwei Projekte «Schulanlage Wüeri, Uster» (261 / 261-10) gleich benannt:** Vorschlag «Trakt B» (2007) und «Erweiterung» (2016). Entscheid Dominik; URL ändert mit dem Namen.

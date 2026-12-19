@@ -297,5 +297,11 @@ for lang in ('de', 'en'):
         if r and lang == 'de': themen.append(r)
     schwerpunkte_einfuegen(lang)
 llms_txt(themen)
+ALT = {'261-swn': 'projekt-261-schulanlage-wueeri-uster.html', '261-10-swn': 'projekt-261-10-schulanlage-wueeri-uster.html'}
+for _lang, _d in (('de', R), ('en', os.path.join(R, 'en'))):
+    _u = {p['id']: p['url'] for p in DATEN[_lang]['projects']}
+    for _id, _alt in ALT.items():
+        if _u.get(_id) and _u[_id] != _alt:
+            open(os.path.join(_d, _alt), 'w').write(f'<!doctype html><html><head><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="{_u[_id]}"><meta http-equiv="refresh" content="0; url={_u[_id]}"><title>Weiterleitung</title></head><body><a href="{_u[_id]}">{_u[_id]}</a></body></html>\n')
 sitemap([(f, prio[f]) for f in SEITEN] + [(t['fn'], '0.8') for t in themen] + [(p['url'], '0.7' if p.get('sel') else '0.6') for p in DATEN['de']['projects']])
 print('SEO:', len(DATEN['de']['projects']), 'Projektseiten je Sprache, sitemap.xml mit', 2 * (len(SEITEN) + len(DATEN['de']['projects'])), 'Adressen, Basis', BASE)
