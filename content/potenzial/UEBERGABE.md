@@ -12,12 +12,13 @@
 | Abstand zu nahen Nachbarbauten | § 274 PBG | Baufeld kleiner neben Grenzbauten |
 | Kantonaler Mindestabstand ab 12 m Höhe + Mehrhöhe | § 270 Abs. 2 PBG | hohe Zonen: weniger Fläche (Uster Z5 99 % → 87 %) |
 | Abstand zwischen eigenen Bauten: grosser + kleiner Abstand statt 2 × kleiner | § 271 PBG («beidseitig nötige Grenzabstände») | Zeilen/Siedlungen nicht mehr zu dicht |
+| Variante «Höhe bis 12 m»: ohne Zuschlag nach § 270 Abs. 2 enger stellen (Seestrasse Z5: 52 % → 62 %) | § 270 Abs. 2, § 271 PBG | Hebel 19 |
 | Strassenabstand 6 m nur ohne Baulinie | § 265 PBG | Baufeld grösser an Strassen mit Baulinie |
 | Wald-/Gewässerabstandslinien, Gewässerraum | §§ 67, 262 PBG; Art. 41c GSchV | Baufeld korrekt beschnitten |
 | Grosser Grundabstand frei wählbar | Gossau Art. 26, Fällanden Art. 25 | Gossau: Baufeld +16 % (Testparzelle) |
 | Kleinerer Abstand je weggelassenes Geschoss als Variante | Uster Art. 45 Abs. 2 u. a. | z. T. grösste Fläche |
 | Rechtsstand je BZO mit Warnung | §§ 234 f. PBG | Uster/Wetzikon: festgesetzt, nicht in Kraft |
-| Hebel-Panel (18 Hebel mit Status und Paragraph) | PBG/ABV/BZO, siehe `BAURECHT-RECHENKERN.md` | Nachvollziehbarkeit |
+| Hebel-Panel (19 Hebel mit Status und Paragraph) | PBG/ABV/BZO, siehe `BAURECHT-RECHENKERN.md` | Nachvollziehbarkeit |
 | Limitierende Regel je Variante | – | Nachvollziehbarkeit |
 | PDF mit Hebel-Seite, Rechtsstand, PBG/ABV-Quellen | – | Bericht |
 | BZO-Daten 13 Gemeinden korrigiert/erweitert (123 Zonen, inkl. Kernzonen Volketswil, Greifensee, Egg, Wetzikon, Seegräben) | BZO je Gemeinde | siehe `bzo_daten.py` |
