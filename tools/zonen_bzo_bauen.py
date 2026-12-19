@@ -166,7 +166,7 @@ def main():
                 if konflikt:
                     nz["unsicher"] = True
                     nz["hinweis"] = (nz.get("hinweis", "") + " Kantonaler Datensatz abweichend (%s) – BZO-Text massgebend, im ÖREB prüfen." % ", ".join("%s %s" % (k, alt[k]) for k in konflikt)).strip()
-                elif any(k in zv for k in KERN):
+                elif any(k in zv for k in KERN) and not zv.get("unsicher"):
                     nz.pop("unsicher", None)
                 for k in [k for k, v in nz.items() if v is None]:
                     del nz[k]

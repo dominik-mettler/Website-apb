@@ -1,0 +1,58 @@
+{
+ "bfs": 57,
+ "name": "Freienstein-Teufen",
+ "modus": "ergaenzen",
+ "docid": 7865,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=7865",
+ "stand": "BZO Freienstein-Teufen vom 26.11.2025, Teilrevision (IVHB) genehmigt 5.5.2026 (docid 17206), In Kraft Setzung per 24.8.2026; neues Recht (Fassadenhöhe)",
+ "artikel": "Art. 11",
+ "grosser_abstand": "gilt vor der Hauptwohnseite, in der Regel vor der längeren, am meisten nach Süden gerichteten Gebäudeseite (Art. 12, Kernzone Art. 6)",
+ "areal": "",
+ "gewerbe_bonus": "Art. 14 Abs. 4: In den WG-Zonen +0.4 m³/m² Baumassenziffer bei Gewerbeanteil von mindestens einem Drittel der realisierten Baumasse (Maximum WG2.0: 2.4, WG2.3: 2.7)",
+ "laufend": "Kantonale Nutzungszonen / Statisches Waldareal: öffentliche Auflage 24.10.2025–9.1.2026 (docid 17373), betrifft kantonale Zonen, nicht übernommen",
+ "zonen": {
+  "K": {
+   "fh": 7.5, "laenge": 30, "ga_k": 3.5, "ga_g": 7,
+   "artikel": "Art. 4", "seite": 4,
+   "beleg": "Traufseitige Fassadenhöhe max. m 7.50 Grenzabstände: kleiner Grenzabstand min. m 3.50 grosser Grenzabstand min. m 7.00 Gebäudelänge max. m 30.00",
+   "hinweis": "Masse gelten für Neubauten, die nicht im Kernzonenplan als zu erhaltend bezeichnet sind (Art. 4 Abs. 4). Rot eingetragene Gebäude: bisheriges Profil beibehalten. Geschlossene Überbauung bis Gebäudebreite 16 m und Länge 40 m, wenn angebaut wird (Abs. 6). Kein Mehrlängenzuschlag in der Kernzone geregelt."
+  },
+  "W1.5": {
+   "bmz": 1.5, "fh": 4.8, "laenge": 25, "ga_k": 4, "ga_g": 8, "mlz": [0.1667, 16], "mlz_max": 4,
+   "artikel": "Art. 11", "seite": 7,
+   "beleg": "Baumassenziffer für Hauptgebäude max. m3/m2 1,5 2,0 2,3 2,0 2,3 Traufseitige Fassadenhöhe max. in m 4,8 7,5 10,5 7,5 10,5 kleiner Grenzabstand mind. in m 4 5 6 5 6 grosser Grenzabstand mind. in m 8 10 12 10 12 Gebäudelänge max. in m 25 30 40 30 40",
+   "hinweis": "Zusätzliche Baumassenziffer 0.3 m³/m² für Kleinbauten und Anbauten. Mehrlängenzuschlag: 1/6 der Mehrlänge ab 16 m Gebäudelänge, höchstens 4 m (Art. 13). In Teufen nur Satteldächer 38°–50° (Art. 15 Abs. 2)."
+  },
+  "W2.0": {
+   "bmz": 2.0, "fh": 7.5, "laenge": 30, "ga_k": 5, "ga_g": 10, "mlz": [0.1667, 16], "mlz_max": 4,
+   "artikel": "Art. 11", "seite": 7,
+   "beleg": "Baumassenziffer für Hauptgebäude max. m3/m2 1,5 2,0 2,3 2,0 2,3 Traufseitige Fassadenhöhe max. in m 4,8 7,5 10,5 7,5 10,5 kleiner Grenzabstand mind. in m 4 5 6 5 6 grosser Grenzabstand mind. in m 8 10 12 10 12 Gebäudelänge max. in m 25 30 40 30 40",
+   "hinweis": "Zusätzliche Baumassenziffer 0.3 m³/m² für Kleinbauten und Anbauten. Mehrlängenzuschlag: 1/6 der Mehrlänge ab 16 m Gebäudelänge, höchstens 4 m (Art. 13)."
+  },
+  "W2.3": {
+   "bmz": 2.3, "fh": 10.5, "laenge": 40, "ga_k": 6, "ga_g": 12, "mlz": [0.1667, 16], "mlz_max": 4,
+   "artikel": "Art. 11", "seite": 7,
+   "beleg": "Baumassenziffer für Hauptgebäude max. m3/m2 1,5 2,0 2,3 2,0 2,3 Traufseitige Fassadenhöhe max. in m 4,8 7,5 10,5 7,5 10,5 kleiner Grenzabstand mind. in m 4 5 6 5 6 grosser Grenzabstand mind. in m 8 10 12 10 12 Gebäudelänge max. in m 25 30 40 30 40",
+   "hinweis": "Zusätzliche Baumassenziffer 0.3 m³/m² für Kleinbauten und Anbauten. Mehrlängenzuschlag: 1/6 der Mehrlänge ab 16 m Gebäudelänge, höchstens 4 m (Art. 13)."
+  },
+  "WG2.0": {
+   "bmz": 2.0, "fh": 7.5, "laenge": 30, "ga_k": 5, "ga_g": 10, "mlz": [0.1667, 16], "mlz_max": 4, "gewerbe": true,
+   "artikel": "Art. 11", "seite": 7,
+   "beleg": "Baumassenziffer für Hauptgebäude max. m3/m2 1,5 2,0 2,3 2,0 2,3 (2,4*) (2,7*) Traufseitige Fassadenhöhe max. in m 4,8 7,5 10,5 7,5 10,5 kleiner Grenzabstand mind. in m 4 5 6 5 6 grosser Grenzabstand mind. in m 8 10 12 10 12 Gebäudelänge max. in m 25 30 40 30 40",
+   "hinweis": "BMZ 2.4 bei Gewerbeanteil von mindestens einem Drittel der Baumasse (Art. 14 Abs. 4). Zusätzliche Baumassenziffer 0.5 m³/m² für Kleinbauten und Anbauten. Mehrlängenzuschlag: 1/6 ab 16 m, höchstens 4 m (Art. 13)."
+  },
+  "WG2.3": {
+   "bmz": 2.3, "fh": 10.5, "laenge": 40, "ga_k": 6, "ga_g": 12, "mlz": [0.1667, 16], "mlz_max": 4, "gewerbe": true,
+   "artikel": "Art. 11", "seite": 7,
+   "beleg": "Baumassenziffer für Hauptgebäude max. m3/m2 1,5 2,0 2,3 2,0 2,3 (2,4*) (2,7*) Traufseitige Fassadenhöhe max. in m 4,8 7,5 10,5 7,5 10,5 kleiner Grenzabstand mind. in m 4 5 6 5 6 grosser Grenzabstand mind. in m 8 10 12 10 12 Gebäudelänge max. in m 25 30 40 30 40",
+   "hinweis": "BMZ 2.7 bei Gewerbeanteil von mindestens einem Drittel der Baumasse (Art. 14 Abs. 4). Zusätzliche Baumassenziffer 0.5 m³/m² für Kleinbauten und Anbauten. Mehrlängenzuschlag: 1/6 ab 16 m, höchstens 4 m (Art. 13)."
+  }
+ },
+ "abweichungen_kanton": [
+  "Kantonsdatensatz hat zwei Flächen W1.5 mit BMZ 2.0/FH 7.5; BZO kennt W1.5 nur mit BMZ 1.5/FH 4.8 – vermutlich falsch codierte W2.0-Fläche im ÖREB."
+ ],
+ "unsicher": [
+  "Mehrlängenzuschlag 1/6 als 0.1667 gerundet.",
+  "Art. 13 Abs. 2: bei Gebäudeabstand unter 7 m zählt die Summe beider Fassadenlängen für den Mehrlängenzuschlag."
+ ]
+}

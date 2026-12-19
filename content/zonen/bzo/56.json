@@ -1,0 +1,236 @@
+{
+ "bfs": 56,
+ "name": "Embrach",
+ "modus": "ergaenzen",
+ "docid": 6884,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=6884",
+ "stand": "Bau- und Zonenordnung Embrach vom 13.12.2021, Inkraftsetzung 14.10.2022 (in Kraft); neues Recht (IVHB: Fassaden-/Gesamthöhe)",
+ "artikel": "Art. 31",
+ "grosser_abstand": "gilt für die am meisten besonnte, in der Regel längere Hauptwohnseite; Baubehörde bestimmt im Zweifel (Art. 47 Abs. 1)",
+ "areal": "Art. 43: Arealüberbauung in W2B, WG2, W3, WG3, W4, Z4; Mindestareal 4000 m²; BMZ +15 %; Fassaden-/Gesamthöhe +3 m (ausser speziell gekennzeichnete Bereiche der W2B); Gebäudelängenbeschränkung gilt nicht",
+ "gewerbe_bonus": "",
+ "laufend": "",
+ "zonen": {
+  "K2": {
+   "vg": 2,
+   "dg": 2,
+   "fh": 7.5,
+   "laenge": 24,
+   "ga_k": 5,
+   "artikel": "Art. 8",
+   "seite": 9,
+   "beleg": "Vollgeschosse max. 2 Anrechenbare Dachgeschosse max. 2 Grenzabstand allseitig min. m 5.00 Fassadenhöhe max. m 7.50 höchstens aber um m 6.00 Gebäudelänge max. m 24.00 Gesamtlänge max. m 40.00",
+   "hinweis": "Grenzabstand allseitig 5 m. Giebelseitig darf die Fassadenhöhe um die Höhe aus 45° Dachneigung erhöht werden, höchstens um 6 m. Gebäudelänge 24 m, Gesamtlänge (zusammengebaut) 40 m. Geschlossene Bauweise unter Bedingungen (Art. 11). Kernzonenplan und Gestaltungsvorschriften beachten (Art. 12 ff.)."
+  },
+  "KB": {
+   "artikel": "Art. 19",
+   "seite": 11,
+   "beleg": "Es gilt ausschliesslich der rechtskräftige private Gestaltungsplan Betzental vom 14. Dezember 2001.",
+   "hinweis": "Kernzone Betzental: es gilt ausschliesslich der private Gestaltungsplan Betzental vom 14.12.2001; keine Grundmasse in der BZO."
+  },
+  "Q2": {
+   "artikel": "Art. 21",
+   "seite": 11,
+   "beleg": "Es sind nur Ersatzbauten, Umbauten und Ausbauten an der bisherigen Stelle und in den Ausmassen des bestehenden Gebäudes gestattet.",
+   "hinweis": "Quartiererhaltungszone: nur Ersatz-, Um- und Ausbauten an der bisherigen Stelle in den Ausmassen des Bestands; Erweiterung bis max. 15 % der bestehenden oberirdischen Baumasse (Art. 22). Keine Ziffern."
+  },
+  "Q4": {
+   "bmz": 3.7,
+   "gesamthoehe": 16.5,
+   "ga_k": 6,
+   "artikel": "Art. 26 Abs. 5",
+   "seite": 12,
+   "beleg": "Gesamthöhe max. m 16.50 Gebäude- und Gesamtlänge max. m unbeschränkt Baumassenziffer max. m³/m² 3.7 Grundabstand allseitig min. m 6.00",
+   "hinweis": "Q4 gemäss Regelbauweise: nur Ersatz-, Um- und Ausbauten im Ausmass des Bestands (Art. 21), Erweiterung max. 15 % (Art. 22). Die Werte BMZ 3.7, Gesamthöhe 16.5 m, Grundabstand 6 m und unbeschränkte Länge gelten nur für Sonderbauvorschriften mit Gestaltungsplan (Art. 26).",
+   "unsicher": true
+  },
+  "Z4": {
+   "bmz": 4.5,
+   "gesamthoehe": 16.5,
+   "laenge": 50,
+   "ga_k": 5,
+   "ga_g": 10,
+   "gfz_gruen": 0.15,
+   "artikel": "Art. 28",
+   "seite": 13,
+   "beleg": "Gesamthöhe max. m 16.50 Gebäudelänge max. m 50.00 Baumassenziffer max. m³/m² 4.5 Grünflächenziffer min. % 15 Grosser Grundabstand min. m 10.00 Kleiner Grundabstand min. m 5.00",
+   "hinweis": "Wohnanteil höchstens 2/3 der anrechenbaren Gesamtnutzfläche (Art. 30). Geschlossene Überbauung zulässig (Art. 29). Mehrlängenzuschlag nach Art. 47 nicht ausdrücklich ausgeschlossen: bei der Bauverwaltung klären."
+  },
+  "W2A1": {
+   "bmz": 1.4,
+   "gfz_gruen": 0.4,
+   "ga_k": 4,
+   "ga_g": 10,
+   "laenge": 20,
+   "mlz": [
+    0.2,
+    12
+   ],
+   "mlz_max": 5,
+   "mlz_g": [
+    0.2,
+    20
+   ],
+   "artikel": "Art. 31",
+   "seite": [
+    14,
+    18
+   ],
+   "beleg": "Baumassenziffer max. m³/m² 1.4 1.7 2.1 2.2 2.8 2.9 3.5 Grünflächenziffer min. 40 % Fassadenhöhe max. m 6.50 7.50 7.50 7.50 10.50 10.50 --- Gesamthöhe max. m. --- --- --- --- --- --- 13.50 Grosser Grundabstand min. m 10.00 10.00 10.00 10.00 14.00 14.00 14.00 Kleiner Grundabstand min. m 4.00 4.00 4.00 5.00 5.00 5.00 6.00 Gebäude- bzw. Gesamtlänge max. m 20.00 24.00 24.00 24.00 40.00 40.00 40.00 Der kleine Grundabstand ist bei einer Fassadenlänge von mehr als 12.00 m Länge um ein Fünftel der Mehrlänge zu erhöhen, jedoch höchstens um 5.00 m. Der grosse Grundabstand ist bei Fassaden von mehr als 20.00 m Länge um ein Fünftel der Mehrlänge zu erhöhen, jedoch höchstens um 7.00 m.",
+   "fh": 6.5,
+   "hinweis": "Giebelseitig erhöht sich die Fassadenhöhe um die Höhe aus 45° Dachneigung, höchstens um 5 m; bei Attikageschoss auf fassadenbündigen Seiten um max. 3.30 m (Art. 31). Grosser Grundabstand vor der am meisten besonnten Hauptwohnseite (Art. 47). Mehrlängenzuschlag: kleiner Abstand ab 12 m Fassadenlänge +1/5 der Mehrlänge, max. 5 m (nicht auf der Seite des grossen Abstands); grosser Abstand ab 20 m +1/5, max. 7 m (Art. 47)."
+  },
+  "W2A2": {
+   "bmz": 1.7,
+   "gfz_gruen": 0.4,
+   "ga_k": 4,
+   "ga_g": 10,
+   "laenge": 24,
+   "mlz": [
+    0.2,
+    12
+   ],
+   "mlz_max": 5,
+   "mlz_g": [
+    0.2,
+    20
+   ],
+   "artikel": "Art. 31",
+   "seite": [
+    14,
+    18
+   ],
+   "beleg": "Baumassenziffer max. m³/m² 1.4 1.7 2.1 2.2 2.8 2.9 3.5 Grünflächenziffer min. 40 % Fassadenhöhe max. m 6.50 7.50 7.50 7.50 10.50 10.50 --- Gesamthöhe max. m. --- --- --- --- --- --- 13.50 Grosser Grundabstand min. m 10.00 10.00 10.00 10.00 14.00 14.00 14.00 Kleiner Grundabstand min. m 4.00 4.00 4.00 5.00 5.00 5.00 6.00 Gebäude- bzw. Gesamtlänge max. m 20.00 24.00 24.00 24.00 40.00 40.00 40.00 Der kleine Grundabstand ist bei einer Fassadenlänge von mehr als 12.00 m Länge um ein Fünftel der Mehrlänge zu erhöhen, jedoch höchstens um 5.00 m. Der grosse Grundabstand ist bei Fassaden von mehr als 20.00 m Länge um ein Fünftel der Mehrlänge zu erhöhen, jedoch höchstens um 7.00 m.",
+   "fh": 7.5,
+   "hinweis": "Giebelseitig erhöht sich die Fassadenhöhe um die Höhe aus 45° Dachneigung, höchstens um 7 m; bei Attikageschoss auf fassadenbündigen Seiten um max. 3.30 m (Art. 31). Grosser Grundabstand vor der am meisten besonnten Hauptwohnseite (Art. 47). Mehrlängenzuschlag: kleiner Abstand ab 12 m Fassadenlänge +1/5 der Mehrlänge, max. 5 m (nicht auf der Seite des grossen Abstands); grosser Abstand ab 20 m +1/5, max. 7 m (Art. 47)."
+  },
+  "W2B": {
+   "bmz": 2.1,
+   "gfz_gruen": 0.4,
+   "ga_k": 4,
+   "ga_g": 10,
+   "laenge": 24,
+   "mlz": [
+    0.2,
+    12
+   ],
+   "mlz_max": 5,
+   "mlz_g": [
+    0.2,
+    20
+   ],
+   "artikel": "Art. 31",
+   "seite": [
+    14,
+    18
+   ],
+   "beleg": "Baumassenziffer max. m³/m² 1.4 1.7 2.1 2.2 2.8 2.9 3.5 Grünflächenziffer min. 40 % Fassadenhöhe max. m 6.50 7.50 7.50 7.50 10.50 10.50 --- Gesamthöhe max. m. --- --- --- --- --- --- 13.50 Grosser Grundabstand min. m 10.00 10.00 10.00 10.00 14.00 14.00 14.00 Kleiner Grundabstand min. m 4.00 4.00 4.00 5.00 5.00 5.00 6.00 Gebäude- bzw. Gesamtlänge max. m 20.00 24.00 24.00 24.00 40.00 40.00 40.00 Der kleine Grundabstand ist bei einer Fassadenlänge von mehr als 12.00 m Länge um ein Fünftel der Mehrlänge zu erhöhen, jedoch höchstens um 5.00 m. Der grosse Grundabstand ist bei Fassaden von mehr als 20.00 m Länge um ein Fünftel der Mehrlänge zu erhöhen, jedoch höchstens um 7.00 m.",
+   "fh": 7.5,
+   "hinweis": "Giebelseitig erhöht sich die Fassadenhöhe um die Höhe aus 45° Dachneigung, höchstens um 7 m; bei Attikageschoss auf fassadenbündigen Seiten um max. 3.30 m (Art. 31). Grosser Grundabstand vor der am meisten besonnten Hauptwohnseite (Art. 47). Mehrlängenzuschlag: kleiner Abstand ab 12 m Fassadenlänge +1/5 der Mehrlänge, max. 5 m (nicht auf der Seite des grossen Abstands); grosser Abstand ab 20 m +1/5, max. 7 m (Art. 47). Arealüberbauung möglich (Art. 43)."
+  },
+  "WG2": {
+   "bmz": 2.2,
+   "gfz_gruen": 0.4,
+   "ga_k": 5,
+   "ga_g": 10,
+   "laenge": 24,
+   "mlz": [
+    0.2,
+    12
+   ],
+   "mlz_max": 5,
+   "mlz_g": [
+    0.2,
+    20
+   ],
+   "artikel": "Art. 31",
+   "seite": [
+    14,
+    18
+   ],
+   "beleg": "Baumassenziffer max. m³/m² 1.4 1.7 2.1 2.2 2.8 2.9 3.5 Grünflächenziffer min. 40 % Fassadenhöhe max. m 6.50 7.50 7.50 7.50 10.50 10.50 --- Gesamthöhe max. m. --- --- --- --- --- --- 13.50 Grosser Grundabstand min. m 10.00 10.00 10.00 10.00 14.00 14.00 14.00 Kleiner Grundabstand min. m 4.00 4.00 4.00 5.00 5.00 5.00 6.00 Gebäude- bzw. Gesamtlänge max. m 20.00 24.00 24.00 24.00 40.00 40.00 40.00 Der kleine Grundabstand ist bei einer Fassadenlänge von mehr als 12.00 m Länge um ein Fünftel der Mehrlänge zu erhöhen, jedoch höchstens um 5.00 m. Der grosse Grundabstand ist bei Fassaden von mehr als 20.00 m Länge um ein Fünftel der Mehrlänge zu erhöhen, jedoch höchstens um 7.00 m.",
+   "fh": 7.5,
+   "gewerbe": true,
+   "hinweis": "Giebelseitig erhöht sich die Fassadenhöhe um die Höhe aus 45° Dachneigung, höchstens um 7 m; bei Attikageschoss auf fassadenbündigen Seiten um max. 3.30 m (Art. 31). Grosser Grundabstand vor der am meisten besonnten Hauptwohnseite (Art. 47). Mehrlängenzuschlag: kleiner Abstand ab 12 m Fassadenlänge +1/5 der Mehrlänge, max. 5 m (nicht auf der Seite des grossen Abstands); grosser Abstand ab 20 m +1/5, max. 7 m (Art. 47). Arealüberbauung möglich (Art. 43). Mässig störende Betriebe zulässig (Art. 34)."
+  },
+  "W3": {
+   "bmz": 2.8,
+   "gfz_gruen": 0.4,
+   "ga_k": 5,
+   "ga_g": 14,
+   "laenge": 40,
+   "mlz": [
+    0.2,
+    12
+   ],
+   "mlz_max": 5,
+   "mlz_g": [
+    0.2,
+    20
+   ],
+   "artikel": "Art. 31",
+   "seite": [
+    14,
+    18
+   ],
+   "beleg": "Baumassenziffer max. m³/m² 1.4 1.7 2.1 2.2 2.8 2.9 3.5 Grünflächenziffer min. 40 % Fassadenhöhe max. m 6.50 7.50 7.50 7.50 10.50 10.50 --- Gesamthöhe max. m. --- --- --- --- --- --- 13.50 Grosser Grundabstand min. m 10.00 10.00 10.00 10.00 14.00 14.00 14.00 Kleiner Grundabstand min. m 4.00 4.00 4.00 5.00 5.00 5.00 6.00 Gebäude- bzw. Gesamtlänge max. m 20.00 24.00 24.00 24.00 40.00 40.00 40.00 Der kleine Grundabstand ist bei einer Fassadenlänge von mehr als 12.00 m Länge um ein Fünftel der Mehrlänge zu erhöhen, jedoch höchstens um 5.00 m. Der grosse Grundabstand ist bei Fassaden von mehr als 20.00 m Länge um ein Fünftel der Mehrlänge zu erhöhen, jedoch höchstens um 7.00 m.",
+   "fh": 10.5,
+   "hinweis": "Giebelseitig erhöht sich die Fassadenhöhe um die Höhe aus 45° Dachneigung, höchstens um 7 m; bei Attikageschoss auf fassadenbündigen Seiten um max. 3.30 m (Art. 31). Grosser Grundabstand vor der am meisten besonnten Hauptwohnseite (Art. 47). Mehrlängenzuschlag: kleiner Abstand ab 12 m Fassadenlänge +1/5 der Mehrlänge, max. 5 m (nicht auf der Seite des grossen Abstands); grosser Abstand ab 20 m +1/5, max. 7 m (Art. 47). Arealüberbauung möglich (Art. 43)."
+  },
+  "WG3": {
+   "bmz": 2.9,
+   "gfz_gruen": 0.4,
+   "ga_k": 5,
+   "ga_g": 14,
+   "laenge": 40,
+   "mlz": [
+    0.2,
+    12
+   ],
+   "mlz_max": 5,
+   "mlz_g": [
+    0.2,
+    20
+   ],
+   "artikel": "Art. 31",
+   "seite": [
+    14,
+    18
+   ],
+   "beleg": "Baumassenziffer max. m³/m² 1.4 1.7 2.1 2.2 2.8 2.9 3.5 Grünflächenziffer min. 40 % Fassadenhöhe max. m 6.50 7.50 7.50 7.50 10.50 10.50 --- Gesamthöhe max. m. --- --- --- --- --- --- 13.50 Grosser Grundabstand min. m 10.00 10.00 10.00 10.00 14.00 14.00 14.00 Kleiner Grundabstand min. m 4.00 4.00 4.00 5.00 5.00 5.00 6.00 Gebäude- bzw. Gesamtlänge max. m 20.00 24.00 24.00 24.00 40.00 40.00 40.00 Der kleine Grundabstand ist bei einer Fassadenlänge von mehr als 12.00 m Länge um ein Fünftel der Mehrlänge zu erhöhen, jedoch höchstens um 5.00 m. Der grosse Grundabstand ist bei Fassaden von mehr als 20.00 m Länge um ein Fünftel der Mehrlänge zu erhöhen, jedoch höchstens um 7.00 m.",
+   "fh": 10.5,
+   "gewerbe": true,
+   "hinweis": "Giebelseitig erhöht sich die Fassadenhöhe um die Höhe aus 45° Dachneigung, höchstens um 7 m; bei Attikageschoss auf fassadenbündigen Seiten um max. 3.30 m (Art. 31). Grosser Grundabstand vor der am meisten besonnten Hauptwohnseite (Art. 47). Mehrlängenzuschlag: kleiner Abstand ab 12 m Fassadenlänge +1/5 der Mehrlänge, max. 5 m (nicht auf der Seite des grossen Abstands); grosser Abstand ab 20 m +1/5, max. 7 m (Art. 47). Arealüberbauung möglich (Art. 43). Mässig störende Betriebe zulässig (Art. 34)."
+  },
+  "W4": {
+   "bmz": 3.5,
+   "gfz_gruen": 0.4,
+   "ga_k": 6,
+   "ga_g": 14,
+   "laenge": 40,
+   "mlz": [
+    0.2,
+    12
+   ],
+   "mlz_max": 5,
+   "mlz_g": [
+    0.2,
+    20
+   ],
+   "artikel": "Art. 31",
+   "seite": [
+    14,
+    18
+   ],
+   "beleg": "Baumassenziffer max. m³/m² 1.4 1.7 2.1 2.2 2.8 2.9 3.5 Grünflächenziffer min. 40 % Fassadenhöhe max. m 6.50 7.50 7.50 7.50 10.50 10.50 --- Gesamthöhe max. m. --- --- --- --- --- --- 13.50 Grosser Grundabstand min. m 10.00 10.00 10.00 10.00 14.00 14.00 14.00 Kleiner Grundabstand min. m 4.00 4.00 4.00 5.00 5.00 5.00 6.00 Gebäude- bzw. Gesamtlänge max. m 20.00 24.00 24.00 24.00 40.00 40.00 40.00 Der kleine Grundabstand ist bei einer Fassadenlänge von mehr als 12.00 m Länge um ein Fünftel der Mehrlänge zu erhöhen, jedoch höchstens um 5.00 m. Der grosse Grundabstand ist bei Fassaden von mehr als 20.00 m Länge um ein Fünftel der Mehrlänge zu erhöhen, jedoch höchstens um 7.00 m.",
+   "gesamthoehe": 13.5,
+   "hinweis": "Keine Fassadenhöhe, nur Gesamthöhe 13.50 m (Art. 31). Grosser Grundabstand vor der am meisten besonnten Hauptwohnseite (Art. 47). Mehrlängenzuschlag: kleiner Abstand ab 12 m Fassadenlänge +1/5 der Mehrlänge, max. 5 m (nicht auf der Seite des grossen Abstands); grosser Abstand ab 20 m +1/5, max. 7 m (Art. 47). Arealüberbauung möglich (Art. 43)."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Q4: Werte gelten nur für Sonderbauvorschriften mit Gestaltungsplan (Art. 26 Abs. 5); Regelbauweise nur Bestandsschutz (Art. 21)",
+  "Z4: Anwendung des Mehrlängenzuschlags (Art. 47) nicht ausdrücklich geregelt, deshalb nicht erfasst",
+  "Genehmigungsdossier docid 14440 (BZO-Revision 22.8.2022) nicht separat ausgewertet; Text docid 6884 mit Inkraftsetzung 14.10.2022 massgebend"
+ ]
+}

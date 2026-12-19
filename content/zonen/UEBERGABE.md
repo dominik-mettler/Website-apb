@@ -13,7 +13,7 @@ Branch: `claude/busy-hypatia-n8acj7`. `assets/js/potenzial.js` ist **nicht** ge�
   aus dem ÖREB findet in **318 von 318** Fällen den Eintrag in `bzo.json`, mit derselben Logik wie `auswerten()` (`tools/zonen_stichprobe.py`).
   Im Werkzeug selbst (lokal, Login apb/apb110) geöffnet: 6 Parzellen in Zürich, Schwerzenbach, Wetzikon, Dietikon, Bauma und Uster.
   Gemeinde und Zone wurden erkannt, die Werte erscheinen im Rechenweg.
-- Stand je Gemeinde: `content/zonen/STAND.md`. Zählung: **70 geprüft, 69 erfasst, 17 unsicher, 4 fehlt** (160). Bezirke Horgen, Dietikon und Affoltern vollständig mit BZO-Werten, Bülach in Arbeit.
+- Stand je Gemeinde: `content/zonen/STAND.md`. Zählung: **76 geprüft, 66 erfasst, 14 unsicher, 4 fehlt** (160). Bezirke Horgen, Dietikon und Affoltern vollständig mit BZO-Werten, Bülach in Arbeit.
 
 ## Was geprüft ist und was nicht
 - **geprüft** (Status in STAND.md): BZO-Ergänzung mit Seitenbeleg. `tools/zonen_belege_pruefen.py` sucht jede Zahl auf der angegebenen
@@ -56,6 +56,8 @@ Branch: `claude/busy-hypatia-n8acj7`. `assets/js/potenzial.js` ist **nicht** ge�
   - Rifferswil: Die BZO kennt keine Dichteziffer und keine Geschosszahl; das Volumen folgt aus Höhe, Länge und Abständen. Der Status bleibt «fehlt», weil das Werkzeug ohne Ziffer nicht rechnen kann.
   - Obfelden WG2/21: In der Tabellenüberschrift steht «/26»; angenommen ist ein Schreibfehler. Die Grünflächenziffer laut BZO (40 %/30 %) weicht vom Kanton ab.
   - Mettmenstetten W2b: Der Kanton führt bei einer Fläche Gesamthöhe 10.5 m, die BZO 13.0 m (Schrägdach) bzw. 10.8 m (Attika); erfasst ist 13.0 m.
+  - Embrach Q4: BMZ 3.7, Gesamthöhe 16.5 m und Grundabstand 6 m gelten nur mit Gestaltungsplan; nach Regelbauweise ist nur Bestandsersatz erlaubt. Die Zone ist `unsicher`. Neu behält das Bauskript eine in der Erfassung gesetzte Markierung `unsicher: true`.
+  - Freienstein-Teufen W1.5: Der Kanton hat eine zweite Fläche mit BMZ 2.0 und FH 7.5; die BZO kennt W1.5 nur mit BMZ 1.5. Vermutlich ist die Fläche falsch codiert, prüfen im ÖREB.
   - Wädenswil: Die Codes W2A–C kommen doppelt vor und sind nicht erfasst.
 - **Stadt Zürich:** Erfasst ist nur die BZO 2016. In Rekursgebieten gilt noch die BZO 91/99. Kern- und Quartiererhaltungszonen sind nur mit Geschosszahl erfasst.
 - **4 Gemeinden ohne Dichte** im Kantonsdatensatz (Niederhasli, Regensberg, Rifferswil, Schleinikon) brauchen die BZO-Erfassung.

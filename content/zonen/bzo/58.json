@@ -1,0 +1,106 @@
+{
+ "bfs": 58,
+ "name": "Glattfelden",
+ "modus": "ergaenzen",
+ "docid": 8932,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=8932",
+ "stand": "BZO Glattfelden, festgesetzt 30.10.2025, genehmigt 2.9.2026, in Kraft per 1.12.2026; neues Recht (Fassadenhöhe/Gesamthöhe)",
+ "artikel": "Art. 23",
+ "grosser_abstand": "gilt vor der Hauptwohnseite, in der Regel vor der längeren, am meisten nach Süden gerichteten Gebäudeseite (Art. 37)",
+ "areal": "",
+ "gewerbe_bonus": "",
+ "laufend": "keine; Revision 2017 (docid 6578) und Nichtgenehmigung 2016 (docid 5980) sind durch die BZO 2026 überholt",
+ "zonen": {
+  "K": {
+   "uez": 0.35,
+   "fh": 7.5,
+   "gesamthoehe": 14.5,
+   "ga_k": 4,
+   "ga_g": 6,
+   "artikel": "Art. 8",
+   "seite": 8,
+   "beleg": "Überbauungsziffer max. % 35 Fassadenhöhe max. m 7.50 Gesamthöhe1) max. m 14.50 Grosser Grundabstand min. m 6.00 Kleiner Grundabstand min. m 4.00 maximale Gesamthöhe von 13.50 m",
+   "hinweis": "Masse für Neubauten. In im Kernzonenplan besonders bezeichneten Gebieten gilt Gesamthöhe max. 13.50 m; im Gebiet mit Gewerbepflicht (Art. 9 Abs. 2) Fassadenhöhe 8.50 m. Rot/braun bezeichnete Gebäude: Volumetrie des Bestands übernehmen (Art. 7). Gebäudelänge nicht geregelt."
+  },
+  "Q": {
+   "artikel": "Art. 22",
+   "seite": 11,
+   "beleg": "Ersatzbauten dürfen nur unter Beibehaltung des bisherigen Erscheinungsbildes, der Geschossigkeit und der Fassadenhöhe wieder erstellt werden",
+   "hinweis": "Keine Zahlenwerte: Ersatzbauten nur mit bisherigem Erscheinungsbild, bisheriger Geschossigkeit und Fassadenhöhe (Art. 22); bestehende Dachformen erhalten (Art. 21). Grundabstände nach PBG."
+  },
+  "W1.7": {
+   "bmz": 1.7,
+   "fh": 7.5,
+   "fh_flach": 8.5,
+   "gesamthoehe": 14.0,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 8,
+   "artikel": "Art. 23",
+   "seite": 12,
+   "beleg": "Zone W1.7 W2.3a W2.3b WG2.3 W2.5 Fassadenhöhe bei Gebäuden mit Schrägdach max. m 7.50 7.50 8.10 8.10 10.50 Fassadenhöhe bei Gebäuden mit Attikageschoss bzw. begehbarem Flachdach 8.50 8.50 9.10 9.10 11.50 Gebäudelänge max. m 30.00 30.00 30.00 30.00 40.00 Grosser Grundabstand min. m 8.00 8.00 8.00 8.00 10.00 Kleiner Grundabstand min. m 4.00 4.00 4.00 4.00 5.00 Baumassenziffer für Hauptgebäude max. 1.70 2.30 2.30 2.30 2.50",
+   "hinweis": "Gesamthöhe 14.0 m bei Schrägdach, 11.0 m bei Attikageschoss/Flachdach. Kein Mehrlängenzuschlag in der BZO."
+  },
+  "W2.3a": {
+   "bmz": 2.3,
+   "fh": 7.5,
+   "fh_flach": 8.5,
+   "gesamthoehe": 11.0,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 8,
+   "artikel": "Art. 23",
+   "seite": 12,
+   "beleg": "Zone W1.7 W2.3a W2.3b WG2.3 W2.5 Fassadenhöhe bei Gebäuden mit Schrägdach max. m 7.50 7.50 8.10 8.10 10.50 Fassadenhöhe bei Gebäuden mit Attikageschoss bzw. begehbarem Flachdach 8.50 8.50 9.10 9.10 11.50 Gebäudelänge max. m 30.00 30.00 30.00 30.00 40.00 Grosser Grundabstand min. m 8.00 8.00 8.00 8.00 10.00 Kleiner Grundabstand min. m 4.00 4.00 4.00 4.00 5.00 Baumassenziffer für Hauptgebäude max. 1.70 2.30 2.30 2.30 2.50",
+   "hinweis": "Gesamthöhe 11.0 m (Attika/Flachdach). Kein Mehrlängenzuschlag in der BZO. Anbauten/Kleinbauten dürfen die Gebäudelänge um 5.0 m überschreiten (Art. 35)."
+  },
+  "W2.3b": {
+   "bmz": 2.3,
+   "fh": 8.1,
+   "fh_flach": 9.1,
+   "gesamthoehe": 11.6,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 8,
+   "artikel": "Art. 23",
+   "seite": 12,
+   "beleg": "Zone W1.7 W2.3a W2.3b WG2.3 W2.5 Fassadenhöhe bei Gebäuden mit Schrägdach max. m 7.50 7.50 8.10 8.10 10.50 Fassadenhöhe bei Gebäuden mit Attikageschoss bzw. begehbarem Flachdach 8.50 8.50 9.10 9.10 11.50 Gebäudelänge max. m 30.00 30.00 30.00 30.00 40.00 Grosser Grundabstand min. m 8.00 8.00 8.00 8.00 10.00 Kleiner Grundabstand min. m 4.00 4.00 4.00 4.00 5.00 Baumassenziffer für Hauptgebäude max. 1.70 2.30 2.30 2.30 2.50",
+   "hinweis": "Gesamthöhe 11.6 m (Attika/Flachdach). Kein Mehrlängenzuschlag in der BZO. Anbauten/Kleinbauten dürfen die Gebäudelänge um 5.0 m überschreiten (Art. 35)."
+  },
+  "W2.5": {
+   "bmz": 2.5,
+   "fh": 10.5,
+   "fh_flach": 11.5,
+   "gesamthoehe": 14.0,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 10,
+   "artikel": "Art. 23",
+   "seite": 12,
+   "beleg": "Zone W1.7 W2.3a W2.3b WG2.3 W2.5 Fassadenhöhe bei Gebäuden mit Schrägdach max. m 7.50 7.50 8.10 8.10 10.50 Fassadenhöhe bei Gebäuden mit Attikageschoss bzw. begehbarem Flachdach 8.50 8.50 9.10 9.10 11.50 Gebäudelänge max. m 30.00 30.00 30.00 30.00 40.00 Grosser Grundabstand min. m 8.00 8.00 8.00 8.00 10.00 Kleiner Grundabstand min. m 4.00 4.00 4.00 4.00 5.00 Baumassenziffer für Hauptgebäude max. 1.70 2.30 2.30 2.30 2.50",
+   "hinweis": "Gesamthöhe 14.0 m (Attika/Flachdach). Kein Mehrlängenzuschlag in der BZO. Anbauten/Kleinbauten dürfen die Gebäudelänge um 5.0 m überschreiten (Art. 35)."
+  },
+  "WG2.3": {
+   "bmz": 2.3,
+   "fh": 8.1,
+   "fh_flach": 9.1,
+   "gesamthoehe": 11.6,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 8,
+   "artikel": "Art. 23",
+   "seite": 12,
+   "beleg": "Zone W1.7 W2.3a W2.3b WG2.3 W2.5 Fassadenhöhe bei Gebäuden mit Schrägdach max. m 7.50 7.50 8.10 8.10 10.50 Fassadenhöhe bei Gebäuden mit Attikageschoss bzw. begehbarem Flachdach 8.50 8.50 9.10 9.10 11.50 Gebäudelänge max. m 30.00 30.00 30.00 30.00 40.00 Grosser Grundabstand min. m 8.00 8.00 8.00 8.00 10.00 Kleiner Grundabstand min. m 4.00 4.00 4.00 4.00 5.00 Baumassenziffer für Hauptgebäude max. 1.70 2.30 2.30 2.30 2.50",
+   "hinweis": "Gesamthöhe 11.6 m (Attika/Flachdach). Gewerbebauten bis Fassadenhöhe 4.50 m: Grundabstand allseitig bis 4.00 m (Art. 26). Kein Mehrlängenzuschlag in der BZO. Anbauten/Kleinbauten dürfen die Gebäudelänge um 5.0 m überschreiten (Art. 35).",
+   "gewerbe": true
+  }
+ },
+ "abweichungen_kanton": [
+  "Kantonsdatensatz K (Fläche mit gh 7.5, altes Recht) ist durch BZO 2026 überholt: Fassadenhöhe 7.5, Gesamthöhe 14.5.",
+  "Kantonswerte W2.3a/b, W2.5, WG2.3 (Gesamthöhe) stimmen mit BZO überein."
+ ],
+ "unsicher": [
+  "W1.7: Gesamthöhe 14.0 m gilt nur für Schrägdach (11.0 m bei Attika/Flachdach); Feld gesamthoehe enthält 14.0.",
+  "Zone G4.5/G6.0 und öB nicht erfasst (keine Wohnzonen)."
+ ]
+}

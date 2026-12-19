@@ -848,6 +848,26 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - WG5/5.0: Belege ok
 - K: Belege ok
 
+## Bülach (ZH) (BFS 53)
+
+- KA: Belege ok
+- KB: Belege ok
+- KC: Belege ok
+- KW: Belege ok
+- W 1.3: Belege ok
+- W 1.6: Belege ok
+- W 1.9: Belege ok
+- W 2.2: Belege ok
+- W 3.0: Belege ok
+- WG 2.2: Belege ok
+- WG 3.0A: Belege ok
+- WG 3.0B: Belege ok
+- WG 4.0: Belege ok
+- WI 6.0: Belege ok
+- ZA: Belege ok
+- ZB: Belege ok
+- ZC: Belege ok
+
 ## Dietlikon (BFS 54)
 
 - K 2.0: Belege ok
@@ -857,6 +877,63 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - W3 2.3: Belege ok
 - W4 2.8: Belege ok
 - Z 3.1: Belege ok
+
+## Eglisau (BFS 55)
+
+- KA: Belege ok
+- KB: Belege ok
+- KC: Belege ok
+- KD: Belege ok
+- W2.5: Belege ok
+- W2.2: Belege ok
+- W2.0b: Belege ok
+- W2.0a: Belege ok
+- W1.3: Belege ok
+- WG2.4: Belege ok
+- WG2.7: Belege ok
+- WG3.0: Belege ok
+
+## Embrach (BFS 56)
+
+- K2: Belege ok
+- KB: Belege ok
+- Q2: Belege ok
+- Q4: Belege ok
+- Z4: Belege ok
+- W2A1: Belege ok
+- W2A2: Belege ok
+- W2B: Belege ok
+- WG2: Belege ok
+- W3: Belege ok
+- WG3: Belege ok
+- W4: Belege ok
+
+## Freienstein-Teufen (BFS 57)
+
+- K: Belege ok
+- W1.5: Belege ok
+- W2.0: Belege ok
+- W2.3: Belege ok
+- WG2.0: Belege ok
+- WG2.3: Belege ok
+
+## Glattfelden (BFS 58)
+
+- K: Belege ok
+- Q: Belege ok
+- W1.7: Belege ok
+- W2.3a: Belege ok
+- W2.3b: Belege ok
+- W2.5: Belege ok
+- WG2.3: Belege ok
+
+## Hochfelden (BFS 59)
+
+- K: Belege ok
+- QE: Belege ok
+- W 1: Belege ok
+- W 2: Belege ok
+- WG2: Belege ok
 
 ## Kappel am Albis (ZH) (BFS 6)
 

@@ -44,7 +44,7 @@ Grundsatz: **nichts erfinden.** Nur Werte, die im rechtsgültigen BZO-Text stehe
   `ga_max` (Höchstmass Grundabstand inkl. Zuschlag, falls so geregelt), `mlz` = [Anteil, ab Fassadenlänge m] (z. B. 1/4 ab 16 m → [0.25, 16]),
   `mlz_max` (max. Zuschlag in m), `mlz_g` (eigener Zuschlag zum grossen Abstand), `gfz_gruen` (Grünflächenziffer, Anteil), `wohnanteil_min`, `gewerbe`: true bei WG.
 - Sagt der BZO-Text ausdrücklich, dass es einen Wert **nicht** gibt (z. B. keine Ziffer), den Wert auf `null` setzen – dann wird der Kantonswert entfernt und die Zone als unsicher markiert.
-- Pro Zone: `artikel`, `seite` (Zahl oder Liste), `beleg` (kurzer wörtlicher Auszug der Tabellenzeile/Textstelle), optional `docid` (wenn anderes Dokument als oben), `hinweis` (kurz, für Bauherrschaften verständlich).
+- Pro Zone: `artikel`, `seite` (Zahl oder Liste), `beleg` (kurzer wörtlicher Auszug der Tabellenzeile/Textstelle), optional `docid` (wenn anderes Dokument als oben), `unsicher: true` (wenn die Werte nur unter Bedingungen gelten, z. B. nur mit Gestaltungsplan), `hinweis` (kurz, für Bauherrschaften verständlich).
 - Kernzonen/Quartiererhaltungszonen ohne Ziffer: Geschosse, Höhen, Abstände, Länge erfassen; Grenzabstand nur, wenn BZO ihn nennt oder ausdrücklich auf das PBG verweist (dann `hinweis`: «Grenzabstand nach § 270 PBG»).
 - `modus`: `ergaenzen` (Standard). `ersetzen` nur, wenn eine bestehende Handerfassung in `content/potenzial/bzo_daten.py` veraltet ist.
 - Nicht anfassen: `assets/js/potenzial.js`, `assets/data/*`, andere Gemeinden. Nicht committen.

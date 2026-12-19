@@ -1,0 +1,105 @@
+{
+ "bfs": 59,
+ "name": "Hochfelden",
+ "modus": "ergaenzen",
+ "docid": 7862,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=7862",
+ "stand": "Bau- und Zonenordnung Hochfelden, Gesamtrevision, genehmigt/in Kraft 15.7.2021 (docid 7862, 12306); altes Recht (Ausnützungsziffer, Vollgeschosse), traufseitige Fassadenhöhe",
+ "artikel": "Art. 15",
+ "grosser_abstand": "gilt gegenüber der am meisten gegen Süden oder Westen gerichteten längeren Gebäudeseite (Art. 16 Abs. 5)",
+ "areal": "",
+ "gewerbe_bonus": "WG2: Ausnützung um höchstens 1/10 der zonengemässen Ziffer erhöhbar bei dauernd gewerblicher Nutzung der Mehrfläche (Art. 19 Abs. 2)",
+ "laufend": "keine laufenden Verfahren im Auftrag aufgeführt",
+ "zonen": {
+  "K": {
+   "uez": 0.25,
+   "vg": 2,
+   "dg": 2,
+   "fh": 7.0,
+   "laenge": 30,
+   "ga_k": 5,
+   "artikel": "Art. 6",
+   "seite": 6,
+   "beleg": "Für Neubauten in der Kernzone Dorf gelten folgende Grundmasse: Überbauungsziffer Hauptgebäude inkl. Klein- und Anbauten max. 25 % Vollgeschosse max. 2 anrechenbare Dachgeschosse max. 2 Gebäudelänge max. 30 m Grundabstand min. 5.0 m Grundabstand für Klein- und Anbauten min. 3.5 m Die zulässige Fassadenhöhe (traufseitig) beträgt max. 7.0 m",
+   "hinweis": "Werte gelten nur für Neubauten in der Kernzone Dorf (Art. 6). Fassadenhöhe zusätzlich: Schnittlinie Fassade/Dach höchstens 6.5 m über dem höchsten Punkt des überbauten Terrains. Einheitlicher Grundabstand 5.0 m (kein grosser/kleiner), Klein-/Anbauten 3.5 m. In der Kernzone Jakobstal/Nidermüli sind Neubauten nicht gestattet (nur Umbau/Ersatz, Art. 5 Abs. 4); Willenhof und weitere Kernzonengebiete haben keine eigenen Masse. Herkömmliche Gebäude der Kernzone Dorf dürfen unter Beibehaltung von Lage und Form ersetzt werden (Art. 5)."
+  },
+  "QE": {
+   "artikel": "Art. 14",
+   "seite": 10,
+   "beleg": "Neu-, Ersatz-, Um- und Ausbauten dürfen das Ausmass des bestehenden oberirdischen Gebäudevolumens nur zugunsten der Wohnqualität und energetischer Verbesserungen überschreiten. Volumenerweiterungen für anrechenbare Räume bis zu maximal 10 % des bestehenden oberirdischen Gebäudevolumens (Stand Stammbaubewilligung ca. 1975)",
+   "hinweis": "Keine Ziffern: Erweiterung anrechenbarer Räume höchstens 10 % des bestehenden oberirdischen Volumens (Stand Stammbaubewilligung ca. 1975) sowie nicht anrechenbare Räume; Einheitlichkeit der Bebauung ist zu wahren (Art. 14). Grenzabstand nach PBG."
+  },
+  "W 1": {
+   "az": 0.25,
+   "vg": 1,
+   "dg": 1,
+   "ug": 1,
+   "fh": 4.5,
+   "fh_giebel": 7.0,
+   "laenge": 20,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 15, Art. 16",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "Grundmasse Wohnzonen W1/25 W2/40 WG2/40 Ausnützungsziffer max. % 25 40 Vollgeschosse 1 2 Anrechenbare Dachgeschosse 1 2 Anrechenbare Untergeschosse 1 - Gebäudelänge max. m 20 25 Gesamtlänge bei Zusammenbau 30 40 Fassadenhöhe (traufseitig) max. m 4.5 7.5 grosser Grundabstand min. m 10 10 kleiner Grundabstand min. m 5 5 Bei Fassadenlängen von mehr als 18 m erhöht sich der Grundabstand um 1/4 der Mehrlänge, jedoch höchstens um 5 m.",
+   "hinweis": "Giebelseitig ergibt sich die Fassadenhöhe aus Dachneigung 45°, höchstens 7 m. Gesamtlänge bei Zusammenbau/gestaffelter Bauweise max. 30 m. Mehrlängenzuschlag: 1/4 der Mehrlänge bei Fassadenlängen über 18 m, höchstens 5 m (Art. 16 Abs. 6); Summe der Gebäudelängen, wenn Gebäudeabstand unter 7 m. Grundabstände dürfen um 1 m reduziert werden, wenn Gebäudehöhe max. 3.0 m (Art. 16 Abs. 7). Klein- und Anbauten: Grundabstand 3.5 m."
+  },
+  "W 2": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 2,
+   "fh": 7.5,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 15, Art. 16",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "Grundmasse Wohnzonen W1/25 W2/40 WG2/40 Ausnützungsziffer max. % 25 40 Vollgeschosse 1 2 Anrechenbare Dachgeschosse 1 2 Anrechenbare Untergeschosse 1 - Gebäudelänge max. m 20 25 Gesamtlänge bei Zusammenbau 30 40 Fassadenhöhe (traufseitig) max. m 4.5 7.5 grosser Grundabstand min. m 10 10 kleiner Grundabstand min. m 5 5 Bei Fassadenlängen von mehr als 18 m erhöht sich der Grundabstand um 1/4 der Mehrlänge, jedoch höchstens um 5 m.",
+   "hinweis": "Giebelseitig ergibt sich die Fassadenhöhe aus Dachneigung 45°, höchstens 7 m. Gesamtlänge bei Zusammenbau/gestaffelter Bauweise max. 40 m. Mehrlängenzuschlag: 1/4 der Mehrlänge bei Fassadenlängen über 18 m, höchstens 5 m (Art. 16 Abs. 6); Summe der Gebäudelängen, wenn Gebäudeabstand unter 7 m. Grundabstände dürfen um 1 m reduziert werden, wenn Gebäudehöhe max. 6.0 m (Art. 16 Abs. 7). Klein- und Anbauten: Grundabstand 3.5 m."
+  },
+  "WG2": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 2,
+   "fh": 7.5,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 15, Art. 16",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "Grundmasse Wohnzonen W1/25 W2/40 WG2/40 Ausnützungsziffer max. % 25 40 Vollgeschosse 1 2 Anrechenbare Dachgeschosse 1 2 Anrechenbare Untergeschosse 1 - Gebäudelänge max. m 20 25 Gesamtlänge bei Zusammenbau 30 40 Fassadenhöhe (traufseitig) max. m 4.5 7.5 grosser Grundabstand min. m 10 10 kleiner Grundabstand min. m 5 5 Bei Fassadenlängen von mehr als 18 m erhöht sich der Grundabstand um 1/4 der Mehrlänge, jedoch höchstens um 5 m.",
+   "hinweis": "Ausnützung bis 1/10 der zonengemässen Ziffer erhöhbar bei dauernd gewerblich genutzter Mehrfläche (Art. 19 Abs. 2). Gewerbliche Gebäudeteile bis Gesamthöhe 4.0 m: allseitig kleiner Grundabstand (Art. 19 Abs. 3). Gesamtlänge bei Zusammenbau max. 40 m. Mehrlängenzuschlag: 1/4 der Mehrlänge bei Fassadenlängen über 18 m, höchstens 5 m (Art. 16 Abs. 6); Summe der Gebäudelängen, wenn Gebäudeabstand unter 7 m. Klein- und Anbauten: Grundabstand 3.5 m.",
+   "gewerbe": true
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Kernzone: BZO regelt Masse nur für Neubauten in der Kernzone Dorf; Kanton führt K mit mehreren Flächen (Jakobstal/Nidermüli, Willenhof) – für diese keine Neubaumasse.",
+  "Mehrlängenzuschlag-Artikel (Art. 16 Abs. 6) steht unter «Gemeinsame Bestimmungen» der Wohnzonen; Gültigkeit für Kernzone nicht eingetragen.",
+  "QE: keine Zahlenwerte ausser 10 % Volumenzuschlag (nicht als Feld erfasst)."
+ ]
+}
