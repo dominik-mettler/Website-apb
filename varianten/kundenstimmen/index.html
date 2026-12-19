@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>Varianten «Kundenstimmen» – apb architekten ag</title>
+<link rel="stylesheet" href="../../assets/css/style.css">
+<style>
+body { background: var(--paper); color: var(--ink); font-family: var(--f); margin: 0; }
+.ks-wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--pad); }
+.ks-top { padding: 48px 0 24px; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; align-items: end; gap: 24px; flex-wrap: wrap; }
+.ks-top img { width: 150px; }
+.ks-top p { margin: 0; color: var(--ink-2); max-width: 60ch; font-size: 15px; line-height: 1.5; }
+.ks-var { padding: clamp(56px, 8vw, 120px) 0; border-bottom: 1px solid var(--line); }
+.ks-lbl { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: var(--gap); margin-bottom: clamp(32px, 5vw, 64px); }
+.ks-lbl h2 { margin: 0; font-size: clamp(28px, 3vw, 44px); font-weight: 600; letter-spacing: -.03em; line-height: 1.05; }
+.ks-lbl h2 span { display: block; color: var(--accent); font-size: 14px; letter-spacing: .08em; text-transform: uppercase; font-weight: 500; margin-bottom: 12px; }
+.ks-lbl dl { margin: 0; display: grid; grid-template-columns: 90px 1fr; gap: 6px 16px; font-size: 15px; line-height: 1.45; color: var(--ink-2); }
+.ks-lbl dt { color: var(--mute); }
+.ph { display: inline-block; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); border: 1px solid currentColor; padding: 2px 6px; vertical-align: middle; }
+.ks-name { font-size: 15px; line-height: 1.4; color: var(--ink-2); }
+.ks-name b { color: var(--ink); font-weight: 500; display: block; }
+
+/* A */
+.a-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: clamp(24px, 4vw, 72px); align-items: start; }
+.a-grid img { width: 100%; aspect-ratio: 3/2; object-fit: cover; display: block; }
+.a-quote { margin: 0 0 28px; font-size: clamp(24px, 2.4vw, 36px); line-height: 1.22; letter-spacing: -.02em; font-weight: 400; }
+.a-quote p { text-indent: -.42em; }
+.a-quote p::before { content: "«"; } .a-quote p::after { content: "»"; }
+.a-facts { margin: 36px 0 0; border-top: 1px solid var(--line); font-size: 15px; }
+.a-facts div { display: grid; grid-template-columns: 170px 1fr; gap: 16px; padding: 11px 0; border-bottom: 1px solid var(--line-2); }
+.a-facts dt { color: var(--mute); } .a-facts dd { margin: 0; }
+.a-alt { margin-top: clamp(48px, 6vw, 88px); display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 4vw, 72px); }
+.a-tag { margin: 0 0 18px; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: var(--mute); }
+.a-fig { margin: 0; } .a-quote { margin: 0 0 24px; } .a-quote p { margin: 0; }
+.a-klein { font-size: clamp(20px, 1.8vw, 26px); }
+.a-cap { display: flex; gap: 16px; align-items: center; }
+.a-por { flex: 0 0 64px; height: 64px; background: var(--stone-2); color: var(--mute); font-size: 11px; display: grid; place-items: center; border: 1px dashed var(--line); }
+.a-sach { margin: 0; border-left: 2px solid var(--accent); padding: 2px 0 2px 20px; }
+.a-sach-k { margin: 0 0 10px; font-size: 15px; color: var(--ink-2); }
+.a-sach ul { margin: 0 0 14px; padding: 0; list-style: none; font-size: 19px; line-height: 1.6; }
+.a-abst { margin-top: clamp(48px, 6vw, 88px); }
+.a-ref { display: grid; grid-template-columns: 170px 1fr; gap: 10px 16px; max-width: 640px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 16px 0; font-size: 15px; align-items: baseline; }
+.a-ref span { color: var(--mute); } .a-ref b { font-weight: 400; }
+.a-ref a { grid-column: 2; color: var(--accent); text-decoration: none; }
+.a-ref a:hover { text-decoration: underline; }
+.ks-wrap a:focus-visible, .c-th a:focus-visible, .b-tabs button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+code { font-size: .9em; color: var(--ink); }
+.a-sach li::before { content: "✓  "; color: var(--accent); }
+
+/* B */
+.b-tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 28px; }
+.b-tabs button { font: inherit; font-size: 14px; color: var(--ink-2); background: none; border: 1px solid var(--line); padding: 8px 14px; cursor: pointer; }
+.b-tabs button[aria-pressed=true] { color: var(--on-ink); background: var(--ink); border-color: var(--ink); }
+.b-row { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: var(--gap); }
+.b-card { background: var(--stone); display: flex; flex-direction: column; color: inherit; text-decoration: none; }
+.b-card[hidden] { display: none; }
+.b-card img { width: 100%; aspect-ratio: 3/2; object-fit: cover; display: block; filter: saturate(.85); transition: filter .4s var(--ease); }
+.b-card:hover img { filter: none; }
+.b-card div { padding: 22px 22px 24px; display: flex; flex-direction: column; gap: 18px; flex: 1; }
+.b-sach { margin: 0; font-size: 17px; line-height: 1.4; flex: 1; color: var(--ink-2); }
+.b-card q { font-size: 19px; line-height: 1.35; quotes: "«" "»"; flex: 1; }
+.b-card small { color: var(--mute); font-size: 13px; display: flex; justify-content: space-between; border-top: 1px solid var(--line); padding-top: 12px; }
+.b-card small span:last-child { color: var(--accent); }
+
+/* C */
+.c-list { border-top: 1px solid var(--line); }
+.c-row { display: grid; grid-template-columns: 88px minmax(0, 1.2fr) 130px minmax(0, 1.6fr); gap: var(--gap); align-items: center; padding: 22px 0; border-bottom: 1px solid var(--line); }
+.c-n { font-size: clamp(44px, 4.5vw, 72px); font-weight: 600; letter-spacing: -.05em; line-height: .9; font-variant-numeric: tabular-nums; }
+.c-row h3 { margin: 0 0 4px; font-size: 20px; font-weight: 500; letter-spacing: -.01em; }
+.c-row p { margin: 0; color: var(--mute); font-size: 14px; }
+.c-yr { color: var(--ink-2); font-variant-numeric: tabular-nums; font-size: 15px; }
+.c-th { display: flex; gap: 6px; overflow: hidden; }
+.c-th a { flex: 0 0 auto; width: 84px; aspect-ratio: 3/2; position: relative; }
+.c-th img { width: 100%; height: 100%; object-fit: cover; display: block; opacity: .75; transition: opacity .3s; }
+.c-th a:hover img, .c-th a:focus-visible img { opacity: 1; }
+.c-q { grid-column: 2 / -1; margin: 4px 0 0; font-size: 18px; line-height: 1.4; color: var(--ink-2); }
+.c-q q { quotes: "«" "»"; color: var(--ink); }
+.c-foot { margin-top: 28px; color: var(--mute); font-size: 14px; }
+@media (max-width: 860px) {
+  .ks-lbl, .a-grid, .a-alt { grid-template-columns: 1fr; }
+  .c-row { grid-template-columns: 64px 1fr; } .c-yr { grid-column: 2; } .c-th, .c-q { grid-column: 1 / -1; }
+  .a-facts div { grid-template-columns: 1fr; gap: 2px; } .a-ref { grid-template-columns: 110px 1fr; }
+}
+</style>
+</head>
+<body>
+<main class="ks-wrap">
+<header class="ks-top">
+  <img src="../../assets/img/logo-light.svg" alt="apb architekten ag">
+  <p>Drei Varianten, wie Kundenstimmen gezeigt werden könnten. Bauherrschaften und Vertretungen stammen aus den Datenblättern. <b>Alle Stimmen sind Beispiele</b> – es gibt noch keine echten Aussagen und keine Einwilligungen. Nur Vorschau, nicht auf der Hauptseite.</p>
+</header>
+
+<!-- A -->
+<section class="ks-var" aria-labelledby="va">
+  <div class="ks-lbl">
+    <h2 id="va"><span>Variante A</span>Stimme auf der Projektseite</h2>
+    <dl>
+      <dt>Ort</dt><dd>Jede Projektseite, unter der Beschreibung, vor den Fakten. Eine Stimme pro Projekt (CMS-Feld, siehe <code>CMS-SPEC.md</code>).</dd>
+      <dt>Stärke</dt><dd>Die Aussage steht beim Bau, auf den sie sich bezieht – am glaubwürdigsten. Bauherrschaft und Vertretung stehen ohnehin im Datenblatt.</dd>
+      <dt>Formen</dt><dd>A1 Zitat mit Foto · A2 Zitat ohne Foto (oder ohne Namen) · A3 öffentliche Bauherrschaft: Sachaussage ohne Empfehlung · A4 nur «Referenzauskunft auf Anfrage».</dd>
+    </dl>
+  </div>
+
+  <p class="a-tag">A1 · Zitat mit Foto – private Bauherrschaft, Stiftung, Investor</p>
+  <div class="a-grid">
+    <img src="../../assets/img/p2/333-kff/01-s.webp" alt="Kinderhospiz Flamingo, Fällanden">
+    <div>
+      <figure class="a-fig">
+        <blockquote class="a-quote"><p>Beispiel – noch keine echte Stimme. Hier steht ein freigegebener Satz darüber, wie die Bauherrschaft die Zusammenarbeit erlebt hat, möglichst mit einem konkreten Moment.</p></blockquote>
+        <figcaption class="a-cap"><span class="a-por" role="img" aria-label="Platz für Porträtfoto">Foto</span><span class="ks-name"><b>Vorname Name, Funktion <span class="ph">Beispiel</span></b>Stiftung Kinderhospiz Schweiz</span></figcaption>
+      </figure>
+      <dl class="a-facts">
+        <div><dt>Bauherrschaft</dt><dd>Stiftung Kinderhospiz Schweiz</dd></div>
+        <div><dt>Bauherrenvertretung</dt><dd>pom+, Zürich</dd></div>
+        <div><dt>Fertigstellung</dt><dd>2025</dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <div class="a-alt">
+    <div>
+      <p class="a-tag">A2 · Zitat ohne Foto</p>
+      <figure class="a-fig">
+        <blockquote class="a-quote a-klein"><p>Beispiel – noch keine echte Stimme. Ohne Foto wirkt das Zitat ruhiger; der Name kann auf Wunsch auch wegfallen.</p></blockquote>
+        <figcaption class="ks-name"><b>Funktion, ohne Namen <span class="ph">Beispiel</span></b>Baugesellschaft Lediweg, Uster · MFH Lediweg, 2011</figcaption>
+      </figure>
+    </div>
+    <div>
+      <p class="a-tag">A3 · Öffentliche Bauherrschaft – Sachaussage, keine Empfehlung</p>
+      <figure class="a-sach">
+        <figcaption class="a-sach-k">Aussage der Bauherrschaft <span class="ph">Beispiel</span></figcaption>
+        <ul><li>Bezug zum geplanten Termin</li><li>Bauen im laufenden Schulbetrieb</li><li>Kostenrahmen eingehalten</li></ul>
+        <p class="ks-name"><b>Leitung Liegenschaften</b>Gemeinde Hombrechtikon · Schulanlage Tobel, 2014</p>
+      </figure>
+    </div>
+  </div>
+
+  <p class="a-tag a-abst">A4 · Nur Referenzauskunft auf Anfrage – kein Zitat, kein Name</p>
+  <div class="a-ref">
+    <span>Bauherrschaft</span><b>Gemeinde Wald</b>
+    <span>Referenz</span><b>Auskunft auf Anfrage <span class="ph">Beispiel</span></b>
+    <a href="../../kontakt.html">Kontakt aufnehmen</a>
+  </div>
+</section>
+
+<!-- B -->
+<section class="ks-var" aria-labelledby="vb">
+  <div class="ks-lbl">
+    <h2 id="vb"><span>Variante B</span>Auswahl auf Start- und Themenseiten</h2>
+    <dl>
+      <dt>Ort</dt><dd>Startseite (höchstens 3 Stimmen) und Themenseiten Schulbau, Wohnungsbau, Öffentliche Bauten, Umbau & Sanierung. Gesteuert über das CMS-Feld «Zusätzlich zeigen auf». Die Knöpfe unten simulieren die Seiten.</dd>
+      <dt>Stärke</dt><dd>Zeigt die Breite der Bauherrschaften auf einen Blick; jede Karte führt zum Projekt. Nutzt dieselben Zitate wie Variante A – keine Doppelpflege.</dd>
+      <dt>Grenze</dt><dd>Braucht mindestens 4–6 echte Zitate, sonst wirkt das Band leer. Kartenoptik ist «gewöhnlicher» als A.</dd>
+    </dl>
+  </div>
+  <div class="b-tabs" role="group" aria-label="Seite simulieren"></div>
+  <div class="b-row" aria-live="polite"></div>
+</section>
+
+<!-- C -->
+<section class="ks-var" aria-labelledby="vc">
+  <div class="ks-lbl">
+    <h2 id="vc"><span>Variante C</span>Wiederkehrende Bauherrschaften</h2>
+    <dl>
+      <dt>Ort</dt><dd>Seite «Büro» oder eigener Abschnitt «Bauherrschaften»; Kurzfassung (Top 3) auf der Startseite.</dd>
+      <dt>Stärke</dt><dd>Funktioniert <b>heute schon</b> mit echten Daten: Wer mehrmals wieder beauftragt, stellt das beste Zeugnis aus. Nur Institutionen, keine Personennamen – auch für öffentliche Bauherrschaften unproblematisch.</dd>
+      <dt>Grenze</dt><dd>Weniger persönlich. Zitate können später pro Zeile ergänzt werden (siehe erste Zeile).</dd>
+    </dl>
+  </div>
+  <div class="c-list"></div>
+  <p class="c-foot">Begleitet von den Bauherrenvertretungen und -beratungen pom+, MXB Architektur und Keller + Partner. Zählung aus Datenblättern und Projektliste – vor Veröffentlichung prüfen (u. a. Zuordnung der Uster Baugesellschaften zur RAK AG).</p>
+</section>
+</main>
+
+<script>
+const R = '../../', P = {"300-bswae":["assets/img/projects/300-bswae/01-s.webp","projekt-300-bahnhof-sbb-arztpraxen-waedenswil.html"],"299-bssc":["assets/img/projects/299-bssc/01-s.webp","projekt-299-bahnhof-sbb-schlieren.html"],"275-bsaf":["assets/img/projects/275-bsaf/01-s.webp","projekt-275-bahnhof-sbb-shop-affoltern.html"],"270-bsb":["assets/img/projects/270-bsb/01-s.webp","projekt-270-bahnhof-sbb-shop-bonstetten.html"],"258-bpa":["assets/img/projects/258-bpa/01-s.webp","projekt-258-bahnhof-sbb-zuerich-altstetten.html"],"251-asch":["assets/img/projects/251-asch/01-s.webp","projekt-251-convenience-shop-schmerikon.html"],"344-miu":["assets/img/p2/344-miu/01-s.webp","projekt-344-mfh-industriestrasse-uster.html"],"206-rbl":["assets/img/p2/206-rbl/01-s.webp","projekt-206-personalrestaurant-sbb-dietikon.html"],"327-sdu":["assets/img/p2/327-sdu/01-s.webp","projekt-327-musikschulhaus-dorf-uster.html"],"326-shu":["assets/img/p2/326-shu/01-s.webp","projekt-326-schulhaus-hasenbuehl-uster.html"],"263-piu":["assets/img/projects/263-piu/01-s.webp","projekt-263-pflegezentrum-im-grund-uster.html"],"198-psu":["assets/img/p2/198-psu/01-s.webp","projekt-198-primarschulhaus-oberuster-uster.html"],"266-sku":["assets/img/p2/266-sku/01-s.webp","projekt-266-schulhaus-kraemeracker-uster.html"],"341-spu":["assets/img/p2/341-spu/01-s.webp","projekt-341-schulhaus-puent-uster.html"],"180-mwu":["assets/img/projects/180-mwu/01-s.webp","projekt-180-mfh-wilstrasse-uster.html"],"218-mfl":["assets/img/projects/218-mfl/01-s.webp","projekt-218-mfh-lorenallee-uster.html"],"241-mrn":["assets/img/projects/241-mrn/01-s.webp","projekt-241-mfh-seegarten-niederuster.html"],"292-mlw":["assets/img/projects/292-mlw/01-s.webp","projekt-292-mfh-lediweg-uster.html"],"278-seh":["assets/img/projects/278-seh/01-s.webp","projekt-278-schulhaus-im-eich-hombrechtikon.html"],"304-sth":["assets/img/projects/304-sth/01-s.webp","projekt-304-schulanlage-tobel-hombrechtikon.html"],"324-kbg":["assets/img/p2/324-kbg/01-s.webp","projekt-324-kindergarten-boeschacher-gruet.html"],"334-sbg":["assets/img/p2/334-sbg/01-s.webp","projekt-334-schulanlage-berg-gossau.html"],"306-gzm":["assets/img/projects/306-gzm/01-s.webp","projekt-306-gemeindehaus-maur.html"],"329-sam":["assets/img/p2/329-sam/01-s.webp","projekt-329-schulanlage-aesch-maur.html"],"313-gbw":["assets/img/projects/313-gbw/01-s.webp","projekt-313-gemeindehaus-wald.html"],"325-kjw":["assets/img/p2/325-kjw/01-s.webp","projekt-325-kindergarten-jonastrasse-wald.html"],"310-gws":["assets/img/projects/310-gws/01-s.webp","projekt-310-kirchgemeindehaus-schwerzenbach.html"],"016-kpf":["assets/img/projects/016-kpf/01-s.webp","projekt-016-kirchturm-st-katharina-faellanden.html"],"333-kff":["assets/img/p2/333-kff/01-s.webp","projekt-333-kinderhospiz-flamingo-faellanden.html"],"321-pbv":["assets/img/p2/321-pbv/01-s.webp","projekt-321-pfarreizentrum-volketswil.html"],"261-swn":["assets/img/projects/261-swn/01-s.webp","projekt-261-schulanlage-wueeri-uster.html"],"261-10-swn":["assets/img/projects/261-10-swn/01-s.webp","projekt-261-10-schulanlage-wueeri-uster.html"],"289-mtf":["assets/img/projects/289-mtf/01-s.webp","projekt-289-mfh-teienstrasse-feldmeilen.html"]};
+const ph = '<span class="ph">Beispiel</span>';
+
+const B = [
+  ['333-kff', 'Kinderhospiz Flamingo', 'Stiftung Kinderhospiz Schweiz', 'zitat', ['start','oeff']],
+  ['300-bswae', 'Bahnhof SBB Wädenswil', 'SBB AG', 'sach', ['oeff','umbau']],
+  ['326-shu', 'Schulhaus Hasenbühl', 'Stadt Uster', 'sach', ['start','schul']],
+  ['292-mlw', 'MFH Lediweg', 'Baugesellschaft Lediweg, Uster', 'zitat', ['start','wohn']],
+  ['321-pbv', 'Pfarreizentrum Volketswil', 'Kath. Pfarrei Bruder Klaus', 'zitat', ['umbau']],
+  ['304-sth', 'Schulanlage Tobel', 'Gemeinde Hombrechtikon', 'sach', ['schul']],
+  ['289-mtf', 'MFH Teienstrasse', 'Konsortium «Teienstrasse»', 'zitat', ['wohn']],
+];
+const T = [['start','Startseite'],['schul','Schulbau'],['wohn','Wohnungsbau'],['oeff','Öffentliche Bauten'],['umbau','Umbau & Sanierung']];
+const tabs = document.querySelector('.b-tabs'), row = document.querySelector('.b-row');
+const zeig = k => { row.innerHTML = B.filter(x => x[4].includes(k)).slice(0, 3).map(([id, pr, wer, typ]) => `<a class="b-card" href="${R + P[id][1]}"><img src="${R + P[id][0]}" alt="" loading="lazy"><div>${typ === 'sach' ? '<p class="b-sach">Aussage der Bauherrschaft: Beispiel – noch keine echte Stimme (z. B. «Bezug zum geplanten Termin»).</p>' : '<q>Beispiel – noch keine echte Stimme. Ein freigegebener, konkreter Satz.</q>'}<span class="ks-name"><b>${typ === 'sach' ? 'Funktion' : 'Vorname Name, Funktion'} ${ph}</b>${wer}</span><small><span>${pr}</span><span>Zum Projekt →</span></small></div></a>`).join('');
+  tabs.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.k === k)); };
+tabs.innerHTML = T.map(([k, l]) => `<button type="button" data-k="${k}">${l}</button>`).join('');
+tabs.onclick = e => { const k = e.target.closest('button')?.dataset.k; if (k) zeig(k); };
+zeig('start');
+
+const C = [
+  [10, 'SBB AG', 'Bahnhöfe, Shops, Personalrestaurant, Wohnen', '2002 – 2024', ['344-miu','300-bswae','299-bssc','275-bsaf','270-bsb','258-bpa','251-asch','206-rbl'], 'Beispiel – noch keine echte Stimme.'],
+  [6, 'Stadt Uster', 'Schulen, Musikschule, Pflegezentrum', '2002 – 2026', ['341-spu','326-shu','327-sdu','263-piu','266-sku','198-psu']],
+  [4, 'RAK AG und Baugesellschaften, Uster', 'Wohnungsbau', '2002 – 2011', ['292-mlw','241-mrn','218-mfl','180-mwu']],
+  [2, 'Gemeinde Hombrechtikon', 'Schulbauten', '2010 – 2014', ['304-sth','278-seh']],
+  [2, 'Gemeinde Gossau', 'Kindergarten, Schulanlage', '2019 – 2026', ['334-sbg','324-kbg']],
+  [2, 'Gemeinde Wald', 'Gemeindehaus, Kindergarten', '2016 – 2020', ['325-kjw','313-gbw']],
+  [2, 'Gemeinde Maur', 'Gemeindehaus, Schulanlage', 'seit 2015', ['329-sam','306-gzm']],
+  [2, 'Röm.-Kath. Kirchgemeinde Dübendorf', 'Kirchgemeindehaus, Kirchturm', '2011 – 2017', ['310-gws','016-kpf']],
+  [2, 'Schulpflege Nänikon-Greifensee', 'Oberstufenschulanlage Wüeri', '2007 – 2016', ['261-10-swn','261-swn']],
+];
+document.querySelector('.c-list').innerHTML = C.map(([n, wer, was, yr, ids, q]) => `<div class="c-row"><span class="c-n">${n}</span><div><h3>${wer}</h3><p>${was}</p></div><span class="c-yr">${yr}</span><div class="c-th">${ids.map(i => `<a href="${R + P[i][1]}" aria-label="Projekt ${P[i][1].slice(8, -5).replace(/-/g, ' ')}"><img src="${R + P[i][0]}" alt="" loading="lazy"></a>`).join('')}</div>${q ? `<p class="c-q"><q>${q}</q> ${ph}</p>` : ''}</div>`).join('');
+</script>
+</body>
+</html>
