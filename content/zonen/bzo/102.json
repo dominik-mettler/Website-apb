@@ -1,0 +1,161 @@
+{
+ "bfs": 102,
+ "name": "Weiach",
+ "modus": "ergaenzen",
+ "docid": 11877,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=11877",
+ "stand": "Bau- und Zonenordnung Weiach, Stand 20.12.2016 (in Kraft; Genehmigung Teilrevision 20.12.2016, docid 6114, ändert Art. 4 und 17, nicht die Grundmasse); altes Recht (Gebäudehöhe).",
+ "artikel": "Art. 6, 15",
+ "grosser_abstand": "gilt vor der Hauptwohnseite (Art. 29)",
+ "areal": "",
+ "gewerbe_bonus": "",
+ "laufend": "Kantonale Nutzungszonen/Statische Waldgrenzen, Festsetzung 16.11.2026 (docid 17789) – nicht übernommen.",
+ "zonen": {
+  "K": {
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 7.5,
+   "laenge": 30.0,
+   "ga_k": 4.0,
+   "ga_g": 6.0,
+   "artikel": "Art. 6",
+   "seite": 5,
+   "beleg": "Art. 6 Vollgeschosse max. 2 Anrechenbare Dachgeschosse max. 1 Anrechenbare Untergeschosse max. 1 Gebäudelänge max. 30 m Gebäudehöhe max. 7.50 m Grosser Grenzabstand min. 6 m Kleiner Grenzabstand min. 4 m",
+   "hinweis": "Rot im Kernzonenplan eingetragene Gebäude: Umbau/Ersatz nur unter Beibehaltung von Erscheinung und Profil (Art. 8)."
+  },
+  "W1": {
+   "az": 0.25,
+   "vg": 1,
+   "dg": 1,
+   "ug": 1,
+   "gh": 4.8,
+   "laenge": 25.0,
+   "ga_k": 5.0,
+   "ga_g": 10.0,
+   "mlz_g": [
+    0.25,
+    16.0
+   ],
+   "artikel": "Art. 15",
+   "seite": [
+    6,
+    8
+   ],
+   "beleg": "Art. 15 Zone W1 W2a W2b W3 WG2 WG3 Anrechenbare Untergeschosse 1 Vollgeschosse 1 2 2 3 2 3 Dachgeschosse 1 1 1 2 1 2 Gebäudelänge 25 25 25 30 30 40 Gebäudehöhe 4.80 8.10 4.80 10.50 8.10 10.50 Ausnützungsziffer 25 40 30 60 50 60 Grosser Grenzabstand 10 10 10 10 10 12 Kleiner Grenzabstand 5 5 5 6 5 6 | Art. 29 Mehrlängenzuschlag in der W1 16 m, W2a/W2b/WG2 20 m, W3/WG3 24 m; 1/4 der Mehrlänge",
+   "hinweis": "Mehrlängenzuschlag auf den grossen Grenzabstand: 1/4 der Fassadenlänge über 16 m (Art. 29). Grosser Abstand vor der Hauptwohnseite. Im gerasterten Gebiet an der Steinbruchstrasse max. Gebäudehöhe 6.50 m (Art. 15 Abs. 2)."
+  },
+  "W2a": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 8.1,
+   "laenge": 25.0,
+   "ga_k": 5.0,
+   "ga_g": 10.0,
+   "mlz_g": [
+    0.25,
+    20.0
+   ],
+   "artikel": "Art. 15",
+   "seite": [
+    6,
+    8
+   ],
+   "beleg": "Art. 15 Zone W1 W2a W2b W3 WG2 WG3 Anrechenbare Untergeschosse 1 Vollgeschosse 1 2 2 3 2 3 Dachgeschosse 1 1 1 2 1 2 Gebäudelänge 25 25 25 30 30 40 Gebäudehöhe 4.80 8.10 4.80 10.50 8.10 10.50 Ausnützungsziffer 25 40 30 60 50 60 Grosser Grenzabstand 10 10 10 10 10 12 Kleiner Grenzabstand 5 5 5 6 5 6 | Art. 29 Mehrlängenzuschlag in der W1 16 m, W2a/W2b/WG2 20 m, W3/WG3 24 m; 1/4 der Mehrlänge",
+   "hinweis": "Mehrlängenzuschlag auf den grossen Grenzabstand: 1/4 der Fassadenlänge über 20 m (Art. 29). Grosser Abstand vor der Hauptwohnseite. Im gerasterten Gebiet an der Steinbruchstrasse max. Gebäudehöhe 6.50 m (Art. 15 Abs. 2)."
+  },
+  "W2b": {
+   "az": 0.3,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 4.8,
+   "laenge": 25.0,
+   "ga_k": 5.0,
+   "ga_g": 10.0,
+   "mlz_g": [
+    0.25,
+    20.0
+   ],
+   "artikel": "Art. 15",
+   "seite": [
+    6,
+    8
+   ],
+   "beleg": "Art. 15 Zone W1 W2a W2b W3 WG2 WG3 Anrechenbare Untergeschosse 1 Vollgeschosse 1 2 2 3 2 3 Dachgeschosse 1 1 1 2 1 2 Gebäudelänge 25 25 25 30 30 40 Gebäudehöhe 4.80 8.10 4.80 10.50 8.10 10.50 Ausnützungsziffer 25 40 30 60 50 60 Grosser Grenzabstand 10 10 10 10 10 12 Kleiner Grenzabstand 5 5 5 6 5 6 | Art. 29 Mehrlängenzuschlag in der W1 16 m, W2a/W2b/WG2 20 m, W3/WG3 24 m; 1/4 der Mehrlänge",
+   "hinweis": "Mehrlängenzuschlag auf den grossen Grenzabstand: 1/4 der Fassadenlänge über 20 m (Art. 29). Grosser Abstand vor der Hauptwohnseite. Im gerasterten Gebiet an der Steinbruchstrasse max. Gebäudehöhe 6.50 m (Art. 15 Abs. 2)."
+  },
+  "W3": {
+   "az": 0.6,
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "gh": 10.5,
+   "laenge": 30.0,
+   "ga_k": 6.0,
+   "ga_g": 10.0,
+   "mlz_g": [
+    0.25,
+    24.0
+   ],
+   "artikel": "Art. 15",
+   "seite": [
+    6,
+    8
+   ],
+   "beleg": "Art. 15 Zone W1 W2a W2b W3 WG2 WG3 Anrechenbare Untergeschosse 1 Vollgeschosse 1 2 2 3 2 3 Dachgeschosse 1 1 1 2 1 2 Gebäudelänge 25 25 25 30 30 40 Gebäudehöhe 4.80 8.10 4.80 10.50 8.10 10.50 Ausnützungsziffer 25 40 30 60 50 60 Grosser Grenzabstand 10 10 10 10 10 12 Kleiner Grenzabstand 5 5 5 6 5 6 | Art. 29 Mehrlängenzuschlag in der W1 16 m, W2a/W2b/WG2 20 m, W3/WG3 24 m; 1/4 der Mehrlänge",
+   "hinweis": "Mehrlängenzuschlag auf den grossen Grenzabstand: 1/4 der Fassadenlänge über 24 m (Art. 29). Grosser Abstand vor der Hauptwohnseite. Im gerasterten Gebiet an der Steinbruchstrasse max. Gebäudehöhe 6.50 m (Art. 15 Abs. 2)."
+  },
+  "WG2": {
+   "az": 0.5,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 8.1,
+   "laenge": 30.0,
+   "ga_k": 5.0,
+   "ga_g": 10.0,
+   "mlz_g": [
+    0.25,
+    20.0
+   ],
+   "artikel": "Art. 15",
+   "seite": [
+    6,
+    8
+   ],
+   "beleg": "Art. 15 Zone W1 W2a W2b W3 WG2 WG3 Anrechenbare Untergeschosse 1 Vollgeschosse 1 2 2 3 2 3 Dachgeschosse 1 1 1 2 1 2 Gebäudelänge 25 25 25 30 30 40 Gebäudehöhe 4.80 8.10 4.80 10.50 8.10 10.50 Ausnützungsziffer 25 40 30 60 50 60 Grosser Grenzabstand 10 10 10 10 10 12 Kleiner Grenzabstand 5 5 5 6 5 6 | Art. 29 Mehrlängenzuschlag in der W1 16 m, W2a/W2b/WG2 20 m, W3/WG3 24 m; 1/4 der Mehrlänge",
+   "hinweis": "Mehrlängenzuschlag auf den grossen Grenzabstand: 1/4 der Fassadenlänge über 20 m (Art. 29). Grosser Abstand vor der Hauptwohnseite. Im gerasterten Gebiet an der Steinbruchstrasse max. Gebäudehöhe 6.50 m (Art. 15 Abs. 2).",
+   "gewerbe": true
+  },
+  "WG3": {
+   "az": 0.6,
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "gh": 10.5,
+   "laenge": 40.0,
+   "ga_k": 6.0,
+   "ga_g": 12.0,
+   "mlz_g": [
+    0.25,
+    24.0
+   ],
+   "artikel": "Art. 15",
+   "seite": [
+    6,
+    8
+   ],
+   "beleg": "Art. 15 Zone W1 W2a W2b W3 WG2 WG3 Anrechenbare Untergeschosse 1 Vollgeschosse 1 2 2 3 2 3 Dachgeschosse 1 1 1 2 1 2 Gebäudelänge 25 25 25 30 30 40 Gebäudehöhe 4.80 8.10 4.80 10.50 8.10 10.50 Ausnützungsziffer 25 40 30 60 50 60 Grosser Grenzabstand 10 10 10 10 10 12 Kleiner Grenzabstand 5 5 5 6 5 6 | Art. 29 Mehrlängenzuschlag in der W1 16 m, W2a/W2b/WG2 20 m, W3/WG3 24 m; 1/4 der Mehrlänge",
+   "hinweis": "Mehrlängenzuschlag auf den grossen Grenzabstand: 1/4 der Fassadenlänge über 24 m (Art. 29). Grosser Abstand vor der Hauptwohnseite. Im gerasterten Gebiet an der Steinbruchstrasse max. Gebäudehöhe 6.50 m (Art. 15 Abs. 2).",
+   "gewerbe": true
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Mehrlängenzuschlag: Art. 29 spricht von «Grundlänge»; als Fassadenlänge interpretiert; kein Höchstmass.",
+  "Steinbruchstrasse-Gebiet (gerastert im Zonenplan) mit Gebäudehöhe max. 6.50 m: betroffene Zone nicht aus dem BZO-Text ersichtlich."
+ ]
+}

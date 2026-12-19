@@ -4,7 +4,7 @@ Erzeugt von `tools/zonen_stand.py`. Reihenfolge: apb-Orte und Nachbarn, Bezirke 
 
 Status: **geprüft** = Abstände/Längen aus BZO-Text mit Seitenbeleg (`tools/zonen_belege_pruefen.py`) und Stichprobe ok · **erfasst** = Kennwerte aus dem kantonalen Datensatz (Dichte, Geschosse, Höhen; keine Abstände/Längen) · **unsicher** = abweichende Werte im Datensatz oder Stichprobe ohne Treffer · **fehlt** = keine Dichte.
 
-Zählung: erfasst 56, fehlt 4, geprüft 89, unsicher 11
+Zählung: erfasst 43, fehlt 4, geprüft 104, unsicher 9
 
 | Gemeinde | Bezirk | Status | Daten | Wohnzonen mit Dichte | mit Abstand | unsicher | Stichprobe | Quelle | Laufend |
 |---|---|---|---|---|---|---|---|---|---|
@@ -111,27 +111,27 @@ Zählung: erfasst 56, fehlt 4, geprüft 89, unsicher 11
 | Wasterkingen | Bülach | **geprüft** | kt+bzo | 4/4 | 4 | 0 | 2/2 | [Bauordnung Gemeinde Wasterkingen (Stand 18.08.2015)](https://oerebdocs.zh.ch/getDoc?docid=11614) |  |
 | Wil (ZH) | Bülach | **geprüft** | kt+bzo | 3/4 | 3 | 0 | 2/2 | [Bauordnung Gemeinde Wil (Stand 18.04.2017)](https://oerebdocs.zh.ch/getDoc?docid=11607) |  |
 | Winkel | Bülach | **geprüft** | kt+bzo | 6/8 | 7 | 3 | 2/2 | [Bauordnung Gemeinde Winkel (Stand 18.03.2024)](https://oerebdocs.zh.ch/getDoc?docid=9111) |  |
-| Bachs | Dielsdorf | **erfasst** | kt | 2/3 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Bachs (Stand 07.12.2015)](https://oerebdocs.zh.ch/getDoc?docid=10953) | Revision 2024 (Festsetzung, 8.12.2025) |
-| Boppelsen | Dielsdorf | **unsicher** | kt | 5/6 | 0 | 1 | 2/2 | [Bauordnung Gemeinde Boppelsen (Stand 06. September 1995)](https://oerebdocs.zh.ch/getDoc?docid=5058) | Revision Nutzungsplanung vom 15. Juni 2026 (Genehmigung, 15.6.2026) |
-| Buchs (ZH) | Dielsdorf | **erfasst** | kt | 6/8 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Buchs (Stand 18.08.2021)](https://oerebdocs.zh.ch/getDoc?docid=8897) | Teilrevision Nutzungsplanung (öffentliche Auflage vom 13.02.26-13.04.26) (Vorpruefung / oe |
+| Bachs | Dielsdorf | **geprüft** | kt+bzo | 2/3 | 3 | 0 | 2/2 | [Bauordnung Gemeinde Bachs (Stand 07.12.2015)](https://oerebdocs.zh.ch/getDoc?docid=10953) | Revision 2024 (Festsetzung, 8.12.2025) |
+| Boppelsen | Dielsdorf | **geprüft** | kt+bzo | 5/6 | 6 | 0 | 2/2 | [Bauordnung Gemeinde Boppelsen (Stand 06. September 1995)](https://oerebdocs.zh.ch/getDoc?docid=5058) | Revision Nutzungsplanung vom 15. Juni 2026 (Genehmigung, 15.6.2026) |
+| Buchs (ZH) | Dielsdorf | **geprüft** | kt+bzo | 6/8 | 7 | 0 | 2/2 | [Bauordnung Gemeinde Buchs (Stand 18.08.2021)](https://oerebdocs.zh.ch/getDoc?docid=8897) | Teilrevision Nutzungsplanung (öffentliche Auflage vom 13.02.26-13.04.26) (Vorpruefung / oe |
 | Dielsdorf | Dielsdorf | **geprüft** | kt+bzo | 7/8 | 8 | 0 | 2/2 | [Bauordnung Gemeinde Dielsdorf (Stand 02.05.2018)](https://oerebdocs.zh.ch/getDoc?docid=6832) |  |
 | Dällikon | Dielsdorf | **geprüft** | kt+bzo | 6/6 | 6 | 0 | 2/2 | [Bauordnung Gemeinde Dällikon (Stand 20.02.2025)](https://oerebdocs.zh.ch/getDoc?docid=6865) |  |
 | Dänikon | Dielsdorf | **geprüft** | kt+bzo | 6/8 | 7 | 2 | 2/2 | [Bauordnung Gemeinde Dänikon (Stand 17.03.2022)](https://oerebdocs.zh.ch/getDoc?docid=12298) |  |
-| Hüttikon | Dielsdorf | **erfasst** | kt | 5/5 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Hüttikon (Stand 6. Dezember 2022 mit Ä. vom 10.12.2024)](https://oerebdocs.zh.ch/getDoc?docid=8718) |  |
-| Neerach | Dielsdorf | **erfasst** | kt | 3/5 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Neerach (Stand 11.07.2025)](https://oerebdocs.zh.ch/getDoc?docid=10957) |  |
-| Niederglatt | Dielsdorf | **erfasst** | kt | 5/7 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Niederglatt (Stand 01. Januar 2025)](https://oerebdocs.zh.ch/getDoc?docid=6831) | Teilrevision Nutzungsplanung Paket 2 (Festsetzung, 3.6.2026) |
-| Niederhasli | Dielsdorf | **fehlt** | kt | 0/10 | 0 | 0 | 2/2 | [BZO Niederhasli vom 16. Juni 2025](https://oerebdocs.zh.ch/getDoc?docid=8719) |  |
-| Oberglatt | Dielsdorf | **erfasst** | kt | 9/9 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Oberglatt (Stand 20. Nov. 2024)](https://oerebdocs.zh.ch/getDoc?docid=6866) |  |
-| Oberweningen | Dielsdorf | **erfasst** | kt | 6/6 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Oberweningen (01.01.2025)](https://oerebdocs.zh.ch/getDoc?docid=9944) |  |
-| Otelfingen | Dielsdorf | **erfasst** | kt | 9/9 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Otelfingen vom 06.12.2024](https://oerebdocs.zh.ch/getDoc?docid=6834) |  |
-| Regensberg | Dielsdorf | **fehlt** | kt | 0/2 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Regensberg (Stand 26. Juli 1995)](https://oerebdocs.zh.ch/getDoc?docid=6835) |  |
-| Regensdorf | Dielsdorf | **unsicher** | kt | 10/14 | 0 | 1 | 2/2 | [Bauordnung Gemeinde Regensdorf (nachgeführt bis Juni 2021)](https://oerebdocs.zh.ch/getDoc?docid=950) | Revision Nutzungsplanung (öff. Auflage vom 22. Aug.- 21. Okt. 2025) (Vorpruefung / oeffent |
-| Rümlang | Dielsdorf | **erfasst** | kt | 7/10 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Rümlang (Stand 1. Januar 2023)](https://oerebdocs.zh.ch/getDoc?docid=120) | Teilrevision Nutzungsplanung (Festsetzung); Teilrev. NP Parkplatzverordnung (öff. Auflage  |
-| Schleinikon | Dielsdorf | **fehlt** | kt | 0/4 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Schleinikon (Stand 13.04.2010)](https://oerebdocs.zh.ch/getDoc?docid=11875) | BZO Revision (OeA vom 22.06.26-21.08.26) (Vorpruefung / oeffentliche Auflage, 22.6.2026) |
-| Schöfflisdorf | Dielsdorf | **erfasst** | kt | 5/5 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Schöfflisdorf (Stand 27.09.1995)](https://oerebdocs.zh.ch/getDoc?docid=11650) | Kantonale Nutzungszonen / Statische Waldgrenzen (Festsetzung, 26.10.2026); Revision BZO (ö |
-| Stadel | Dielsdorf | **erfasst** | kt | 5/6 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Stadel (Stand 16.04.2011)](https://oerebdocs.zh.ch/getDoc?docid=8934) | Gesamtrevision Nutzungsplanung (Festsetzung vom 10.12.2025) (Festsetzung, 10.12.2025) |
-| Steinmaur | Dielsdorf | **erfasst** | kt | 4/6 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Steinmaur (Stand 08.05.1998)](https://oerebdocs.zh.ch/getDoc?docid=11847) | Geamtrevision Nutzungsplanung (Festsetzung, 10.11.2025) |
-| Weiach | Dielsdorf | **erfasst** | kt | 6/7 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Weiach (Stand 20.12.2016)](https://oerebdocs.zh.ch/getDoc?docid=11877) | Kantonale Nutzungszonen / Statische Waldgrenzen (Festsetzung, 16.11.2026) |
+| Hüttikon | Dielsdorf | **geprüft** | kt+bzo | 5/5 | 5 | 1 | 2/2 | [Bauordnung Gemeinde Hüttikon (Stand 6. Dezember 2022 mit Ä. vom 10.12.2024)](https://oerebdocs.zh.ch/getDoc?docid=8718) |  |
+| Neerach | Dielsdorf | **geprüft** | kt+bzo | 3/5 | 5 | 0 | 2/2 | [Bauordnung Gemeinde Neerach (Stand 11.07.2025)](https://oerebdocs.zh.ch/getDoc?docid=10957) |  |
+| Niederglatt | Dielsdorf | **geprüft** | kt+bzo | 5/7 | 6 | 2 | 2/2 | [Bauordnung Gemeinde Niederglatt (Stand 01. Januar 2025)](https://oerebdocs.zh.ch/getDoc?docid=6831) | Teilrevision Nutzungsplanung Paket 2 (Festsetzung, 3.6.2026) |
+| Niederhasli | Dielsdorf | **fehlt** | kt+bzo | 0/10 | 9 | 1 | 2/2 | [BZO Niederhasli vom 16. Juni 2025](https://oerebdocs.zh.ch/getDoc?docid=8719) |  |
+| Oberglatt | Dielsdorf | **geprüft** | kt+bzo | 9/9 | 9 | 0 | 2/2 | [Bauordnung Gemeinde Oberglatt (Stand 20. Nov. 2024)](https://oerebdocs.zh.ch/getDoc?docid=6866) |  |
+| Oberweningen | Dielsdorf | **geprüft** | kt+bzo | 6/6 | 6 | 0 | 2/2 | [Bauordnung Gemeinde Oberweningen (01.01.2025)](https://oerebdocs.zh.ch/getDoc?docid=9944) |  |
+| Otelfingen | Dielsdorf | **geprüft** | kt+bzo | 9/9 | 9 | 0 | 2/2 | [Bauordnung Gemeinde Otelfingen vom 06.12.2024](https://oerebdocs.zh.ch/getDoc?docid=6834) |  |
+| Regensberg | Dielsdorf | **fehlt** | kt+bzo | 0/2 | 1 | 2 | 2/2 | [Bauordnung Gemeinde Regensberg (Stand 26. Juli 1995)](https://oerebdocs.zh.ch/getDoc?docid=6835) |  |
+| Regensdorf | Dielsdorf | **geprüft** | kt+bzo | 10/14 | 12 | 4 | 2/2 | [Bauordnung Gemeinde Regensdorf (nachgeführt bis Juni 2021)](https://oerebdocs.zh.ch/getDoc?docid=950) | Revision Nutzungsplanung (öff. Auflage vom 22. Aug.- 21. Okt. 2025) (Vorpruefung / oeffent |
+| Rümlang | Dielsdorf | **geprüft** | kt+bzo | 7/10 | 10 | 1 | 2/2 | [Bauordnung Gemeinde Rümlang (Stand 1. Januar 2023)](https://oerebdocs.zh.ch/getDoc?docid=120) | Teilrevision Nutzungsplanung (Festsetzung); Teilrev. NP Parkplatzverordnung (öff. Auflage  |
+| Schleinikon | Dielsdorf | **fehlt** | kt+bzo | 0/4 | 4 | 0 | 2/2 | [Bauordnung Gemeinde Schleinikon (Stand 13.04.2010)](https://oerebdocs.zh.ch/getDoc?docid=11875) | BZO Revision (OeA vom 22.06.26-21.08.26) (Vorpruefung / oeffentliche Auflage, 22.6.2026) |
+| Schöfflisdorf | Dielsdorf | **geprüft** | kt+bzo | 5/5 | 5 | 1 | 2/2 | [Bauordnung Gemeinde Schöfflisdorf (Stand 27.09.1995)](https://oerebdocs.zh.ch/getDoc?docid=11650) | Kantonale Nutzungszonen / Statische Waldgrenzen (Festsetzung, 26.10.2026); Revision BZO (ö |
+| Stadel | Dielsdorf | **geprüft** | kt+bzo | 5/6 | 6 | 0 | 2/2 | [Bauordnung Gemeinde Stadel (Stand 16.04.2011)](https://oerebdocs.zh.ch/getDoc?docid=8934) | Gesamtrevision Nutzungsplanung (Festsetzung vom 10.12.2025) (Festsetzung, 10.12.2025) |
+| Steinmaur | Dielsdorf | **geprüft** | kt+bzo | 4/6 | 6 | 0 | 2/2 | [Bauordnung Gemeinde Steinmaur (Stand 08.05.1998)](https://oerebdocs.zh.ch/getDoc?docid=11847) | Geamtrevision Nutzungsplanung (Festsetzung, 10.11.2025) |
+| Weiach | Dielsdorf | **geprüft** | kt+bzo | 6/7 | 7 | 0 | 2/2 | [Bauordnung Gemeinde Weiach (Stand 20.12.2016)](https://oerebdocs.zh.ch/getDoc?docid=11877) | Kantonale Nutzungszonen / Statische Waldgrenzen (Festsetzung, 16.11.2026) |
 | Aesch (ZH) | Dietikon | **geprüft** | kt+bzo | 6/7 | 7 | 0 | 2/2 | [Bauordnung Gemeinde Aesch (Stand 27.10.2022)](https://oerebdocs.zh.ch/getDoc?docid=11612) |  |
 | Birmensdorf (ZH) | Dietikon | **geprüft** | kt+bzo | 7/8 | 8 | 0 | 2/2 | [Bauordnung Gemeinde Birmensdof (Stand 10.10.2008)](https://oerebdocs.zh.ch/getDoc?docid=11617) | oeffentliche_Auflage (1 Flächen) |
 | Geroldswil | Dietikon | **geprüft** | kt+bzo | 7/7 | 7 | 0 | 2/2 | [Bauordnung Gemeinde Geroldswil (Stand 20. August 2025)](https://oerebdocs.zh.ch/getDoc?docid=5392) |  |

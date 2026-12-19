@@ -1,0 +1,61 @@
+{
+ "bfs": 81,
+ "name": "Bachs",
+ "modus": "ergaenzen",
+ "docid": 10953,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=10953",
+ "stand": "Bau- und Zonenordnung Bachs, Stand 7.12.2015 (in Kraft); altes Recht (Gebäudehöhe, keine IVHB)",
+ "artikel": "Art. 18",
+ "grosser_abstand": "gilt auf der stärker gegen Süden gerichteten längeren Gebäudeseite (Art. 18 Abs. 2)",
+ "areal": "",
+ "gewerbe_bonus": "",
+ "laufend": "Revision 2024 (docid 17107), Festsetzung 8.12.2025 – nicht übernommen",
+ "zonen": {
+  "W2": {
+   "uez": 0.22,
+   "vg": 2,
+   "dg": 1,
+   "gh": 7.5,
+   "laenge": 25,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [0.25, 12],
+   "mlz_max": 5,
+   "artikel": "Art. 18, Art. 25",
+   "seite": [19, 23],
+   "beleg": "Überbauungsziffer Hauptgebäude max. 22% Vollgeschosse max. 2 Dachgeschosse max. 1 Gebäudehöhe max. 7.50 m Gebäudelänge in der W2 max. 25.00 m Kleiner Grundabstand min. 4.00 m Grosser Grundabstand min. 8.00 m",
+   "hinweis": "Mehrlängenzuschlag (Art. 25): 1/4 der Mehrlänge bei Fassaden über 12 m, max. 5 m."
+  },
+  "WG2": {
+   "uez": 0.22,
+   "vg": 2,
+   "dg": 1,
+   "gh": 7.5,
+   "laenge": 35,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [0.25, 12],
+   "mlz_max": 5,
+   "gewerbe": true,
+   "artikel": "Art. 18, Art. 25",
+   "seite": [19, 23],
+   "beleg": "Überbauungsziffer Hauptgebäude max. 22% Vollgeschosse max. 2 Dachgeschosse max. 1 Gebäudehöhe max. 7.50 m Gebäudelänge in der WG2 max. 35.00 m Kleiner Grundabstand min. 4.00 m Grosser Grundabstand min. 8.00 m",
+   "hinweis": "Mehrlängenzuschlag (Art. 25): 1/4 der Mehrlänge bei Fassaden über 12 m, max. 5 m."
+  },
+  "K": {
+   "vg": 2,
+   "dg": 1,
+   "gh": 7.5,
+   "laenge": 35,
+   "ga_k": 5,
+   "mlz": [0.25, 12],
+   "mlz_max": 5,
+   "artikel": "Art. 5, Art. 25",
+   "seite": [11, 23],
+   "beleg": "Vollgeschosse max. 2 Dachgeschosse max. 1 Gebäudelänge max. 35.00 m Grundabstand min. 5.00 m Gebäudehöhe beträgt max. 7.50 m",
+   "hinweis": "Neubauten Art. 5. Gebäudehöhe darf in keinem Bereich mehr als 6.00 m über dem höchsten Punkt des überbauten gewachsenen Bodens liegen. Auf im Kernzonenplan bezeichneten Flächen zusätzlich Überbauungsziffer Hauptgebäude max. 27 %. Bestehende/rot bezeichnete Gebäude: Art. 3 (Erhalt von Stellung und Profil). Mehrlängenzuschlag Art. 25 (1/4 ab 12 m, max. 5 m)."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": []
+}

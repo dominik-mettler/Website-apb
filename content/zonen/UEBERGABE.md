@@ -13,7 +13,7 @@ Branch: `claude/busy-hypatia-n8acj7`. `assets/js/potenzial.js` ist **nicht** ge�
   aus dem ÖREB findet in **318 von 318** Fällen den Eintrag in `bzo.json`, mit derselben Logik wie `auswerten()` (`tools/zonen_stichprobe.py`).
   Im Werkzeug selbst (lokal, Login apb/apb110) geöffnet: 6 Parzellen in Zürich, Schwerzenbach, Wetzikon, Dietikon, Bauma und Uster.
   Gemeinde und Zone wurden erkannt, die Werte erscheinen im Rechenweg.
-- Stand je Gemeinde: `content/zonen/STAND.md`. Zählung: **89 geprüft, 56 erfasst, 11 unsicher, 4 fehlt** (160). Bezirke Horgen, Dietikon, Affoltern und Bülach vollständig mit BZO-Werten, Dielsdorf in Arbeit.
+- Stand je Gemeinde: `content/zonen/STAND.md`. Zählung: **104 geprüft, 43 erfasst, 9 unsicher, 4 fehlt** (160). Bezirke Horgen, Dietikon, Affoltern, Bülach und Dielsdorf vollständig mit BZO-Werten; offen sind Winterthur und Andelfingen.
 
 ## Was geprüft ist und was nicht
 - **geprüft** (Status in STAND.md): BZO-Ergänzung mit Seitenbeleg. `tools/zonen_belege_pruefen.py` sucht jede Zahl auf der angegebenen
@@ -58,10 +58,15 @@ Branch: `claude/busy-hypatia-n8acj7`. `assets/js/potenzial.js` ist **nicht** ge�
   - Mettmenstetten W2b: Der Kanton führt bei einer Fläche Gesamthöhe 10.5 m, die BZO 13.0 m (Schrägdach) bzw. 10.8 m (Attika); erfasst ist 13.0 m.
   - Embrach Q4: BMZ 3.7, Gesamthöhe 16.5 m und Grundabstand 6 m gelten nur mit Gestaltungsplan; nach Regelbauweise ist nur Bestandsersatz erlaubt. Die Zone ist `unsicher`. Neu behält das Bauskript eine in der Erfassung gesetzte Markierung `unsicher: true`.
   - Freienstein-Teufen W1.5: Der Kanton hat eine zweite Fläche mit BMZ 2.0 und FH 7.5; die BZO kennt W1.5 nur mit BMZ 1.5. Vermutlich ist die Fläche falsch codiert, prüfen im ÖREB.
+  - Ohne Dichteziffer in der BZO selbst: Rifferswil, Niederhasli (nur Kernzonen mit Geschossen), Schleinikon, Regensberg (K I ohne Masse, K II nur Geschosse/Abstände). Status «fehlt» bleibt, weil das Werkzeug ohne Ziffer nicht rechnet; das ist kein Erfassungsmangel.
+  - Hüttikon: Der Kanton führt die giebelseitige Fassadenhöhe als Zuschlag (5 m), nicht als absolute Höhe; korrigiert (Zuschlag im Hinweis). Sonst ist fh_giebel überall absolut. W1.2 laut BZO BMZ 1.2/fh 6 m statt Kanton 1.5/7.5 m.
+  - Oberglatt Z4/90: Gewerbeanteil laut BZO mind. 26 %, Kanton 35 %.
+  - Weiach: Mehrlängenzuschlag nur als `mlz_g` erfasst; ob er auch beim kleinen Abstand gilt, ist offen.
+  - Mehrere festgesetzte, aber nicht genehmigte Revisionen (z. B. Bachs, Stadel, Steinmaur, Rümlang) und genehmigte mit unklarer Inkraftsetzung (Boppelsen, Knonau, Bachenbülach): erfasst ist jeweils die geltende BZO.
   - Wädenswil: Die Codes W2A–C kommen doppelt vor und sind nicht erfasst.
 - **Stadt Zürich:** Erfasst ist nur die BZO 2016. In Rekursgebieten gilt noch die BZO 91/99. Kern- und Quartiererhaltungszonen sind nur mit Geschosszahl erfasst.
 - **4 Gemeinden ohne Dichte** im Kantonsdatensatz (Niederhasli, Regensberg, Rifferswil, Schleinikon) brauchen die BZO-Erfassung.
-- Übrige Gemeinden (Bezirke Andelfingen, Dielsdorf, Winterthur): nur Kantonsdaten. Die Erfassung geht nach
+- Übrige Gemeinden (Bezirke Andelfingen, Winterthur): nur Kantonsdaten. Die Erfassung geht nach
   `content/zonen/ANLEITUNG-ERFASSUNG.md` weiter, etwa 3 Gemeinden pro Subagent-Lauf.
 
 ## Für die Potenzial-Session (Wissen / Änderungsvorschläge)

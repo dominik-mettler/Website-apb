@@ -39,7 +39,7 @@ Grundsatz: **nichts erfinden.** Nur Werte, die im rechtsgültigen BZO-Text stehe
 ```
 - Schlüssel unter `zonen` = Code aus `zonen_auftrag.py` (genau so geschrieben).
 - Felder (nur setzen, wenn im Text): `az` (Anteil, 40 % → 0.4), `bmz` (m³/m²), `uez` (Anteil), `vg`, `dg`, `ug` (anrechenbare UG), `attika` (1 = zulässig),
-  `fh` (Fassadenhöhe traufseitig bzw. allgemein), `fh_giebel`, `fh_flach` (Flachdach/Attika, falls eigener Wert), `gh` (Gebäudehöhe, altes Recht),
+  `fh` (Fassadenhöhe traufseitig bzw. allgemein), `fh_giebel` (absolute Höhe; nennt die BZO nur einen Zuschlag, kein Feld, Zuschlag in `hinweis`), `fh_flach` (Flachdach/Attika, falls eigener Wert), `gh` (Gebäudehöhe, altes Recht),
   `firsthoehe`, `gesamthoehe`, `laenge` (Gebäude- bzw. Gesamtlänge max.), `ga_k` (kleiner Grundabstand bzw. einziger Grundabstand), `ga_g` (grosser Grundabstand),
   `ga_max` (Höchstmass Grundabstand inkl. Zuschlag, falls so geregelt), `mlz` = [Anteil, ab Fassadenlänge m] (z. B. 1/4 ab 16 m → [0.25, 16]),
   `mlz_max` (max. Zuschlag in m), `mlz_g` (eigener Zuschlag zum grossen Abstand), `gfz_gruen` (Grünflächenziffer, Anteil), `wohnanteil_min`, `gewerbe`: true bei WG.

@@ -1,0 +1,56 @@
+{
+ "bfs": 98,
+ "name": "Schleinikon",
+ "modus": "ergaenzen",
+ "docid": 11875,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=11875",
+ "stand": "Bau- und Zonenordnung Gemeinde Schleinikon, Revision 2009, Genehmigung Baudirektion 13.4.2010 (in Kraft); altes Recht (Gebäudehöhe)",
+ "artikel": "Ziff. 3.4 / 4.1 / 4.4.1",
+ "grosser_abstand": "",
+ "areal": "Ziff. 8: Arealüberbauung in Wohnzonen und WG ab 4000 m²; Gebäudelänge +5 m, Gebäudebreite unverändert; Gebäudeabstand min. 7 m",
+ "gewerbe_bonus": "",
+ "laufend": "BZO-Revision (öffentliche Auflage 22.6.–21.8.2026, docid 17843) – nicht übernommen.",
+ "zonen": {
+  "K": {
+   "gh": 7.5,
+   "laenge": 25.0,
+   "ga_k": 5.0,
+   "artikel": "Ziff. 3.4",
+   "seite": 7,
+   "beleg": "Gebäudehöhe max. m 7.5 Gebäude- bzw. Gesamtlänge max. m 25.0 Grenzabstand min. m 5.0 Gebäudebreite max. m 14.0",
+   "hinweis": "Gebäudehöhe nach altem Recht. Nur ein Grenzabstand (5 m), kein Mehrlängenzuschlag. Gebäudebreite max. 14 m. Keine Ausnützungs-/Baumassenziffer und keine Geschosszahl im BZO-Text. Im Kernzonenplan schwarz bezeichnete Gebäude: nur Umbau/Ersatz mit bisheriger Erscheinung (Ziff. 3.3)."
+  },
+  "WnD": {
+   "gh": 4.8,
+   "laenge": 20.0,
+   "ga_k": 5.0,
+   "artikel": "Ziff. 4.1",
+   "seite": 11,
+   "beleg": "Gebäudehöhe max. m 4.8 7.5 Gebäude- bzw. Gesamtlänge max. m 20.0 20.0 Grenzabstand min. m 5.0 5.0 Gebäudebreite max. m 14.0 14.0",
+   "hinweis": "Gebäudehöhe nach altem Recht. Nur ein Grenzabstand (5 m), kein Mehrlängenzuschlag. Gebäudebreite max. 14 m. Keine Ziffer und keine Geschosszahl im BZO-Text. Zusammenbauen erlaubt bis 50 m Gesamtlänge (Ziff. 7.1)."
+  },
+  "WmD": {
+   "gh": 7.5,
+   "laenge": 20.0,
+   "ga_k": 5.0,
+   "artikel": "Ziff. 4.1",
+   "seite": 11,
+   "beleg": "Gebäudehöhe max. m 4.8 7.5 Gebäude- bzw. Gesamtlänge max. m 20.0 20.0 Grenzabstand min. m 5.0 5.0 Gebäudebreite max. m 14.0 14.0",
+   "hinweis": "Gebäudehöhe nach altem Recht. Nur ein Grenzabstand (5 m), kein Mehrlängenzuschlag. Gebäudebreite max. 14 m. Keine Ziffer und keine Geschosszahl im BZO-Text."
+  },
+  "WG": {
+   "gh": 8.1,
+   "laenge": 30.0,
+   "ga_k": 5.0,
+   "gewerbe": true,
+   "artikel": "Ziff. 4.4.1",
+   "seite": 12,
+   "beleg": "Gebäudehöhe max. m 8.1 Gebäude- bzw. Gesamtlänge max. m 30.0 Grenzabstand min. m 5.0 Gebäudebreite max. m 14.0",
+   "hinweis": "Gebäudehöhe nach altem Recht. Nur ein Grenzabstand (5 m), kein Mehrlängenzuschlag. Gebäudebreite max. 14 m. Keine Ziffer und keine Geschosszahl im BZO-Text."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "BZO enthält weder Ausnützungs-/Baumassenziffer noch Geschosszahlen; Dichte nur über Höhe, Länge, Breite und Abstand begrenzt (Zonencodes W1/W2 aus altem Recht nur in der Umbenennungstabelle, Ziff. 8.3)."
+ ]
+}

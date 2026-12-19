@@ -1,0 +1,102 @@
+{
+ "bfs": 88,
+ "name": "Neerach (ZH)",
+ "modus": "ergaenzen",
+ "docid": 10957,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=10957",
+ "stand": "Bau- und Zonenordnung Neerach vom 10.6.2024, Teil-Inkraftsetzung per 11.7.2025 (in Kraft); neues Recht (Fassadenhöhe). Nicht genehmigt: Art. 28 (Parkierung), betrifft die Grundmasse nicht.",
+ "artikel": "Art. 6, 17",
+ "grosser_abstand": "gilt vor der Hauptwohnseite (Art. 3.3)",
+ "areal": "",
+ "gewerbe_bonus": "",
+ "laufend": "",
+ "zonen": {
+  "W1": {
+   "az": 0.25,
+   "vg": 1,
+   "dg": 1,
+   "ug": 1,
+   "laenge": 20,
+   "fh": 4.8,
+   "fh_giebel": 8.8,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "artikel": "Art. 17–19",
+   "seite": 8,
+   "beleg": "Grundmasse W1 W2a W2b: Ausnützungsziffer max. 25% 40% 45%; Vollgeschosse 1 2 2; Anrechenbare Dachgeschosse 1 2 2; Anrechenbare Untergeschosse 1 1 1; Gebäudelänge max. 20.00 m 25.00 m 30.00 m; Traufseitige Fassadenhöhe 4.80 m 7.60 m 7.60 m; Giebelseitige Fassadenhöhe 8.80 m 12.60 m 12.60 m; Grundabstände kleiner 5.00 m, grosser 10.00 m; Mehrlängenzuschlag: Bei Fassaden von mehr als 20.00 m Länge ... um ¼ der Mehrlänge",
+   "hinweis": "Grosser Grundabstand vor der Hauptwohnseite (Art. 3.3). Mehrlängenzuschlag ¼ der Fassadenmehrlänge über 20 m, ohne Höchstmass (Art. 19)."
+  },
+  "W2a": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "laenge": 25,
+   "fh": 7.6,
+   "fh_giebel": 12.6,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "artikel": "Art. 17–19",
+   "seite": 8,
+   "beleg": "Grundmasse W1 W2a W2b: Ausnützungsziffer max. 25% 40% 45%; Vollgeschosse 1 2 2; Anrechenbare Dachgeschosse 1 2 2; Anrechenbare Untergeschosse 1 1 1; Gebäudelänge max. 20.00 m 25.00 m 30.00 m; Traufseitige Fassadenhöhe 4.80 m 7.60 m 7.60 m; Giebelseitige Fassadenhöhe 8.80 m 12.60 m 12.60 m; Grundabstände kleiner 5.00 m, grosser 10.00 m; Mehrlängenzuschlag: Bei Fassaden von mehr als 20.00 m Länge ... um ¼ der Mehrlänge",
+   "hinweis": "Grosser Grundabstand vor der Hauptwohnseite (Art. 3.3). Mehrlängenzuschlag ¼ der Fassadenmehrlänge über 20 m, ohne Höchstmass (Art. 19)."
+  },
+  "W2b": {
+   "az": 0.45,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "laenge": 30,
+   "fh": 7.6,
+   "fh_giebel": 12.6,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "artikel": "Art. 17–19",
+   "seite": 8,
+   "beleg": "Grundmasse W1 W2a W2b: Ausnützungsziffer max. 25% 40% 45%; Vollgeschosse 1 2 2; Anrechenbare Dachgeschosse 1 2 2; Anrechenbare Untergeschosse 1 1 1; Gebäudelänge max. 20.00 m 25.00 m 30.00 m; Traufseitige Fassadenhöhe 4.80 m 7.60 m 7.60 m; Giebelseitige Fassadenhöhe 8.80 m 12.60 m 12.60 m; Grundabstände kleiner 5.00 m, grosser 10.00 m; Mehrlängenzuschlag: Bei Fassaden von mehr als 20.00 m Länge ... um ¼ der Mehrlänge",
+   "hinweis": "Grosser Grundabstand vor der Hauptwohnseite (Art. 3.3). Mehrlängenzuschlag ¼ der Fassadenmehrlänge über 20 m, ohne Höchstmass (Art. 19)."
+  },
+  "K I": {
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "laenge": 30,
+   "fh": 7,
+   "fh_giebel": 14,
+   "ga_k": 5,
+   "artikel": "Art. 6",
+   "seite": 5,
+   "beleg": "Grundmasse für Neubauten KI KII: Vollgeschosse max. 2 2; Anrechenbare Dachgeschosse 2 2; Anrechenbare Untergeschosse 1 1; Gebäudelänge max m 30 25; Traufseitige Fassadenhöhe 7.00 m 7.00 m; Giebelseitige Fassadenhöhe 14.00 m 14.00 m; Grundabstand allseitig mind. 5.00 m 5.00 m",
+   "hinweis": "Kernzone: Grundabstand allseitig mind. 5 m (Art. 6). Geschlossene Überbauung nur bei gleichzeitiger Erstellung bis zur zonengemässen Gebäudelänge (Art. 7). Um-/Ersatzbauten nach Kernzonenplan (Art. 5)."
+  },
+  "K II": {
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "laenge": 25,
+   "fh": 7,
+   "fh_giebel": 14,
+   "ga_k": 5,
+   "artikel": "Art. 6",
+   "seite": 5,
+   "beleg": "Grundmasse für Neubauten KI KII: Vollgeschosse max. 2 2; Anrechenbare Dachgeschosse 2 2; Anrechenbare Untergeschosse 1 1; Gebäudelänge max m 30 25; Traufseitige Fassadenhöhe 7.00 m 7.00 m; Giebelseitige Fassadenhöhe 14.00 m 14.00 m; Grundabstand allseitig mind. 5.00 m 5.00 m",
+   "hinweis": "Kernzone: Grundabstand allseitig mind. 5 m (Art. 6). Geschlossene Überbauung nur bei gleichzeitiger Erstellung bis zur zonengemässen Gebäudelänge (Art. 7). Um-/Ersatzbauten nach Kernzonenplan (Art. 5)."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Kernzonen Art. 6 lit. d: Text lautet «Gebäudelänge max m 30 25» (ohne Spaltentrennung); Zuordnung K I = 30 m, K II = 25 m nach Spaltenreihenfolge, im Text nicht eindeutig."
+ ]
+}

@@ -1,0 +1,210 @@
+{
+ "bfs": 94,
+ "name": "Otelfingen",
+ "modus": "ergaenzen",
+ "docid": 6834,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=6834",
+ "stand": "Bau- und Zonenordnung Otelfingen (Dokument «Bauordnung vom 06.12.2024», Text datiert 1. März 2025; in Kraft); neues Recht (Fassadenhöhe, Gesamthöhe); Teilrevision Verkaufsflächen (Genehmigung 6.12.2024) betrifft nur Art. 34 (Gewerbezone)",
+ "artikel": "Art. 8 (Kernzonen), Art. 21–28 (Wohnzonen)",
+ "grosser_abstand": "gilt gegenüber der längeren Hauptwohnseite; kleiner für übrige Seiten (Art. 41)",
+ "areal": "Art. 39/40: in W2B, W2C, WG2, W3, WG3 ab 3000 m²; AZ +1/10; in W3/WG3 Ersatz der Dachgeschosse durch 4. Vollgeschoss möglich (Gesamthöhe 14.7 m, nur Flachdach, qualitätssicherndes Verfahren)",
+ "gewerbe_bonus": "Art. 28 Abs. 2: WG2 im schraffierten Gebiet +10 % AZ bei mind. 30 % gewerblicher Nutzung",
+ "laufend": "",
+ "zonen": {
+  "W1": {
+   "az": 0.2,
+   "gfz_gruen": 0.3,
+   "vg": 1,
+   "dg": 1,
+   "fh": 4.8,
+   "gesamthoehe": 8.3,
+   "laenge": 20,
+   "ga_g": 9,
+   "ga_k": 5,
+   "mlz": [
+    0.25,
+    25
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 21, 25",
+   "seite": [
+    11,
+    12
+   ],
+   "ug": 1,
+   "beleg": "W1 Ausnützungsziffer 20; Vollgeschosse 1; Anrechenbare UG 1; Fassadenhöhe 4.8; Gesamthöhe 8.3; Gesamtgebäudelänge 20; grosser Grundabstand 9; kleiner 5; Art. 25: Fassadenlängen von mehr als 25 m ... ¼ der Mehrlänge ... Maximum 5.0 m"
+  },
+  "W2A": {
+   "az": 0.3,
+   "gfz_gruen": 0.3,
+   "vg": 2,
+   "dg": 1,
+   "fh": 7.0,
+   "gesamthoehe": 10.5,
+   "laenge": 20,
+   "ga_g": 9,
+   "ga_k": 5,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 21, 25",
+   "seite": [
+    11,
+    12
+   ],
+   "ug": 1,
+   "beleg": "W2A 30; 2; 1; 7.0; 10.5; 20; 9; 5; Art. 25: in der W2A von mehr als 16 m ... ¼ ... max. 5.0 m",
+   "hinweis": "Mehrlängenzuschlag in der W2A schon ab 16 m Fassadenlänge (Art. 25). Anbauten fassadenbündig zählen zur Gebäudelänge (Art. 26 Abs. 2)."
+  },
+  "W2B": {
+   "az": 0.3,
+   "gfz_gruen": 0.3,
+   "vg": 2,
+   "dg": 1,
+   "fh": 7.5,
+   "gesamthoehe": 12.0,
+   "laenge": 25,
+   "ga_g": 9,
+   "ga_k": 5,
+   "mlz": [
+    0.25,
+    25
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 21, 25",
+   "seite": [
+    11,
+    12
+   ],
+   "ug": 1,
+   "beleg": "W2B 30; 2; 1; 7.5; 12.0; 25; 9; 5; Art. 25: mehr als 25 m ... ¼ ... Maximum 5.0 m"
+  },
+  "W2C": {
+   "az": 0.35,
+   "gfz_gruen": 0.3,
+   "vg": 2,
+   "dg": 2,
+   "fh": 8.1,
+   "gesamthoehe": 14.1,
+   "laenge": 30,
+   "ga_g": 9,
+   "ga_k": 5,
+   "mlz": [
+    0.25,
+    25
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 21, 25",
+   "seite": [
+    11,
+    12
+   ],
+   "ug": 1,
+   "beleg": "W2C 35; 2; 1; 2; 8.1; 14.1; 30; 9; 5; Art. 25: mehr als 25 m ... ¼ ... Maximum 5.0 m"
+  },
+  "W3": {
+   "az": 0.55,
+   "gfz_gruen": 0.3,
+   "vg": 3,
+   "dg": 2,
+   "fh": 11.4,
+   "gesamthoehe": 18.4,
+   "laenge": 40,
+   "ga_g": 11,
+   "ga_k": 6,
+   "mlz": [
+    0.25,
+    25
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 21, 25",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "W3 55; 3; 2; 11.4; 18.4; 40; 11; 6; Art. 25: mehr als 25 m ... ¼ ... Maximum 5.0 m"
+  },
+  "WG2": {
+   "az": 0.35,
+   "gfz_gruen": 0.3,
+   "vg": 2,
+   "dg": 2,
+   "fh": 8.1,
+   "gesamthoehe": 14.1,
+   "laenge": 30,
+   "ga_g": 6,
+   "ga_k": 6,
+   "mlz": [
+    0.25,
+    25
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 21, 25",
+   "seite": [
+    11,
+    12
+   ],
+   "gewerbe": true,
+   "beleg": "WG2 35; 2; 2; 8.1; 14.1; 30; 6; 6; Art. 25: mehr als 25 m ... ¼ ... Maximum 5.0 m",
+   "hinweis": "Grosser und kleiner Grundabstand je 6 m. Wohn- und Gewerbezone: mässig störende Betriebe bis max. zur Hälfte der Bruttogeschossflächen (Art. 28). Bei mind. 30 % dauernd gewerblicher Nutzung +10 % AZ im schraffierten Gebiet der WG2 (Art. 28 Abs. 2)."
+  },
+  "WG3": {
+   "az": 0.55,
+   "gfz_gruen": 0.3,
+   "vg": 3,
+   "dg": 2,
+   "fh": 11.4,
+   "gesamthoehe": 18.4,
+   "laenge": 40,
+   "ga_g": 6,
+   "ga_k": 6,
+   "mlz": [
+    0.25,
+    25
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 21, 25",
+   "seite": [
+    11,
+    12
+   ],
+   "gewerbe": true,
+   "beleg": "WG3 55; 3; 2; 11.4; 18.4; 40; 6; 6; Art. 25: mehr als 25 m ... ¼ ... Maximum 5.0 m",
+   "hinweis": "Grosser und kleiner Grundabstand je 6 m. Mässig störende Betriebe bis max. zur Hälfte der Bruttogeschossflächen (Art. 28)."
+  },
+  "K I": {
+   "az": 0.4,
+   "uez": 0.25,
+   "vg": 2,
+   "dg": 2,
+   "fh": 7.5,
+   "laenge": 30,
+   "ga_g": 9,
+   "ga_k": 5,
+   "artikel": "Art. 8",
+   "seite": 7,
+   "beleg": "Neubauten: Ausnützungsziffer max. 40 %; Überbauungsziffer max. 25 %; Vollgeschosse max. 2; anrechenbare Dachgeschosse max. 2; Fassadenhöhe KI traufseitig 7.5 m; Gesamtgebäudelänge max. 30.00 m; Grenzabstand mind. 9.00 m; kleiner Grenzabstand mind. 5.00 m",
+   "hinweis": "Grundmasse gelten «in der Regel» für Neubauten; im Kernzonenplan schwarz eingetragene Gebäude nur in bestehenden Aussenmassen (Art. 7). In den schraffierten Gebieten westlich Oberdorf-/nördlich Bächlenstrasse nur AZ 30 % (Art. 8 Abs. 2). Kein Mehrlängenzuschlag geregelt."
+  },
+  "K II": {
+   "az": 0.4,
+   "uez": 0.25,
+   "vg": 2,
+   "dg": 2,
+   "fh": 8.1,
+   "laenge": 30,
+   "ga_g": 9,
+   "ga_k": 5,
+   "artikel": "Art. 8",
+   "seite": 7,
+   "beleg": "Neubauten: Ausnützungsziffer max. 40 %; Überbauungsziffer max. 25 %; Vollgeschosse max. 2; anrechenbare Dachgeschosse max. 2; Fassadenhöhe KII traufseitig 8.1 m; Gesamtgebäudelänge max. 30.00 m; Grenzabstand mind. 9.00 m; kleiner Grenzabstand mind. 5.00 m",
+   "hinweis": "Grundmasse gelten «in der Regel» für Neubauten; im Kernzonenplan schwarz eingetragene Gebäude nur in bestehenden Aussenmassen (Art. 7). In den schraffierten Gebieten westlich Oberdorf-/nördlich Bächlenstrasse nur AZ 30 % (Art. 8 Abs. 2). Kein Mehrlängenzuschlag geregelt."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Dokument 6834 trägt das Datum 6.12.2024 (in Kraft), der Text selbst «vom 1. März 2025»."
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "bfs": 93,
+ "name": "Oberweningen",
+ "modus": "ergaenzen",
+ "docid": 9944,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=9944",
+ "stand": "BZO Oberweningen, Fassung vom 5.6.2024, genehmigt 16.9.2024 (in Kraft); neues Recht (Fassadenhöhe, Gesamthöhe)",
+ "artikel": "Ziff. 4–5",
+ "grosser_abstand": "vor der Hauptwohnseite, in der Regel der längeren, am meisten nach Süden gerichteten Gebäudeseite (Ziff. 9.2.1)",
+ "areal": "",
+ "gewerbe_bonus": "WG1.9/WG2.4: zusätzliche Baumasse 0.70 m³/m² für dauernd gewerblich genutzte Gebäude(-teile) (Ziff. 5.1.1/5.2.1)",
+ "laufend": "",
+ "zonen": {
+  "K": {
+   "bmz": 2.6,
+   "fh": 7.5,
+   "gesamthoehe": 15.0,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 8,
+   "artikel": "Ziff. 3.1.3",
+   "seite": 4,
+   "beleg": "Gebäudelänge bzw. Gesamtlänge max. m 30 grosser Grundabstand min. m 8.00 kleiner Grundabstand min. m 4.00 Baumassenziffer für Hauptgebäude max. m3/m2 2.60 Fassadenhöhe max. m 7.50 Gesamthöhe max. m 15.00",
+   "hinweis": "Gilt für Neubauten; ortsbaulich prägende Gebäude (Kernzonenplan dunkelblau) nur mit bisherigem Profil, hellblau wahlweise (Ziff. 3.1.2). Klein- und Anbauten BMZ +0.50. Neues Recht (Fassadenhöhe und Gesamthöhe). Der Mehrlängenzuschlag (Ziff. 9.2.2) nennt die Kernzone nicht."
+  },
+  "W1.1": {
+   "bmz": 1.1,
+   "fh": 4.5,
+   "gesamthoehe": 9.5,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 10,
+   "gfz_gruen": 0.25,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "ga_max": 10,
+   "artikel": "Ziff. 4.1.2, Ziff. 9.2.2",
+   "seite": [
+    7,
+    13
+   ],
+   "beleg": "Fassadenhöhe max. m 4.50 Gesamthöhe max. m 9.50 Gebäudelänge max. m 25.00 Baumassenziffer für Hauptgebäude max. m3/m2 1.10 Grünflächenziffer min. % 25 grosser Grundabstand min. m 10.00 kleiner Grundabstand min. m 5.00 Der kleine Grundabstand erhöht sich in den Wohnzonen W1.1, W1.3 und W1.9 sowie in den Wohn- und Gewerbezonen WG1.9 und WG2.4 um einen Viertel der Fassadenmehrlänge über 16.00 m, jedoch höchstens bis auf das Mass des grossen Grundabstandes",
+   "hinweis": "Offene Überbauung, Grenzbau für Hauptgebäude untersagt (Ziff. 9.1.1, 9.2.3). Klein- und Anbauten BMZ +0.30; über 5 % der Grundfläche werden für Länge und Mehrlängenzuschlag mitgerechnet. Mehrlängenzuschlag (Ziff. 9.2.2): kleiner Grundabstand + 1/4 der Fassadenmehrlänge über 16 m, höchstens bis zum grossen Grundabstand. Grosser Grundabstand vor der Hauptwohnseite, in der Regel der am meisten nach Süden gerichteten längeren Gebäudeseite (Ziff. 9.2.1). Neues Recht (Fassadenhöhe und Gesamthöhe)."
+  },
+  "W1.3": {
+   "bmz": 1.3,
+   "fh": 4.5,
+   "gesamthoehe": 9.5,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 10,
+   "gfz_gruen": 0.25,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "ga_max": 10,
+   "artikel": "Ziff. 4.2.2, Ziff. 9.2.2",
+   "seite": [
+    8,
+    13
+   ],
+   "beleg": "Fassadenhöhe max. m 4.50 Gesamthöhe max. m 9.50 Gebäude- bzw. Gesamtlänge max. m 25.00 Baumassenziffer für Hauptgebäude max. m3/m2 1.30 Grünflächenziffer min. % 25 grosser Grundabstand min. m 10.00 kleiner Grundabstand min. m 5.00 Der kleine Grundabstand erhöht sich in den Wohnzonen W1.1, W1.3 und W1.9 sowie in den Wohn- und Gewerbezonen WG1.9 und WG2.4 um einen Viertel der Fassadenmehrlänge über 16.00 m, jedoch höchstens bis auf das Mass des grossen Grundabstandes",
+   "hinweis": "Klein- und Anbauten BMZ +0.30. Mehrlängenzuschlag (Ziff. 9.2.2): kleiner Grundabstand + 1/4 der Fassadenmehrlänge über 16 m, höchstens bis zum grossen Grundabstand. Grosser Grundabstand vor der Hauptwohnseite, in der Regel der am meisten nach Süden gerichteten längeren Gebäudeseite (Ziff. 9.2.1). Neues Recht (Fassadenhöhe und Gesamthöhe)."
+  },
+  "W1.9": {
+   "bmz": 1.9,
+   "fh": 7.5,
+   "gesamthoehe": 15,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 10,
+   "gfz_gruen": 0.25,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "ga_max": 10,
+   "artikel": "Ziff. 4.3.2, Ziff. 9.2.2",
+   "seite": [
+    9,
+    13
+   ],
+   "beleg": "Fassadenhöhe max. m 7.50 Gesamthöhe max. m 15.00 Gebäude- bzw. Gesamtlänge max. m 30.00 Baumassenziffer für Hauptgebäude max. m3/m2 1.90 Grünflächenziffer min. % 25 grosser Grundabstand min. m 10.00 kleiner Grundabstand min. m 5.00 Der kleine Grundabstand erhöht sich in den Wohnzonen W1.1, W1.3 und W1.9 sowie in den Wohn- und Gewerbezonen WG1.9 und WG2.4 um einen Viertel der Fassadenmehrlänge über 16.00 m, jedoch höchstens bis auf das Mass des grossen Grundabstandes",
+   "hinweis": "Klein- und Anbauten BMZ +0.30. Mehrlängenzuschlag (Ziff. 9.2.2): kleiner Grundabstand + 1/4 der Fassadenmehrlänge über 16 m, höchstens bis zum grossen Grundabstand. Grosser Grundabstand vor der Hauptwohnseite, in der Regel der am meisten nach Süden gerichteten längeren Gebäudeseite (Ziff. 9.2.1). Neues Recht (Fassadenhöhe und Gesamthöhe)."
+  },
+  "WG1.9": {
+   "bmz": 1.9,
+   "fh": 7.5,
+   "gesamthoehe": 15,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 8,
+   "gfz_gruen": 0.2,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "ga_max": 8,
+   "gewerbe": true,
+   "artikel": "Ziff. 5.1.1, Ziff. 9.2.2",
+   "seite": [
+    10,
+    13
+   ],
+   "beleg": "Fassadenhöhe max. m 7.50 Gesamthöhe max. m 15.00 Gebäude- bzw. Gesamtlänge max. m 30.00 Baumassenziffer für Hauptgebäude mit Wohn- und/oder gewerblicher Nutzung max. m3/m2 1.90 Zusätzliche Baumasse für Gebäude(-teile) mit dauernd gewerblicher Nutzung max. m3/m2 0.70 Grünflächenziffer min. % 20 grosser Grundabstand min. m 8.00 kleiner Grundabstand min. m 5.00 Der kleine Grundabstand erhöht sich in den Wohnzonen W1.1, W1.3 und W1.9 sowie in den Wohn- und Gewerbezonen WG1.9 und WG2.4 um einen Viertel der Fassadenmehrlänge über 16.00 m, jedoch höchstens bis auf das Mass des grossen Grundabstandes",
+   "hinweis": "Zusätzliche Baumasse für dauernd gewerblich genutzte Gebäude(-teile) +0.70 m³/m² (total 2.60). Gewerblich genutzte Gebäudeteile bis 5 m Fassadenhöhe: grosser Grundabstand bis auf 5 m herabsetzbar (Ziff. 5.1.2). Klein- und Anbauten BMZ +0.50. Mehrlängenzuschlag (Ziff. 9.2.2): kleiner Grundabstand + 1/4 der Fassadenmehrlänge über 16 m, höchstens bis zum grossen Grundabstand. Grosser Grundabstand vor der Hauptwohnseite, in der Regel der am meisten nach Süden gerichteten längeren Gebäudeseite (Ziff. 9.2.1). Neues Recht (Fassadenhöhe und Gesamthöhe)."
+  },
+  "WG2.4": {
+   "bmz": 2.4,
+   "fh": 10.5,
+   "gesamthoehe": 18,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 8,
+   "gfz_gruen": 0.2,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "ga_max": 8,
+   "gewerbe": true,
+   "artikel": "Ziff. 5.2.1, Ziff. 9.2.2",
+   "seite": [
+    11,
+    13
+   ],
+   "beleg": "Fassadenhöhe max. m 10.50 Gesamthöhe max. m 18.00 Gebäude- bzw. Gesamtlänge max. m 40.00 Baumassenziffer für Hauptgebäude mit Wohn- und/oder gewerblicher Nutzung max. m3/m2 2.40 Zusätzliche Baumasse für Gebäude(-teile) mit dauernd gewerblicher Nutzung max. m3/m2 0.70 Grünflächenziffer min. % 20 grosser Grundabstand min. m 8.00 kleiner Grundabstand min. m 5.00 Der kleine Grundabstand erhöht sich in den Wohnzonen W1.1, W1.3 und W1.9 sowie in den Wohn- und Gewerbezonen WG1.9 und WG2.4 um einen Viertel der Fassadenmehrlänge über 16.00 m, jedoch höchstens bis auf das Mass des grossen Grundabstandes",
+   "hinweis": "Zusätzliche Baumasse für dauernd gewerblich genutzte Gebäude(-teile) +0.70 m³/m² (total 3.10). Gewerblich genutzte Gebäudeteile bis 5 m Fassadenhöhe: grosser Grundabstand bis auf 5 m herabsetzbar (Ziff. 5.2.2). Klein- und Anbauten BMZ +0.50. Mehrlängenzuschlag (Ziff. 9.2.2): kleiner Grundabstand + 1/4 der Fassadenmehrlänge über 16 m, höchstens bis zum grossen Grundabstand. Grosser Grundabstand vor der Hauptwohnseite, in der Regel der am meisten nach Süden gerichteten längeren Gebäudeseite (Ziff. 9.2.1). Neues Recht (Fassadenhöhe und Gesamthöhe)."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Kernzone: Mehrlängenzuschlag in Ziff. 9.2.2 nicht aufgeführt – keiner erfasst",
+  "Geschosszahlen in der BZO nicht begrenzt (nur Fassaden- und Gesamthöhe)"
+ ]
+}

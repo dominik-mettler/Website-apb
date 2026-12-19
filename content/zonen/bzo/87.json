@@ -1,0 +1,119 @@
+{
+ "bfs": 87,
+ "name": "Hüttikon (ZH)",
+ "modus": "ergaenzen",
+ "docid": 8718,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=8718",
+ "stand": "Bau- und Zonenordnung Hüttikon, Stand 10.12.2024 (in Kraft); neues Recht (Fassadenhöhe). Teilrevision MWA vom 1.4.2025 (docid 17159) betrifft nur den Mehrwertausgleich, nicht die Grundmasse.",
+ "artikel": "Art. 11",
+ "grosser_abstand": "gilt gegenüber der längeren Hauptwohnseite (Art. 17)",
+ "areal": "Art. 20/21: Arealüberbauung in allen Wohnzonen ausser W1.2, Mindestarealfläche 4000 m²; Baumassenziffer +0.2 m³/m²; Gebäudelänge nicht beschränkt",
+ "gewerbe_bonus": "Art. 13 Abs. 2: in der WG für dauernd gewerblich genutzte Gebäudeteile Baumasse +20 %, Grundabstand für eingeschossige Bauten bis 4 m Gesamthöhe bis 3.5 m, Verzicht auf Mehrlängenzuschlag",
+ "laufend": "",
+ "zonen": {
+  "K": {
+   "uez": 0.2,
+   "vg": 2,
+   "dg": 2,
+   "fh": 7.5,
+   "fh_giebel": null,
+   "laenge": 30,
+   "ga_k": 5,
+   "artikel": "Art. 6",
+   "seite": 3,
+   "beleg": "Überbauungsziffer max. 20 %; Vollgeschosse max. 2; Dachgeschosse max. 2; Traufseitige Fassadenhöhe max. 7.5 m; Giebelseitig erhöht ... höchstens um 7 m; Gebäudelänge max. 30m; Grenzabstand mind. 5m",
+   "hinweis": "Kernzone: Überbauungsziffer 20 % (bei Kleinbauten/Anbauten und bestehenden Ökonomiegebäuden bis 28 %, Art. 6 Abs. 2). Einheitlicher Grenzabstand mind. 5 m. Erhöhte Gestaltungsanforderungen (Art. 4); bei Um-/Ersatzbauten gilt das bisherige Gebäudeprofil (Art. 5). Giebelseitig darf die Fassadenhöhe um 7 m erhöht werden (Zuschlag, nicht Gesamtmass)."
+  },
+  "W1.2": {
+   "bmz": 1.2,
+   "fh": 6,
+   "fh_giebel": null,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "mlz_max": 5,
+   "gfz_gruen": 0.4,
+   "artikel": "Art. 11, 17, 18",
+   "seite": [
+    5,
+    6
+   ],
+   "beleg": "Baumassenziffer ... max. m³/m² 1.2 1.5 1.9 1.5; Traufseitige Fassadenhöhe max. m 6 7.5 8.5 7.5; Gebäudelänge max. m 25 30 30 30; grosser Grundabstand min. m 9 9 9 9; kleiner Grundabstand min. m 5 5 5 5; Grünflächenziffer min. % 40 %; Art. 18: Bei Fassadenlängen von mehr als 20 m erhöht sich der Grundabstand um 1/4 der Mehrlänge, jedoch höchstens um 5 m",
+   "hinweis": "Giebelseitig erhöht sich die Fassadenhöhe um die Höhe aus 45° Dachneigung, höchstens um 4 m (Art. 11). Grosser Grundabstand vor der längeren Hauptwohnseite (Art. 17). Gesamtlänge bei Zusammenbau max. 25 m. Attikageschosse nicht zulässig (Art. 15). Giebelseitig darf die Fassadenhöhe um 4 m erhöht werden (Zuschlag, nicht Gesamtmass)."
+  },
+  "W1.5": {
+   "bmz": 1.5,
+   "fh": 7.5,
+   "fh_giebel": null,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "mlz_max": 5,
+   "gfz_gruen": 0.4,
+   "artikel": "Art. 11, 17, 18",
+   "seite": [
+    5,
+    6
+   ],
+   "beleg": "Baumassenziffer ... max. m³/m² 1.2 1.5 1.9 1.5; Traufseitige Fassadenhöhe max. m 6 7.5 8.5 7.5; Gebäudelänge max. m 25 30 30 30; grosser Grundabstand min. m 9 9 9 9; kleiner Grundabstand min. m 5 5 5 5; Grünflächenziffer min. % 40 %; Art. 18: Bei Fassadenlängen von mehr als 20 m erhöht sich der Grundabstand um 1/4 der Mehrlänge, jedoch höchstens um 5 m",
+   "hinweis": "Giebelseitig erhöht sich die Fassadenhöhe um die Höhe aus 45° Dachneigung, höchstens um 5 m (Art. 11). Grosser Grundabstand vor der längeren Hauptwohnseite (Art. 17). Gesamtlänge bei Zusammenbau max. 40 m. Attikageschosse nicht zulässig (Art. 15). Giebelseitig darf die Fassadenhöhe um 5 m erhöht werden (Zuschlag, nicht Gesamtmass)."
+  },
+  "W1.9": {
+   "bmz": 1.9,
+   "fh": 8.5,
+   "fh_giebel": null,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "mlz_max": 5,
+   "gfz_gruen": 0.4,
+   "artikel": "Art. 11, 17, 18",
+   "seite": [
+    5,
+    6
+   ],
+   "beleg": "Baumassenziffer ... max. m³/m² 1.2 1.5 1.9 1.5; Traufseitige Fassadenhöhe max. m 6 7.5 8.5 7.5; Gebäudelänge max. m 25 30 30 30; grosser Grundabstand min. m 9 9 9 9; kleiner Grundabstand min. m 5 5 5 5; Grünflächenziffer min. % 40 %; Art. 18: Bei Fassadenlängen von mehr als 20 m erhöht sich der Grundabstand um 1/4 der Mehrlänge, jedoch höchstens um 5 m",
+   "hinweis": "Giebelseitig erhöht sich die Fassadenhöhe um die Höhe aus 45° Dachneigung, höchstens um 5 m (Art. 11). Grosser Grundabstand vor der längeren Hauptwohnseite (Art. 17). Gesamtlänge bei Zusammenbau max. 40 m. Attikageschosse nicht zulässig (Art. 15). Giebelseitig darf die Fassadenhöhe um 5 m erhöht werden (Zuschlag, nicht Gesamtmass)."
+  },
+  "WG": {
+   "bmz": 1.5,
+   "fh": 7.5,
+   "fh_giebel": null,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "mlz_max": 5,
+   "gfz_gruen": 0.4,
+   "artikel": "Art. 11, 17, 18",
+   "seite": [
+    5,
+    6
+   ],
+   "beleg": "Baumassenziffer ... 1.5; Traufseitige Fassadenhöhe 7.5; Gebäudelänge max. m 30; Gesamtlänge bei Zusammenbau 30; grosser Grundabstand min. m 9; kleiner Grundabstand min. m 5; Grünflächenziffer min. % 40 %; Art. 18: Bei Fassadenlängen von mehr als 20 m erhöht sich der Grundabstand um 1/4 der Mehrlänge, jedoch höchstens um 5 m",
+   "hinweis": "Giebelseitig erhöht sich die Fassadenhöhe um die Höhe aus 45° Dachneigung, höchstens um 5 m (Art. 11). Grosser Grundabstand vor der längeren Hauptwohnseite (Art. 17). Gesamtlänge bei Zusammenbau max. 30 m. Attikageschosse nicht zulässig (Art. 15). Giebelseitig darf die Fassadenhöhe um 5 m erhöht werden (Zuschlag, nicht Gesamtmass).",
+   "gewerbe": true
+  }
+ },
+ "abweichungen_kanton": [
+  "W1.2: BZO Baumassenziffer 1.2 (Kanton 1.5), Fassadenhöhe traufseitig 6 m (Kanton 7.5), giebelseitige Erhöhung 4 m (Kanton 5.0) – Kantonsdatensatz vermutlich nicht nachgeführt."
+ ],
+ "unsicher": [
+  "fh_giebel = im BZO angegebene Erhöhung (Art. 11), kein Absolutwert."
+ ]
+}

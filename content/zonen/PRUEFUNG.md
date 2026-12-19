@@ -21,6 +21,34 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - W3/26: Belege ok
 - WG3/26: Belege ok
 
+## Stadel (ZH) (BFS 100)
+
+- K: Belege ok
+- W 1.2: Belege ok
+- W 1.5: Belege ok
+- W 2.5: Belege ok
+- WG 2.5a: Belege ok
+- WG 2.5b: Belege ok
+
+## Steinmaur (BFS 101)
+
+- K: Belege ok
+- Z: Belege ok
+- W1: Belege ok
+- W2: Belege ok
+- W3: Belege ok
+- WG2: Belege ok
+
+## Weiach (BFS 102)
+
+- K: Belege ok
+- W1: Belege ok
+- W2a: Belege ok
+- W2b: Belege ok
+- W3: Belege ok
+- WG2: Belege ok
+- WG3: Belege ok
+
 ## Ottenbach (ZH) (BFS 11)
 
 - K: Belege ok
@@ -1094,6 +1122,32 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 
 - K: Belege ok
 
+## Bachs (BFS 81)
+
+- W2: Belege ok
+- WG2: Belege ok
+- K: Belege ok
+
+## Boppelsen (BFS 82)
+
+- K1: Belege ok
+- K2: Belege ok
+- W1: Belege ok
+- W2/30: Belege ok
+- W2/45: Belege ok
+- WG2: Belege ok
+
+## Buchs (ZH) (BFS 83)
+
+- W2A: Belege ok
+- W2B: Belege ok
+- W3: Belege ok
+- WG3: Belege ok
+- K: Belege ok
+- WGA: Belege ok
+- WGB: Belege ok
+- Z: Belege ok
+
 ## Dällikon (BFS 84)
 
 - K: Belege ok
@@ -1125,6 +1179,32 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - Z3: Belege ok
 - Z4: Belege ok
 
+## Hüttikon (ZH) (BFS 87)
+
+- K: Belege ok
+- W1.2: Belege ok · Abweichung zum Kanton: bmz BZO 1.2 / Kanton 1.5; fh BZO 6 / Kanton 7.5
+- W1.5: Belege ok
+- W1.9: Belege ok
+- WG: Belege ok
+
+## Neerach (ZH) (BFS 88)
+
+- W1: Belege ok
+- W2a: Belege ok
+- W2b: Belege ok
+- K I: Belege ok
+- K II: Belege ok
+
+## Niederglatt (ZH) (BFS 89)
+
+- K: Belege ok · Abweichung zum Kanton: fh BZO 7.5 / Kanton 14.5
+- QUEZ: Belege ok
+- W2/30: Belege ok
+- W2/45: Belege ok
+- W3/60: Belege ok
+- WG2/45: Belege ok
+- WG3/60: Belege ok
+
 ## Mettmenstetten (ZH) (BFS 9)
 
 - KA: Belege ok
@@ -1138,6 +1218,19 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - WG3: Belege ok
 - Z: Belege ok
 
+## Niederhasli (BFS 90)
+
+- K2: Belege ok
+- K3: Belege ok
+- QEZ: Belege ok
+- W2: Belege ok
+- W3: Belege ok
+- WE2: Belege ok
+- WG2: Belege ok
+- WG3: Belege ok
+- WG4: Belege ok
+- Z: Belege ok
+
 ## Niederweningen (BFS 91)
 
 - W1.2: Belege ok
@@ -1147,3 +1240,86 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - WG2.1: Belege ok
 - WG2.4: Belege ok
 - K: Belege ok
+
+## Oberglatt (BFS 92)
+
+- K2/20: Belege ok
+- K2/28: Belege ok
+- W2/30: Belege ok
+- W2/35: Belege ok
+- W2/40: Belege ok
+- W3/50: Belege ok
+- WG2/48: Belege ok
+- WG3/60: Belege ok
+- Z4/90: Belege ok
+
+## Oberweningen (BFS 93)
+
+- K: Belege ok
+- W1.1: Belege ok
+- W1.3: Belege ok
+- W1.9: Belege ok
+- WG1.9: Belege ok
+- WG2.4: Belege ok
+
+## Otelfingen (BFS 94)
+
+- W1: Belege ok
+- W2A: Belege ok
+- W2B: Belege ok
+- W2C: Belege ok
+- W3: Belege ok
+- WG2: Belege ok
+- WG3: Belege ok
+- K I: Belege ok
+- K II: Belege ok
+
+## Regensberg (BFS 95)
+
+- K I: Belege ok
+- K II: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: Seite 4 (gedruckt 3) am Bild gelesen: Art. 11 Grundmasse Vollgeschosse 2, Dachgeschosse 2, Anrechenbare Untergeschosse 1, Grosser Grenzabstand 9,00 m, Kleiner Grenzabstand 3,50 m; Art. 13: kleiner Grenzabstand erhöht sich für Fassaden von mehr als 12 m Länge um einen Drittel der Mehrlänge, höchstens bis auf das Mass des grossen Grenzabstandes
+
+## Regensdorf (BFS 96)
+
+- W0.8: Belege ok
+- W1.0: Belege ok
+- W1.2: Belege ok
+- W1.5: Belege ok
+- W1.8: Belege ok
+- W2.2: Belege ok
+- W2.5: Belege ok
+- WG2.5: Belege ok
+- W3.5: Belege ok
+- K: Belege ok
+- QE: Belege ok
+- Z5.0: Belege ok
+- Z-BN A: Belege ok
+- Z-BN B: Belege ok
+
+## Rümlang (BFS 97)
+
+- K I: Belege ok
+- K II A: Belege ok
+- K II B: Belege ok
+- W1.2: Belege ok
+- W1.5: Belege ok
+- W2.0: Belege ok
+- W2.5: Belege ok
+- WG2.0: Belege ok
+- WG2.5: Belege ok
+- Z: Belege ok
+
+## Schleinikon (BFS 98)
+
+- K: Belege ok
+- WnD: Belege ok
+- WmD: Belege ok
+- WG: Belege ok
+
+## Schöfflisdorf (BFS 99)
+
+- W1 A: Belege ok
+- W1 B: Belege ok
+- W2: Belege ok
+- K: Belege ok
+- WG2: Belege ok · Abweichung zum Kanton: bmz BZO 1.9 / Kanton 2.3; Beleg von Hand am Seitenbild: Seitenbild S. 11 (gedr. S. 19) geprüft: BMZ Wohnnutzung 1.90 (Fussnote 2, Textlayer liest «1.902»), gewerblich 2.30
