@@ -121,6 +121,16 @@ for pid in sorted(os.listdir(C)):
             if os.path.exists(fp): _f.update(str(os.path.getsize(fp)).encode() + open(fp, 'rb').read(4096))
     p['fv'] = _f.hexdigest()[:8]
 
+# 4b: alte Lagegrafik (letztes Galeriebild) -> Situationsplan aus der amtlichen Vermessung (tools/situation_av.py)
+import hashlib
+from situation_av import ALT as SIT_ALT
+for pid, n in SIT_ALT.items():
+    p = byid.get(pid); st = 'assets/img/projects/%s/situation' % pid
+    if not p or p.get('plans') or not os.path.exists(os.path.join(R, st + '.webp')) or len(p.get('img') or []) != n: continue
+    p['img'] = p['img'][:n - 1]; p.get('cap', {}).pop(str(n), None)
+    p['plans'] = ['Situation']; p['planfiles'] = [st]
+    p['pv'] = hashlib.md5(open(os.path.join(R, st + '.webp'), 'rb').read()).hexdigest()[:8]
+
 # 5: manuell geprüfte Angaben
 for pid, d in DATEN.items():
     p = byid.get(pid)
