@@ -56,3 +56,17 @@ Siehe `TESTS.md` (Vorher/Nachher mit limitierender Regel).
 3. Prüfen: `potenzial.html` mit einer Uster-Adresse öffnen. Erwartet werden Hebel-Panel, Varianten mit «begrenzt durch …» und ein PDF mit 5–6 Seiten.
 4. Danach `varianten/potenzial/` löschen.
 5. `assets/data/bzo-zh-neu.json` (Zonen-Session) wird automatisch mitgeladen. Gemeinden in `bzo.json` gehen vor.
+
+## Abgleich mit der Zonen-Session (160 Gemeinden, Branch `claude/busy-hypatia-n8acj7`)
+- **Arbeitsteilung:** `assets/data/bzo.json` erzeugt nur noch `tools/zonen_bzo_bauen.py`. `bzo_daten.py` schreibt nur `content/potenzial/bzo.json`; mit `--web` schreibt es zusätzlich `assets/data/bzo.json` (nur für Tests).
+- **Schwerzenbach:** Die neue BZO gilt (genehmigt 20.3.2026, teilweise in Kraft). Die Zonenwerte kommen aus der Zonen-Datei (`ersetzen`). Meine Gemeindefelder sind gegen den neuen Text geprüft: Abstandsreduktion Art. 29 (jetzt je 3 m Fassadenhöhe), Mehrlängenzuschlag Art. 28, Arealüberbauung Art. 24–26. Dazu `ivhb` und `rechtsstand: teilweise`.
+- **Wetzikon:** Die Zahlen sind gleich, nur die Begriffe unterscheiden sich (in Kraft: Gebäudehöhe, festgesetzte Revision: Fassadenhöhe). W1.3 A/B und ZB gibt es nur in der Revision.
+- **Volketswil:** W1/30 FH 5.0 m laut BZO Art. 21 (Handwert richtig, Kanton 5.5 m veraltet). KII: Handwert 50 % + `az_plz` (8604 → 60 %) behalten.
+- **Generator-Befund:** Er übernimmt bisher nur einen Teil der Handfelder. Es fehlten u. a. `ivhb`, `rechtsstand`, `abstand_red_*`, `areal_*`, `grosser_abstand_*`, `gf_modus`, `az_plz`, `gewerbe_bonus_rel`, `ug_wohnen`, `vorzone`, `dachaufbauten` und die Schwelle im `mlz`. Folge: Loren-Allee Uster 99 % → 78 %, Kernzonen ohne Ergebnis. Bitte alle Handfelder unverändert übernehmen.
+- **Werkzeug mit 160 Gemeinden getestet:** 9 Adressen, keine JS-Fehler, Ladezeit unverändert. Ohne Grenzabstand: Warnung «mit 3.5 m gerechnet, eher zu gross», auch im PDF. Sie entfällt, wenn der Zonenhinweis selbst auf § 270 verweist. Ohne Dichte: «keine Dichte erfasst – keine Geschossfläche» statt «zu schmal».
+
+## Empfehlung Rechtsstand Uster und Wetzikon (für Dominik)
+Rechtslage: Bis zur Genehmigung gilt die bisherige BZO. Die festgesetzte Revision wirkt negativ voraus (§§ 234 f. PBG): Ein Projekt darf ihr nicht widersprechen. Heute rechtssicher ist deshalb **je Regel der strengere Wert aus alt und neu**.
+**Empfehlung:**
+1. Kurzfristig weiter mit der festgesetzten Revision rechnen, mit sichtbarem Hinweis (so umgesetzt). apb-Studien zielen meist auf Eingaben nach der Genehmigung.
+2. Mittelfristig beide Fassungen erfassen: Die Zonen-Session liefert die geltende, die Handerfassung die festgesetzte. Das Werkzeug zeigt «nach geltender BZO» und «nach Revision» und rechnet für «heute» den strengeren Wert.

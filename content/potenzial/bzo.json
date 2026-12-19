@@ -929,8 +929,8 @@
  },
  "schwerzenbach": {
   "name": "Schwerzenbach",
-  "stand": "BZO gemäss Rechtssammlung (vor IVHB: Gebäudehöhe/Firsthöhe); Revision 2025 in Arbeit",
-  "quelle": "https://www.schwerzenbach.ch/fileadmin/user_upload/Rechtssammlung/7_Bauen__Ver-_und_Entsorgen/Bau-_und_Zonenordnung.pdf",
+  "stand": "Teilrevision BZO (IVHB), festgesetzt 30.11.2025, genehmigt Baudirektion 20.3.2026 (BDV 0054/26), teilweise in Kraft (Publikation 28.8.2026)",
+  "quelle": "https://oerebdocs.zh.ch/getDoc?docid=14888",
   "artikel": "Art. 15",
   "zonen": {
    "W1L": {
@@ -1099,12 +1099,12 @@
     "artikel": "Art. 7, 9, 35"
    }
   },
-  "ivhb": false,
+  "ivhb": true,
   "kleinbauten_bmz": 0.3,
   "abstand_red_3m": 1.0,
   "abstand_red_artikel": "Art. 29",
   "mlz_max": 6,
-  "hinweis": "Art. 15: Zuschlag besondere Gebäude 0.3 (W1L: nicht südlich der Greifenseestrasse; dort ÜZ 15 % + 5 % für besondere Gebäude). Art. 28: Mehrlängenzuschlag gilt nicht für dauernd gewerblich genutzte EG/UG der Kern-/WG-Zonen. Art. 33: bei hohem Grundwasserstand GH +1.0 m, Basis-BMZ +0.2. Art. 36: Parkplätze nach Parkplatzverordnung (nicht im Text).",
+  "hinweis": "Art. 15: Zuschlag besondere Gebäude 0.3 (W1L: nicht südlich der Greifenseestrasse; dort ÜZ 15 % + 5 % für besondere Gebäude). Art. 28: Mehrlängenzuschlag gilt nicht für dauernd gewerblich genutzte EG/UG der Kern-/WG-Zonen. Art. 33: bei hohem Grundwasserstand Höhe +1.0 m, Basis-BMZ +0.2. Art. 36: Parkplätze nach Parkplatzverordnung (nicht im Text).",
   "areal_zonen": [
    "W1D",
    "W2",
@@ -1115,8 +1115,8 @@
   ],
   "areal_vg_frei": true,
   "areal_laenge": "+10",
-  "areal": "Art. 24–26: ab 3000 m2 (W1D, W2) bzw. 4000 m2 (W3, WG3, W4, WG4); Vollgeschosszahl frei innerhalb Gebäude-/Firsthöhe; in den 2-/3-geschossigen Zonen GH +3.0 m ab 6000 m2 (nur ohne zusätzliches UG nach Art. 32); Gesamtlänge +10 m; Zuschlag besondere Gebäude +0.1; Nutzungsverschiebung max. 1/5",
-  "rechtsstand": "in_kraft"
+  "areal": "Art. 24–26: ab 3000 m2 (W1D, W2) bzw. 4000 m2 (W3, WG3, W4, WG4); Vollgeschosszahl frei innerhalb der Fassadenhöhe; in den 2-/3-geschossigen Zonen FH +3.0 m ab 6000 m2 (nur ohne zusätzliches UG nach Art. 32); Gesamtlänge +10 m; Zuschlag besondere Gebäude +0.1; Nutzungsverschiebung max. 1/5",
+  "rechtsstand": "teilweise"
  },
  "faellanden": {
   "name": "Fällanden",

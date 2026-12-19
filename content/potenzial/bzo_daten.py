@@ -81,7 +81,7 @@ G['greifensee'] = {'name': 'Greifensee', 'stand': 'BZO vom 26.11.2025 (IVHB)', '
     'W2': {'az': .40, 'vg': 2, 'dg': 1, 'fh': 7.5, 'gesamthoehe': 12, 'ga_g': 10, 'ga_k': 4, 'mlz': [1/5, 12], 'mlz_g': [1/5, 18], 'mlz_max': 5},
     'W3': {'az': .55, 'vg': 3, 'dg': 1, 'fh': 10.5, 'gesamthoehe': 17, 'ga_g': 10, 'ga_k': 4, 'mlz': [1/5, 12], 'mlz_g': [1/5, 18], 'mlz_max': 5},
     'W4': {'az': .65, 'vg': 4, 'dg': 1, 'fh': 13.5, 'gesamthoehe': 18.5, 'ga_g': 12, 'ga_k': 5, 'mlz': [1/5, 12], 'mlz_g': [1/5, 18], 'mlz_max': 5}}}
-G['schwerzenbach'] = {'name': 'Schwerzenbach', 'stand': 'BZO gemäss Rechtssammlung (vor IVHB: Gebäudehöhe/Firsthöhe); Revision 2025 in Arbeit', 'quelle': 'https://www.schwerzenbach.ch/fileadmin/user_upload/Rechtssammlung/7_Bauen__Ver-_und_Entsorgen/Bau-_und_Zonenordnung.pdf', 'artikel': 'Art. 15',
+G['schwerzenbach'] = {'name': 'Schwerzenbach', 'stand': 'Teilrevision BZO (IVHB), festgesetzt 30.11.2025, genehmigt Baudirektion 20.3.2026 (BDV 0054/26), teilweise in Kraft (Publikation 28.8.2026)', 'quelle': 'https://oerebdocs.zh.ch/getDoc?docid=14888', 'artikel': 'Art. 15',
   'zonen': {
     'W1L': {'bmz': 1.1, 'vg': 2, 'dg': 1, 'laenge': 20, 'gh': 7.5, 'firsthoehe': 5, 'ga_g': 10, 'ga_k': 4.5},
     'W1D': {'bmz': 1.5, 'vg': 2, 'dg': 1, 'ug': 1, 'laenge': 20, 'gh': 7.5, 'firsthoehe': 5, 'ga_g': 10, 'ga_k': 4.5},
@@ -248,10 +248,10 @@ for _k in _GR:
 
 # Schwerzenbach (BZO, vor IVHB): Art. 15 Grundmasse, 17/19 WG, 24–26 Areal, 28 Mlz, 29 Abstandsreduktion, 32/33 UG
 _S = G['schwerzenbach']
-_g('schwerzenbach', ivhb=False, kleinbauten_bmz=0.3, abstand_red_3m=1.0, abstand_red_artikel='Art. 29', mlz_max=6,
-   hinweis='Art. 15: Zuschlag besondere Gebäude 0.3 (W1L: nicht südlich der Greifenseestrasse; dort ÜZ 15 % + 5 % für besondere Gebäude). Art. 28: Mehrlängenzuschlag gilt nicht für dauernd gewerblich genutzte EG/UG der Kern-/WG-Zonen. Art. 33: bei hohem Grundwasserstand GH +1.0 m, Basis-BMZ +0.2. Art. 36: Parkplätze nach Parkplatzverordnung (nicht im Text).',
+_g('schwerzenbach', ivhb=True, kleinbauten_bmz=0.3, abstand_red_3m=1.0, abstand_red_artikel='Art. 29', mlz_max=6,
+   hinweis='Art. 15: Zuschlag besondere Gebäude 0.3 (W1L: nicht südlich der Greifenseestrasse; dort ÜZ 15 % + 5 % für besondere Gebäude). Art. 28: Mehrlängenzuschlag gilt nicht für dauernd gewerblich genutzte EG/UG der Kern-/WG-Zonen. Art. 33: bei hohem Grundwasserstand Höhe +1.0 m, Basis-BMZ +0.2. Art. 36: Parkplätze nach Parkplatzverordnung (nicht im Text).',
    areal_zonen=['W1D', 'W2', 'W3', 'WG3', 'W4', 'WG4'], areal_vg_frei=True, areal_laenge='+10',
-   areal='Art. 24–26: ab 3000 m2 (W1D, W2) bzw. 4000 m2 (W3, WG3, W4, WG4); Vollgeschosszahl frei innerhalb Gebäude-/Firsthöhe; in den 2-/3-geschossigen Zonen GH +3.0 m ab 6000 m2 (nur ohne zusätzliches UG nach Art. 32); Gesamtlänge +10 m; Zuschlag besondere Gebäude +0.1; Nutzungsverschiebung max. 1/5')
+   areal='Art. 24–26: ab 3000 m2 (W1D, W2) bzw. 4000 m2 (W3, WG3, W4, WG4); Vollgeschosszahl frei innerhalb der Fassadenhöhe; in den 2-/3-geschossigen Zonen FH +3.0 m ab 6000 m2 (nur ohne zusätzliches UG nach Art. 32); Gesamtlänge +10 m; Zuschlag besondere Gebäude +0.1; Nutzungsverschiebung max. 1/5')
 _SZ = _S['zonen']
 for _k, _m in (('W1L', 1/5), ('W1D', 1/5), ('W2', 1/5), ('W3', 1/5), ('W4', 1/6)):
     _SZ[_k]['mlz'] = [_m, 18]
@@ -434,7 +434,7 @@ _sg['K IV'] = {'gh': 10.5, 'vg': 3, 'dg': 1, 'ug': 1, 'laenge': 40, 'tiefe_max':
   'hinweis': _SKH + 'K IV Unter-Aathal: 3 VG, 1 DG, GH 10.5 m, Länge 40 m (Fussnote 1: für reine Industrie-/Gewerbebauten südlich der Zürichstrasse gelten die Masse der IG 5.0). Satteldach/Quergiebel 30–40°, Dachaufbauten nur Giebellukarnen (Art. 22/23).', 'artikel': 'Art. 3–6, 22–23'}
 
 # Rechtsstand (§§ 234 f. PBG): 'in_kraft' | 'festgesetzt' (nicht genehmigt: wirkt nur einschränkend) | 'teilweise' (Teile nicht genehmigt) | 'pruefen' (Stand nicht belegt)
-for _k, _r in {'uster': 'festgesetzt', 'gossau': 'in_kraft', 'volketswil': 'in_kraft', 'greifensee': 'pruefen', 'schwerzenbach': 'in_kraft',
+for _k, _r in {'uster': 'festgesetzt', 'gossau': 'in_kraft', 'volketswil': 'in_kraft', 'greifensee': 'pruefen', 'schwerzenbach': 'teilweise',
                'faellanden': 'in_kraft', 'moenchaltorf': 'pruefen', 'egg': 'pruefen', 'maur': 'teilweise', 'wetzikon': 'festgesetzt',
                'grueningen': 'in_kraft', 'pfaeffikon': 'teilweise', 'seegraeben': 'in_kraft'}.items():
     G[_k]['rechtsstand'] = _r
