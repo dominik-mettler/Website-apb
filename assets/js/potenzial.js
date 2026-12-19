@@ -19,6 +19,13 @@
   var EFF = 0.78;                     // Hauptnutzfläche / Geschossfläche (Annahme, Spänner)
   function feld(a, n) { var z = a.zone || {}, g = a.gem || {}; return z[n] != null ? z[n] : g[n]; }   // Zonenwert vor Gemeindewert
   function seiteName(d) { return d[1] < -0.5 ? t("Süd", "south") : d[1] > 0.5 ? t("Nord", "north") : d[0] < 0 ? t("West", "west") : t("Ost", "east"); }
+  function rsText(g) {
+    var r = (g || {}).rechtsstand;
+    if (r === "festgesetzt") return t("Rechtsstand: Die BZO ist festgesetzt, aber noch nicht genehmigt. Bis zur Inkraftsetzung gilt die bisherige BZO; die neue wirkt nur einschränkend (§§ 234 f. PBG, negative Vorwirkung). Gerechnet ist nach der neuen BZO. Auslegung – mit dem Bauamt klären, welche Werte für ein Gesuch gelten.", "Legal status: the new code is adopted but not yet approved. Until it takes effect the previous code applies; the new one only restricts (§§ 234 f. PBG). Calculated with the new code – check with the building authority.");
+    if (r === "teilweise") return t("Rechtsstand: Teile der BZO sind nicht genehmigt. Werte der betroffenen Artikel mit dem Bauamt prüfen.", "Legal status: parts of the code are not approved – check with the building authority.");
+    if (r === "pruefen") return t("Rechtsstand der erfassten BZO nicht belegt (Inkraftsetzung prüfen).", "Legal status of the recorded code not verified.");
+    return "";
+  }
   function ivhb(g) { g = g || {}; return g.ivhb != null ? !!g.ivhb : /IVHB/.test(g.stand || "") && !/vor IVHB/.test(g.stand); }
   // Fläche eines Dach-/Attikageschosses als Anteil der Grundfläche. Harmonisiert: Attika nur an den Traufseiten um ½ Höhe zurück (§ 275 Abs. 4 PBG), Kniestock bis 1.5 m (Abs. 2)
   function dachAnteil(z, dach, g) {
@@ -101,7 +108,11 @@
     return json(u).then(function (r) { var x = (r.results || [])[0]; if (!x) throw new Error("keine Parzelle"); return x.attributes || x.properties; });
   }
   function oereb(egrid) { return json("https://maps.zh.ch/oereb/v2/extract/json?GEOMETRY=true&EGRID=" + encodeURIComponent(egrid)).then(function (r) { return r.GetExtractByIdResponse.Extract; }); }
-  function bzo() { return BZO ? Promise.resolve(BZO) : json(ROOT + "assets/data/bzo.json").then(function (d) { BZO = d; return d; }); }
+  function bzo() {
+    if (BZO) return Promise.resolve(BZO);
+    var neu = json(ROOT + "assets/data/bzo-zh-neu.json").catch(function () { return {}; });   // weitere Gemeinden (gleiches Format, BZO-FORMAT.md); geprüfte Daten gehen vor
+    return Promise.all([json(ROOT + "assets/data/bzo.json"), neu]).then(function (r) { BZO = r[0]; Object.keys(r[1] || {}).forEach(function (k) { if (!BZO[k] && r[1][k] && r[1][k].zonen) BZO[k] = r[1][k]; }); return BZO; });
+  }
 
   /* ---------- Auswertung ---------- */
   var AMPEL = [
@@ -238,7 +249,7 @@
     var dat = a.datum ? new Date(a.datum).toLocaleDateString("de-CH") : "";
     rows.push([t("Grundstücksfläche", "Plot area"), zahl(A) + " m²", "amt", t("Grundbuchfläche gemäss ÖREB-Auszug", "Land register area (PLR extract)") + (dat ? " vom " + dat : "")]);
     rows.push([t("Zone", "Zone"), a.zoneTxt || "–", "amt", t("ÖREB-Kataster Kanton Zürich, Grundnutzung", "PLR cadastre, basic zoning")]);
-    if (a.zone) rows.push([t("Zonenwerte", "Zoning values"), "BZO " + (g.name || "") + ((z.artikel || g.artikel) ? ", " + (z.artikel || g.artikel) : ""), "bzo", (g.stand || "") + " · " + (g.quelle || "")]);
+    if (a.zone) rows.push([t("Zonenwerte", "Zoning values"), "BZO " + (g.name || "") + ((z.artikel || g.artikel) ? ", " + (z.artikel || g.artikel) : ""), "bzo", (g.stand || "") + (rsText(g) ? " · " + rsText(g) : "") + " · " + (g.quelle || "")]);
     if (k.gf) {
       var f = z.az ? zahl(A) + " m² × AZ " + Math.round(z.az * 100) + " % = " + zahl(k.gf) + " m²"
         : z.bmz ? zahl(A) + " m² × BMZ " + z.bmz + " = " + zahl(k.bm) + " m³ ÷ " + GH + " m = " + zahl(k.gf) + " m²"
@@ -320,7 +331,7 @@
       if (k.baufeldModus) werte += '<p class="pz-hint">' + t("Ohne Dichteziffer rechnet das Tool die Kapazität aus Baufeld × zulässige Vollgeschosse. Die tatsächlich bewilligbare Fläche hängt in der Kernzone stark von Gestaltung, Kernzonenplan und Ermessen der Baubehörde ab.", "Without a density ratio the tool uses envelope × storeys; in core zones the authority's discretion matters.") + "</p>";
       if (z.az_bonus && g.gewerbe_bonus) werte += '<p class="pz-hint">' + esc(g.gewerbe_bonus) + "</p>";
       if (g.areal && (re.LandRegistryArea >= 2500 || a.eintraege.some(function (e) { return /Arealüberbauung zulässig/i.test(e.legende); }))) werte += '<p class="pz-hint">' + t("Arealüberbauung: ", "Special development: ") + esc(g.areal) + iKnopf(INFO.areal) + "</p>";
-      if (/ENTWURF|OFFEN/.test(g.stand)) werte += '<p class="pz-hint warn">' + esc(g.stand) + "</p>";
+      if (rsText(g)) werte += '<p class="pz-hint warn">' + rsText(g) + "</p>";
       werte += '<p class="muted small">' + t("Quelle: ", "Source: ") + '<a href="' + esc(g.quelle) + '" target="_blank" rel="noopener">BZO ' + esc(g.name) + "</a> · " + esc(g.stand) + "</p>";
     } else {
       werte = '<p class="pz-hint warn">' + (a.gem ? t("Diese Zone ist noch nicht in unserer Tabelle (nur Wohnzonen erfasst). ", "This zone is not yet in our table (residential zones only). ")

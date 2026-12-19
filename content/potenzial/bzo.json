@@ -370,7 +370,8 @@
   "areal_min": 4000,
   "areal_vg_plus": 2,
   "areal_laenge": "frei",
-  "hinweis": "Art. 33 lit. c: dauernd gewerblich genutzte eingeschossige Gebäude bis 4.0 m Höhe ohne Längenbeschränkung, Grenzbau oder 3.5 m Grundabstand (Mehrlängenzuschlag 1/5 ab 15 m, max. 7 m). Art. 41: Ausnützungsverschiebung im Areal max. +1/5. Art. 45: Grundabstand je weggelassenem Vollgeschoss -1.0 m (nicht unter kantonales Minimum). L2/30 nach Art. 40/41 nicht arealfähig. Art. 50: Klein- und Anbauten gesondert."
+  "hinweis": "Art. 33 lit. c: dauernd gewerblich genutzte eingeschossige Gebäude bis 4.0 m Höhe ohne Längenbeschränkung, Grenzbau oder 3.5 m Grundabstand (Mehrlängenzuschlag 1/5 ab 15 m, max. 7 m). Art. 41: Ausnützungsverschiebung im Areal max. +1/5. Art. 45: Grundabstand je weggelassenem Vollgeschoss -1.0 m (nicht unter kantonales Minimum). L2/30 nach Art. 40/41 nicht arealfähig. Art. 50: Klein- und Anbauten gesondert.",
+  "rechtsstand": "festgesetzt"
  },
  "gossau": {
   "name": "Gossau ZH",
@@ -489,7 +490,8 @@
   "areal_fh_plus": 3.3,
   "areal_vg_plus": 1,
   "areal_laenge": "x2",
-  "hinweis": "Art. 24: Geschosszahl frei. Dach-/Attikageschoss-Anzahl ist in der BZO nicht festgelegt (Art. 27a erlaubt Dachaufbauten nur im ersten Dach-/Attikageschoss): 1 angenommen. Art. 22: im Areal Gebäudelänge max. doppelt, kleiner Grundabstand +1.0 m; Zone W 1.7 «Weidholz» (Grüt) ausgenommen. Art. 30: Kleinbauten BMZ +0.3 (min. 180 m3). Art. 28: bei Gestaltungsplanpflicht Grundabstand -1.5 m je 3.0 m Fassadenhöhe (min. 3.5 m). Zentrumszone Z: BZO ohne eigene Masse (kantonales Recht)."
+  "hinweis": "Art. 24: Geschosszahl frei. Dach-/Attikageschoss-Anzahl ist in der BZO nicht festgelegt (Art. 27a erlaubt Dachaufbauten nur im ersten Dach-/Attikageschoss): 1 angenommen. Art. 22: im Areal Gebäudelänge max. doppelt, kleiner Grundabstand +1.0 m; Zone W 1.7 «Weidholz» (Grüt) ausgenommen. Art. 30: Kleinbauten BMZ +0.3 (min. 180 m3). Art. 28: bei Gestaltungsplanpflicht Grundabstand -1.5 m je 3.0 m Fassadenhöhe (min. 3.5 m). Zentrumszone Z: BZO ohne eigene Masse (kantonales Recht).",
+  "rechtsstand": "in_kraft"
  },
  "volketswil": {
   "name": "Volketswil",
@@ -672,7 +674,8 @@
    "WG3/55",
    "Z"
   ],
-  "hinweis": "Art. 32/33 Areal: W2/35 nur in den im Zonenplan bezeichneten Gebieten (dort Vollgeschosse nicht erhöht); Abstände arealintern bis kantonales Minimum. Art. 41: Klein-/Anbauten. W1/30 und W2/30: Länge 20 m, bis 25 m bei Gliederung (Art. 19 Abs. 3); W2/30 FH 8.1 m am Huzlenhang, W1/30 FH 5.5 m in Gutenswil."
+  "hinweis": "Art. 32/33 Areal: W2/35 nur in den im Zonenplan bezeichneten Gebieten (dort Vollgeschosse nicht erhöht); Abstände arealintern bis kantonales Minimum. Art. 41: Klein-/Anbauten. W1/30 und W2/30: Länge 20 m, bis 25 m bei Gliederung (Art. 19 Abs. 3); W2/30 FH 8.1 m am Huzlenhang, W1/30 FH 5.5 m in Gutenswil.",
+  "rechtsstand": "in_kraft"
  },
  "greifensee": {
   "name": "Greifensee",
@@ -831,7 +834,8 @@
   "ivhb": true,
   "abstand_red_vg": 1.0,
   "pp_regel": "Art. 42: Wohnungen/REFH 1.25 PP/Wohnung + Besucher 1 PP je 4 Wohnungen; EFH 2 PP + 1 Besucher",
-  "hinweis": "Art. 41: Untergeschoss max. 1, ohne Wohnnutzung (nur untergeordnete Abgrabungen). Art. 46: Klein-/Anbauten zusammen bis 5 % der anrechenbaren Grundstücksfläche. Art. 33 (WG): AZ + gewerbliche Fläche (max. 1/5); überhohes EG (≥ 3.5 m Raumhöhe) FH +1.0 m; Grenzabstand für das ganze Gebäude 3.5 m ohne Mehrlängenzuschlag. QEZ (Art. 19–22): keine Neubaukapazität."
+  "hinweis": "Art. 41: Untergeschoss max. 1, ohne Wohnnutzung (nur untergeordnete Abgrabungen). Art. 46: Klein-/Anbauten zusammen bis 5 % der anrechenbaren Grundstücksfläche. Art. 33 (WG): AZ + gewerbliche Fläche (max. 1/5); überhohes EG (≥ 3.5 m Raumhöhe) FH +1.0 m; Grenzabstand für das ganze Gebäude 3.5 m ohne Mehrlängenzuschlag. QEZ (Art. 19–22): keine Neubaukapazität.",
+  "rechtsstand": "pruefen"
  },
  "schwerzenbach": {
   "name": "Schwerzenbach",
@@ -1020,7 +1024,8 @@
   ],
   "areal_vg_frei": true,
   "areal_laenge": "+10",
-  "areal": "Art. 24–26: ab 3000 m2 (W1D, W2) bzw. 4000 m2 (W3, WG3, W4, WG4); Vollgeschosszahl frei innerhalb Gebäude-/Firsthöhe; in den 2-/3-geschossigen Zonen GH +3.0 m ab 6000 m2 (nur ohne zusätzliches UG nach Art. 32); Gesamtlänge +10 m; Zuschlag besondere Gebäude +0.1; Nutzungsverschiebung max. 1/5"
+  "areal": "Art. 24–26: ab 3000 m2 (W1D, W2) bzw. 4000 m2 (W3, WG3, W4, WG4); Vollgeschosszahl frei innerhalb Gebäude-/Firsthöhe; in den 2-/3-geschossigen Zonen GH +3.0 m ab 6000 m2 (nur ohne zusätzliches UG nach Art. 32); Gesamtlänge +10 m; Zuschlag besondere Gebäude +0.1; Nutzungsverschiebung max. 1/5",
+  "rechtsstand": "in_kraft"
  },
  "faellanden": {
   "name": "Fällanden",
@@ -1188,7 +1193,8 @@
    "WG3D"
   ],
   "pp_regel": "Art. 34: Wohnungen/EFH 1 PP/Wohnung, bei Wohnungen > 80 m2 1 PP je 80 m2 mGF; Besucher 1 PP je 5 Wohnungen; Reduktion möglich (Abs. 2)",
-  "hinweis": "Art. 25: ein grosser Grundabstand auf einer Gebäudeseite. Art. 26: Klein-/Anbauten zählen nicht zur BMZ. Art. 27: Grundabstand je weggelassene 3.0 m Fassadenhöhe -1.0 m (min. kantonal). Art. 28a: FH bei Flachdach mit Absturzsicherung offen: W1 5.5, W2 8.5, W3/WG3 11.5. Areal (Art. 22–24): +1 Vollgeschoss (Ortsteil Fällanden innerhalb der FH; Pfaffhausen/Benglen max. 3 VG + 2 DG oder 1 Attika), FH +3.0 m nur ab 6000 m2 (mit UG nach Art. 30 gelten die normalen FH), Nutzungsverschiebung max. 1/5. Art. 23 nennt «W3GL/W3GD», Art. 1 «WG3L/WG3D»."
+  "hinweis": "Art. 25: ein grosser Grundabstand auf einer Gebäudeseite. Art. 26: Klein-/Anbauten zählen nicht zur BMZ. Art. 27: Grundabstand je weggelassene 3.0 m Fassadenhöhe -1.0 m (min. kantonal). Art. 28a: FH bei Flachdach mit Absturzsicherung offen: W1 5.5, W2 8.5, W3/WG3 11.5. Areal (Art. 22–24): +1 Vollgeschoss (Ortsteil Fällanden innerhalb der FH; Pfaffhausen/Benglen max. 3 VG + 2 DG oder 1 Attika), FH +3.0 m nur ab 6000 m2 (mit UG nach Art. 30 gelten die normalen FH), Nutzungsverschiebung max. 1/5. Art. 23 nennt «W3GL/W3GD», Art. 1 «WG3L/WG3D».",
+  "rechtsstand": "in_kraft"
  },
  "moenchaltorf": {
   "name": "Mönchaltorf",
@@ -1287,7 +1293,8 @@
   ],
   "areal_laenge": "frei",
   "pp_regel": "Art. 58/59: Wohnbauten 1.0 PP/Wohnung, bei Wohnungen > 100 m2 1.0 PP je 100 m2 GF; Besucher 1.0 PP je 10 Wohnungen; Reduktion in ÖV-Güteklasse C/D",
-  "hinweis": "Art. 37: Fassadenlängen von Gebäuden mit < 7 m Gebäudeabstand werden zusammengezählt; bei dauernd gewerblich genutztem EG in WG3/50 kann der Mehrlängenzuschlag entfallen (Art. 41). Nichtstörendes Gewerbe in W: max. 1/2 (W2E/30, W2/30) bzw. 1/3 (W3/50) der GF. Areal (Art. 48–50): Nutzungsverschiebung max. 1/5."
+  "hinweis": "Art. 37: Fassadenlängen von Gebäuden mit < 7 m Gebäudeabstand werden zusammengezählt; bei dauernd gewerblich genutztem EG in WG3/50 kann der Mehrlängenzuschlag entfallen (Art. 41). Nichtstörendes Gewerbe in W: max. 1/2 (W2E/30, W2/30) bzw. 1/3 (W3/50) der GF. Areal (Art. 48–50): Nutzungsverschiebung max. 1/5.",
+  "rechtsstand": "pruefen"
  },
  "egg": {
   "name": "Egg",
@@ -1424,7 +1431,8 @@
    "WG60"
   ],
   "pp_regel": "Art. 33/34: EFH 2 PP + 1 Besucher; REFH 2 PP + 1 je 3 Wohnungen; MFH 1 PP je 80 m2 GNF, min. 1 PP/Wohnung, Besucher 1 PP je 3 Wohnungen; Reduktion nach Güteklasse B/C/D",
-  "hinweis": "Art. 22: dauernd gewerblich genutzte eingeschossige Gebäudeteile bis FH 4.0 m: nur kleiner Grundabstand. Art. 30 Abs. 3: Mehrlängenzuschlag in WG-Zonen ohne gewerblich genutztes EG. Art. 41: Grünflächenziffer in WG reduzierbar um Gewerbeanteil (min. 15 %). Wohnzonen: Dachneigung 25–40°, Flachdach zulässig."
+  "hinweis": "Art. 22: dauernd gewerblich genutzte eingeschossige Gebäudeteile bis FH 4.0 m: nur kleiner Grundabstand. Art. 30 Abs. 3: Mehrlängenzuschlag in WG-Zonen ohne gewerblich genutztes EG. Art. 41: Grünflächenziffer in WG reduzierbar um Gewerbeanteil (min. 15 %). Wohnzonen: Dachneigung 25–40°, Flachdach zulässig.",
+  "rechtsstand": "pruefen"
  },
  "maur": {
   "name": "Maur",
@@ -1555,7 +1563,8 @@
   "areal_min": 4000,
   "areal_bonus_rel": 0.1,
   "pp_regel": "Art. 41: Wohngebäude 1 PP je 80 m2 GNF, min. 1 PP/Wohneinheit (überdacht); Besucher 1 PP je 4 Wohneinheiten; Reduktion ÖV-Güteklasse B/C (Bewohner min. 80 %)",
-  "hinweis": "Areal (Art. 23–27): ausser K und W1; Fachgutachten nötig; Nutzungsverschiebung ±10 %; keine VG-/FH-/Längenerhöhung. Art. 34: W1 ohne anrechenbares UG AZ 30 %. Dachaufbauten Art. 39 Abs. 4, Attika-Rückversetzung Art. 40."
+  "hinweis": "Areal (Art. 23–27): ausser K und W1; Fachgutachten nötig; Nutzungsverschiebung ±10 %; keine VG-/FH-/Längenerhöhung. Art. 34: W1 ohne anrechenbares UG AZ 30 %. Dachaufbauten Art. 39 Abs. 4, Attika-Rückversetzung Art. 40.",
+  "rechtsstand": "teilweise"
  },
  "wetzikon": {
   "name": "Wetzikon",
@@ -1703,7 +1712,8 @@
   ],
   "areal_bonus_rel": 0.1,
   "areal_laenge": "frei",
-  "hinweis": "Art. 8 Abs. 2: Aufteilung auf Dach/Attika/UG/Vollgeschosse frei innerhalb der Fassadenhöhen. Art. 10 Abs. 2: geschlossene Bauweise Gesamtlänge bis +10 m (nicht W1.3 A/B). Art. 8 Abs. 3: dauernd gewerblich genutzte Gebäudeteile mit giebelseitiger FH ≤ 5.0 m: nur kleiner Grenzabstand. Art. 33 Areal: Bonus +10 % nur bei max. 50 % fossiler Energie, Heizwärmebedarf ≤ 90 %, Rad-/Fusswegnetz (+5 % bei ≤ 70 % und ohne fossil); Antrag bezeichnet diese Bedingungen als überholt. Art. 44 Abs. 2 wurde auf Wunsch des Kantons gestrichen; Festsetzungsfassung 24.4.2025 nicht gesehen."
+  "hinweis": "Art. 8 Abs. 2: Aufteilung auf Dach/Attika/UG/Vollgeschosse frei innerhalb der Fassadenhöhen. Art. 10 Abs. 2: geschlossene Bauweise Gesamtlänge bis +10 m (nicht W1.3 A/B). Art. 8 Abs. 3: dauernd gewerblich genutzte Gebäudeteile mit giebelseitiger FH ≤ 5.0 m: nur kleiner Grenzabstand. Art. 33 Areal: Bonus +10 % nur bei max. 50 % fossiler Energie, Heizwärmebedarf ≤ 90 %, Rad-/Fusswegnetz (+5 % bei ≤ 70 % und ohne fossil); Antrag bezeichnet diese Bedingungen als überholt. Art. 44 Abs. 2 wurde auf Wunsch des Kantons gestrichen; Festsetzungsfassung 24.4.2025 nicht gesehen.",
+  "rechtsstand": "festgesetzt"
  },
  "grueningen": {
   "name": "Grüningen",
@@ -1787,7 +1797,8 @@
   "areal_bonus_rel": 0.1,
   "areal_laenge": "+10",
   "pp_regel": "Art. 41: 1 PP je 80 m2 mGF je Wohneinheit, EFH min. 2; Besucher +10 % bei MFH, min. 1",
-  "hinweis": "Art. 33 Abs. 7: mind. 80 % der zulässigen Ausnützung realisieren. Abs. 3: Anbauten (§ 2a ABV) zählen nur zur Hälfte zur Gebäudelänge; Abs. 4: Mehrlängenzuschlag 1/4 nur bei Unterschreitung des Gebäudeabstands per Nachbarvereinbarung. Art. 35: Dachaufbauten nur bei Giebeldächern ≥ 25°, Quergiebel ≤ 1/2 Fassadenlänge. Art. 36 Areal: Abstände zu Nachbarn zonengemäss; +1/10 weiterer Bonus für ökologische Projekte (§ 10a EnerG +10 % besser). K1/Weiler: keine Neubauten (Art. 11/29). Art. 45: Gewerbe-Erleichterung."
+  "hinweis": "Art. 33 Abs. 7: mind. 80 % der zulässigen Ausnützung realisieren. Abs. 3: Anbauten (§ 2a ABV) zählen nur zur Hälfte zur Gebäudelänge; Abs. 4: Mehrlängenzuschlag 1/4 nur bei Unterschreitung des Gebäudeabstands per Nachbarvereinbarung. Art. 35: Dachaufbauten nur bei Giebeldächern ≥ 25°, Quergiebel ≤ 1/2 Fassadenlänge. Art. 36 Areal: Abstände zu Nachbarn zonengemäss; +1/10 weiterer Bonus für ökologische Projekte (§ 10a EnerG +10 % besser). K1/Weiler: keine Neubauten (Art. 11/29). Art. 45: Gewerbe-Erleichterung.",
+  "rechtsstand": "in_kraft"
  },
  "pfaeffikon": {
   "name": "Pfäffikon ZH",
@@ -1871,7 +1882,8 @@
   "dachaufbauten": 0.3333333333333333,
   "areal_zonen": [],
   "areal": "Die BZO enthält keine Arealüberbauungs-Bestimmungen; ob § 69 PBG unmittelbar gilt, ist nicht belegt",
-  "hinweis": "Art. 28: Wohnen min. 66 % der realisierten Baumasse in den Wohnzonen; BMZ +0.1 (W1.25–W2.2) bzw. +0.2 (W2.7) für verglaste Balkone; Abs. 3: BMZ +1/10 bei Raumhöhen > 2.40 m in Gewerbe-EG an Kempttalstrasse/Hochstrasse. Parkplätze: Parkplatz-Verordnung (nicht im Text)."
+  "hinweis": "Art. 28: Wohnen min. 66 % der realisierten Baumasse in den Wohnzonen; BMZ +0.1 (W1.25–W2.2) bzw. +0.2 (W2.7) für verglaste Balkone; Abs. 3: BMZ +1/10 bei Raumhöhen > 2.40 m in Gewerbe-EG an Kempttalstrasse/Hochstrasse. Parkplätze: Parkplatz-Verordnung (nicht im Text).",
+  "rechtsstand": "teilweise"
  },
  "seegraeben": {
   "name": "Seegräben",
@@ -1927,6 +1939,7 @@
     "hinweis": "Art. 31: BMZ gilt für Hauptgebäude + besondere Gebäude; Wohnen max. 60 % des oberirdisch umbauten Raums; mässig störende Betriebe, keine verkehrsintensiven Einrichtungen; Gebiet Aathal: Gebäude-/Gesamthöhe 21.5 m.",
     "artikel": "Art. 28, 31"
    }
-  }
+  },
+  "rechtsstand": "in_kraft"
  }
 }

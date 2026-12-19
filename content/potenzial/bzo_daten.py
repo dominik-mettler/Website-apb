@@ -23,6 +23,7 @@ Neue Felder (Gemeinde-Ebene; in einer Zone unter gleichem Namen überschreibbar;
   kleinbauten_bmz      BMZ-Zuschlag für Klein-/Anbauten/besondere Gebäude
   mindest_az_anteil    Mindestausnützung als Anteil der zulässigen AZ
   dachaufbauten        max. Anteil der Fassadenlänge für Dachaufbauten
+  rechtsstand          'in_kraft' | 'festgesetzt' | 'teilweise' | 'pruefen' (siehe BZO-FORMAT.md)
   pp_regel             Pflichtparkplätze (Kurztext mit Artikel); ug_wohnen = Text zu Wohnnutzung im Untergeschoss
 Ausgabe: python3 content/potenzial/bzo_daten.py -> content/potenzial/bzo.json + assets/data/bzo.json
 """
@@ -392,6 +393,12 @@ G['seegraeben'] = {'name': 'Seegräben', 'stand': 'BZO vom 1.7.1997, nachgeführ
     'W 1.8': {'bmz': 1.8, 'gh': 7.5, 'laenge': 40, 'ga_k': 5, 'areal_min': 3000, 'hinweis': 'Gebiet Chnebler: Firsthöhe max. 4 m.', 'artikel': 'Art. 28'},
     'WG 3.0': {'bmz': 3.0, 'gh': 17.5, 'gesamthoehe': 17.5, 'laenge': 40, 'ga_k': 5, 'gewerbe': True, 'wohnanteil_max': 0.6, 'areal_min': 3000,
                'hinweis': 'Art. 31: BMZ gilt für Hauptgebäude + besondere Gebäude; Wohnen max. 60 % des oberirdisch umbauten Raums; mässig störende Betriebe, keine verkehrsintensiven Einrichtungen; Gebiet Aathal: Gebäude-/Gesamthöhe 21.5 m.', 'artikel': 'Art. 28, 31'}}}
+
+# Rechtsstand (§§ 234 f. PBG): 'in_kraft' | 'festgesetzt' (nicht genehmigt: wirkt nur einschränkend) | 'teilweise' (Teile nicht genehmigt) | 'pruefen' (Stand nicht belegt)
+for _k, _r in {'uster': 'festgesetzt', 'gossau': 'in_kraft', 'volketswil': 'in_kraft', 'greifensee': 'pruefen', 'schwerzenbach': 'in_kraft',
+               'faellanden': 'in_kraft', 'moenchaltorf': 'pruefen', 'egg': 'pruefen', 'maur': 'teilweise', 'wetzikon': 'festgesetzt',
+               'grueningen': 'in_kraft', 'pfaeffikon': 'teilweise', 'seegraeben': 'in_kraft'}.items():
+    G[_k]['rechtsstand'] = _r
 
 if __name__ == '__main__':
     out = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'bzo.json')
