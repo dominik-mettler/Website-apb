@@ -18,7 +18,7 @@ ALT = {'313-gbw': 29, '308-mzu': 8, '292-mlw': 14, '289-mtf': 2, '281-mzv': 15, 
        '254-mad': 7, '241-mrn': 8, '180-mwu': 13, '304-sth': 11, '306-gzm': 6}
 W, H, SS = 2400, 1600, 2
 FONT = '/usr/share/fonts/opentype/inter/Inter-Medium.otf'
-NACHBAR, NACHBAR_L, PROJEKT, STRASSE_L, WASSER = (222, 222, 222), (110, 110, 110), (40, 40, 40), (150, 150, 150), (236, 236, 236)
+PROJEKT = (20, 20, 20)
 
 def get(u): return json.load(urllib.request.urlopen(u, context=CTX, timeout=90))
 
@@ -43,7 +43,39 @@ def gwr_punkt(egid):
         {'layer': 'ch.bfs.gebaeude_wohnungs_register', 'searchText': egid, 'searchField': 'egid', 'returnGeometry': 'true', 'contains': 'false', 'sr': '2056'})
     g = get(u)['results'][0]['geometry']; return g['x'], g['y']
 
-def zeichne(pid, egids, vol, auswahl):
+# Gestaltungsvarianten (Grauwerte auf Weiss; die Website zeigt Pläne invertiert, hell auf dunkel)
+STILE = {
+    'A': dict(name='Linie', nb_fill=None, nb_line=(80, 80, 80), nb_w=1.6, str_w=1.0, wasser=(236, 236, 236), wald=(246, 246, 246), parz=None, schatten=None),
+    'B': dict(name='Grauwert', nb_fill=(214, 214, 214), nb_line=(120, 120, 120), nb_w=1.2, str_w=1.0, wasser=(232, 232, 232), wald=(242, 242, 242), parz=None, schatten=(232, 232, 232)),
+    'C': dict(name='Schwarzplan', nb_fill=(150, 150, 150), nb_line=None, nb_w=0, str_w=0, wasser=(226, 226, 226), wald=(240, 240, 240), parz=(214, 214, 214), schatten=None),
+}
+STIL = 'B'
+RAND = 70
+
+def resf(e0, n0, e1, n1):
+    q = {'SERVICE': 'WFS', 'VERSION': '2.0.0', 'REQUEST': 'GetFeature', 'TYPENAMES': 'ms:RESF', 'SRSNAME': 'EPSG:2056',
+         'BBOX': f'{e0},{n0},{e1},{n1},EPSG:2056', 'OUTPUTFORMAT': 'geojson', 'COUNT': '3000'}
+    return get('https://geodienste.ch/db/av_0/deu?' + urllib.parse.urlencode(q))['features']
+
+def innen(r, x, y):
+    c = False
+    for i in range(len(r)):
+        (x1, y1), (x2, y2) = r[i - 1][:2], r[i][:2]
+        if (y1 > y) != (y2 > y) and x < (x2 - x1) * (y - y1) / (y2 - y1) + x1: c = not c
+    return c
+
+def strich(d, pts, farbe, w, an, aus):              # gestrichelte Linie entlang eines Rings
+    pts = pts + pts[:1]; rest, zeichnen = an, True
+    for (x1, y1), (x2, y2) in zip(pts, pts[1:]):
+        L = math.hypot(x2 - x1, y2 - y1); t = 0
+        while t < L:
+            s = min(rest, L - t); a, b = t / L, (t + s) / L
+            if zeichnen: d.line([(x1 + (x2 - x1) * a, y1 + (y2 - y1) * a), (x1 + (x2 - x1) * b, y1 + (y2 - y1) * b)], fill=farbe, width=w)
+            t += s; rest -= s
+            if rest <= 0: zeichnen = not zeichnen; rest = an if zeichnen else aus
+
+def zeichne(pid, egids, vol, auswahl, stil=None, ziel=None):
+    S = STILE[stil or STIL]
     if auswahl:
         pt = [gwr_punkt(e) for e in egids]; e0, n0 = sum(p[0] for p in pt) / len(pt), sum(p[1] for p in pt) / len(pt)
         cs = [p for f in lcsf(e0 - 200, n0 - 200, e0 + 200, n0 + 200) if str(f['properties'].get('GWR_EGID') or '') in egids
@@ -51,48 +83,69 @@ def zeichne(pid, egids, vol, auswahl):
     else: cs = [wgs_lv95(x, y) for t in vol for x, y in t['ring']]
     ce, cn = (min(c[0] for c in cs) + max(c[0] for c in cs)) / 2, (min(c[1] for c in cs) + max(c[1] for c in cs)) / 2
     ausd = max(max(c[0] for c in cs) - min(c[0] for c in cs), (max(c[1] for c in cs) - min(c[1] for c in cs)) * 1.5)
-    breite = max(260, min(700, ausd * 4.5))          # Meter über die Bildbreite
+    breite = max(220, min(600, ausd * 4))            # Meter über die Bildbreite
     hoehe = breite * H / W
-    feats = lcsf(ce - breite * .6, cn - hoehe * .6, ce + breite * .6, cn + hoehe * .6)
+    bb = (ce - breite * .6, cn - hoehe * .6, ce + breite * .6, cn + hoehe * .6)
+    feats, parz = lcsf(*bb), resf(*bb)
+    hmap = {str(t.get('egid')): t.get('h', 9) for t in vol}
     k = W * SS / breite
     def px(pt): return ((pt[0] - ce) * k + W * SS / 2, (cn - pt[1]) * k + H * SS / 2)
     im = Image.new('RGB', (W * SS, H * SS), 'white'); d = ImageDraw.Draw(im)
     lw = lambda m: max(1, round(m * SS))
-    gef = set()
-    for f in feats:                                   # Gewässer und Strassen zuerst
+    geb = [(str(f['properties'].get('GWR_EGID') or ''), rg) for f in feats if f['properties'].get('Art') == 'Gebaeude' for rg in ringe(f['geometry'])]
+    proj = [(e, rg) for e, rg in geb if e in egids]
+    for f in feats:                                   # Flächen: Wald, Gewässer
         art = f['properties'].get('Art') or ''
+        farbe = S['wasser'] if art.startswith('Gewaesser') or art == 'Wasserbecken' else S['wald'] if art in ('geschlossener_Wald', 'uebrige_bestockte') else None
+        if farbe:
+            for rg in ringe(f['geometry']): d.polygon([px(p) for p in rg[0]], fill=farbe)
+    if S['parz']:
+        for f in parz:
+            for rg in ringe(f['geometry']): d.polygon([px(p) for p in rg[0]], outline=S['parz'], width=lw(0.8))
+    if S['str_w']:
+        for f in feats:
+            if (f['properties'].get('Art') or '') in ('Strasse_Weg', 'Trottoir', 'Verkehrsinsel', 'Bahn'):
+                for rg in ringe(f['geometry']): d.polygon([px(p) for p in rg[0]], outline=(165, 165, 165), width=lw(S['str_w']))
+    if S['schatten']:                                 # Schlagschatten nach Südost, Länge aus der GWR-Höhe
+        for e, rg in proj:
+            h = hmap.get(e, 9) * 0.35
+            for i in range(1, 13):
+                o = h * i / 12; d.polygon([px((p[0] + o, p[1] - o)) for p in rg[0]], fill=S['schatten'])
+    for e, rg in geb:
+        if e in egids: continue
+        d.polygon([px(p) for p in rg[0]], fill=S['nb_fill'], outline=S['nb_line'], width=lw(S['nb_w']) if S['nb_line'] else 0)
+        for loch in rg[1:]: d.polygon([px(p) for p in loch], fill='white', outline=S['nb_line'], width=lw(S['nb_w']) if S['nb_line'] else 0)
+    mitte = [(sum(p[0] for p in rg[0]) / len(rg[0]), sum(p[1] for p in rg[0]) / len(rg[0])) for e, rg in proj]
+    for f in parz:                                    # Parzelle(n) des Projekts fein gestrichelt
         for rg in ringe(f['geometry']):
-            if art.startswith('Gewaesser'): d.polygon([px(p) for p in rg[0]], fill=WASSER)
-            elif art in ('Strasse_Weg', 'Trottoir', 'Verkehrsinsel', 'Bahn'): d.polygon([px(p) for p in rg[0]], outline=STRASSE_L, width=lw(1.6))
-    for f in feats:
-        if f['properties'].get('Art') != 'Gebaeude': continue
-        eg = str(f['properties'].get('GWR_EGID') or ''); proj = eg in egids
-        if proj: gef.add(eg)
-        for rg in ringe(f['geometry']):
-            d.polygon([px(p) for p in rg[0]], fill=PROJEKT if proj else NACHBAR, outline=PROJEKT if proj else NACHBAR_L, width=lw(1.4))
-            for loch in rg[1:]: d.polygon([px(p) for p in loch], fill='white', outline=NACHBAR_L, width=lw(1.4))
-    if not gef:                                        # ohne EGID-Treffer: Umriss aus volumen.json
-        for t in vol: d.polygon([px(wgs_lv95(*p)) for p in t['ring']], fill=PROJEKT, outline=PROJEKT, width=lw(1.4))
+            if any(innen(rg[0], x, y) for x, y in mitte): strich(d, [px(p) for p in rg[0]], (40, 40, 40), lw(2.2), 9 * SS, 6 * SS)
+    for e, rg in proj:
+        d.polygon([px(p) for p in rg[0]], fill=PROJEKT, outline=PROJEKT, width=lw(2))
+        for loch in rg[1:]: d.polygon([px(p) for p in loch], fill='white', outline=PROJEKT, width=lw(2))
+    if not proj:                                       # ohne EGID-Treffer: Umriss aus volumen.json
+        for t in vol: d.polygon([px(wgs_lv95(*p)) for p in t['ring']], fill=PROJEKT, outline=PROJEKT, width=lw(2))
     im = im.resize((W, H), Image.LANCZOS); d = ImageDraw.Draw(im)
-    fnt = ImageFont.truetype(FONT, 30)
-    # Nordpfeil (Raster ist nordorientiert, LV95)
-    x0, y0, L = W - 150, H - 330, 120
-    d.line([(x0, y0 + L), (x0, y0)], fill=(30, 30, 30), width=3)
-    d.polygon([(x0, y0 - 8), (x0 - 22, y0 + 46), (x0, y0 + 34)], fill=(30, 30, 30))
-    d.polygon([(x0, y0 - 8), (x0 + 22, y0 + 46), (x0, y0 + 34)], outline=(30, 30, 30), fill='white', width=3)
-    tw = d.textlength('N', font=fnt); d.text((x0 - tw / 2, y0 - 56), 'N', font=fnt, fill=(30, 30, 30))
-    # Massstabsbalken: 4 Felder à 10/20/25/50 m, je nach Ausschnitt
-    feld = next(s for s in (10, 20, 25, 50) if s * W / breite >= 70)
-    fw = feld * W / breite; bx, by, bh = W - 210 - 4 * fw, H - 120, 16
-    for i in range(4):
-        d.rectangle([bx + i * fw, by, bx + (i + 1) * fw, by + bh], fill=(30, 30, 30) if i % 2 == 0 else 'white', outline=(30, 30, 30), width=2)
-    for i in (0, 2, 4):
-        z = str(i * feld); d.text((bx + i * fw - d.textlength(z, font=fnt) / 2, by - 46), z, font=fnt, fill=(30, 30, 30))
-    d.text((bx + 4 * fw + d.textlength(str(4 * feld), font=fnt) / 2 + 10, by - 46), 'm', font=fnt, fill=(30, 30, 30))
+    for r in ((0, 0, W, RAND), (0, H - RAND, W, H), (0, 0, RAND, H), (W - RAND, 0, W, H)): d.rectangle(r, fill='white')
+    d.rectangle((RAND, RAND, W - RAND, H - RAND), outline=(60, 60, 60), width=2)
+    fnt, ink = ImageFont.truetype(FONT, 52), (30, 30, 30)
+    # Nordpfeil und Massstab in einem weissen Feld unten rechts (für 375 px gross genug)
+    feld = next(s for s in (10, 20, 25, 50) if s * W / breite >= 90); fw = feld * W / breite
+    x1, y1 = W - RAND - 60, H - RAND - 60
+    bx = x1 - 170 - 2 * fw
+    d.rectangle((bx - 50, y1 - 230, x1 + 20, H - RAND - 2), fill='white')
+    for i in range(2):
+        d.rectangle([bx + i * fw, y1 - 22, bx + (i + 1) * fw, y1], fill=ink if i == 0 else 'white', outline=ink, width=3)
+    d.text((bx - d.textlength('0', font=fnt) / 2, y1 - 92), '0', font=fnt, fill=ink)
+    z = '%d m' % (2 * feld); d.text((bx + 2 * fw - d.textlength(str(2 * feld), font=fnt) / 2, y1 - 92), z, font=fnt, fill=ink)
+    ax = x1 - 40
+    d.polygon([(ax, y1 - 200), (ax - 30, y1 - 40), (ax, y1 - 70)], fill=ink)
+    d.polygon([(ax, y1 - 200), (ax + 30, y1 - 40), (ax, y1 - 70)], fill='white', outline=ink, width=3)
+    d.text((ax - d.textlength('N', font=fnt) / 2, y1 - 30), 'N', font=fnt, fill=ink)
+    if ziel: im.save(ziel); return {e for e, _ in proj}, round(breite)
     out = os.path.join(R, 'assets/img/projects', pid)
     im.save(os.path.join(out, 'situation.webp'), 'WEBP', quality=90, method=6)
     s = im.copy(); s.thumbnail((1200, 800), Image.LANCZOS); s.save(os.path.join(out, 'situation-s.webp'), 'WEBP', quality=88, method=6)
-    return gef, round(breite)
+    return {e for e, _ in proj}, round(breite)
 
 def main(ids):
     vol = json.load(open(os.path.join(R, 'content/volumen.json')))
@@ -101,7 +154,8 @@ def main(ids):
     for pid in ids or sorted(ALT):
         if pid not in vol: print('–', pid, 'kein Volumen'); continue
         egids = {str(e) for e in extra[pid]} if pid in extra else {str(t['egid']) for t in vol[pid] if t.get('egid')}
-        gef, b = zeichne(pid, egids, vol[pid], pid in extra)
+        ziel = os.environ.get('VARIANTE')                  # Vorschau: VARIANTE=A|B|C -> varianten/plaene/
+        gef, b = zeichne(pid, egids, vol[pid], pid in extra, ziel and ziel[0], ziel and os.path.join(R, 'varianten/plaene', 'var-%s-%s.png' % (ziel[0], pid)))
         print('✓', pid, 'Breite %d m' % b, 'EGID gefunden:', sorted(gef), 'fehlt:', sorted(egids - gef))
 
 if __name__ == '__main__':
