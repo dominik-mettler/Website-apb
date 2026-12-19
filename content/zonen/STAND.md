@@ -4,7 +4,7 @@ Erzeugt von `tools/zonen_stand.py`. Reihenfolge: apb-Orte und Nachbarn, Bezirke 
 
 Status: **geprüft** = Abstände/Längen aus BZO-Text mit Seitenbeleg (`tools/zonen_belege_pruefen.py`) und Stichprobe ok · **erfasst** = Kennwerte aus dem kantonalen Datensatz (Dichte, Geschosse, Höhen; keine Abstände/Längen) · **unsicher** = abweichende Werte im Datensatz oder Stichprobe ohne Treffer · **fehlt** = keine Dichte.
 
-Zählung: erfasst 86, fehlt 4, geprüft 47, unsicher 23
+Zählung: erfasst 74, fehlt 4, geprüft 62, unsicher 20
 
 | Gemeinde | Bezirk | Status | Daten | Wohnzonen mit Dichte | mit Abstand | unsicher | Stichprobe | Quelle | Laufend |
 |---|---|---|---|---|---|---|---|---|---|
@@ -57,13 +57,13 @@ Zählung: erfasst 86, fehlt 4, geprüft 47, unsicher 23
 | Wila | Pfäffikon | **geprüft** | kt+bzo | 7/8 | 8 | 0 | 2/2 | [Bauordnung Gemeinde Wila (Stand 27.3.2013)](https://oerebdocs.zh.ch/getDoc?docid=12843) | Teilrevision Nutzungsplanung (Genehmigung, 13.11.2026); Teilrevision BZO Windenergie (Fest |
 | Wildberg | Pfäffikon | **geprüft** | kt+bzo | 2/3 | 3 | 0 | 2/2 | [Bauordnung Gemeinde Wildberg (Stand 09.08.2005)](https://oerebdocs.zh.ch/getDoc?docid=12824) | Teilrevision Nutzungsplanung (Festsetzung, 24.6.2026) |
 | Wangen-Brüttisellen | Uster | **geprüft** | kt+bzo | 8/9 | 9 | 0 | 2/2 | [Bauordnung Gemeinde Wangen-Brüttisellen (Stand 15.03.2022)](https://oerebdocs.zh.ch/getDoc?docid=2147) | BZO Teilrevision und IVHB (Festsetzung vom 17.03.2026) (Festsetzung, 17.3.2026) |
-| Aeugst am Albis | Affoltern | **unsicher** | kt | 4/4 | 0 | 1 | 2/2 | [Bauordnung Gemeinde Aeugst am Albis (Stand 14.02.2026)](https://oerebdocs.zh.ch/getDoc?docid=10087) | Teilrev. BZO MWA (Festsetzung vom 09.06.2026) (Festsetzung, 30.1.2026) |
-| Affoltern am Albis | Affoltern | **erfasst** | kt | 10/11 | 0 | 0 | 2/2 | [Bauordnung Stadt Affoltern am Albis (Stand 1. November 2025)](https://oerebdocs.zh.ch/getDoc?docid=9361) | Kantonale Nutzungszonen / Statische Waldgrenzen (Festsetzung, 13.11.2026) |
-| Hausen am Albis | Affoltern | **erfasst** | kt | 8/8 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Hausen am Albis (Stand 09.05.2020)](https://oerebdocs.zh.ch/getDoc?docid=9363) | Kant. Nutzungszonen / Stat. WaG (OeA 10.07. - 08.09.2026) (Vorpruefung / oeffentliche Aufl |
-| Hedingen | Affoltern | **unsicher** | kt | 7/10 | 0 | 1 | 2/2 | [Bauordnung Gemeinde Hedingen (Stand 6. Juli 2024)](https://oerebdocs.zh.ch/getDoc?docid=9374) | Teilrevision Kant. Nutzungszonen / Stat. WaG (OeA 20.02. - 21.04.2026) (Vorpruefung / oeff |
-| Kappel am Albis | Affoltern | **erfasst** | kt | 1/4 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Kappel am Albis (Stand 27. April 2019)](https://oerebdocs.zh.ch/getDoc?docid=9942) | Kant. Nutzungszonen / Stat. WaG (OeA 30.10. - 29.12.2026) (Vorpruefung / oeffentliche Aufl |
-| Knonau | Affoltern | **erfasst** | kt | 6/6 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Knonau (Stand 25.02.2013)](https://oerebdocs.zh.ch/getDoc?docid=9938) | Genehmigung vom 4. November 2026 (Teilrevision BZO IVHB) (Genehmigung, 4.11.2026) |
-| Maschwanden | Affoltern | **erfasst** | kt | 1/1 | 0 | 0 | 1/1 | [Bauordnung Gemeinde Maschwanden (Stand 12.06.2025)](https://oerebdocs.zh.ch/getDoc?docid=9365) |  |
+| Aeugst am Albis | Affoltern | **geprüft** | kt+bzo | 4/4 | 4 | 0 | 2/2 | [Bauordnung Gemeinde Aeugst am Albis (Stand 14.02.2026)](https://oerebdocs.zh.ch/getDoc?docid=10087) | Teilrev. BZO MWA (Festsetzung vom 09.06.2026) (Festsetzung, 30.1.2026) |
+| Affoltern am Albis | Affoltern | **geprüft** | kt+bzo | 10/11 | 11 | 0 | 2/2 | [Bauordnung Stadt Affoltern am Albis (Stand 1. November 2025)](https://oerebdocs.zh.ch/getDoc?docid=9361) | Kantonale Nutzungszonen / Statische Waldgrenzen (Festsetzung, 13.11.2026) |
+| Hausen am Albis | Affoltern | **geprüft** | kt+bzo | 8/8 | 8 | 0 | 2/2 | [Bauordnung Gemeinde Hausen am Albis (Stand 09.05.2020)](https://oerebdocs.zh.ch/getDoc?docid=9363) | Kant. Nutzungszonen / Stat. WaG (OeA 10.07. - 08.09.2026) (Vorpruefung / oeffentliche Aufl |
+| Hedingen | Affoltern | **geprüft** | kt+bzo | 7/10 | 8 | 1 | 2/2 | [Bauordnung Gemeinde Hedingen (Stand 6. Juli 2024)](https://oerebdocs.zh.ch/getDoc?docid=9374) | Teilrevision Kant. Nutzungszonen / Stat. WaG (OeA 20.02. - 21.04.2026) (Vorpruefung / oeff |
+| Kappel am Albis | Affoltern | **geprüft** | kt+bzo | 1/4 | 2 | 1 | 2/2 | [Bauordnung Gemeinde Kappel am Albis (Stand 27. April 2019)](https://oerebdocs.zh.ch/getDoc?docid=9942) | Kant. Nutzungszonen / Stat. WaG (OeA 30.10. - 29.12.2026) (Vorpruefung / oeffentliche Aufl |
+| Knonau | Affoltern | **geprüft** | kt+bzo | 6/6 | 6 | 0 | 2/2 | [Bauordnung Gemeinde Knonau (Stand 25.02.2013)](https://oerebdocs.zh.ch/getDoc?docid=9938) | Genehmigung vom 4. November 2026 (Teilrevision BZO IVHB) (Genehmigung, 4.11.2026) |
+| Maschwanden | Affoltern | **geprüft** | kt+bzo | 1/1 | 1 | 0 | 1/1 | [Bauordnung Gemeinde Maschwanden (Stand 12.06.2025)](https://oerebdocs.zh.ch/getDoc?docid=9365) |  |
 | Mettmenstetten | Affoltern | **unsicher** | kt | 7/10 | 0 | 1 | 2/2 | [Bauordnung Gemeinde Mettmenstetten (Stand 01.07.2026)](https://oerebdocs.zh.ch/getDoc?docid=10086) |  |
 | Obfelden | Affoltern | **unsicher** | kt | 9/9 | 0 | 7 | 2/2 | [Bauordnung Gemeinde Obfelden (Stand 01.01.2025)](https://oerebdocs.zh.ch/getDoc?docid=11878) |  |
 | Ottenbach | Affoltern | **erfasst** | kt | 4/5 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Ottenbach (Stand 31.01.2020)](https://oerebdocs.zh.ch/getDoc?docid=11874) | Teilrevision BZO MWA IVHB (Festsetzung vom 10.06.2026) (Festsetzung, 25.4.2025) |
@@ -132,15 +132,15 @@ Zählung: erfasst 86, fehlt 4, geprüft 47, unsicher 23
 | Stadel | Dielsdorf | **erfasst** | kt | 5/6 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Stadel (Stand 16.04.2011)](https://oerebdocs.zh.ch/getDoc?docid=8934) | Gesamtrevision Nutzungsplanung (Festsetzung vom 10.12.2025) (Festsetzung, 10.12.2025) |
 | Steinmaur | Dielsdorf | **erfasst** | kt | 4/6 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Steinmaur (Stand 08.05.1998)](https://oerebdocs.zh.ch/getDoc?docid=11847) | Geamtrevision Nutzungsplanung (Festsetzung, 10.11.2025) |
 | Weiach | Dielsdorf | **erfasst** | kt | 6/7 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Weiach (Stand 20.12.2016)](https://oerebdocs.zh.ch/getDoc?docid=11877) | Kantonale Nutzungszonen / Statische Waldgrenzen (Festsetzung, 16.11.2026) |
-| Aesch (ZH) | Dietikon | **erfasst** | kt | 6/7 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Aesch (Stand 27.10.2022)](https://oerebdocs.zh.ch/getDoc?docid=11612) |  |
-| Birmensdorf (ZH) | Dietikon | **erfasst** | kt | 7/8 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Birmensdof (Stand 10.10.2008)](https://oerebdocs.zh.ch/getDoc?docid=11617) | oeffentliche_Auflage (1 Flächen) |
-| Geroldswil | Dietikon | **erfasst** | kt | 7/7 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Geroldswil (Stand 20. August 2025)](https://oerebdocs.zh.ch/getDoc?docid=5392) |  |
+| Aesch (ZH) | Dietikon | **geprüft** | kt+bzo | 6/7 | 7 | 0 | 2/2 | [Bauordnung Gemeinde Aesch (Stand 27.10.2022)](https://oerebdocs.zh.ch/getDoc?docid=11612) |  |
+| Birmensdorf (ZH) | Dietikon | **geprüft** | kt+bzo | 7/8 | 8 | 0 | 2/2 | [Bauordnung Gemeinde Birmensdof (Stand 10.10.2008)](https://oerebdocs.zh.ch/getDoc?docid=11617) | oeffentliche_Auflage (1 Flächen) |
+| Geroldswil | Dietikon | **geprüft** | kt+bzo | 7/7 | 7 | 0 | 2/2 | [Bauordnung Gemeinde Geroldswil (Stand 20. August 2025)](https://oerebdocs.zh.ch/getDoc?docid=5392) |  |
 | Oberengstringen | Dietikon | **geprüft** | kt+bzo | 10/12 | 11 | 0 | 2/2 | [Bauordnung Gemeinde Oberengstringen (Stand 05.11.2022)](https://oerebdocs.zh.ch/getDoc?docid=12152) |  |
-| Oetwil an der Limmat | Dietikon | **erfasst** | kt | 7/7 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Oetwil an der Limmat (Stand 09. März 2021)](https://oerebdocs.zh.ch/getDoc?docid=5057) |  |
-| Uitikon | Dietikon | **erfasst** | kt | 8/9 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Uitikon (Stand 28.04.2022)](https://oerebdocs.zh.ch/getDoc?docid=11881) | Kant. Nutzungszonen / Stat. WaG (OeA 10.07. - 08.09.2026) (Vorpruefung / oeffentliche Aufl |
-| Unterengstringen | Dietikon | **erfasst** | kt | 8/8 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Unterengstringen (Stand 28. Oktober 2011)](https://oerebdocs.zh.ch/getDoc?docid=5059) | Gesamtrevision Nutzungsplanung (Genehmigung, 27.10.2026) |
-| Urdorf | Dietikon | **unsicher** | kt | 10/10 | 0 | 3 | 2/2 | [Bauordnung Gemeinde Urdorf (Stand 21. Nov. 2024)](https://oerebdocs.zh.ch/getDoc?docid=4025) | Gesamtrevision Nutzungsplanung (Festsetzung vom 17. Juni 2026) (Festsetzung, 17.6.2026) |
-| Weiningen (ZH) | Dietikon | **erfasst** | kt | 4/5 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Weiningen (Stand 9. Mai 2023)](https://oerebdocs.zh.ch/getDoc?docid=5050) |  |
+| Oetwil an der Limmat | Dietikon | **geprüft** | kt+bzo | 7/7 | 7 | 0 | 2/2 | [Bauordnung Gemeinde Oetwil an der Limmat (Stand 09. März 2021)](https://oerebdocs.zh.ch/getDoc?docid=5057) |  |
+| Uitikon | Dietikon | **geprüft** | kt+bzo | 8/9 | 8 | 0 | 2/2 | [Bauordnung Gemeinde Uitikon (Stand 28.04.2022)](https://oerebdocs.zh.ch/getDoc?docid=11881) | Kant. Nutzungszonen / Stat. WaG (OeA 10.07. - 08.09.2026) (Vorpruefung / oeffentliche Aufl |
+| Unterengstringen | Dietikon | **geprüft** | kt+bzo | 8/8 | 7 | 0 | 2/2 | [Bauordnung Gemeinde Unterengstringen (Stand 28. Oktober 2011)](https://oerebdocs.zh.ch/getDoc?docid=5059) | Gesamtrevision Nutzungsplanung (Genehmigung, 27.10.2026) |
+| Urdorf | Dietikon | **geprüft** | kt+bzo | 10/10 | 8 | 0 | 2/2 | [Bauordnung Gemeinde Urdorf (Stand 21. Nov. 2024)](https://oerebdocs.zh.ch/getDoc?docid=4025) | Gesamtrevision Nutzungsplanung (Festsetzung vom 17. Juni 2026) (Festsetzung, 17.6.2026) |
+| Weiningen (ZH) | Dietikon | **geprüft** | kt+bzo | 4/5 | 5 | 0 | 2/2 | [Bauordnung Gemeinde Weiningen (Stand 9. Mai 2023)](https://oerebdocs.zh.ch/getDoc?docid=5050) |  |
 | Adliswil | Horgen | **geprüft** | kt+bzo | 8/9 | 8 | 2 | 2/2 | [Bauordnung Stadt Adliswil (Stand 1. Juni 2024)](https://oerebdocs.zh.ch/getDoc?docid=7535) | Kantonale Nutzungszonen / Statische Waldgrenzen (Festsetzung, 19.10.2026); Teilrevision BZ |
 | Horgen | Horgen | **geprüft** | kt+bzo | 20/24 | 23 | 1 | 2/2 | [Bauordnung Gemeinde Horgen (nachgeführt bis 05.06.2023)](https://oerebdocs.zh.ch/getDoc?docid=1101) | Teilrevision Zufahrt Vorderi Höchi (Festsetzung, 11.9.2025) |
 | Kilchberg (ZH) | Horgen | **geprüft** | kt+bzo | 8/9 | 9 | 0 | 2/2 | [Bauordnung Gemeinde Kilchberg vom 18. Februar 2015](https://oerebdocs.zh.ch/getDoc?docid=1184) | Gesamtrevision Nutzungsplanung (Festsetzung) |

@@ -1,0 +1,151 @@
+{
+ "bfs": 4,
+ "name": "Hausen am Albis",
+ "modus": "ergaenzen",
+ "docid": 9363,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=9363",
+ "stand": "Bau- und Zonenordnung Hausen am Albis vom 17.12.1994, teilrevidiert 22.3.2012 (Genehmigung 21.11.2013), Stand 9.5.2020 (in Kraft; im PDF vorangestellte Teilrevisionen 2019/2020 betreffen Zoneneinteilung/Camping Türlersee, nicht die Grundmasse); altes Recht (Gebäudehöhe, Baumassenziffer).",
+ "artikel": "Ziff. 2.2.3, 3.1.1",
+ "grosser_abstand": "mindestens gegenüber einer Fassade (Ziff. 2.5 bzw. 3.2.1), auch strassenseitig möglich",
+ "areal": "",
+ "gewerbe_bonus": "",
+ "laufend": "Teilrevision Zonenplan (Genehmigung, docid 17058) sowie Kantonale Nutzungszonen / Statische Waldgrenzen (öffentliche Auflage 10.7.–8.9.2026, docid 17845) – nicht übernommen.",
+ "zonen": {
+  "KI": {
+   "bmz": 2.5,
+   "vg": 3,
+   "dg": 2,
+   "gh": 9,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "ga_g": 7,
+   "artikel": "Ziff. 2.2.3",
+   "seite": 20,
+   "beleg": "Für Hauptgebäude gelten folgende Grundmasse: Zone KI KII KW Vollgeschosse max. 3 2 2 Dachgeschosse max. 2 2 2 Baumassenziffer max. 2.5 2.0 2.0 Grenzabstand: kleiner Grundabstand min. 3.5m 3.5m 3.5m grosser Grundabstand min. 7.0m 7.0m 3.5m Gebäudehöhe max. 9.0m 7.5m 7.5m Gebäudelänge max. 30.0m 30.0m 30.0m",
+   "hinweis": "Gesamtlänge bei geschlossener Überbauung max. 40 m (Ziff. 2.4). Kein Mehrlängenzuschlag in der BZO. Grosser Grundabstand mindestens gegenüber einer Fassade (Ziff. 2.5); Kernzonenpläne können anderes festlegen."
+  },
+  "KII": {
+   "bmz": 2.0,
+   "vg": 2,
+   "dg": 2,
+   "gh": 7.5,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "ga_g": 7,
+   "artikel": "Ziff. 2.2.3",
+   "seite": 20,
+   "beleg": "Für Hauptgebäude gelten folgende Grundmasse: Zone KI KII KW Vollgeschosse max. 3 2 2 Dachgeschosse max. 2 2 2 Baumassenziffer max. 2.5 2.0 2.0 Grenzabstand: kleiner Grundabstand min. 3.5m 3.5m 3.5m grosser Grundabstand min. 7.0m 7.0m 3.5m Gebäudehöhe max. 9.0m 7.5m 7.5m Gebäudelänge max. 30.0m 30.0m 30.0m",
+   "hinweis": "Gesamtlänge bei geschlossener Überbauung max. 40 m (Ziff. 2.4). Kein Mehrlängenzuschlag in der BZO. Grosser Grundabstand mindestens gegenüber einer Fassade (Ziff. 2.5); Kernzonenpläne können anderes festlegen."
+  },
+  "KW": {
+   "bmz": 2.0,
+   "vg": 2,
+   "dg": 2,
+   "gh": 7.5,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "ga_g": 3.5,
+   "artikel": "Ziff. 2.2.3",
+   "seite": 20,
+   "beleg": "Für Hauptgebäude gelten folgende Grundmasse: Zone KI KII KW Vollgeschosse max. 3 2 2 Dachgeschosse max. 2 2 2 Baumassenziffer max. 2.5 2.0 2.0 Grenzabstand: kleiner Grundabstand min. 3.5m 3.5m 3.5m grosser Grundabstand min. 7.0m 7.0m 3.5m Gebäudehöhe max. 9.0m 7.5m 7.5m Gebäudelänge max. 30.0m 30.0m 30.0m",
+   "hinweis": "Gesamtlänge bei geschlossener Überbauung max. 40 m (Ziff. 2.4). Kein Mehrlängenzuschlag in der BZO. Grosser Grundabstand mindestens gegenüber einer Fassade (Ziff. 2.5); Kernzonenpläne können anderes festlegen. KW = Kernzone Weiler."
+  },
+  "W/1.2": {
+   "bmz": 1.2,
+   "gh": 6.0,
+   "firsthoehe": 7.0,
+   "laenge": 20,
+   "ga_k": 6,
+   "ga_g": 10,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "artikel": "Ziff. 3.1.1, 3.2.2",
+   "seite": [
+    34
+   ],
+   "beleg": "Für Hauptgebäude gelten folgende Grundmasse: Zone W/1.2 W/1.4 W/1.8 WG/2.0 WG/3.0 Baumassenziffer max. 1.2 1.4 1.8 2.0 3.0 Grenzabstand: kleiner Grundabstand min. 6.0m 6.0m 5.0m 5.0m 5.0m grosser Grundabstand min. 10.0m 10.0m 10.0m 10.0m 10.0m Gebäudelänge max. 20.0m 20.0m 30.0m 30.0m 30.0m Gesamtlänge max. 20.0m 20.0m 40.0m 40.0m 40.0m Gebäudehöhe max. 6.0m 6.0m 7.5m 7.5m 11.4m* Firsthöhe max. 7.0m 7.0m 7.0m 7.0m 4.0m Bei Fassaden von mehr als 20.0 m Länge ist der entsprechende Grundabstand um 1/5 der Mehrlänge zu erhöhen.",
+   "hinweis": "Geschosse frei im Rahmen der Gebäude- und Firsthöhe (Ziff. 3.1.1). Gesamtlänge (zusammengebaut) max. 20 m, mit Besonderem Gebäude +10 m (Ziff. 3.3). Mehrlängenzuschlag 1/5 der Mehrlänge ab 20 m Fassadenlänge. Grosser Grundabstand mindestens gegenüber einer Fassade (Ziff. 3.2.1)."
+  },
+  "W/1.4": {
+   "bmz": 1.4,
+   "gh": 6.0,
+   "firsthoehe": 7.0,
+   "laenge": 20,
+   "ga_k": 6,
+   "ga_g": 10,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "artikel": "Ziff. 3.1.1, 3.2.2",
+   "seite": [
+    34
+   ],
+   "beleg": "Für Hauptgebäude gelten folgende Grundmasse: Zone W/1.2 W/1.4 W/1.8 WG/2.0 WG/3.0 Baumassenziffer max. 1.2 1.4 1.8 2.0 3.0 Grenzabstand: kleiner Grundabstand min. 6.0m 6.0m 5.0m 5.0m 5.0m grosser Grundabstand min. 10.0m 10.0m 10.0m 10.0m 10.0m Gebäudelänge max. 20.0m 20.0m 30.0m 30.0m 30.0m Gesamtlänge max. 20.0m 20.0m 40.0m 40.0m 40.0m Gebäudehöhe max. 6.0m 6.0m 7.5m 7.5m 11.4m* Firsthöhe max. 7.0m 7.0m 7.0m 7.0m 4.0m Bei Fassaden von mehr als 20.0 m Länge ist der entsprechende Grundabstand um 1/5 der Mehrlänge zu erhöhen.",
+   "hinweis": "Geschosse frei im Rahmen der Gebäude- und Firsthöhe (Ziff. 3.1.1). Gesamtlänge (zusammengebaut) max. 20 m, mit Besonderem Gebäude +10 m (Ziff. 3.3). Mehrlängenzuschlag 1/5 der Mehrlänge ab 20 m Fassadenlänge. Grosser Grundabstand mindestens gegenüber einer Fassade (Ziff. 3.2.1)."
+  },
+  "W/1.8": {
+   "bmz": 1.8,
+   "gh": 7.5,
+   "firsthoehe": 7.0,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "artikel": "Ziff. 3.1.1, 3.2.2",
+   "seite": [
+    34
+   ],
+   "beleg": "Für Hauptgebäude gelten folgende Grundmasse: Zone W/1.2 W/1.4 W/1.8 WG/2.0 WG/3.0 Baumassenziffer max. 1.2 1.4 1.8 2.0 3.0 Grenzabstand: kleiner Grundabstand min. 6.0m 6.0m 5.0m 5.0m 5.0m grosser Grundabstand min. 10.0m 10.0m 10.0m 10.0m 10.0m Gebäudelänge max. 20.0m 20.0m 30.0m 30.0m 30.0m Gesamtlänge max. 20.0m 20.0m 40.0m 40.0m 40.0m Gebäudehöhe max. 6.0m 6.0m 7.5m 7.5m 11.4m* Firsthöhe max. 7.0m 7.0m 7.0m 7.0m 4.0m Bei Fassaden von mehr als 20.0 m Länge ist der entsprechende Grundabstand um 1/5 der Mehrlänge zu erhöhen.",
+   "hinweis": "Geschosse frei im Rahmen der Gebäude- und Firsthöhe (Ziff. 3.1.1). Gesamtlänge (zusammengebaut) max. 40 m, mit Besonderem Gebäude +10 m (Ziff. 3.3). Mehrlängenzuschlag 1/5 der Mehrlänge ab 20 m Fassadenlänge. Grosser Grundabstand mindestens gegenüber einer Fassade (Ziff. 3.2.1)."
+  },
+  "WG/2.0": {
+   "bmz": 2.0,
+   "gh": 7.5,
+   "firsthoehe": 7.0,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "artikel": "Ziff. 3.1.1, 3.2.2",
+   "seite": [
+    34
+   ],
+   "beleg": "Für Hauptgebäude gelten folgende Grundmasse: Zone W/1.2 W/1.4 W/1.8 WG/2.0 WG/3.0 Baumassenziffer max. 1.2 1.4 1.8 2.0 3.0 Grenzabstand: kleiner Grundabstand min. 6.0m 6.0m 5.0m 5.0m 5.0m grosser Grundabstand min. 10.0m 10.0m 10.0m 10.0m 10.0m Gebäudelänge max. 20.0m 20.0m 30.0m 30.0m 30.0m Gesamtlänge max. 20.0m 20.0m 40.0m 40.0m 40.0m Gebäudehöhe max. 6.0m 6.0m 7.5m 7.5m 11.4m* Firsthöhe max. 7.0m 7.0m 7.0m 7.0m 4.0m Bei Fassaden von mehr als 20.0 m Länge ist der entsprechende Grundabstand um 1/5 der Mehrlänge zu erhöhen.",
+   "gewerbe": true,
+   "hinweis": "Geschosse frei im Rahmen der Gebäude- und Firsthöhe (Ziff. 3.1.1). Gesamtlänge (zusammengebaut) max. 40 m, mit Besonderem Gebäude +10 m (Ziff. 3.3). Mehrlängenzuschlag 1/5 der Mehrlänge ab 20 m Fassadenlänge. Grosser Grundabstand mindestens gegenüber einer Fassade (Ziff. 3.2.1)."
+  },
+  "WG/3.0": {
+   "bmz": 3.0,
+   "gh": 11.4,
+   "firsthoehe": 4.0,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "artikel": "Ziff. 3.1.1, 3.2.2",
+   "seite": [
+    34
+   ],
+   "beleg": "Für Hauptgebäude gelten folgende Grundmasse: Zone W/1.2 W/1.4 W/1.8 WG/2.0 WG/3.0 Baumassenziffer max. 1.2 1.4 1.8 2.0 3.0 Grenzabstand: kleiner Grundabstand min. 6.0m 6.0m 5.0m 5.0m 5.0m grosser Grundabstand min. 10.0m 10.0m 10.0m 10.0m 10.0m Gebäudelänge max. 20.0m 20.0m 30.0m 30.0m 30.0m Gesamtlänge max. 20.0m 20.0m 40.0m 40.0m 40.0m Gebäudehöhe max. 6.0m 6.0m 7.5m 7.5m 11.4m* Firsthöhe max. 7.0m 7.0m 7.0m 7.0m 4.0m Bei Fassaden von mehr als 20.0 m Länge ist der entsprechende Grundabstand um 1/5 der Mehrlänge zu erhöhen.",
+   "gewerbe": true,
+   "hinweis": "Geschosse frei im Rahmen der Gebäude- und Firsthöhe (Ziff. 3.1.1). Gesamtlänge (zusammengebaut) max. 40 m, mit Besonderem Gebäude +10 m (Ziff. 3.3). Mehrlängenzuschlag 1/5 der Mehrlänge ab 20 m Fassadenlänge. Grosser Grundabstand mindestens gegenüber einer Fassade (Ziff. 3.2.1). Im Gebiet Rauchmatt darf die Gebäudehöhe die Kote 609 m ü.M. nicht übersteigen."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Wohnzone W (Gewerbeerlaubnis für mässig störende Betriebe) steht in der BZO-Zonenliste, ist im Kantonsdatensatz nicht vorhanden – nicht erfasst.",
+  "Wohnzonen: Gesamtlänge (zusammengebaute Häuser) nur im hinweis, nicht als eigenes Feld."
+ ]
+}

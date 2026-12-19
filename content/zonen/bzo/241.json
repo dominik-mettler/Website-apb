@@ -1,0 +1,162 @@
+{
+ "bfs": 241,
+ "name": "Aesch (ZH)",
+ "modus": "ergaenzen",
+ "docid": 11612,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=11612",
+ "stand": "Bau- und Zonenordnung Aesch ZH, Stand 27.10.2022 (in Kraft, Gesamtrevision; Genehmigung docid 14659). Fassadenhöhe nach IVHB.",
+ "artikel": "Art. 20",
+ "grosser_abstand": "gilt für die am meisten gegen Süden oder Westen gerichtete längere Gebäudeseite (Art. 20 Abs. 2)",
+ "areal": "",
+ "gewerbe_bonus": "",
+ "laufend": "",
+ "zonen": {
+  "W1A": {
+   "uez": 0.22,
+   "vg": 1,
+   "dg": 1,
+   "ug": 1,
+   "fh": 5.0,
+   "fh_giebel": 9.5,
+   "laenge": 20,
+   "ga_k": 6.0,
+   "ga_g": 12.0,
+   "mlz": [
+    0.2,
+    16
+   ],
+   "artikel": "Art. 20 / Art. 22",
+   "seite": [
+    16,
+    18
+   ],
+   "beleg": "Art. 20 Grundmasse: Vollgeschosse; Fassadenhöhe; giebelseitige Fassadenhöhe; Überbauungsziffer; kleiner Grundabstand; grosser Grundabstand; Gebäude- und Gesamtlänge",
+   "hinweis": "Gebäudelänge 20 m, Gesamtlänge 26 m (Anbauten zählen zur Gesamtlänge). Mehrlängenzuschlag 1/5 der Mehrlänge ab 16 m. Grosser Grundabstand an der am meisten gegen Süden oder Westen gerichteten längeren Gebäudeseite."
+  },
+  "W1B": {
+   "uez": 0.22,
+   "vg": 1,
+   "dg": 1,
+   "ug": 1,
+   "fh": 6.0,
+   "fh_giebel": 10.5,
+   "laenge": 25,
+   "ga_k": 5.0,
+   "ga_g": 10.0,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "artikel": "Art. 20 / Art. 22",
+   "seite": [
+    16,
+    18
+   ],
+   "beleg": "Art. 20 Grundmasse: Vollgeschosse; Fassadenhöhe; giebelseitige Fassadenhöhe; Überbauungsziffer; kleiner Grundabstand; grosser Grundabstand; Gebäude- und Gesamtlänge",
+   "hinweis": "Grosser Grundabstand an der am meisten gegen Süden oder Westen gerichteten längeren Gebäudeseite (Art. 20 Abs. 2). Mehrlängenzuschlag: 1/5 der Mehrlänge ab 20 m Gebäudelänge (Art. 22). Bei Attikageschossen erhöht sich die Fassadenhöhe an fassadenbündigen Seiten um 3.0 m. Überbauungsziffer 26 % mit Flachdach in bezeichneten Gebieten (Art. 20 Abs. 1 h)."
+  },
+  "W2": {
+   "uez": 0.22,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "fh": 7.0,
+   "fh_giebel": 11.5,
+   "laenge": 25,
+   "ga_k": 5.0,
+   "ga_g": 10.0,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "artikel": "Art. 20 / Art. 22",
+   "seite": [
+    16,
+    18
+   ],
+   "beleg": "Art. 20 Grundmasse: Vollgeschosse; Fassadenhöhe; giebelseitige Fassadenhöhe; Überbauungsziffer; kleiner Grundabstand; grosser Grundabstand; Gebäude- und Gesamtlänge",
+   "hinweis": "Grosser Grundabstand an der am meisten gegen Süden oder Westen gerichteten längeren Gebäudeseite (Art. 20 Abs. 2). Mehrlängenzuschlag: 1/5 der Mehrlänge ab 20 m Gebäudelänge (Art. 22). Bei Attikageschossen erhöht sich die Fassadenhöhe an fassadenbündigen Seiten um 3.0 m. Überbauungsziffer 26 % mit flach geneigtem Pultdach (max. 15°) ohne Dachgeschoss, bzw. mit Flachdach in bezeichneten Gebieten."
+  },
+  "W2 1/2A": {
+   "uez": 0.22,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "fh": 7.5,
+   "fh_giebel": 13.5,
+   "laenge": 35,
+   "ga_k": 5.0,
+   "ga_g": 10.0,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "artikel": "Art. 20 / Art. 22",
+   "seite": [
+    16,
+    18
+   ],
+   "beleg": "Art. 20 Grundmasse: Vollgeschosse; Fassadenhöhe; giebelseitige Fassadenhöhe; Überbauungsziffer; kleiner Grundabstand; grosser Grundabstand; Gebäude- und Gesamtlänge",
+   "hinweis": "Grosser Grundabstand an der am meisten gegen Süden oder Westen gerichteten längeren Gebäudeseite (Art. 20 Abs. 2). Mehrlängenzuschlag: 1/5 der Mehrlänge ab 20 m Gebäudelänge (Art. 22). Bei Attikageschossen erhöht sich die Fassadenhöhe an fassadenbündigen Seiten um 3.0 m."
+  },
+  "W2 1/2B": {
+   "uez": 0.24,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "fh": 7.5,
+   "fh_giebel": 13.5,
+   "laenge": 28,
+   "ga_k": 3.5,
+   "ga_g": 5.0,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "artikel": "Art. 20 / Art. 22",
+   "seite": [
+    16,
+    18
+   ],
+   "beleg": "Art. 20 Grundmasse: Vollgeschosse; Fassadenhöhe; giebelseitige Fassadenhöhe; Überbauungsziffer; kleiner Grundabstand; grosser Grundabstand; Gebäude- und Gesamtlänge",
+   "hinweis": "Grosser Grundabstand an der am meisten gegen Süden oder Westen gerichteten längeren Gebäudeseite (Art. 20 Abs. 2). Mehrlängenzuschlag: 1/5 der Mehrlänge ab 20 m Gebäudelänge (Art. 22). Bei Attikageschossen erhöht sich die Fassadenhöhe an fassadenbündigen Seiten um 3.0 m. Gebäudebreite max. 13.0 m, Strassenabstand min. 4.5 m."
+  },
+  "W3": {
+   "uez": 0.2,
+   "vg": 3,
+   "dg": 2,
+   "fh": 10.5,
+   "fh_giebel": 16.5,
+   "laenge": 35,
+   "ga_k": 5.0,
+   "ga_g": 10.0,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "artikel": "Art. 20 / Art. 22",
+   "seite": [
+    16,
+    18
+   ],
+   "beleg": "Art. 20 Grundmasse: Vollgeschosse; Fassadenhöhe; giebelseitige Fassadenhöhe; Überbauungsziffer; kleiner Grundabstand; grosser Grundabstand; Gebäude- und Gesamtlänge",
+   "hinweis": "Grosser Grundabstand an der am meisten gegen Süden oder Westen gerichteten längeren Gebäudeseite (Art. 20 Abs. 2). Mehrlängenzuschlag: 1/5 der Mehrlänge ab 20 m Gebäudelänge (Art. 22). Bei Attikageschossen erhöht sich die Fassadenhöhe an fassadenbündigen Seiten um 3.0 m."
+  },
+  "K": {
+   "vg": 2,
+   "dg": 2,
+   "fh": 7.5,
+   "laenge": 25,
+   "ga_k": 3.5,
+   "artikel": "Art. 8 Abs. 7",
+   "seite": 10,
+   "beleg": "Für Neubauten gelten folgende Grundmasse: Vollgeschosse 2; anrechenbare Dachgeschosse 2; Fassadenhöhe 7.5; Gebäude- und Gesamtlänge 25.0; Gebäudebreite 13.0; Grundabstand 3.5",
+   "hinweis": "Kernzone: Grundmasse gelten für Neubauten; bestehende Gebäude und der Kernzonenplan (rot/grau bezeichnete Bauten, Fassadenfluchten) gehen vor. Gebäudebreite max. 13 m."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "W1A: Art. 22 nennt Mehrlängenzuschlag ab 16 m, die Tabelle (Art. 20) Gebäudelänge 20 m / Gesamtlänge 26 m – als so im Text stehend übernommen.",
+  "Fassadenhöhe W3 trägt Fussnoten d) und e) (talseitige Messung bei Gefälle >10 % bei Flachdach; +3.0 m bei Attika) – Wert 10.5 m übernommen."
+ ]
+}

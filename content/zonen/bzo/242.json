@@ -1,0 +1,176 @@
+{
+ "bfs": 242,
+ "name": "Birmensdorf (ZH)",
+ "modus": "ergaenzen",
+ "docid": 11617,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=11617",
+ "stand": "Bau- und Zonenordnung Birmensdorf, Stand 7.11.2008 (festgesetzt 1.11.2006, genehmigt 15.6.2007, Ergänzung genehmigt 10.10.2008); altes Recht (Gebäudehöhe, Ausnützungsziffer). Im Datensatz 'in Kraft' seit 29.11.2018.",
+ "artikel": "Art. 16",
+ "grosser_abstand": "",
+ "areal": "Art. 26: Arealüberbauung ab 3000 m² (nicht in Kern-, Industrie- und Gewerbezonen); Ausnützungsziffer +1/10; Gebäudelängenbeschränkung entfällt",
+ "gewerbe_bonus": "",
+ "laufend": "",
+ "zonen": {
+  "W1/20%": {
+   "az": 0.2,
+   "vg": 1,
+   "dg": 1,
+   "ug": 1,
+   "gh": 6.0,
+   "firsthoehe": 5.0,
+   "laenge": 18,
+   "ga_k": 5,
+   "ga_max": 11,
+   "mlz": [
+    0.25,
+    19
+   ],
+   "artikel": "Art. 16 / Art. 30",
+   "seite": [
+    9,
+    13
+   ],
+   "beleg": "Art. 16 Grundmasse: Ausnützungsziffer max. %; Vollgeschosse; anrechenbare Dachgeschosse; anrechenbare Untergeschosse; Gebäudelänge max. in m; Gebäudehöhe max. in m; Firsthöhe max.; Grundabstand mind. in m; Art. 30: Fassade länger als 19 m, Viertel der Mehrlänge, höchstens aber auf 11 m",
+   "hinweis": "Mehrlängenzuschlag (Art. 30): ist eine Fassade länger als 19 m, wird der Grundabstand um 1/4 der Mehrlänge erhöht, höchstens auf 11 m. Gilt nicht für dauernd gewerblich genutzte Erd- und Untergeschosse in WG-Zonen. Pro weggelassenes Vollgeschoss darf der Grenzabstand um 1 m reduziert werden, höchstens auf das kantonale Mindestmass (Art. 17 Abs. 3)."
+  },
+  "W2/30%": {
+   "az": 0.3,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 7.5,
+   "firsthoehe": 5.0,
+   "laenge": 24,
+   "ga_k": 5,
+   "ga_max": 11,
+   "mlz": [
+    0.25,
+    19
+   ],
+   "artikel": "Art. 16 / Art. 30",
+   "seite": [
+    9,
+    13
+   ],
+   "beleg": "Art. 16 Grundmasse: Ausnützungsziffer max. %; Vollgeschosse; anrechenbare Dachgeschosse; anrechenbare Untergeschosse; Gebäudelänge max. in m; Gebäudehöhe max. in m; Firsthöhe max.; Grundabstand mind. in m; Art. 30: Fassade länger als 19 m, Viertel der Mehrlänge, höchstens aber auf 11 m",
+   "hinweis": "Mehrlängenzuschlag (Art. 30): ist eine Fassade länger als 19 m, wird der Grundabstand um 1/4 der Mehrlänge erhöht, höchstens auf 11 m. Gilt nicht für dauernd gewerblich genutzte Erd- und Untergeschosse in WG-Zonen. Pro weggelassenes Vollgeschoss darf der Grenzabstand um 1 m reduziert werden, höchstens auf das kantonale Mindestmass (Art. 17 Abs. 3)."
+  },
+  "W2/45%": {
+   "az": 0.45,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 7.5,
+   "firsthoehe": 5.0,
+   "laenge": 30,
+   "ga_k": 6,
+   "ga_max": 11,
+   "mlz": [
+    0.25,
+    19
+   ],
+   "artikel": "Art. 16 / Art. 30",
+   "seite": [
+    9,
+    13
+   ],
+   "beleg": "Art. 16 Grundmasse: Ausnützungsziffer max. %; Vollgeschosse; anrechenbare Dachgeschosse; anrechenbare Untergeschosse; Gebäudelänge max. in m; Gebäudehöhe max. in m; Firsthöhe max.; Grundabstand mind. in m; Art. 30: Fassade länger als 19 m, Viertel der Mehrlänge, höchstens aber auf 11 m",
+   "hinweis": "Mehrlängenzuschlag (Art. 30): ist eine Fassade länger als 19 m, wird der Grundabstand um 1/4 der Mehrlänge erhöht, höchstens auf 11 m. Gilt nicht für dauernd gewerblich genutzte Erd- und Untergeschosse in WG-Zonen. Pro weggelassenes Vollgeschoss darf der Grenzabstand um 1 m reduziert werden, höchstens auf das kantonale Mindestmass (Art. 17 Abs. 3)."
+  },
+  "W3/60%": {
+   "az": 0.6,
+   "vg": 3,
+   "dg": 1,
+   "gh": 10.5,
+   "firsthoehe": 5.0,
+   "laenge": 40,
+   "ga_k": 6,
+   "ga_max": 11,
+   "mlz": [
+    0.25,
+    19
+   ],
+   "artikel": "Art. 16 / Art. 30",
+   "seite": [
+    9,
+    13
+   ],
+   "beleg": "Art. 16 Grundmasse: Ausnützungsziffer max. %; Vollgeschosse; anrechenbare Dachgeschosse; anrechenbare Untergeschosse; Gebäudelänge max. in m; Gebäudehöhe max. in m; Firsthöhe max.; Grundabstand mind. in m; Art. 30: Fassade länger als 19 m, Viertel der Mehrlänge, höchstens aber auf 11 m",
+   "hinweis": "Mehrlängenzuschlag (Art. 30): ist eine Fassade länger als 19 m, wird der Grundabstand um 1/4 der Mehrlänge erhöht, höchstens auf 11 m. Gilt nicht für dauernd gewerblich genutzte Erd- und Untergeschosse in WG-Zonen. Pro weggelassenes Vollgeschoss darf der Grenzabstand um 1 m reduziert werden, höchstens auf das kantonale Mindestmass (Art. 17 Abs. 3)."
+  },
+  "WG2/45%": {
+   "az": 0.45,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 7.5,
+   "firsthoehe": 5.0,
+   "laenge": 30,
+   "ga_k": 6,
+   "ga_max": 11,
+   "mlz": [
+    0.25,
+    19
+   ],
+   "artikel": "Art. 16 / Art. 30",
+   "seite": [
+    9,
+    13
+   ],
+   "beleg": "Art. 16 Grundmasse: Ausnützungsziffer max. %; Vollgeschosse; anrechenbare Dachgeschosse; anrechenbare Untergeschosse; Gebäudelänge max. in m; Gebäudehöhe max. in m; Firsthöhe max.; Grundabstand mind. in m; Art. 30: Fassade länger als 19 m, Viertel der Mehrlänge, höchstens aber auf 11 m",
+   "gewerbe": true,
+   "hinweis": "Mehrlängenzuschlag (Art. 30): ist eine Fassade länger als 19 m, wird der Grundabstand um 1/4 der Mehrlänge erhöht, höchstens auf 11 m. Gilt nicht für dauernd gewerblich genutzte Erd- und Untergeschosse in WG-Zonen. In WG-Zonen gelten für dauernd gewerblich genutzte Erd- und Untergeschosse die kantonalrechtlichen Abstandsvorschriften (Art. 17 Abs. 1). Pro weggelassenes Vollgeschoss darf der Grenzabstand um 1 m reduziert werden, höchstens auf das kantonale Mindestmass (Art. 17 Abs. 3)."
+  },
+  "WG3/60%": {
+   "az": 0.6,
+   "vg": 3,
+   "dg": 1,
+   "gh": 10.5,
+   "firsthoehe": 5.0,
+   "laenge": 40,
+   "ga_k": 6,
+   "ga_max": 11,
+   "mlz": [
+    0.25,
+    19
+   ],
+   "artikel": "Art. 16 / Art. 30",
+   "seite": [
+    9,
+    13
+   ],
+   "beleg": "Art. 16 Grundmasse: Ausnützungsziffer max. %; Vollgeschosse; anrechenbare Dachgeschosse; anrechenbare Untergeschosse; Gebäudelänge max. in m; Gebäudehöhe max. in m; Firsthöhe max.; Grundabstand mind. in m; Art. 30: Fassade länger als 19 m, Viertel der Mehrlänge, höchstens aber auf 11 m",
+   "gewerbe": true,
+   "hinweis": "Mehrlängenzuschlag (Art. 30): ist eine Fassade länger als 19 m, wird der Grundabstand um 1/4 der Mehrlänge erhöht, höchstens auf 11 m. Gilt nicht für dauernd gewerblich genutzte Erd- und Untergeschosse in WG-Zonen. In WG-Zonen gelten für dauernd gewerblich genutzte Erd- und Untergeschosse die kantonalrechtlichen Abstandsvorschriften (Art. 17 Abs. 1). Pro weggelassenes Vollgeschoss darf der Grenzabstand um 1 m reduziert werden, höchstens auf das kantonale Mindestmass (Art. 17 Abs. 3)."
+  },
+  "K2": {
+   "vg": 2,
+   "dg": 2,
+   "gh": 7.0,
+   "laenge": 25,
+   "ga_k": 3.5,
+   "artikel": "Art. 6",
+   "seite": 6,
+   "beleg": "Vollgeschosse max. 2; Anrechenbare Dachgeschosse 2; Gebäudehöhe max. 7 m; Gebäudelänge max. 25 m; Gebäudebreite max. 12 m; Mindestgrenzabstand von 3.50 m",
+   "hinweis": "Kernzone: Masse gelten für Neubauten ohne «massgebende Fassade» im Kernzonenplan; Gebäudebreite max. 12 m. Bei Gebäuden mit massgebender Fassade und bei Ersatzbauten gelten die Bestimmungen der Art. 5–8 (Gebäude- und Firsthöhe der bestehenden Bauten)."
+  },
+  "Z3/70%": {
+   "az": 0.7,
+   "vg": 3,
+   "dg": 1,
+   "ug": 1,
+   "gh": 11.5,
+   "firsthoehe": 6.0,
+   "ga_k": 6,
+   "artikel": "Art. 13",
+   "seite": 8,
+   "beleg": "Vollgeschosse max. 3; Anrechenbare Dachgeschosse max. 1; Anrechenbare Untergeschosse max. 1; Ausnützungsziffer max. 70 %; Grenzabstand mind. 6 m; Gebäudehöhe max. 11.50 m; Firsthöhe max. 6 m",
+   "hinweis": "Bautiefe und Gebäudelänge sind nicht beschränkt. Ausnützungsziffer bis 80 % bei dauernder Nutzung des Erdgeschosses mit Läden, Gaststätten oder Dienstleistungen (Art. 15)."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Nur ein einziger Grundabstand im Text; kein grosser/kleiner Abstand.",
+  "Revisionen nach 2008 im Datensatz nicht aufgeführt; nicht geprüft, ob nach 2008 Änderungen der Grundmasse in Kraft getreten sind."
+ ]
+}

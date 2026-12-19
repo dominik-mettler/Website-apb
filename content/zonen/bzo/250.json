@@ -1,0 +1,188 @@
+{
+ "bfs": 250,
+ "name": "Urdorf",
+ "modus": "ergaenzen",
+ "docid": 4025,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=4025",
+ "stand": "Bauordnung Gemeinde Urdorf, gültig ab 21.11.2024 (in Kraft); Revision Kantonsschule 2019 (docid 12466) betrifft Umzonung Industrie→Oe, nicht die Grundmasse; altes Recht (AZ, Gebäudehöhe)",
+ "artikel": "Art. 5, 11, 14, 28",
+ "grosser_abstand": "Kein grosser/kleiner Grundabstand: einheitlich 5.0 m Grundabstand plus Mehrlängenzuschlag (Art. 28)",
+ "areal": "Art. 25: Z4/75%, W2/45%, W3/55%, WG2/45%, WG4/85%, K2/50%; Arealfläche mind. 4000 m²; AZ +1/10; Gebäudelängenbeschränkung gilt nicht; max. 1 zusätzliches Vollgeschoss im Arealinnern (mind. 20 m von Arealgrenze), dann Gebäudehöhe +3.0 m",
+ "gewerbe_bonus": "Art. 14: WG2/45%: Ausnützungsbonus 1/5 für dauernd gewerblich genutzte Gebäudeteile; Art. 28: kein Mehrlängenzuschlag für dauernd gewerblich genutzte Erd-/Untergeschosse in der Wohnzone mit Gewerbeerleichterung",
+ "laufend": "Gesamtrevision Nutzungsplanung (docid 17370), Festsetzung 17.6.2026: nicht übernommen, noch nicht in Kraft (Genehmigung nicht geprüft)",
+ "zonen": {
+  "K2/50%": {
+   "az": 0.5,
+   "vg": 2,
+   "dg": 2,
+   "gh": 7.5,
+   "firsthoehe": 6,
+   "laenge": 25,
+   "ga_k": 5,
+   "wohnanteil_min": 0.5,
+   "artikel": "Art. 5",
+   "seite": 8,
+   "beleg": "Ausnützungsziffer max. 50% Vollgeschoss max. 2 Zusätzliche anrechenbare Dachgeschosse max. 2 Gebäudelänge max. 25.0 m Gebäudehöhe max. 7.5 m Firsthöhe max. 6.0 m Grenzabstand mind. 5.0 m",
+   "hinweis": "Neubauten in der Kernzone (Art. 5); mind. 50 % der Ausnützung für Wohnungen. Kein Mehrlängenzuschlag in der Kernzone (Art. 28 nur Zentrums-/Wohnzonen). Umbau/Ersatz: Art. 4 (Seite 7)."
+  },
+  "W2/25%": {
+   "az": 0.25,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 6.5,
+   "firsthoehe": 4,
+   "laenge": 20,
+   "ga_k": 5,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 6,
+   "artikel": "Art. 14, 28",
+   "seite": [
+    10,
+    14
+   ],
+   "beleg": "W2/ 25% ... Ausnützungsziffer 25 ... Vollgeschosse 2 ... Dachgeschosse 1 ... Untergeschosse 1* ... Gebäudelänge 20 ... Gebäudehöhe 7.5 6.5 ... Firsthöhe 4.0 ... Grenzabstand 5.0; Mehrlängenzuschlag Art. 28: mehr als 15 m, 1/4, höchstens 6 m",
+   "hinweis": "Gebäudehöhe 6.5 m (Flachdach ohne Attika 7.5 m). Anrechenbares UG nur bei Verzicht auf Dachgeschoss ausbaubar. Mehrlängenzuschlag Art. 28 (Seite 14): Fassaden über 15 m, Grundabstand +1/4 der Mehrlänge, max. +6 m; Grenzabstand je weggelassenes Vollgeschoss −1 m (kantonales Mindestmass § 270 PBG vorbehalten)."
+  },
+  "W2/30%": {
+   "az": 0.3,
+   "uez": 0.2,
+   "vg": 2,
+   "dg": 1,
+   "gh": 6.5,
+   "firsthoehe": 4,
+   "laenge": 20,
+   "ga_k": 5,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 6,
+   "artikel": "Art. 14, 28",
+   "seite": [
+    10,
+    14
+   ],
+   "beleg": "W2/ 30% ... Ausnützungsziffer 30 ... Überbauungsziffer 20** ... Vollgeschosse 2 ... Gebäudelänge 20 ... Gebäudehöhe 6.5 ... Firsthöhe 4.0 ... Grenzabstand 5.0; Mehrlängenzuschlag Art. 28: mehr als 15 m, 1/4, höchstens 6 m",
+   "hinweis": "Überbauungsziffer 20 % (besondere Gebäude zusätzlich 5 %). Mehrlängenzuschlag Art. 28 (Seite 14): Fassaden über 15 m, Grundabstand +1/4 der Mehrlänge, max. +6 m; Grenzabstand je weggelassenes Vollgeschoss −1 m (kantonales Mindestmass § 270 PBG vorbehalten)."
+  },
+  "W2/45%": {
+   "az": 0.45,
+   "vg": 2,
+   "dg": 2,
+   "gh": 7.5,
+   "firsthoehe": 5,
+   "laenge": 45,
+   "ga_k": 5,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 6,
+   "artikel": "Art. 14, 28",
+   "seite": [
+    10,
+    14
+   ],
+   "beleg": "W2/ 45% ... Ausnützungsziffer 45 ... Vollgeschosse 2 ... Dachgeschosse 2 ... Gebäudelänge 45 ... Gebäudehöhe 7.5 ... Firsthöhe 5.0 ... Grenzabstand 5.0; Mehrlängenzuschlag Art. 28: mehr als 15 m, 1/4, höchstens 6 m",
+   "hinweis": "Dachgeschosse: 2 bei Schrägdächern, 1 bei Flachdächern. Arealüberbauung ab 4000 m² (Art. 25). Mehrlängenzuschlag Art. 28 (Seite 14): Fassaden über 15 m, Grundabstand +1/4 der Mehrlänge, max. +6 m; Grenzabstand je weggelassenes Vollgeschoss −1 m (kantonales Mindestmass § 270 PBG vorbehalten)."
+  },
+  "W3/55%": {
+   "az": 0.55,
+   "vg": 3,
+   "dg": 2,
+   "gh": 10.5,
+   "firsthoehe": 5,
+   "laenge": 45,
+   "ga_k": 5,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 6,
+   "artikel": "Art. 14, 28",
+   "seite": [
+    10,
+    14
+   ],
+   "beleg": "W3/ 55% ... Ausnützungsziffer 55 ... Vollgeschosse 3 ... Dachgeschosse 2 ... Gebäudelänge 45 ... Gebäudehöhe 10.5 ... Firsthöhe 5.0 ... Grenzabstand 5.0; Mehrlängenzuschlag Art. 28: mehr als 15 m, 1/4, höchstens 6 m",
+   "hinweis": "Dachgeschosse: 2 bei Schrägdächern, 1 bei Flachdächern. Arealüberbauung ab 4000 m² (Art. 25). Mehrlängenzuschlag Art. 28 (Seite 14): Fassaden über 15 m, Grundabstand +1/4 der Mehrlänge, max. +6 m; Grenzabstand je weggelassenes Vollgeschoss −1 m (kantonales Mindestmass § 270 PBG vorbehalten)."
+  },
+  "WG2/45%": {
+   "az": 0.45,
+   "vg": 2,
+   "dg": 2,
+   "gh": 7.5,
+   "firsthoehe": 5,
+   "laenge": 45,
+   "ga_k": 5,
+   "gewerbe": true,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 6,
+   "artikel": "Art. 14, 28",
+   "seite": [
+    10,
+    14
+   ],
+   "beleg": "WG2/ 45% ... Ausnützungsziffer 45 ... Vollgeschosse 2 ... Dachgeschosse 2 ... Gebäudelänge 45 ... Gebäudehöhe 7.5 ... Firsthöhe 5.0 ... Grenzabstand 5.0; Mehrlängenzuschlag Art. 28: mehr als 15 m, 1/4, höchstens 6 m",
+   "hinweis": "Gewerbebonus: für dauernd gewerblich genutzte Gebäudeteile Ausnützung +1/5. Kein Mehrlängenzuschlag für dauernd gewerblich genutzte Erd-/Untergeschosse. Mehrlängenzuschlag Art. 28 (Seite 14): Fassaden über 15 m, Grundabstand +1/4 der Mehrlänge, max. +6 m; Grenzabstand je weggelassenes Vollgeschoss −1 m (kantonales Mindestmass § 270 PBG vorbehalten)."
+  },
+  "WG4/85%": {
+   "az": 0.85,
+   "vg": 4,
+   "dg": 2,
+   "gh": 13.5,
+   "firsthoehe": 7,
+   "laenge": 55,
+   "ga_k": 5,
+   "gewerbe": true,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 6,
+   "artikel": "Art. 14, 28",
+   "seite": [
+    10,
+    14
+   ],
+   "beleg": "WG4/ 85% ... Ausnützungsziffer 85 ... Vollgeschosse 4 ... Dachgeschosse 2 ... Gebäudelänge 55 ... Gebäudehöhe 13.5 ... Firsthöhe 7.0 ... Grenzabstand 5.0; Mehrlängenzuschlag Art. 28: mehr als 15 m, 1/4, höchstens 6 m",
+   "hinweis": "Dachgeschosse: 2 bei Schräg- und Flachdächern. Kein Mehrlängenzuschlag für dauernd gewerblich genutzte Erd-/Untergeschosse. Mehrlängenzuschlag Art. 28 (Seite 14): Fassaden über 15 m, Grundabstand +1/4 der Mehrlänge, max. +6 m; Grenzabstand je weggelassenes Vollgeschoss −1 m (kantonales Mindestmass § 270 PBG vorbehalten)."
+  },
+  "Z4/75%": {
+   "az": 0.75,
+   "vg": 4,
+   "dg": 1,
+   "ug": 1,
+   "gh": 14,
+   "firsthoehe": 6,
+   "laenge": 45,
+   "ga_k": 5,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 6,
+   "artikel": "Art. 11, 28",
+   "seite": [
+    9,
+    14
+   ],
+   "beleg": "Ausnützungsziffer max. 75% Vollgeschoss max. 4 Zusätzliche anrechenbare Dachgeschosse max. 1 Zusätzliche anrechenbare Untergeschosse max. 1 Gebäudelänge max. 45.0 m Gebäudehöhe max. 14.0 m Firsthöhe max. 6.0 m Grenzabstand (Grundabstand) mind. 5.0 m; Mehrlängenzuschlag Art. 28: mehr als 15 m, 1/4, höchstens 6 m",
+   "hinweis": "Von der Ausnützung max. 80 % Wohnen, max. 20 % mässig störendes Gewerbe (Art. 12). Mehrlängenzuschlag Art. 28 (Seite 14): Fassaden über 15 m, Grundabstand +1/4 der Mehrlänge, max. +6 m; Grenzabstand je weggelassenes Vollgeschoss −1 m (kantonales Mindestmass § 270 PBG vorbehalten)."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Kantonale Codes KA/50% und KB/50% kommen in der BZO nicht vor (nur K2/50%); nicht erfasst. Vermutlich im Kernzonenplan geregelt.",
+  "Kantonsvarianten mit Fassadenhöhe/Gesamthöhe (z. B. W2/25%, WG2/45%, WG4/85%) und W3/55% mit AZ 0.6 weichen vom BZO-Text ab; BZO-Text (alt) hier massgebend.",
+  "W2/25%: anrechenbares Untergeschoss nur ausbaubar, wenn auf das Dachgeschoss verzichtet wird.",
+  "Gebäudehöhe Flachdach ohne Attika: W2/25% 7.5 m (Schrägdach 6.5 m), nur im Hinweis."
+ ]
+}

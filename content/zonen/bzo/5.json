@@ -1,0 +1,162 @@
+{
+ "bfs": 5,
+ "name": "Hedingen (ZH)",
+ "modus": "ergaenzen",
+ "docid": 9374,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=9374",
+ "stand": "Bau- und Zonenordnung Gemeinde Hedingen, GV 9.6.2022, Baudirektion teilweise nicht genehmigt 21.11.2023 (BDV KS-0548/23); Stand 6.7.2024 (in Kraft); IVHB-Begriffe (Fassadenhöhe, Gesamthöhe)",
+ "artikel": "Art. 28",
+ "grosser_abstand": "gilt in der Regel vor der längeren, vorwiegend nach Süden oder Westen gerichteten Gebäudeseite, bei Wohnbauten vor der Hauptwohnseite (Art. 38)",
+ "areal": "Art. 36: W 2.5, WG 2.5, WG 2.9; min. Arealfläche 2500 m²; +10 % BMZ; Gebäudelänge max. 50 m; kein Mehrlängenzuschlag",
+ "gewerbe_bonus": "",
+ "laufend": "Teilrevision Kant. Nutzungszonen / Stat. WaG, öffentliche Auflage 20.2.–21.4.2026 (docid 17676) – nicht übernommen.",
+ "zonen": {
+  "WG 2.9": {
+   "bmz": 2.9,
+   "fh": 10.5,
+   "gesamthoehe": 17.5,
+   "laenge": 40,
+   "ga_k": 6,
+   "ga_g": 6,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "artikel": "Art. 28",
+   "seite": 13,
+   "beleg": "Baumassenziffer maximal (m³/m²) 2.9 Fassadenhöhe traufseitig maximal (m) 10.5 Gesamthöhe für Satteldächer maximal (m) 17.5 Gebäudelänge maximal (m) 40 Mehrlängenzuschlag bei Gebäuden über 20 m: 1/5 der Mehrlänge",
+   "hinweis": "Gesamthöhe Flachdach max. 14.0 m. Grosser Grundabstand vor der längeren, nach Süden/Westen gerichteten Seite bzw. Hauptwohnseite (Art. 38). Mehrlängenzuschlag 1/5 der Mehrlänge ab 20 m. +10 % Baumassenziffer-Bonus bei Standard Energiestadt (Art. 28 Abs. 2). Mässig störendes Gewerbe zulässig; mind. 2/3 Wohnanteil, wo nicht störendes Gewerbe zulässig (Art. 29). Arealüberbauung (Art. 36): +10 % BMZ, Gebäudelänge max. 50 m, kein Mehrlängenzuschlag.",
+   "gewerbe": true
+  },
+  "W 2.5": {
+   "bmz": 2.5,
+   "fh": 10.5,
+   "gesamthoehe": 17.5,
+   "laenge": 40,
+   "ga_k": 6,
+   "ga_g": 9,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "artikel": "Art. 28",
+   "seite": 13,
+   "beleg": "Baumassenziffer maximal (m³/m²) 2.5 Fassadenhöhe traufseitig maximal (m) 10.5 Gesamthöhe für Satteldächer maximal (m) 17.5 Gebäudelänge maximal (m) 40 Mehrlängenzuschlag bei Gebäuden über 20 m: 1/5 der Mehrlänge",
+   "hinweis": "Gesamthöhe Flachdach max. 14.0 m. Grosser Grundabstand vor der längeren, nach Süden/Westen gerichteten Seite bzw. Hauptwohnseite (Art. 38). Mehrlängenzuschlag 1/5 der Mehrlänge ab 20 m. +10 % Baumassenziffer-Bonus bei Standard Energiestadt (Art. 28 Abs. 2). Arealüberbauung (Art. 36): +10 % BMZ, Gebäudelänge max. 50 m, kein Mehrlängenzuschlag."
+  },
+  "WG 2.5": {
+   "bmz": 2.5,
+   "fh": 10.5,
+   "gesamthoehe": 17.5,
+   "laenge": 40,
+   "ga_k": 6,
+   "ga_g": 9,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "artikel": "Art. 28",
+   "seite": 13,
+   "beleg": "Baumassenziffer maximal (m³/m²) 2.5 Fassadenhöhe traufseitig maximal (m) 10.5 Gesamthöhe für Satteldächer maximal (m) 17.5 Gebäudelänge maximal (m) 40 Mehrlängenzuschlag bei Gebäuden über 20 m: 1/5 der Mehrlänge",
+   "hinweis": "Gesamthöhe Flachdach max. 14.0 m. Grosser Grundabstand vor der längeren, nach Süden/Westen gerichteten Seite bzw. Hauptwohnseite (Art. 38). Mehrlängenzuschlag 1/5 der Mehrlänge ab 20 m. +10 % Baumassenziffer-Bonus bei Standard Energiestadt (Art. 28 Abs. 2). Mässig störendes Gewerbe zulässig; mind. 2/3 Wohnanteil, wo nicht störendes Gewerbe zulässig (Art. 29). Arealüberbauung (Art. 36): +10 % BMZ, Gebäudelänge max. 50 m, kein Mehrlängenzuschlag.",
+   "gewerbe": true
+  },
+  "W 2.0": {
+   "bmz": 2.0,
+   "fh": 7.5,
+   "gesamthoehe": 14.5,
+   "laenge": 30,
+   "ga_k": 4.5,
+   "ga_g": 9,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "artikel": "Art. 28",
+   "seite": 13,
+   "beleg": "Baumassenziffer maximal (m³/m²) 2.0 Fassadenhöhe traufseitig maximal (m) 7.5 Gesamthöhe für Satteldächer maximal (m) 14.5 Gebäudelänge maximal (m) 30 Mehrlängenzuschlag bei Gebäuden über 20 m: 1/5 der Mehrlänge",
+   "hinweis": "Gesamthöhe Flachdach max. 11.0 m. Grosser Grundabstand vor der längeren, nach Süden/Westen gerichteten Seite bzw. Hauptwohnseite (Art. 38). Mehrlängenzuschlag 1/5 der Mehrlänge ab 20 m. +10 % Baumassenziffer-Bonus bei Standard Energiestadt (Art. 28 Abs. 2)."
+  },
+  "WG 2.0": {
+   "bmz": 2.0,
+   "fh": 7.5,
+   "gesamthoehe": 14.5,
+   "laenge": 30,
+   "ga_k": 4.5,
+   "ga_g": 9,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "artikel": "Art. 28",
+   "seite": 13,
+   "beleg": "Baumassenziffer maximal (m³/m²) 2.0 Fassadenhöhe traufseitig maximal (m) 7.5 Gesamthöhe für Satteldächer maximal (m) 14.5 Gebäudelänge maximal (m) 30 Mehrlängenzuschlag bei Gebäuden über 20 m: 1/5 der Mehrlänge",
+   "hinweis": "Gesamthöhe Flachdach max. 11.0 m. Grosser Grundabstand vor der längeren, nach Süden/Westen gerichteten Seite bzw. Hauptwohnseite (Art. 38). Mehrlängenzuschlag 1/5 der Mehrlänge ab 20 m. +10 % Baumassenziffer-Bonus bei Standard Energiestadt (Art. 28 Abs. 2). Mässig störendes Gewerbe zulässig; mind. 2/3 Wohnanteil, wo nicht störendes Gewerbe zulässig (Art. 29).",
+   "gewerbe": true
+  },
+  "W 1.6": {
+   "bmz": 1.6,
+   "fh": 7.2,
+   "gesamthoehe": 14.2,
+   "laenge": 25,
+   "ga_k": 4.5,
+   "ga_g": 9,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "artikel": "Art. 28",
+   "seite": 13,
+   "beleg": "Baumassenziffer maximal (m³/m²) 1.6 Fassadenhöhe traufseitig maximal (m) 7.2 Gesamthöhe für Satteldächer maximal (m) 14.2 Gebäudelänge maximal (m) 25 Mehrlängenzuschlag bei Gebäuden über 20 m: 1/5 der Mehrlänge",
+   "hinweis": "Gesamthöhe Flachdach max. 10.7 m. Grosser Grundabstand vor der längeren, nach Süden/Westen gerichteten Seite bzw. Hauptwohnseite (Art. 38). Mehrlängenzuschlag 1/5 der Mehrlänge ab 20 m. +10 % Baumassenziffer-Bonus bei Standard Energiestadt (Art. 28 Abs. 2)."
+  },
+  "W 1.0": {
+   "bmz": 1.0,
+   "fh": 6.5,
+   "gesamthoehe": 13.5,
+   "laenge": 25,
+   "ga_k": 4.5,
+   "ga_g": 9,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "artikel": "Art. 28",
+   "seite": 13,
+   "beleg": "Baumassenziffer maximal (m³/m²) 1.0 Fassadenhöhe traufseitig maximal (m) 6.5 Gesamthöhe für Satteldächer maximal (m) 13.5 Gebäudelänge maximal (m) 25 Mehrlängenzuschlag bei Gebäuden über 20 m: 1/5 der Mehrlänge",
+   "hinweis": "Gesamthöhe Flachdach max. 10.0 m. Grosser Grundabstand vor der längeren, nach Süden/Westen gerichteten Seite bzw. Hauptwohnseite (Art. 38). Mehrlängenzuschlag 1/5 der Mehrlänge ab 20 m. +10 % Baumassenziffer-Bonus bei Standard Energiestadt (Art. 28 Abs. 2)."
+  },
+  "K": {
+   "fh": 7.5,
+   "gesamthoehe": 14.0,
+   "laenge": 25,
+   "ga_k": 3.5,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "artikel": "Art. 6",
+   "seite": 8,
+   "beleg": "Gesamthöhe: maximal 14 m Fassadenhöhe traufseitig: maximal 7.50 m Gebäudelänge: maximal 25 m Grenzabstand (Grundabstand): mindestens 3.5 m Mehrlängenzuschlag bei Gebäuden über 20 m: 1/5 der Mehrlänge",
+   "hinweis": "Gilt für Neubauten und nicht schwarz bezeichnete Gebäude; schwarz bezeichnete Gebäude: Erhalt des bisherigen Profils (Art. 5). Gestaltungsvorschriften Kernzonenplan."
+  },
+  "KWF": {
+   "vg": 2,
+   "dg": 1,
+   "fh": 7.0,
+   "laenge": 22.0,
+   "artikel": "Art. 19",
+   "seite": 11,
+   "beleg": "Vollgeschosse max. 2 2 Dachgeschosse max. 1* 1* anrechenbares Untergeschoss max. 1 -- Fassadenhöhe traufseitig max. m 7.0 6.0 Gebäudelänge max. m 22.0",
+   "hinweis": "Weiler Fromoos: nur ersatzweise Neubau anstelle der schraffierten Gebäude A, B, C innerhalb deren Umriss; Werte für A/B (C: Fassadenhöhe 6.0 m, Länge wie Bestand); Dachgeschoss nur Giebelzimmer bis 6 m Tiefe ab Giebelfassade."
+  }
+ },
+ "abweichungen_kanton": [
+  "WG 2.0: BZO BMZ 2.0, Kanton teils 2.9 (Art. 28 Abs. 1 a) – BZO massgebend."
+ ],
+ "unsicher": [
+  "Code KW (Kernzone W) kommt im BZO-Text nicht vor (nur K und Weiler Fromoos): nicht erfasst.",
+  "KWF = Weiler Fromoos: Art. 14 im Text gestrichen (**, nicht genehmigt); Masse nur für Ersatzneubauten A/B/C (Art. 19), Gebäude C weicht ab (Fassadenhöhe 6.0 m, Länge = Bestand).",
+  "Kantonaler Datensatz hat WG 2.0 teils mit BMZ 2.9 und W 2.0/2.5 mit teils fehlender Gesamthöhe; BZO nennt WG 2.0 = BMZ 2.0."
+ ]
+}

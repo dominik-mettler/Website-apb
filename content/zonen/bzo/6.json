@@ -1,0 +1,49 @@
+{
+ "bfs": 6,
+ "name": "Kappel am Albis (ZH)",
+ "modus": "ergaenzen",
+ "docid": 9942,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=9942",
+ "stand": "Bau- und Zonenordnung Gemeinde Kappel am Albis vom 27.4.2019 (in Kraft); GV 1.6.2018, genehmigt 3.12.2018; Revision 2018 (docid 10088, Einzonung Allenwinden) ist darin enthalten",
+ "artikel": "Art. 15",
+ "grosser_abstand": "W2: vor der stärker nach Süden gerichteten Hauptfassade (Art. 15)",
+ "areal": "",
+ "gewerbe_bonus": "",
+ "laufend": "Teilrevision BZO öffentliche Auflage 30.1.–2.3.2026 (docid 17689); Teilrevision Windenergie (docid 16759); Kant. Nutzungszonen/Stat. WaG, Auflage 30.10.–29.12.2026 (docid 17984) – nicht übernommen.",
+ "zonen": {
+  "KB": {
+   "vg": 2,
+   "dg": 2,
+   "gh": null,
+   "fh": 7.3,
+   "laenge": 25,
+   "ga_k": 5,
+   "artikel": "Art. 5",
+   "seite": 5,
+   "beleg": "Vollgeschosse inkl. anrechenbare Untergeschosse max. 2 Dachgeschosse bei erreichter Vollgeschosszahl max. 2 Fassadenhöhe – für Wohnbauten max. 7.30 m Gebäudelänge – für Wohnbauten max. 25 m Grenzabstand min. 5 m",
+   "hinweis": "Gilt für Neubauten, die kein herkömmliches Hauptgebäude ersetzen; sonst Erhalt des bisherigen Gebäudeprofils (Art. 4). Landwirtschaftliche/gewerbliche Bauten: Fassadenhöhe 9.0 m, Länge 50 m. Gesamtlänge bei geschlossener Überbauung max. 50 m."
+  },
+  "W2": {
+   "az": 0.3,
+   "vg": 2,
+   "dg": 1,
+   "fh": 7.3,
+   "gesamthoehe": 12.3,
+   "laenge": 20,
+   "ga_k": 5,
+   "ga_g": 10,
+   "artikel": "Art. 15",
+   "seite": 8,
+   "beleg": "Ausnützungsziffer max. 30 % Vollgeschosse (inkl. anrechenbare Untergeschosse) max. 2 Dachgeschosse bei erreichter Vollgeschosszahl max. 1 Fassadenhöhe max. 7.30 m Gesamthöhe max. 12.30 m Gebäudelänge max. 20 m kleiner Grenzabstand min. 5 m grosser Grenzabstand min. 10 m",
+   "hinweis": "Grosser Grenzabstand vor der stärker nach Süden gerichteten Hauptfassade (im Zweifel bestimmt der Gemeinderat die Seite). Nur Schrägdächer 25°–55° (Art. 16). Grenzbau bis 25 m Gebäudelänge mit Zustimmung der Nachbarschaft (Art. 19). Kein Mehrlängenzuschlag im BZO."
+  }
+ },
+ "abweichungen_kanton": [
+  "KB: Kanton Gebäudehöhe 7.5 m, BZO Fassadenhöhe 7.30 m (Wohnbauten) – BZO massgebend; gh entfernt."
+ ],
+ "unsicher": [
+  "KA (Kernzone A): BZO nennt keine Grundmasse (nur Ortsbildschutz, Art. 3; Art. 7–10 anwendbar) – nicht erfasst.",
+  "KW (Kernzone W, Weiler Allenwinden): keine Grundmasse, nur Bestandserhalt je nach Kernzonenplan (Art. 11–13) – nicht erfasst.",
+  "KB: Dachgeschosse 'max. 2' bei erreichter Vollgeschosszahl wörtlich so im Text."
+ ]
+}

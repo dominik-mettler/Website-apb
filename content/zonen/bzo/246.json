@@ -1,0 +1,114 @@
+{
+ "bfs": 246,
+ "name": "Oetwil an der Limmat (ZH)",
+ "modus": "ergaenzen",
+ "docid": 5057,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=5057",
+ "stand": "Bau- und Zonenordnung Oetwil an der Limmat, GV-Beschluss 28.5.2019, Teilrevision (Genehmigung 2.10.2020), in Kraft seit 16.8.2021 laut Titelblatt (Datensatz: Stand 9.3.2021); neues Recht (Fassadenhöhe)",
+ "artikel": "Art. 41",
+ "grosser_abstand": "gilt für die am stärksten gegen Süden gerichtete Längsseite (Art. 51)",
+ "areal": "",
+ "gewerbe_bonus": "",
+ "laufend": "",
+ "zonen": {
+  "W1.2a": {
+   "bmz": 1.2,
+   "fh": 5.5,
+   "fh_giebel": 10.5,
+   "fh_flach": 5.5,
+   "laenge": 25,
+   "ga_k": 4,
+   "ga_g": 8,
+   "artikel": "Art. 41",
+   "seite": 15,
+   "beleg": "Art. 41 Grundmasse ... W1.2a W1.2b W1.2c W1.6a W1.6b W1.8 W2.8 ... Baumassenziffer max. ... traufseitig ... giebelseitig ... bei Flachdächern ... Gebäudelänge max. m 25 ... grosser Grenzabstand mind. m 8 ... kleiner Grenzabstand mind. m 4",
+   "hinweis": "Geschosszahl frei (Art. 41 Abs. 2). Kein Mehrlängenzuschlag. Flachdach: gleiche Fassadenhöhe wie traufseitig."
+  },
+  "W1.2b": {
+   "bmz": 1.2,
+   "fh": 7.5,
+   "fh_giebel": 12.5,
+   "fh_flach": 7.5,
+   "laenge": 25,
+   "ga_k": 4,
+   "ga_g": 8,
+   "artikel": "Art. 41",
+   "seite": 15,
+   "beleg": "Art. 41 Grundmasse ... W1.2a W1.2b W1.2c W1.6a W1.6b W1.8 W2.8 ... Baumassenziffer max. ... traufseitig ... giebelseitig ... bei Flachdächern ... Gebäudelänge max. m 25 ... grosser Grenzabstand mind. m 8 ... kleiner Grenzabstand mind. m 4",
+   "hinweis": "Geschosszahl frei (Art. 41 Abs. 2). Kein Mehrlängenzuschlag. Flachdach: gleiche Fassadenhöhe wie traufseitig. Abgrabungen nur so weit zulässig, dass die zulässige Fassadenhöhe sichtbar wird."
+  },
+  "W1.2c": {
+   "bmz": 1.2,
+   "fh": 7.5,
+   "fh_giebel": 12.5,
+   "fh_flach": 7.5,
+   "laenge": 25,
+   "ga_k": 4,
+   "ga_g": 8,
+   "artikel": "Art. 41",
+   "seite": 15,
+   "beleg": "Art. 41 Grundmasse ... W1.2a W1.2b W1.2c W1.6a W1.6b W1.8 W2.8 ... Baumassenziffer max. ... traufseitig ... giebelseitig ... bei Flachdächern ... Gebäudelänge max. m 25 ... grosser Grenzabstand mind. m 8 ... kleiner Grenzabstand mind. m 4",
+   "hinweis": "Geschosszahl frei (Art. 41 Abs. 2). Kein Mehrlängenzuschlag. Flachdach: gleiche Fassadenhöhe wie traufseitig."
+  },
+  "W1.6a": {
+   "bmz": 1.6,
+   "fh": 7.5,
+   "fh_giebel": 14.5,
+   "fh_flach": 7.5,
+   "laenge": 25,
+   "ga_k": 4,
+   "ga_g": 8,
+   "artikel": "Art. 41",
+   "seite": 15,
+   "beleg": "Art. 41 Grundmasse ... W1.2a W1.2b W1.2c W1.6a W1.6b W1.8 W2.8 ... Baumassenziffer max. ... traufseitig ... giebelseitig ... bei Flachdächern ... Gebäudelänge max. m 25 ... grosser Grenzabstand mind. m 8 ... kleiner Grenzabstand mind. m 4",
+   "hinweis": "Geschosszahl frei (Art. 41 Abs. 2). Kein Mehrlängenzuschlag. Flachdach: gleiche Fassadenhöhe wie traufseitig. Abgrabungen nur so weit zulässig, dass die zulässige Fassadenhöhe sichtbar wird. In Teilgebieten (Zonenplan) Nutzungsbonus Art. 48: BMZ 2.0 bei mind. 3 Wohneinheiten pro 1000 m², Gesamthöhe 10.5 m, nur Flachdach."
+  },
+  "W1.6b": {
+   "bmz": 1.6,
+   "fh": 7.5,
+   "fh_giebel": 14.5,
+   "fh_flach": 7.5,
+   "laenge": 25,
+   "ga_k": 4,
+   "ga_g": 8,
+   "artikel": "Art. 41",
+   "seite": 15,
+   "beleg": "Art. 41 Grundmasse ... W1.2a W1.2b W1.2c W1.6a W1.6b W1.8 W2.8 ... Baumassenziffer max. ... traufseitig ... giebelseitig ... bei Flachdächern ... Gebäudelänge max. m 25 ... grosser Grenzabstand mind. m 8 ... kleiner Grenzabstand mind. m 4",
+   "hinweis": "Geschosszahl frei (Art. 41 Abs. 2). Kein Mehrlängenzuschlag. Flachdach: gleiche Fassadenhöhe wie traufseitig. In Teilgebieten (Zonenplan) Nutzungsbonus Art. 48: BMZ 2.0 bei mind. 3 Wohneinheiten pro 1000 m², Gesamthöhe 10.5 m, nur Flachdach."
+  },
+  "W1.8": {
+   "bmz": 1.8,
+   "fh": 10.5,
+   "fh_giebel": 17.5,
+   "fh_flach": 10.5,
+   "laenge": 25,
+   "ga_k": 4,
+   "ga_g": 8,
+   "artikel": "Art. 41",
+   "seite": 15,
+   "beleg": "Art. 41 Grundmasse ... W1.2a W1.2b W1.2c W1.6a W1.6b W1.8 W2.8 ... Baumassenziffer max. ... traufseitig ... giebelseitig ... bei Flachdächern ... Gebäudelänge max. m 25 ... grosser Grenzabstand mind. m 8 ... kleiner Grenzabstand mind. m 4",
+   "hinweis": "Geschosszahl frei (Art. 41 Abs. 2). Kein Mehrlängenzuschlag."
+  },
+  "W2.8": {
+   "bmz": 2.8,
+   "fh_flach": 10.5,
+   "fh": 10.5,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 10,
+   "wohnanteil_min": 0.6,
+   "artikel": "Art. 41/42",
+   "seite": [
+    15,
+    16
+   ],
+   "beleg": "W2.8 ... Baumassenziffer 2.8 ... bei Flachdächern 10.5 ... Gebäudelänge 40 ... grosser Grenzabstand 10 ... kleiner Grenzabstand 5; Art. 42: Wohnanteil von mindestens 60 %",
+   "hinweis": "Nur Flachdach zulässig (Schrägdach nicht zulässig, Art. 43); Wohnanteil mind. 60 % (Art. 42). Geschosszahl frei."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Stand: Titelblatt nennt «in Kraft seit 16. August 2021», Datensatz 9. März 2021 – Werte beider Fassungen sind identisch erfasst, Änderung nicht geprüft",
+  "Fassadenhöhen mit * (W1.2b, W1.6a) betreffen Abgrabungen, Werte unverändert"
+ ]
+}

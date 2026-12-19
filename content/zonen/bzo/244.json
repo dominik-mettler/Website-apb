@@ -1,0 +1,105 @@
+{
+ "bfs": 244,
+ "name": "Geroldswil",
+ "modus": "ergaenzen",
+ "docid": 5392,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=5392",
+ "stand": "Bau- und Zonenordnung Geroldswil, Stand 20.8.2025 (in Kraft; Teilrevisionen bis 4.12.2023, genehmigt 20.8.2025 inkl. IVHB); Fassaden-/Gesamthöhe nach IVHB.",
+ "artikel": "Art. 6",
+ "grosser_abstand": "gilt für die am meisten gegen Süden gerichtete Längsfassade (Art. 20 Abs. 1)",
+ "areal": "Art. 16–19: Arealüberbauung in Z4.5, Z3.6, W1.6, W2.6, WG2.0, WG3.2; Arealfläche min. 2000 m² (Z4.5), 3000 m² (Z3.6, W1.6, WG2.0), 5000 m² (W2.6); BMZ und Höhen bis +1/10; Gesamtlänge nicht beschränkt",
+ "gewerbe_bonus": "",
+ "laufend": "",
+ "zonen": {
+  "W 1.3": {
+   "bmz": 1.3,
+   "fh": 6.5,
+   "gesamthoehe": 10.5,
+   "ga_g": 6,
+   "ga_k": 4,
+   "laenge": 25,
+   "artikel": "Art. 6",
+   "seite": 5,
+   "beleg": "Art. 6 Grundmasse: Baumassenziffer Hauptgebäude; Fassadenhöhe max.; Gesamthöhe max.; Grosser Grenzabstand min.; Kleiner Grenzabstand min.; Gebäudelänge max.",
+   "hinweis": "Grosser Grenzabstand an der am meisten gegen Süden gerichteten Längsfassade (Art. 20). Kein Mehrlängenzuschlag in der BZO. Gegenüber Nichtbauzonen min. 3.5 m. Nicht störende Betriebe bis 1/4 der Baumasse."
+  },
+  "W 1.6": {
+   "bmz": 1.6,
+   "fh": 7.0,
+   "gesamthoehe": 11.0,
+   "ga_g": 8,
+   "ga_k": 4,
+   "laenge": 30,
+   "artikel": "Art. 6",
+   "seite": 5,
+   "beleg": "Art. 6 Grundmasse: Baumassenziffer Hauptgebäude; Fassadenhöhe max.; Gesamthöhe max.; Grosser Grenzabstand min.; Kleiner Grenzabstand min.; Gebäudelänge max.",
+   "hinweis": "Grosser Grenzabstand an der am meisten gegen Süden gerichteten Längsfassade (Art. 20). Kein Mehrlängenzuschlag in der BZO. Gegenüber Nichtbauzonen min. 3.5 m. Nicht störende Betriebe bis 1/4 der Baumasse."
+  },
+  "W 2.6": {
+   "bmz": 2.6,
+   "fh": 10.0,
+   "gesamthoehe": 16.0,
+   "ga_g": 10,
+   "ga_k": 5,
+   "laenge": 40,
+   "artikel": "Art. 6",
+   "seite": 5,
+   "beleg": "Art. 6 Grundmasse: Baumassenziffer Hauptgebäude; Fassadenhöhe max.; Gesamthöhe max.; Grosser Grenzabstand min.; Kleiner Grenzabstand min.; Gebäudelänge max.",
+   "hinweis": "Grosser Grenzabstand an der am meisten gegen Süden gerichteten Längsfassade (Art. 20). Kein Mehrlängenzuschlag in der BZO. Gegenüber Nichtbauzonen min. 3.5 m. Nicht störende Betriebe bis 1/4 der Baumasse (im Gebiet Fahrweidstrasse bis 1/2)."
+  },
+  "WG 2.0": {
+   "bmz": 2.0,
+   "fh": 7.5,
+   "gesamthoehe": 11.5,
+   "ga_g": 8,
+   "ga_k": 4,
+   "laenge": 30,
+   "gewerbe": true,
+   "artikel": "Art. 6",
+   "seite": 5,
+   "beleg": "Art. 6 Grundmasse: Baumassenziffer Hauptgebäude; Fassadenhöhe max.; Gesamthöhe max.; Grosser Grenzabstand min.; Kleiner Grenzabstand min.; Gebäudelänge max.",
+   "hinweis": "Grosser Grenzabstand an der am meisten gegen Süden gerichteten Längsfassade (Art. 20). Kein Mehrlängenzuschlag in der BZO. Gegenüber Nichtbauzonen min. 3.5 m. Höchstens mässig störende Betriebe."
+  },
+  "WG 3.2": {
+   "bmz": 3.2,
+   "fh": 10.5,
+   "gesamthoehe": 16.5,
+   "ga_g": 10,
+   "ga_k": 5,
+   "laenge": 40,
+   "gewerbe": true,
+   "artikel": "Art. 6",
+   "seite": 5,
+   "beleg": "Art. 6 Grundmasse: Baumassenziffer Hauptgebäude; Fassadenhöhe max.; Gesamthöhe max.; Grosser Grenzabstand min.; Kleiner Grenzabstand min.; Gebäudelänge max.",
+   "hinweis": "Grosser Grenzabstand an der am meisten gegen Süden gerichteten Längsfassade (Art. 20). Kein Mehrlängenzuschlag in der BZO. Gegenüber Nichtbauzonen min. 3.5 m. Höchstens mässig störende Betriebe."
+  },
+  "Z 3.6": {
+   "bmz": 3.6,
+   "fh": 17,
+   "gesamthoehe": 23,
+   "ga_g": 10,
+   "ga_k": 5,
+   "laenge": 50,
+   "artikel": "Art. 3",
+   "seite": 4,
+   "beleg": "Art. 3 Grundmasse: Baumassenziffer Hauptgebäude; Fassadenhöhe max.; Gesamthöhe max.; Grosser Grenzabstand min.; Kleiner Grenzabstand min.; Gebäudelänge max.; Gebäudebreite max.",
+   "hinweis": "Grosser Grenzabstand an der am meisten gegen Süden gerichteten Längsfassade (Art. 20). Kein Mehrlängenzuschlag in der BZO. Gegenüber Nichtbauzonen min. 3.5 m. Gebäudebreite max. 40 m. Gewerbe höchstens 2/5 der Baumasse."
+  },
+  "Z 4.5": {
+   "bmz": 4.5,
+   "fh": 21,
+   "gesamthoehe": 27,
+   "ga_g": 10,
+   "ga_k": 5,
+   "artikel": "Art. 3",
+   "seite": 4,
+   "beleg": "Art. 3 Grundmasse: Baumassenziffer Hauptgebäude; Fassadenhöhe max.; Gesamthöhe max.; Grosser Grenzabstand min.; Kleiner Grenzabstand min.; Gebäudelänge max.; Gebäudebreite max.",
+   "hinweis": "Grosser Grenzabstand an der am meisten gegen Süden gerichteten Längsfassade (Art. 20). Kein Mehrlängenzuschlag in der BZO. Gegenüber Nichtbauzonen min. 3.5 m. Gebäudelänge und -breite frei."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Art. 17 nennt «WG3.6» statt WG3.2 (Arealfläche 5000 m²) – vermutlich Schreibfehler, nicht übernommen.",
+  "Art. 31a BZO (Stützmauern/Einfriedungen) am 20.8.2025 nicht genehmigt – für Grundmasse ohne Belang."
+ ]
+}

@@ -2,6 +2,13 @@
 
 Erzeugt von `tools/zonen_belege_pruefen.py`.
 
+## Aeugst am Albis (BFS 1)
+
+- K2A: Belege ok
+- K2B: Belege ok
+- WA: Belege ok
+- WB: Belege ok
+
 ## Bäretswil (BFS 111)
 
 - K2: Belege ok
@@ -465,6 +472,20 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - QII: Belege ok
 - QIII: Belege ok
 
+## Affoltern am Albis (BFS 2)
+
+- W2: Belege ok
+- W3a: Belege ok
+- W3b: Belege ok
+- W4: Belege ok
+- W5: Belege ok
+- WG3: Belege ok
+- WG4: Belege ok
+- WG5: Belege ok
+- K: Belege ok
+- Z4: Belege ok
+- Z5: Belege ok
+
 ## Wangen-Brüttisellen (BFS 200)
 
 - KA: Belege ok
@@ -476,6 +497,27 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - WG2 50%: Belege ok
 - WG3 60%: Belege ok
 - Z4 130%: Belege ok
+
+## Aesch (ZH) (BFS 241)
+
+- W1A: Belege ok
+- W1B: Belege ok
+- W2: Belege ok
+- W2 1/2A: Belege ok
+- W2 1/2B: Belege ok
+- W3: Belege ok
+- K: Belege ok
+
+## Birmensdorf (ZH) (BFS 242)
+
+- W1/20%: Belege ok
+- W2/30%: Belege ok
+- W2/45%: Belege ok
+- W3/60%: Belege ok
+- WG2/45%: Belege ok
+- WG3/60%: Belege ok
+- K2: Belege ok
+- Z3/70%: Belege ok
 
 ## Dietikon (ZH) (BFS 243)
 
@@ -493,6 +535,16 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - K3: Belege ok
 - QZ: Belege ok
 
+## Geroldswil (BFS 244)
+
+- W 1.3: Belege ok
+- W 1.6: Belege ok
+- W 2.6: Belege ok
+- WG 2.0: Belege ok
+- WG 3.2: Belege ok
+- Z 3.6: Belege ok
+- Z 4.5: Belege ok
+
 ## Oberengstringen (ZH) (BFS 245)
 
 - W/1.1: Belege ok
@@ -507,6 +559,16 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - Z: Belege ok
 - K: Belege ok
 - Q: Belege ok
+
+## Oetwil an der Limmat (ZH) (BFS 246)
+
+- W1.2a: Belege ok
+- W1.2b: Belege ok
+- W1.2c: Belege ok
+- W1.6a: Belege ok
+- W1.6b: Belege ok
+- W1.8: Belege ok
+- W2.8: Belege ok
 
 ## Schlieren (ZH) (BFS 247)
 
@@ -527,6 +589,48 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - Z PBG: Belege ok
 - K: Belege ok
 - QE: Belege ok
+
+## Uitikon (ZH) (BFS 248)
+
+- KII: Belege ok
+- KIII: Belege ok
+- KIV: Belege ok
+- KI: Belege ok
+- W2a: Belege ok
+- W2b: Belege ok
+- W2c: Belege ok
+- WG2: Belege ok
+- WG3: Belege ok
+
+## Unterengstringen (BFS 249)
+
+- K: Belege ok
+- L / W1L: Belege ok
+- W2L: Belege ok
+- W2M: Belege ok
+- W2D: Belege ok
+- W3: Belege ok
+- WG3: Belege ok
+- Z: Belege ok
+
+## Urdorf (BFS 250)
+
+- K2/50%: Belege ok
+- W2/25%: Belege ok
+- W2/30%: Belege ok
+- W2/45%: Belege ok
+- W3/55%: Belege ok
+- WG2/45%: Belege ok
+- WG4/85%: Belege ok
+- Z4/75%: Belege ok
+
+## Weiningen (ZH) (BFS 251)
+
+- W2 30: Belege ok
+- W2 40: Belege ok
+- W3 60: Belege ok
+- K: Belege ok
+- Z 80: Belege ok
 
 ## Zürich (BFS 261)
 
@@ -654,6 +758,34 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - KB: Belege ok
 - KH: Belege ok
 
+## Hausen am Albis (BFS 4)
+
+- KI: Belege ok
+- KII: Belege ok
+- KW: Belege ok
+- W/1.2: Belege ok
+- W/1.4: Belege ok
+- W/1.8: Belege ok
+- WG/2.0: Belege ok
+- WG/3.0: Belege ok
+
+## Hedingen (ZH) (BFS 5)
+
+- WG 2.9: Belege ok
+- W 2.5: Belege ok
+- WG 2.5: Belege ok
+- W 2.0: Belege ok
+- WG 2.0: Belege ok · Abweichung zum Kanton: bmz BZO 2.0 / Kanton 2.9
+- W 1.6: Belege ok
+- W 1.0: Belege ok
+- K: Belege ok
+- KWF: Belege ok
+
+## Kappel am Albis (ZH) (BFS 6)
+
+- KB: Belege ok
+- W2: Belege ok
+
 ## Wallisellen (BFS 69)
 
 - W1.4: Belege ok
@@ -667,6 +799,19 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - KI: Belege ok
 - KII: Belege ok
 - Z: Belege ok
+
+## Knonau (ZH) (BFS 7)
+
+- KW: Belege ok
+- KD: Belege ok
+- W1/20: Belege ok
+- W2/35: Belege ok
+- W2/40: Belege ok
+- WG3/60: Belege ok
+
+## Maschwanden (ZH) (BFS 8)
+
+- K: Belege ok
 
 ## Niederweningen (BFS 91)
 
