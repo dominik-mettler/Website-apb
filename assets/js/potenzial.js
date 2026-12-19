@@ -622,6 +622,16 @@
   // Volumen nach Norden, Längsfassade nach Süden, besonnter Aussenraum, nicht an den Rand gedrückt, kompakt.
   var TIEFE = 13, PUNKT = 17;
   function abstandTeile(p, q) { var a = ecken(p), b = ecken(q), d = 1e9; a.forEach(function (x) { d = Math.min(d, distRing(x, b)); }); b.forEach(function (x) { d = Math.min(d, distRing(x, a)); }); var ov = a.some(function (x) { return innen(b, x[0], x[1]); }) || b.some(function (x) { return innen(a, x[0], x[1]); }); return ov ? -1 : d; }
+  // Welche Regel begrenzt die Variante? (für die Anzeige je Variante)
+  function limitierung(v, z, k, nMax) {
+    var L = [], dichte = z.bmz ? t("Baumassenziffer", "volume ratio") : z.az ? t("Ausnützungsziffer", "floor area ratio") : "";
+    if (dichte && v.aus >= 0.97) return [dichte];
+    if (v.n >= nMax) L.push(v.nCap && v.nCap === nMax ? t("Geschosse (Variante mit kleinerem Abstand)", "storeys (reduced-distance variant)") : z.vg && nMax === z.vg ? t("Vollgeschosse", "full storeys") : t("Fassadenhöhe", "facade height"));
+    var lang = z.laenge && v.teile.some(function (p) { return Math.max(p.L, p.T) >= z.laenge - 0.5; });
+    L.push(lang ? t("Gebäudelänge", "building length") : t("Baufeld (Abstände, Baulinien)", "envelope (distances, building lines)"));
+    if (dichte && v.n < nMax) L.push(dichte);
+    return L;
+  }
   function bewerten(v, a, k, R) {
     var z = a.zone || {}, nMax = Math.max(1, Math.min(z.vg || 99, v.nCap || 99, nHoehe(z, k.hoehe || GH * 3)));
     function fl() { return v.teile.reduce(function (s, p) { return s + p.L * p.T; }, 0); }
@@ -647,6 +657,7 @@
     v.dg = dgA && (v.fest || v.n * v.fuss + anrDG <= k.gf * 1.0001) ? dgA : 0;
     v.gf = v.fuss * (v.n + v.dg); v.agf = v.fuss * v.n + (v.dg ? anrDG : 0); v.dgFrei = v.dg ? v.fuss * v.dg - anrDG : 0;
     v.aus = Math.min(1.2, v.agf / k.gf);
+    v.limit = limitierung(v, z, k, nMax);
     var alle = []; v.teile.forEach(function (p) { ecken(p).forEach(function (q) { alle.push(q); }); });
     var cy = alle.reduce(function (s, q) { return s + q[1]; }, 0) / alle.length;
     var bfy = R.zellen().map(function (q) { return q[1]; }), y0 = Math.min.apply(null, bfy), y1 = Math.max.apply(null, bfy);
@@ -1318,14 +1329,19 @@
       .then(function (logo) { bilder.logo = logo; return Promise.all([groesse(bilder.axo), groesse(bilder.explo)]); })
       .then(function (gr) {
         var J = window.jspdf.jsPDF, doc = new J({ unit: "mm", format: "a4", orientation: "portrait" });
+        var ERS = { "≤": "<=", "≥": ">=", "−": "-", "⅓": "1/3", "⅔": "2/3", "⅕": "1/5", "⅙": "1/6", "→": "->", "≈": "ca.", "’": "'", "…": "..." };
+        var rein = function (x) { return typeof x === "string" ? x.replace(/[≤≥−⅓⅔⅕⅙→≈’…]/g, function (c) { return ERS[c]; }) : Array.isArray(x) ? x.map(rein) : x; };
+        var _text = doc.text.bind(doc), _split = doc.splitTextToSize.bind(doc);
+        doc.text = function (x) { var a2 = [].slice.call(arguments); a2[0] = rein(x); return _text.apply(null, a2); };
+        doc.splitTextToSize = function (x, w, o2) { return _split(rein(x), w, o2); };
         var W = 210, Hs = 297, M = 16, ORANGE = [241, 93, 48], DUNKEL = [29, 28, 26], GRAU = [120, 116, 108], LINIE = [222, 218, 210];
         var datum = new Date().toLocaleDateString("de-CH", { day: "2-digit", month: "long", year: "numeric" });
         function fuss(nr) {
           doc.setDrawColor.apply(doc, LINIE); doc.setLineWidth(0.2); doc.line(M, Hs - 14, W - M, Hs - 14);
           doc.setFont("helvetica", "normal"); doc.setFontSize(7.5); doc.setTextColor.apply(doc, GRAU);
           doc.text("apb architekten ag · Seestrasse 110a · 8610 Uster · +41 44 944 60 80 · www.apb-architekten.ch", M, Hs - 9);
-          doc.text(nr + " / 3", W - M, Hs - 9, { align: "right" });
         }
+        function platz(y, h) { if (y + h <= Hs - 20) return y; fuss(); doc.addPage(); kopf(t("Potenzialstudie", "Potential study")); return 36; }
         function kopf(titel) {
           doc.addImage(bilder.logo, "PNG", M, 12, 46, 46 * 127 / 730);
           doc.setFont("helvetica", "bold"); doc.setFontSize(8); doc.setTextColor.apply(doc, ORANGE); doc.text("///", W - M - doc.getTextWidth("/// " + titel.toUpperCase()), 17.5);
@@ -1346,7 +1362,7 @@
         doc.setFont("helvetica", "bold"); doc.setFontSize(24); doc.setTextColor.apply(doc, DUNKEL);
         doc.text(re.MunicipalityName + " · " + t("Parzelle ", "Plot ") + re.Number, M, 42);
         doc.setFont("helvetica", "normal"); doc.setFontSize(11); doc.setTextColor.apply(doc, GRAU);
-        doc.text(doc.splitTextToSize((a.zoneTxt || "") + " · " + v.name + " · " + v.n + " " + (v.n === 1 ? t("Geschoss", "storey") : t("Geschosse", "storeys")) + (v.dg ? " + " + (v.dach === "attika" ? "Attika" : t("Dachgeschoss", "attic")) : ""), W - 2 * M), M, 49);
+        doc.text(doc.splitTextToSize((a.zoneTxt || "") + " · " + v.name + " · " + v.n + " " + (v.n === 1 ? t("Geschoss", "storey") : t("Geschosse", "storeys")) + (v.dg ? " + " + (v.dach === "attika" ? "Attika" : t("Dachgeschoss", "attic")) : "") + (v.limit ? " · " + t("begrenzt durch ", "limited by ") + v.limit.join(" + ") : ""), W - 2 * M), M, 49);
         var hb = bild(bilder.axo, gr[0], M, 56, W - 2 * M, 165);
         var y = 56 + hb + 8, kw = (W - 2 * M - 9) / 4;
         [[zahl(re.LandRegistryArea) + " m²", t("Grundstücksfläche", "Plot area")], [zahl(v.gf) + " m²", t("Geschossfläche", "Floor area")], [String(m.total), v.bestandN ? t("neue Wohnungen", "new apartments") : t("Wohnungen", "Apartments")], [Math.round(v.aus * 100) + " %", t("der zulässigen Ausnützung", "of permitted density")]].forEach(function (kz, i) {
@@ -1360,7 +1376,7 @@
         doc.setFillColor(253, 240, 234); doc.rect(M, y, W - 2 * M, hk.length * 3.8 + 12, "F"); doc.setFillColor.apply(doc, ORANGE); doc.rect(M, y, 1.2, hk.length * 3.8 + 12, "F");
         doc.setFont("helvetica", "bold"); doc.setFontSize(9); doc.setTextColor.apply(doc, DUNKEL); doc.text(t("Ersteinschätzung – keine Bewilligungsprüfung", "Initial assessment – not a permit review"), M + 5, y + 6);
         doc.setFont("helvetica", "normal"); doc.setFontSize(8); doc.setTextColor(70, 66, 60); doc.text(hk, M + 5, y + 11);
-        fuss(1);
+        fuss();
 
         // ---------- Seite 2: Explosionsaxo, Mix, Baurecht, ÖREB, Volumen
         doc.addPage(); kopf(t("Potenzialstudie", "Potential study"));
@@ -1403,7 +1419,7 @@
         yr = abschnitt(Rx, yr, v.bestandN ? t("Aufstockung – zu klären", "Extension – to be clarified") : t("Setzung", "Siting"));
         var gr2 = v.bestandN ? [[!!v.abstandOk, v.abstandOk ? t("Bestand hält die heutigen Grenzabstände ein", "Existing building meets today's distances") : t("Bestand im Grenzabstand: Bestandesgarantie § 357 PBG", "Within boundary distance: § 357 PBG")], [false, t("Tragwerk und Fundation für Zusatzlast prüfen", "Check structure for extra load")], [false, t("Erschliessung: Treppenhaus verlängern, Lift (hindernisfrei)", "Access: extend stair, lift")], [false, t("Brandschutz und Erdbebensicherheit des Bestands", "Fire safety and seismic safety")]] : [[v.strasse > 0.7, t("Adresse zur Strasse, Vorplatz und Zugang", "Address to the street, forecourt and access")], [v.nord > 0.55, t("Volumen im Norden, Aussenraum im Süden", "Building to the north, garden to the south")], [v.ow > 0.7, t("Hauptfassaden nach Süden", "Main facades facing south")], [v.rand > 0.5, t("Luft zu den Nachbarn über den Mindestabstand", "Space to neighbours beyond minimum")]];
         gr2.forEach(function (x) { doc.setFontSize(8.3); doc.setTextColor.apply(doc, x[0] ? [70, 140, 95] : [190, 140, 40]); doc.text(x[0] ? "+" : "–", Rx, yr); doc.setTextColor.apply(doc, DUNKEL); doc.text(doc.splitTextToSize(x[1], B - 5), Rx + 4, yr); yr += 5; });
-        fuss(2);
+        fuss();
 
         // ---------- Seite 3: Rechenweg, Annahmen, Quellen
         doc.addPage(); kopf(t("Potenzialstudie", "Potential study"));
@@ -1412,6 +1428,7 @@
         var lx = M; ["amt", "bzo", "calc", "ann"].forEach(function (q) { doc.setFillColor.apply(doc, QF[q][0]); doc.rect(lx, y3 - 2.6, 3, 3, "F"); doc.setFont("helvetica", "normal"); doc.setFontSize(7.5); doc.setTextColor.apply(doc, GRAU); doc.text(QF[q][1], lx + 4.5, y3); lx += doc.getTextWidth(QF[q][1]) + 12; }); y3 += 7;
         rechenweg(a, k, v).forEach(function (r) {
           var wert = doc.splitTextToSize(r[1], 62), notiz = doc.splitTextToSize(r[3], 70), h = Math.max(wert.length * 3.8, notiz.length * 3.3) + 3;
+          y3 = platz(y3, h);
           doc.setFillColor.apply(doc, QF[r[2]][0]); doc.rect(M, y3 - 2.6, 3, 3, "F");
           doc.setFont("helvetica", "normal"); doc.setFontSize(8.3); doc.setTextColor.apply(doc, GRAU); doc.text(r[0], M + 5, y3);
           doc.setTextColor.apply(doc, DUNKEL); doc.text(wert, M + 48, y3);
@@ -1419,15 +1436,35 @@
           y3 += h; doc.setDrawColor.apply(doc, LINIE); doc.line(M, y3 - 2.4, W - M, y3 - 2.4); y3 += 1.5;
         });
         y3 += 4; y3 = abschnitt(M, y3, t("Nicht berücksichtigt", "Not considered"));
-        NICHT_BERUECKSICHTIGT.forEach(function (x) { doc.setFont("helvetica", "normal"); doc.setFontSize(8.2); doc.setTextColor.apply(doc, DUNKEL); var tx = doc.splitTextToSize("– " + x, W - 2 * M); doc.text(tx, M, y3); y3 += tx.length * 3.8 + 1; });
+        NICHT_BERUECKSICHTIGT.forEach(function (x) { doc.setFont("helvetica", "normal"); doc.setFontSize(8.2); doc.setTextColor.apply(doc, DUNKEL); var tx = doc.splitTextToSize("– " + x, W - 2 * M); y3 = platz(y3, tx.length * 3.8); doc.text(tx, M, y3); y3 += tx.length * 3.8 + 1; });
         y3 += 5; y3 = abschnitt(M, y3, t("Quellen", "Sources"));
         [t("Amtliche Vermessung: geodienste.ch (AV-WFS), swisstopo / geo.admin.ch – live abgefragt", "Official survey: geodienste.ch, swisstopo – live"),
          t("ÖREB-Kataster Kanton Zürich: maps.zh.ch/oereb – Auszug vom ", "PLR cadastre Canton of Zurich – extract of ") + (a.datum ? new Date(a.datum).toLocaleDateString("de-CH") : "") + " (" + t("offizieller Auszug: ", "official extract: ") + a.pdf + ")",
-         t("Bau- und Zonenordnung: ", "Building code: ") + (g.name || "") + ", " + (z.artikel || g.artikel || "") + " – " + (g.stand || "") + " – " + (g.quelle || ""),
+         t("Bau- und Zonenordnung: ", "Building code: ") + (g.name || "") + ", " + (z.artikel || g.artikel || "") + " – " + (g.stand || "") + " – " + (g.quelle || "") + (rsText(g) ? " – " + rsText(g) : ""),
+         t("Planungs- und Baugesetz (PBG, LS 700.1, Stand 1.1.2026) und Allgemeine Bauverordnung (ABV, LS 700.2, Stand 1.1.2025), Kanton Zürich: zhlex.zh.ch", "Planning and Building Act (PBG, LS 700.1) and General Building Ordinance (ABV, LS 700.2), Canton of Zurich"),
          t("Gebäude- und Wohnungsregister (GWR, BFS) für Höhen der Nachbarbauten; swissALTI3D / swissBUILDINGS3D (swisstopo)", "Federal building register; swisstopo 3D data"),
          t("Wohnungsflächen: Wohnungs-Bewertungs-System WBS 2015, Bundesamt für Wohnungswesen (Mindestwerte)", "Unit sizes: WBS 2015, Federal Office for Housing")].forEach(function (x) {
-          doc.setFontSize(7.8); doc.setTextColor(70, 66, 60); var tx = doc.splitTextToSize(x, W - 2 * M); doc.text(tx, M, y3); y3 += tx.length * 3.6 + 1.5; });
-        fuss(3);
+          doc.setFontSize(7.8); doc.setTextColor(70, 66, 60); var tx = doc.splitTextToSize(x, W - 2 * M); y3 = platz(y3, tx.length * 3.6); doc.text(tx, M, y3); y3 += tx.length * 3.6 + 1.5; });
+        fuss();
+        // ---------- Hebel: was das Baurecht zusätzlich erlaubt
+        if (aktuellHebel && aktuellHebel.length) {
+          doc.addPage(); kopf(t("Potenzialstudie", "Potential study"));
+          var y4 = abschnitt(M, 36, t("Hebel: was das Baurecht zusätzlich erlaubt", "Levers: what the law additionally allows"));
+          var STF = { drin: [[70, 140, 95], t("eingerechnet", "included")], ja: [[241, 93, 48], t("anwendbar", "applicable")], bed: [[190, 140, 40], t("mit Voraussetzung", "conditional")], nein: [[160, 156, 148], t("hier nicht", "not here")] };
+          aktuellHebel.forEach(function (x) {
+            var tx = doc.splitTextToSize(x.text, W - 2 * M - 40), rx = doc.splitTextToSize(x.recht, W - 2 * M - 40), h = 5 + tx.length * 3.4 + rx.length * 3.1 + 3;
+            y4 = platz(y4, h);
+            doc.setFont("helvetica", "bold"); doc.setFontSize(7.5); doc.setTextColor.apply(doc, STF[x.st][0]); doc.text(STF[x.st][1], M, y4);
+            doc.setFontSize(8.6); doc.setTextColor.apply(doc, DUNKEL); doc.text(x.titel, M + 40, y4);
+            doc.setFont("helvetica", "normal"); doc.text(x.wirkung, W - M, y4, { align: "right" });
+            doc.setFontSize(7.6); doc.setTextColor(70, 66, 60); doc.text(tx, M + 40, y4 + 4.2);
+            doc.setFontSize(7); doc.setTextColor.apply(doc, GRAU); doc.text(rx, M + 40, y4 + 4.2 + tx.length * 3.4);
+            y4 += h; doc.setDrawColor.apply(doc, LINIE); doc.line(M, y4 - 2.6, W - M, y4 - 2.6); y4 += 1.5;
+          });
+          fuss();
+        }
+        var nS = doc.getNumberOfPages();
+        for (var ps = 1; ps <= nS; ps++) { doc.setPage(ps); doc.setFont("helvetica", "normal"); doc.setFontSize(7.5); doc.setTextColor.apply(doc, GRAU); doc.text(ps + " / " + nS, W - M, Hs - 9, { align: "right" }); }
         doc.save("apb-Potenzialstudie-" + (re.MunicipalityName + "-" + re.Number).replace(/[^\w-]+/g, "-") + ".pdf");
       })
       .catch(function (e) { if (window.console) console.error(e); alert(t("Das PDF konnte nicht erstellt werden.", "The PDF could not be created.")); })
@@ -1607,7 +1644,7 @@
       var leer = '<p class="pz-hint warn">' + (R && R.flaeche < 260 ? t("Das zulässige Baufeld ist mit ca. ", "The permitted envelope of approx. ") + zahl(R.flaeche) + t(" m² zu klein für einen sinnvollen Neubau (Grenz- und Strassenabstände).", " m² is too small for a new building.") + (bestand.length ? t(" Prüfen Sie die Aufstockung des Bestands.", " Check extending the existing building.") : "") : t("Im Baufeld (ca. ", "The permitted envelope (approx. ") + zahl(R.flaeche) + t(" m²) hat kein Neubau nach Regelbauweise Platz – es ist zu schmal oder zu verwinkelt", " m²) is too narrow for a new building") + ((a.zone || {}).tiefe_min ? t(" (Gebäudebreite mind. ", " (min. width ") + a.zone.tiefe_min + " m)" : "") + ". " + t("Mögliche Wege: ", "Options: ") + (bestand.length ? t("Umbau/Aufstockung des Bestands, ", "converting/extending the existing building, ") : "") + t("Näherbaurecht mit den Nachbarn, Zusammenlegung mit einer Nachbarparzelle oder Gestaltungsplan.", "agreement with neighbours, merging plots or a design plan.")) + "</p>" + keineLoesungHTML();
       var sk = R.kanten.filter(function (e) { return e.strasse; }).length;
       var liste = vs.length ? '<div class="pz-ersatz"><p class="muted small">' + (bestand.length ? t("Ersatzneubau – der Bestand wird abgebrochen. ", "Replacement – existing buildings are demolished. ") : "") + t("Varianten nach Punktzahl der Setzung sortiert (0–100)", "Options sorted by siting score (0–100)") + iKnopf(INFO.score) + "</p><p class=\"muted small\">" + t("Zulässiges Baufeld ca. ", "Permitted envelope approx. ") + zahl(R.flaeche) + " m² · " + (sk ? t("Strassenseite erkannt – Vorzone ", "Street side detected – forecourt ") + ((a.zone || {}).vorzone != null ? a.zone.vorzone : VORZONE) + " m" : t("keine Strasse direkt angrenzend", "no adjacent street")) + '</p>' + (R.baulinienIgnoriert ? '<p class="pz-hint warn">' + t("Die Baulinien konnten nicht eindeutig einer Strassenseite zugeordnet werden – das Baufeld ist ohne sie gerechnet. Baulinien im ÖREB-Auszug prüfen.", "Building lines could not be assigned; envelope computed without them.") + "</p>" : "") + '<ul class="pz-var">' + vs.map(function (v, i) {
-        return '<li><button type="button" data-i="' + i + '" aria-pressed="' + (i === 0) + '"><b>' + esc(v.name) + '</b><span class="sc">' + v.score + ' <i>' + t("Punkte", "points") + "</i></span><small>" + (v.max ? '<em class="pz-max">' + t("max. Fläche", "max. area") + "</em> " : "") + v.teile.length + " " + t("Baukörper", "volumes") + " · " + v.n + " " + (v.n === 1 ? t("Geschoss", "storey") : t("Geschosse", "storeys")) + (v.dg ? " + " + (v.dach === "attika" ? "Attika" : "DG") : "") + " · GF " + zahl(v.gf) + " m² · " + Math.round(v.aus * 100) + " %</small><span class=\"bar\"><i style=\"width:" + v.score + '%"></i></span></button></li>';
+        return '<li><button type="button" data-i="' + i + '" aria-pressed="' + (i === 0) + '"><b>' + esc(v.name) + '</b><span class="sc">' + v.score + ' <i>' + t("Punkte", "points") + "</i></span><small>" + (v.max ? '<em class="pz-max">' + t("max. Fläche", "max. area") + "</em> " : "") + v.teile.length + " " + t("Baukörper", "volumes") + " · " + v.n + " " + (v.n === 1 ? t("Geschoss", "storey") : t("Geschosse", "storeys")) + (v.dg ? " + " + (v.dach === "attika" ? "Attika" : "DG") : "") + " · GF " + zahl(v.gf) + " m² · " + Math.round(v.aus * 100) + " %" + (v.limit ? '<br><span class="pz-lim">' + t("begrenzt durch ", "limited by ") + esc(v.limit.join(" + ")) + "</span>" : "") + "</small><span class=\"bar\"><i style=\"width:" + v.score + '%"></i></span></button></li>';
       }).join("") + '</ul><div class="pz-why"></div><button type="button" class="btn pz-go">' + t("Dieses Volumen entwerfen", "Refine this massing") + '<span class="arr"></span></button></div>' : leer;
       aktuellHebel = hebelListe(a, k, R, umg, vs);
       box.innerHTML = kopf + liste + hebelHTML(aktuellHebel) + "</div>"; keineLoesungVerbinden(box);
