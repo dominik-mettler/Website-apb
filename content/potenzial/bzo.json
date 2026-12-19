@@ -290,7 +290,7 @@
     "fh_flach": 14.5,
     "ga_k": 3.5,
     "wohnanteil_min": 0.2,
-    "hinweis": "Zentrumszone: Wohnanteil mind. 20 %, keine Wohnungen im Untergeschoss; Abstände nach kantonalem Recht (§ 265 PBG), Baufluchten möglich.",
+    "hinweis": "Zentrumszone: Wohnanteil mind. 20 %, keine Wohnungen im Untergeschoss; Abstände nach kantonalem Recht (§ 265 PBG), Baufluchten möglich. Grenzabstand: Art. 27 verweist auf das kantonale Recht – gerechnet mit 3.5 m nach § 270 Abs. 1 PBG (ab 12 m Höhe § 270 Abs. 2).",
     "artikel": "Art. 26–28",
     "areal_fh_plus": 8.0,
     "ug_wohnen": "Art. 28: keine Wohnnutzung im Untergeschoss"
@@ -306,7 +306,7 @@
     "fh_flach": 22.5,
     "ga_k": 3.5,
     "wohnanteil_min": 0.2,
-    "hinweis": "Zentrumszone: Wohnanteil mind. 20 %, keine Wohnungen im Untergeschoss; seitlicher Grenzbau bis 20 m Bautiefe ohne Zustimmung der Nachbarn; Abstände nach kantonalem Recht (§ 265 PBG).",
+    "hinweis": "Zentrumszone: Wohnanteil mind. 20 %, keine Wohnungen im Untergeschoss; seitlicher Grenzbau bis 20 m Bautiefe ohne Zustimmung der Nachbarn; Abstände nach kantonalem Recht (§ 265 PBG). Grenzabstand: Art. 27 verweist auf das kantonale Recht – gerechnet mit 3.5 m nach § 270 Abs. 1 PBG (ab 12 m Höhe § 270 Abs. 2).",
     "artikel": "Art. 26–28",
     "areal_fh_plus": 8.0,
     "ug_wohnen": "Art. 28: keine Wohnnutzung im Untergeschoss"

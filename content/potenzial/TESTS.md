@@ -70,3 +70,13 @@ Lauf: lokales Prüfskript (Playwright) gegen die Live-Dienste ÖREB ZH, AV und G
 - Gewässer: geprüft an Bachstrasse 5 Volketswil (Gewässerabstandslinie + Gewässerraum ohne Vorwirkung → Baufeld 140 m², «zu klein»). Wald: Seeweg 15.1 Greifensee (Waldabstandslinie 58 m, statische Waldgrenze, Kernzone K I/K II + Freihaltezone) wird als Linie berücksichtigt. Ohne Linie, aber mit Waldgrenze, erscheint ein Warnhinweis (§ 262 Abs. 1, § 66 PBG).
 - Hanglage: Gefälle wird aus swissALTI3D angezeigt (z. B. Wermatswil 15 % nach Süd), gerechnet wird weiterhin eben
 - Abgleich gegen den amtlichen ÖREB-PDF-Auszug: stichprobenweise, nicht automatisiert
+
+## Datenprüfung BZO-Werte gegen BZO-Texte (19.12.2026)
+Alle 115 erfassten Wohn-, Misch-, Zentrums- und Kernzonen der 13 Gemeinden wurden Feld für Feld mit den BZO-Tabellen verglichen: Dichte, VG/DG, Höhen, Grundabstände, Länge, Mehrlängenzuschlag und Grünflächenziffer. Ergebnis: keine sichere Abweichung. Sechs Zweifelspunkte wurden geprüft:
+- Greifensee Mehrlängenzuschlag 12/18 m: in den Daten vorhanden (`mlz_g`).
+- Egg K I Mehrlängenzuschlag: als Auslegung markiert.
+- Gossau DG/Attika abgeleitet: Art. 8 Abs. 2 lässt die Aufteilung innerhalb der Fassadenhöhen frei.
+- Schwerzenbach Gewerbe-EG ohne Zuschlag: im Hinweistext.
+- Uster Z3/Z5 Grenzabstand 3.5 m: Quelle § 270 Abs. 1 PBG nun im Zonenhinweis.
+
+Uster: Die Werte entsprechen der festgesetzten neuen BZO (IVHB).

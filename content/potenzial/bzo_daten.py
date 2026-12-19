@@ -176,6 +176,7 @@ for _k in ('W3/50', 'W3/50G', 'W3/70', 'W3/70G', 'W4/70', 'W4/70G'):
     _U[_k]['ug_wohnen'] = 'Art. 32: keine Wohnnutzung in Untergeschossen, die mehrheitlich unter dem massgebenden Terrain liegen; Art. 47: Abgrabungen max. 1.0 m und max. halber Gebäudeumfang'
 for _k in ('Z3', 'Z5'):
     _U[_k]['ug_wohnen'] = 'Art. 28: keine Wohnnutzung im Untergeschoss'
+    _U[_k]['hinweis'] = _U[_k].get('hinweis', '') + ' Grenzabstand: Art. 27 verweist auf das kantonale Recht – gerechnet mit 3.5 m nach § 270 Abs. 1 PBG (ab 12 m Höhe § 270 Abs. 2).'
 _U['D2']['dachaufbauten'] = 1/4
 
 # Gossau (BZO 17.11.2025): Art. 10 Grundmasse, 12 WG, 20–22 Areal, 24/26/27a, 30, 32
