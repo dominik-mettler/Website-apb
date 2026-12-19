@@ -717,13 +717,14 @@
       }
     }
     // Drehwinkel: 15°-Raster und die Richtungen der langen Parzellenkanten (schräge Parzellen)
-    var winkel = []; for (var dg0 = -60; dg0 <= 90; dg0 += 15) winkel.push(dg0);
+    var alleR = [], winkel = []; for (var dg0 = -60; dg0 <= 90; dg0 += 15) winkel.push(dg0);
     k.ring.forEach(function (p, i) { var q = k.ring[(i + 1) % k.ring.length]; if (Math.hypot(q[0] - p[0], q[1] - p[1]) < 10) return; var w0 = Math.atan2(q[1] - p[1], q[0] - p[0]) * 180 / Math.PI; [w0, w0 + 90].forEach(function (w1) { w1 = ((w1 + 90) % 180 + 180) % 180 - 90; if (winkel.every(function (x) { return Math.abs(x - w1) > 4; })) winkel.push(Math.round(w1)); }); });
     winkel.forEach(function (deg) {
       var ang = deg * Math.PI / 180, riegel = [], TIEFE = 13;
       // Gebäudetiefe 13 m; passt nichts, schmaler bis 10 m (Wohnen zweiseitig belichtet 10–14 m)
       [13, 11.5, 10].some(function (T0) { TIEFE = T0; zellen.forEach(function (c) { var p = maxLaenge(c, T0, ang, 14, Lmax); if (p) riegel.push(p); }); return riegel.length; });
       riegel.sort(function (x, y) { return y.L - x.L || y.c[1] - x.c[1]; });
+      if (riegel[0]) alleR.push(riegel[0]);
       riegel.slice(0, 6).forEach(function (r) {
         kand.push({ typ: "zeile", teile: [r] });
         // Mehrere parallele Zeilen (grosse Parzellen): gleiche Richtung, Abstand nach § 271 PBG
@@ -771,7 +772,19 @@
         for (var vi = 0; vi < villa.length; vi++) { var p = { c: c, L: villa[vi][0], T: villa[vi][1], ang: ang }; if (R.passt(p)) { kand.push({ typ: "villa", teile: [p] }); break; } }
       });
     });
-    var NAMEN = { zeilen: t("Zeilenbebauung", "Parallel rows"), zeile: t("Zeile / Riegel", "Row / slab"), punkt: t("Punkthaus", "Point block"), winkel: t("Winkel", "L-shape"), hof: t("Hof / U-Form", "Courtyard / U"), kombi: t("Riegel + Punkt", "Slab + point"), villa: t("Kleines MFH / Stadtvilla", "Small apartment house") };
+    // Siedlung (grosse Parzellen): mehrere Bauten je Zeile und mehrere Zeilen, Abstände nach § 271 PBG
+    if (R.flaeche > 2500) alleR.sort(function (x, y) { return y.L - x.L; }).slice(0, 3).forEach(function (r) {
+      var u0 = [Math.cos(r.ang), Math.sin(r.ang)], vq = [-u0[1], u0[0]], sied = [], span = Math.sqrt(R.flaeche) * 1.5;
+      for (var row = -8; row <= 8 && sied.length < 16; row++) {
+        var off = row * (r.T + gapZw(r, r)), c0 = [r.c[0] + vq[0] * off, r.c[1] + vq[1] * off];
+        for (var s3 = -span; s3 <= span && sied.length < 16; s3 += 3) {
+          var q = maxLaenge([c0[0] + u0[0] * s3, c0[1] + u0[1] * s3], r.T, r.ang, 14, Lmax);
+          if (q && sied.every(function (x) { return abstandTeile(x, q) >= gapZw(x, q); })) { sied.push(q); s3 += q.L / 2; }
+        }
+      }
+      if (sied.length > 2) kand.push({ typ: "siedlung", teile: sied });
+    });
+    var NAMEN = { siedlung: t("Siedlung", "Estate"), zeilen: t("Zeilenbebauung", "Parallel rows"), zeile: t("Zeile / Riegel", "Row / slab"), punkt: t("Punkthaus", "Point block"), winkel: t("Winkel", "L-shape"), hof: t("Hof / U-Form", "Courtyard / U"), kombi: t("Riegel + Punkt", "Slab + point"), villa: t("Kleines MFH / Stadtvilla", "Small apartment house") };
     var beste = {};
     kand.forEach(function (v) { v.dach = dach; v.name = NAMEN[v.typ]; if (opt && opt.nCap) v.nCap = opt.nCap; bewerten(v, a, k, R); if (v.ok && (!beste[v.typ] || v.score > beste[v.typ].score)) beste[v.typ] = v; });
     // Stadtvilla nur, wo sonst nichts Sinnvolles passt (kleine Parzellen) – sonst verdrängt sie effizientere Typen
@@ -1595,7 +1608,8 @@
       if (avg) w.push(avg + " VG" + (afh ? ", FH " + zahl(afh, 1) + " m" : ""));
       if (feld(a, "areal_vg_frei")) w.push(t("Geschosszahl frei", "storeys free"));
       if (lp) w.push(t("Länge ", "length ") + (lp === "frei" ? t("frei", "free") : lp === "x2" ? t("doppelt", "doubled") : /^\+/.test(lp) ? lp + " m" : lp + " m"));
-      h(A >= aMin ? "bed" : "nein", t("Arealüberbauung", "Special development (Arealüberbauung)"), w.join(" · ") || "–", (A >= aMin ? t("Die Parzelle erreicht die Mindestfläche von ", "The plot reaches the minimum of ") + zahl(aMin) + t(" m². Voraussetzung: besonders gute Gestaltung und Ausrüstung (Ortsbild, kubische Gliederung, Umgebung, Wohnlichkeit). Abstände gegenüber Nachbargrundstücken, Strassen, Wald und Gewässern bleiben.", " m². Requires particularly good design.") : t("Mindestfläche ", "Minimum area ") + zahl(aMin) + t(" m² – es fehlen ", " m² – missing ") + zahl(aMin - A) + t(" m². Möglich mit Nachbarparzellen zusammen.", " m²; possible together with neighbouring plots.")), "§§ 69–73 PBG; " + art(feld(a, "areal_artikel") || "") + (g.areal ? " (" + g.areal + ")" : ""));
+      var vA = (vs || []).filter(function (v) { return v.areal; })[0];
+      h(A >= aMin ? "bed" : "nein", t("Arealüberbauung", "Special development (Arealüberbauung)"), (vA ? t("als Variante gerechnet: ", "computed as variant: ") + zahl(vA.gf) + " m² · " : "") + (w.join(" · ") || "–"), (A >= aMin ? t("Die Parzelle erreicht die Mindestfläche von ", "The plot reaches the minimum of ") + zahl(aMin) + t(" m². Voraussetzung: besonders gute Gestaltung und Ausrüstung (Ortsbild, kubische Gliederung, Umgebung, Wohnlichkeit). Abstände gegenüber Nachbargrundstücken, Strassen, Wald und Gewässern bleiben.", " m². Requires particularly good design.") : t("Mindestfläche ", "Minimum area ") + zahl(aMin) + t(" m² – es fehlen ", " m² – missing ") + zahl(aMin - A) + t(" m². Möglich mit Nachbarparzellen zusammen.", " m²; possible together with neighbouring plots.")), "§§ 69–73 PBG; " + art(feld(a, "areal_artikel") || "") + (g.areal ? " (" + g.areal + ")" : ""));
     } else if (g.areal) h(A >= 2500 ? "bed" : "nein", t("Arealüberbauung", "Special development"), "–", g.areal, "§§ 69–73 PBG");
     // 6 Gewerbe
     var gb = feld(a, "gewerbe_bonus_rel") || z.az_bonus;
@@ -1646,6 +1660,30 @@
         var R2 = raster(a, k, umg, { red: w0 * red, gDir: R && R.gDir }), v2 = generieren(a, k, R2, { nCap: vgZ0 - w0, red: w0 * red }).sort(function (x, y) { return y.gf - x.gf; })[0];
         var gBest = Math.max.apply(null, vs.map(function (x) { return x.gf; }).concat([0]));
         if (v2 && v2.gf > gBest + 5) { v2.R = R2; v2.red = { w: w0, m: w0 * red }; v2.name += t(" · −" + w0 + " VG, Abstand −", " · −" + w0 + " storey, distance −") + zahl(w0 * red, 1) + " m"; vs.forEach(function (x) { x.max = false; }); v2.max = true; vs.push(v2); }
+      }
+      // Arealüberbauung (§§ 69–73 PBG): nur mit Bonus aus der BZO und ab Mindestfläche; Abstände gegen Nachbarn bleiben (§ 72 Abs. 2 PBG)
+      var aMin = feld(a, "areal_min"), aZ = feld(a, "areal_zonen");
+      if (aMin && k.A >= aMin && (!aZ || aZ.indexOf(a.zoneKey) >= 0) && !k.teilzonen && a.zone) {
+        var z1 = a.zone, z2 = JSON.parse(JSON.stringify(z1)), rel = feld(a, "areal_bonus_rel"), abs = feld(a, "areal_bonus_abs"), vgp = feld(a, "areal_vg_plus"), fhp = feld(a, "areal_fh_plus"), lp = feld(a, "areal_laenge");
+        var fhMin = feld(a, "areal_fh_min_areal"); if (fhMin && k.A < fhMin) fhp = 0;
+        if (rel) { if (z2.az) z2.az *= 1 + rel; if (z2.bmz) z2.bmz *= 1 + rel; }
+        if (abs && z2.bmz) z2.bmz += abs;
+        if (feld(a, "areal_vg")) z2.vg = feld(a, "areal_vg"); else if (vgp && z2.vg) z2.vg += vgp;
+        if (feld(a, "areal_vg_frei") && (z2.fh || z2.gh)) delete z2.vg;   // Geschosszahl frei innerhalb der Höhe
+        if (feld(a, "areal_fh")) z2.fh = feld(a, "areal_fh"); else if (fhp) { ["fh", "gh", "fh_attika", "fh_giebel"].forEach(function (f) { if (z2[f]) z2[f] = Math.round((z2[f] + fhp) * 10) / 10; }); if (!z1.fh && !z1.gh && z2.vg) z2.fh = z2.vg * GH + fhp; }
+        if (lp === "frei") z2.laenge = null; else if (lp === "x2" && z2.laenge) z2.laenge *= 2; else if (/^\+/.test(String(lp)) && z2.laenge) z2.laenge += parseFloat(String(lp).slice(1)); else if (typeof lp === "number") z2.laenge = lp;
+        var bonus = z2.az !== z1.az || z2.bmz !== z1.bmz || z2.vg !== z1.vg || z2.fh !== z1.fh || z2.laenge !== z1.laenge;
+        if (bonus) {
+          var a2 = Object.assign({}, a, { zone: z2 }), k2 = kennwerte(a2), R4 = raster(a2, k2, umg, { gDir: R && R.gDir });
+          var v4 = R4 && generieren(a2, k2, R4).sort(function (x, y) { return y.gf - x.gf; })[0];
+          var gB = Math.max.apply(null, vs.map(function (x) { return x.gf; }).concat([0]));
+          if (v4 && v4.gf > gB + 5) {
+            v4.R = R4; v4.areal = true; v4.max = false; v4.aus = v4.agf / k.gf;
+            v4.name += t(" · Arealüberbauung", " · special development");
+            v4.limit = (v4.limit || []).concat([t("Voraussetzung: Arealüberbauung bewilligt (§ 71 PBG)", "requires approved special development (§ 71 PBG)")]);
+            vs.push(v4);
+          }
+        }
       }
       vs.forEach(function (v) { if (bestand.length) v.ersatz = true; });
       var kopf = '<div class="pz-sek"><h4>' + t("2 · Volumen", "2 · Massing") + "</h4>" + bestandHTML(a, k, bestand, vs);

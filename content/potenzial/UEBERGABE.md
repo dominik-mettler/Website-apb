@@ -1,0 +1,47 @@
+# Übergabe Potenzial-Werkzeug (Branch `claude/sharp-mayer-esgtdu`, Stand 19.12.2026)
+
+> Erinnerung: **Dominik liefert noch 2–3 apb-Machbarkeitsstudien (PDF)** zur Kalibrierung. Vergleichsformat siehe `VALIDIERUNG.md`.
+
+## 1. Änderungen mit Rechtsbezug
+| Änderung | Grundlage | Wirkung |
+|---|---|---|
+| Dach-/Attika-/UG-Flächen nur über der Schwelle anrechenbar | § 255 Abs. 3 PBG (alt Abs. 2), VB.2020.00319 | gross: Attika/DG zusätzlich zur Ausnützung (Wermatswil 59 % → 99 %) |
+| Attika-Fläche neu/alt, DG mit Kniestock | §§ 275, 280 PBG; BRGE III 0116/2023 | Geschossfläche im Dach realistisch |
+| Geschosszahl aus Höhe mit 0.6 m Sockel (Annahme, sichtbar) | § 275 Abs. 3 PBG | keine Überschätzung bei Zonen ohne VG-Zahl |
+| Mehrlängenzuschlag je Fassade | §§ 21–27 ABV, BZO; BRGE I 0115/2018 | lange Bauten korrekt weiter weg |
+| Abstand zu nahen Nachbarbauten | § 274 PBG | Baufeld kleiner neben Grenzbauten |
+| Strassenabstand 6 m nur ohne Baulinie | § 265 PBG | Baufeld grösser an Strassen mit Baulinie |
+| Wald-/Gewässerabstandslinien, Gewässerraum | §§ 67, 262 PBG; Art. 41c GSchV | Baufeld korrekt beschnitten |
+| Grosser Grundabstand frei wählbar | Gossau Art. 26, Fällanden Art. 25 | Gossau: Baufeld +16 % (Testparzelle) |
+| Kleinerer Abstand je weggelassenes Geschoss als Variante | Uster Art. 45 Abs. 2 u. a. | z. T. grösste Fläche |
+| Rechtsstand je BZO mit Warnung | §§ 234 f. PBG | Uster/Wetzikon: festgesetzt, nicht in Kraft |
+| Hebel-Panel (15 Hebel mit Status und Paragraph) | PBG/ABV/BZO, siehe `BAURECHT-RECHENKERN.md` | Nachvollziehbarkeit |
+| Limitierende Regel je Variante | – | Nachvollziehbarkeit |
+| PDF mit Hebel-Seite, Rechtsstand, PBG/ABV-Quellen | – | Bericht |
+| BZO-Daten 13 Gemeinden korrigiert/erweitert (110 Zonen) | BZO je Gemeinde | siehe `bzo_daten.py` |
+
+## 2. Offene Auslegungsfragen (für Thomas oder Pia)
+1. **Rechtsstand Uster/Wetzikon:** Mit welcher BZO rechnen wir in Studien bis zur Genehmigung – alte, neue oder strengere von beiden?
+2. **§ 255 PBG in der Praxis:** Wird die freie DG-/Attikafläche bei den Gemeinden im Einzugsgebiet so gerechnet (Schwelle = zulässige GF ÷ zulässige VG je Geschoss)? Gibt es Gemeinden mit abweichender Praxis?
+3. **Grosser Grundabstand bei schräg stehenden Bauten** (Greifensee «die beiden am meisten gegen Süden gerichteten Seiten»): Wie wird bei 45° gemessen?
+4. **Gossau Art. 26:** Darf der grosse Abstand zur Strasse gelegt werden, sodass dort nur der Strassenabstand gilt – bestätigt das Bauamt diese Lesart?
+5. **Waldabstands-/Gewässerabstandslinien:** Das Werkzeug nimmt den kleineren Parzellenteil als verbotene Seite. Gibt es Fälle, in denen das falsch ist?
+6. **Untergeschoss am Hang:** Wann gilt ein Hanggeschoss als UG (§ 275 Abs. 3 PBG) – Erfahrungswerte aus Projekten?
+
+## 3. Testergebnisse
+Siehe `TESTS.md` (Vorher/Nachher mit limitierender Regel).
+
+## 4. Geänderte Dateien
+- `assets/js/potenzial.js`
+- `assets/css/style.css`: nur der Block ab `/* Potenzial v2 */` am Ende
+- `assets/data/bzo.json`, `content/potenzial/bzo.json`, `content/potenzial/bzo_daten.py`
+- `content/potenzial/`: `BAURECHT-RECHENKERN.md`, `BELEGE.md`, `BZO-FORMAT.md`, `TESTS.md`, `UEBERGABE.md`, `SETZUNG-UND-STANDARDS.md`
+- `content/OFFENE-PUNKTE.md`: Abschnitt «Potenzial-Werkzeug» am Ende
+- `tools/potenzial_variante.py`, `varianten/potenzial/`
+
+## 5. Zusammenführen in die Hauptseite
+1. Dateien aus Abschnitt 4 vom Branch übernehmen. Bei `style.css` und `OFFENE-PUNKTE.md` nur die angehängten Blöcke übernehmen, nicht die ganze Datei.
+2. Bauen wie in `CLAUDE.md`.
+3. Prüfen: `potenzial.html` mit einer Uster-Adresse öffnen. Erwartet werden Hebel-Panel, Varianten mit «begrenzt durch …» und ein PDF mit 4 Seiten.
+4. Danach `varianten/potenzial/` löschen.
+5. `assets/data/bzo-zh-neu.json` (Zonen-Session) wird automatisch mitgeladen. Gemeinden in `bzo.json` gehen vor.
