@@ -1,0 +1,186 @@
+{
+ "bfs": 13,
+ "name": "Stallikon (ZH)",
+ "modus": "ergaenzen",
+ "docid": 9946,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=9946",
+ "stand": "Bau- und Zonenordnung Stallikon, Stand 9.10.2026 (in Kraft seit 10.10.2026, inkl. Teilrevision «Harmonisierung der Baubegriffe» = neues Recht, Fassadenhöhe).",
+ "artikel": "Ziff. 2.5.2 / 3.1",
+ "grosser_abstand": "gilt vor der Hauptwohnseite; mind. gegenüber einer Fassade jedes Hauptgebäudes (Ziff. 8.2)",
+ "areal": "Ziff. 9.1 (Arealüberbauung) nicht erfasst",
+ "gewerbe_bonus": "WG2/35: dauernd gewerblich genutzte Gebäude(teile) AZ max. 45 % (Ziff. 3.2.2)",
+ "laufend": "keine laufenden Verfahren im ÖREB-Verzeichnis.",
+ "zonen": {
+  "KA": {
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "fh": 9,
+   "laenge": 40,
+   "ga_k": 3.5,
+   "ga_g": 6,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 3.5,
+   "artikel": "Ziff. 2.5.2",
+   "seite": 10,
+   "beleg": "Kernzonen Grundmasse: Vollgeschosse 2; Dachgeschosse 2; anrechenbare Untergeschosse 1; Fassadenhöhe 9 m; Gebäudelänge 40 m; Grosser Grenzabstand 6 m; Kleiner Grenzabstand 3.5 m; Mehrlängenzuschlag ¼ der Mehrlänge über 16 m, max 3.5 m",
+   "hinweis": "Keine Ausnützungsziffer (Massstäblichkeit/Bestand massgebend, § 50 Abs. 2 PBG). Gebäudelänge max. 40 m, Gebäudebreite 16 m; Baubehörde kann Länge um bis 5 m und Breite um bis 3 m reduzieren. Fassadenhöhe 9 m. Kernzonenpläne (Baufluchten, Hofraum) beachten; bei fakultativen Baufluchten reduzierte Fassadenhöhe 4.5 m. Grosser Abstand kann zugunsten des Ortsbilds grösser festgelegt werden."
+  },
+  "KB": {
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "fh": 9,
+   "laenge": 40,
+   "ga_k": 3.5,
+   "ga_g": 6,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 3.5,
+   "artikel": "Ziff. 2.5.2",
+   "seite": 10,
+   "beleg": "Kernzonen Grundmasse: Vollgeschosse 2; Dachgeschosse 2; anrechenbare Untergeschosse 1; Fassadenhöhe 9 m; Gebäudelänge 40 m; Grosser Grenzabstand 6 m; Kleiner Grenzabstand 3.5 m; Mehrlängenzuschlag ¼ der Mehrlänge über 16 m, max 3.5 m",
+   "hinweis": "Ausnützungsziffer 40 %. Gebäudelänge 40 m, Breite 16 m. Fassadenhöhe 9 m. Gegenüber KA kann die Baubehörde grössere Abstände festlegen (max. gross 10 m, klein 5 m). Dachneigung 0–45°.",
+   "az": 0.4
+  },
+  "KW": {
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "fh": 7.5,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "ga_g": 5,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 3.5,
+   "artikel": "Ziff. 2.5.2",
+   "seite": 10,
+   "beleg": "Kernzonen Grundmasse: Vollgeschosse 2; Dachgeschosse 2; anrechenbare Untergeschosse 1; Fassadenhöhe 7.5 m; Gebäudelänge 30 m; Grosser Grenzabstand 5 m; Kleiner Grenzabstand 3.5 m; Mehrlängenzuschlag ¼ der Mehrlänge über 16 m, max 3.5 m",
+   "hinweis": "Weilerkernzone ohne Ausnützungsziffer (Massstäblichkeit/Bestand). Fassadenhöhe 7.5 m, Gebäudelänge 30 m, Breite 16 m; Baubehörde kann Länge um bis 5 m, Breite um bis 3 m reduzieren. Grosser Grenzabstand 5 m."
+  },
+  "W1/15": {
+   "az": 0.15,
+   "vg": 1,
+   "dg": 2,
+   "fh": 5.5,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 4,
+   "artikel": "Ziff. 3.1",
+   "seite": 12,
+   "ug": 1,
+   "beleg": "Ziff. 3.1 Grundmasse W1/15: Ausnützung 15%; Vollgeschosse 1; Dachgeschosse 2; Fassadenhöhe 5.5 m; max. Gebäudelänge 25 m; Kleiner Grenzabstand 5 m; Grosser Grenzabstand 10 m; Mehrlängenzuschlag ¼ der Mehrlänge über 16 m, max. 4 m",
+   "hinweis": "Fassadenhöhe (neues Recht). Nur Wohnbauten (§ 52 PBG). Dachneigung bis 45°."
+  },
+  "W2/30": {
+   "az": 0.3,
+   "vg": 2,
+   "dg": 2,
+   "fh": 7.5,
+   "laenge": 25,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 4,
+   "artikel": "Ziff. 3.1",
+   "seite": 12,
+   "ug": 1,
+   "beleg": "Ziff. 3.1 Grundmasse W2/30: Ausnützung 30%; Vollgeschosse 2; Dachgeschosse 2; Fassadenhöhe 7.5 m; max. Gebäudelänge 25 m; Kleiner Grenzabstand 4 m; Grosser Grenzabstand 8 m; Mehrlängenzuschlag ¼ der Mehrlänge über 16 m, max. 4 m",
+   "hinweis": "Fassadenhöhe (neues Recht). Gebäudebreite max. 16 m. Ausbau anrechenbares UG mit ausnützungsbefreiten Räumen max. 50 % eines durchschnittlichen Vollgeschosses."
+  },
+  "W2/35": {
+   "az": 0.35,
+   "vg": 2,
+   "dg": 2,
+   "fh": 7.5,
+   "laenge": 35,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 4,
+   "artikel": "Ziff. 3.1",
+   "seite": 12,
+   "ug": 1,
+   "beleg": "Ziff. 3.1 Grundmasse W2/35: Ausnützung 35%; Vollgeschosse 2; Dachgeschosse 2; Fassadenhöhe 7.5 m; max. Gebäudelänge 35 m; Kleiner Grenzabstand 4 m; Grosser Grenzabstand 8 m; Mehrlängenzuschlag ¼ der Mehrlänge über 16 m, max. 4 m",
+   "hinweis": "Fassadenhöhe (neues Recht). Gebäudebreite max. 16 m. Ausbau anrechenbares UG mit ausnützungsbefreiten Räumen max. 50 % eines durchschnittlichen Vollgeschosses. In schraffierten Gebieten mässig störendes Gewerbe (ES III)."
+  },
+  "W3/50": {
+   "az": 0.5,
+   "vg": 3,
+   "dg": 2,
+   "fh": 10.5,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 4,
+   "artikel": "Ziff. 3.1",
+   "seite": 12,
+   "beleg": "Ziff. 3.1 Grundmasse W3/50: Ausnützung 50%; Vollgeschosse 3; Dachgeschosse 2; Fassadenhöhe 10.5 m; max. Gebäudelänge 40 m; Kleiner Grenzabstand 5 m; Grosser Grenzabstand 10 m; Mehrlängenzuschlag ¼ der Mehrlänge über 16 m, max. 4 m",
+   "hinweis": "Fassadenhöhe (neues Recht). Gebäudebreite max. 16 m. In schraffierten Gebieten mässig störendes Gewerbe (ES III)."
+  },
+  "WG2/35": {
+   "az": 0.35,
+   "vg": 2,
+   "dg": 2,
+   "fh": 8,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 4,
+   "artikel": "Ziff. 3.1",
+   "seite": [
+    12,
+    13
+   ],
+   "ug": 1,
+   "beleg": "Ziff. 3.1 Grundmasse WG2/35: Ausnützung 35%; Vollgeschosse 2; Dachgeschosse 2; Fassadenhöhe 8 m; max. Gebäudelänge 40 m; Kleiner Grenzabstand 5 m; Grosser Grenzabstand 10 m; Mehrlängenzuschlag ¼ der Mehrlänge über 16 m, max. 4 m",
+   "hinweis": "Fassadenhöhe (neues Recht). Gebäudebreite 16 m, Abstände gelten für Wohnbauten (Ziff. 3.2.2). Wohnanteil max. 60 %. Dauernd gewerblich genutzte Gebäude: AZ max. 45 %; eingeschossig mit Flachdach oder Gesamthöhe ≤ 9.5 m: Grenzabstand allseits 3.5 m ohne Mehrlängenzuschlag, Breite 20 m.",
+   "gewerbe": true
+  },
+  "QA": {
+   "artikel": "Ziff. 4",
+   "seite": 14,
+   "beleg": "Quartiererhaltungszonen Gütschli/Brunnenhof (QA) und Massholderen (QB) bezwecken die Erhaltung, die zeitgemässe Erneuerung und Ergänzung",
+   "hinweis": "Quartiererhaltungszone Gütschli/Brunnenhof: keine Zahlenwerte (AZ, Höhe, Länge, Abstände) in der BZO. Um-, Aus- und Anbauten müssen in ausgewogenem Verhältnis zur heutigen Volumetrie und Gestaltung stehen; Abbruch bewilligungspflichtig. Fachgutachten möglich."
+  },
+  "QB": {
+   "artikel": "Ziff. 4",
+   "seite": 14,
+   "beleg": "Quartiererhaltungszonen Gütschli/Brunnenhof (QA) und Massholderen (QB) bezwecken die Erhaltung, die zeitgemässe Erneuerung und Ergänzung",
+   "hinweis": "Quartiererhaltungszone Massholderen: keine Zahlenwerte (AZ, Höhe, Länge, Abstände) in der BZO. Um-, Aus- und Anbauten müssen in ausgewogenem Verhältnis zur heutigen Volumetrie und Gestaltung stehen; Abbruch bewilligungspflichtig. Fachgutachten möglich."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "QA/QB: keine Masse in der BZO, Potenzial nur mit Bestand/Baubehörde klärbar.",
+  "Kernzonen: Kernzonenpläne (Baufluchten, Baubereiche) nicht geprüft.",
+  "Erholungs-/Sonderbauvorschriften (Ziff. 9.7) nicht erfasst."
+ ]
+}

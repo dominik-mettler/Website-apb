@@ -1,0 +1,110 @@
+{
+ "bfs": 14,
+ "name": "Wettswil am Albis (ZH)",
+ "modus": "ergaenzen",
+ "docid": 11651,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=11651",
+ "stand": "Bauordnung Wettswil am Albis, Stand 9.1.2026 (in Kraft; inkl. Teilrevision Mehrwertausgleich vom 4.9.2025); altes Recht (Gebäudehöhe, keine IVHB).",
+ "artikel": "Art. 14",
+ "grosser_abstand": "gilt für die mehr nach Süden oder Westen gerichtete längere Gebäudeseite (Art. 15 Abs. 1)",
+ "areal": "",
+ "gewerbe_bonus": "",
+ "laufend": "Teilrevision BZO IVHB (docid 17361, Festsetzung 27.09.2026) – nicht übernommen; wird voraussichtlich auf Fassadenhöhe umstellen.",
+ "zonen": {
+  "K": {
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 9,
+   "laenge": 30,
+   "ga_k": 5,
+   "artikel": "Art. 5",
+   "seite": 4,
+   "beleg": "Art. 5 Neubauten Grundmasse: Vollgeschosse max. 2; Dachgeschosse bei erreichter Vollgeschosszahl max. 2; anrechenbare Untergeschosse max. 1; Gebäudehöhe max. 9.00 m; Gebäudelänge max. 30.00 m; Grundabstand min. 5.00 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Einheitlicher Grundabstand 5 m. Geschlossene Bauweise bis Gesamtlänge 35 m (Art. 7). Ausnützungsziffer 55 % nur für baulich bisher nicht voll ausgenutzte Grundstücke(-teile), bestehende Gebäude voll angerechnet (Art. 5 Abs. 2). Kernzonenplan und Gestaltungsvorschriften beachten."
+  },
+  "W1": {
+   "az": 0.25,
+   "vg": 1,
+   "dg": 1,
+   "gh": 4.5,
+   "firsthoehe": 4.5,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 14",
+   "seite": 6,
+   "beleg": "Art. 14 Grundmasse: Ausnützungsziffer 25 %; Vollgeschosszahl 1; Dachgeschoss 1; Gebäudehöhe 4.5 m; Firsthöhe 4.5 m; Gebäudelänge 25 m; Grosser Grundabstand 10 m; Kleiner Grundabstand 5 m; Mehrlängenzuschlag ¼ der Mehrlänge über 16 m Fassadenlänge, jedoch höchstens 4 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Grosser Grundabstand für die mehr nach Süden/Westen gerichtete längere Gebäudeseite; Mehrlängenzuschlag ¼ der Mehrlänge über 16 m Fassadenlänge, max. 4 m, gegenüber allen Fassaden. Geschlossene Bauweise: Gesamtlänge max. 5 m über der Gebäudelänge (Art. 17).",
+   "ug": 1
+  },
+  "W2a": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 1,
+   "gh": 7.5,
+   "firsthoehe": 5,
+   "laenge": 25,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 14",
+   "seite": 6,
+   "beleg": "Art. 14 Grundmasse: Ausnützungsziffer 40 %; Vollgeschosszahl 2; Dachgeschoss 1; Gebäudehöhe 7.5 m; Firsthöhe 5 m; Gebäudelänge 25 m; Grosser Grundabstand 8 m; Kleiner Grundabstand 4 m; Mehrlängenzuschlag ¼ der Mehrlänge über 16 m Fassadenlänge, jedoch höchstens 4 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Grosser Grundabstand für die mehr nach Süden/Westen gerichtete längere Gebäudeseite; Mehrlängenzuschlag ¼ der Mehrlänge über 16 m Fassadenlänge, max. 4 m, gegenüber allen Fassaden. Geschlossene Bauweise: Gesamtlänge max. 5 m über der Gebäudelänge (Art. 17)."
+  },
+  "W2b": {
+   "az": 0.45,
+   "vg": 2,
+   "dg": 1,
+   "gh": 7.5,
+   "firsthoehe": 5,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 14",
+   "seite": 6,
+   "beleg": "Art. 14 Grundmasse: Ausnützungsziffer 45 %; Vollgeschosszahl 2; Dachgeschoss 1; Gebäudehöhe 7.5 m; Firsthöhe 5 m; Gebäudelänge 30 m; Grosser Grundabstand 8 m; Kleiner Grundabstand 4 m; Mehrlängenzuschlag ¼ der Mehrlänge über 16 m Fassadenlänge, jedoch höchstens 4 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Grosser Grundabstand für die mehr nach Süden/Westen gerichtete längere Gebäudeseite; Mehrlängenzuschlag ¼ der Mehrlänge über 16 m Fassadenlänge, max. 4 m, gegenüber allen Fassaden. Geschlossene Bauweise: Gesamtlänge max. 5 m über der Gebäudelänge (Art. 17).",
+   "ug": 1
+  },
+  "W3": {
+   "az": 0.6,
+   "vg": 3,
+   "dg": 1,
+   "gh": 10.5,
+   "firsthoehe": 6,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 14",
+   "seite": 6,
+   "beleg": "Art. 14 Grundmasse: Ausnützungsziffer 60 %; Vollgeschosszahl 3; Dachgeschoss 1; Gebäudehöhe 10.5 m; Firsthöhe 6 m; Gebäudelänge 40 m; Grosser Grundabstand 10 m; Kleiner Grundabstand 5 m; Mehrlängenzuschlag ¼ der Mehrlänge über 16 m Fassadenlänge, jedoch höchstens 4 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Grosser Grundabstand für die mehr nach Süden/Westen gerichtete längere Gebäudeseite; Mehrlängenzuschlag ¼ der Mehrlänge über 16 m Fassadenlänge, max. 4 m, gegenüber allen Fassaden. Geschlossene Bauweise: Gesamtlänge max. 5 m über der Gebäudelänge (Art. 17)."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Kernzone: Ausnützungsziffer 55 % gilt nur bedingt (bisher nicht voll ausgenutzte Grundstücke), daher nicht als az erfasst.",
+  "Kernzonenplan (Baufluchten, erhaltenswerte Gebäude) nicht geprüft."
+ ]
+}

@@ -9,6 +9,26 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - WA: Belege ok
 - WB: Belege ok
 
+## Obfelden (ZH) (BFS 10)
+
+- K1/36: Belege ok
+- K2/36: Belege ok
+- K3/36: Belege ok
+- W1/26: Belege ok
+- W2E/21: Belege ok
+- W2/23: Belege ok
+- WG2/21: Belege ok
+- W3/26: Belege ok
+- WG3/26: Belege ok
+
+## Ottenbach (ZH) (BFS 11)
+
+- K: Belege ok
+- W2a: Belege ok
+- W2b: Belege ok
+- W3: Belege ok
+- WG2: Belege ok
+
 ## Bäretswil (BFS 111)
 
 - K2: Belege ok
@@ -85,6 +105,11 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - W 1.8: Belege ok
 - WG 3.0: Belege ok
 
+## Rifferswil (ZH) (BFS 12)
+
+- K: Belege ok
+- W: Belege ok
+
 ## Wald (ZH) (BFS 120)
 
 - W 1.1: Belege ok
@@ -115,6 +140,19 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - KB: Belege ok
 - KC: Belege ok
 - ZA: Belege ok
+
+## Stallikon (ZH) (BFS 13)
+
+- KA: Belege ok
+- KB: Belege ok
+- KW: Belege ok
+- W1/15: Belege ok
+- W2/30: Belege ok
+- W2/35: Belege ok
+- W3/50: Belege ok
+- WG2/35: Belege ok
+- QA: Belege ok
+- QB: Belege ok
 
 ## Adliswil (BFS 131)
 
@@ -185,6 +223,14 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - W1B: Belege ok
 - W3G: Belege ok
 - W2G: Belege ok
+
+## Wettswil am Albis (ZH) (BFS 14)
+
+- K: Belege ok
+- W1: Belege ok
+- W2a: Belege ok
+- W2b: Belege ok
+- W3: Belege ok
 
 ## Thalwil (BFS 141)
 
@@ -781,6 +827,37 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - K: Belege ok
 - KWF: Belege ok
 
+## Bachenbülach (ZH) (BFS 51)
+
+- K: Belege ok
+- QE: Belege ok
+- W 2/25: Belege ok
+- W 2/30: Belege ok
+- W 2/35: Belege ok
+- W 2/40: Belege ok
+- WG 2/45: Belege ok
+
+## Bassersdorf (ZH) (BFS 52)
+
+- W1 1.1: Belege ok
+- W2L 1.5: Belege ok
+- W2D 1.9: Belege ok
+- W3 2.5: Belege ok
+- WG2 1.9: Belege ok
+- WG3 2.5: Belege ok
+- WG5/5.0: Belege ok
+- K: Belege ok
+
+## Dietlikon (BFS 54)
+
+- K 2.0: Belege ok
+- W2L 1.1: Belege ok
+- W2M 1.5: Belege ok
+- W2D 1.9: Belege ok
+- W3 2.3: Belege ok
+- W4 2.8: Belege ok
+- Z 3.1: Belege ok
+
 ## Kappel am Albis (ZH) (BFS 6)
 
 - KB: Belege ok
@@ -812,6 +889,19 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 ## Maschwanden (ZH) (BFS 8)
 
 - K: Belege ok
+
+## Mettmenstetten (ZH) (BFS 9)
+
+- KA: Belege ok
+- KB: Belege ok
+- KC: Belege ok
+- KD: Belege ok
+- W2a: Belege ok
+- W2b: Belege ok
+- W3: Belege ok
+- WG2: Belege ok
+- WG3: Belege ok
+- Z: Belege ok
 
 ## Niederweningen (BFS 91)
 

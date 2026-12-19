@@ -4,7 +4,7 @@ Erzeugt von `tools/zonen_stand.py`. Reihenfolge: apb-Orte und Nachbarn, Bezirke 
 
 Status: **geprüft** = Abstände/Längen aus BZO-Text mit Seitenbeleg (`tools/zonen_belege_pruefen.py`) und Stichprobe ok · **erfasst** = Kennwerte aus dem kantonalen Datensatz (Dichte, Geschosse, Höhen; keine Abstände/Längen) · **unsicher** = abweichende Werte im Datensatz oder Stichprobe ohne Treffer · **fehlt** = keine Dichte.
 
-Zählung: erfasst 74, fehlt 4, geprüft 62, unsicher 20
+Zählung: erfasst 69, fehlt 4, geprüft 70, unsicher 17
 
 | Gemeinde | Bezirk | Status | Daten | Wohnzonen mit Dichte | mit Abstand | unsicher | Stichprobe | Quelle | Laufend |
 |---|---|---|---|---|---|---|---|---|---|
@@ -64,12 +64,12 @@ Zählung: erfasst 74, fehlt 4, geprüft 62, unsicher 20
 | Kappel am Albis | Affoltern | **geprüft** | kt+bzo | 1/4 | 2 | 1 | 2/2 | [Bauordnung Gemeinde Kappel am Albis (Stand 27. April 2019)](https://oerebdocs.zh.ch/getDoc?docid=9942) | Kant. Nutzungszonen / Stat. WaG (OeA 30.10. - 29.12.2026) (Vorpruefung / oeffentliche Aufl |
 | Knonau | Affoltern | **geprüft** | kt+bzo | 6/6 | 6 | 0 | 2/2 | [Bauordnung Gemeinde Knonau (Stand 25.02.2013)](https://oerebdocs.zh.ch/getDoc?docid=9938) | Genehmigung vom 4. November 2026 (Teilrevision BZO IVHB) (Genehmigung, 4.11.2026) |
 | Maschwanden | Affoltern | **geprüft** | kt+bzo | 1/1 | 1 | 0 | 1/1 | [Bauordnung Gemeinde Maschwanden (Stand 12.06.2025)](https://oerebdocs.zh.ch/getDoc?docid=9365) |  |
-| Mettmenstetten | Affoltern | **unsicher** | kt | 7/10 | 0 | 1 | 2/2 | [Bauordnung Gemeinde Mettmenstetten (Stand 01.07.2026)](https://oerebdocs.zh.ch/getDoc?docid=10086) |  |
-| Obfelden | Affoltern | **unsicher** | kt | 9/9 | 0 | 7 | 2/2 | [Bauordnung Gemeinde Obfelden (Stand 01.01.2025)](https://oerebdocs.zh.ch/getDoc?docid=11878) |  |
-| Ottenbach | Affoltern | **erfasst** | kt | 4/5 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Ottenbach (Stand 31.01.2020)](https://oerebdocs.zh.ch/getDoc?docid=11874) | Teilrevision BZO MWA IVHB (Festsetzung vom 10.06.2026) (Festsetzung, 25.4.2025) |
-| Rifferswil | Affoltern | **fehlt** | kt | 0/2 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Rifferswil (Stand 19.04.2019)](https://oerebdocs.zh.ch/getDoc?docid=11652) | Revision Ortsplanung (Festsetzung vom 18.03.2026) (Festsetzung) |
-| Stallikon | Affoltern | **erfasst** | kt | 6/10 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Stallikon (Stand 09. Oktober 2026)](https://oerebdocs.zh.ch/getDoc?docid=9946) |  |
-| Wettswil am Albis | Affoltern | **erfasst** | kt | 4/5 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Wettswil am Albis (Stand 09.01.2026)](https://oerebdocs.zh.ch/getDoc?docid=11651) | Teilrevision BZO IVHB (Festsetzung vom 27.09.2026) (Festsetzung, 27.9.2026) |
+| Mettmenstetten | Affoltern | **geprüft** | kt+bzo | 7/10 | 9 | 8 | 2/2 | [Bauordnung Gemeinde Mettmenstetten (Stand 01.07.2026)](https://oerebdocs.zh.ch/getDoc?docid=10086) |  |
+| Obfelden | Affoltern | **geprüft** | kt+bzo | 9/9 | 9 | 9 | 2/2 | [Bauordnung Gemeinde Obfelden (Stand 01.01.2025)](https://oerebdocs.zh.ch/getDoc?docid=11878) |  |
+| Ottenbach | Affoltern | **geprüft** | kt+bzo | 4/5 | 5 | 0 | 2/2 | [Bauordnung Gemeinde Ottenbach (Stand 31.01.2020)](https://oerebdocs.zh.ch/getDoc?docid=11874) | Teilrevision BZO MWA IVHB (Festsetzung vom 10.06.2026) (Festsetzung, 25.4.2025) |
+| Rifferswil | Affoltern | **fehlt** | kt+bzo | 0/2 | 2 | 0 | 2/2 | [Bauordnung Gemeinde Rifferswil (Stand 19.04.2019)](https://oerebdocs.zh.ch/getDoc?docid=11652) | Revision Ortsplanung (Festsetzung vom 18.03.2026) (Festsetzung) |
+| Stallikon | Affoltern | **geprüft** | kt+bzo | 6/10 | 8 | 0 | 2/2 | [Bauordnung Gemeinde Stallikon (Stand 09. Oktober 2026)](https://oerebdocs.zh.ch/getDoc?docid=9946) |  |
+| Wettswil am Albis | Affoltern | **geprüft** | kt+bzo | 4/5 | 5 | 0 | 2/2 | [Bauordnung Gemeinde Wettswil am Albis (Stand 09.01.2026)](https://oerebdocs.zh.ch/getDoc?docid=11651) | Teilrevision BZO IVHB (Festsetzung vom 27.09.2026) (Festsetzung, 27.9.2026) |
 | Andelfingen | Andelfingen | **unsicher** | kt | 8/11 | 0 | 1 | 2/2 | [Bauordnung Gemeinde Adlikon (Stand 16.02.2019)](https://oerebdocs.zh.ch/getDoc?docid=8948) | Gesamtrevision Nutzungsplanung (Festsetzung, 27.5.2026); Kant. Nutzungszonen / Stat. Waldg |
 | Benken (ZH) | Andelfingen | **erfasst** | kt | 3/5 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Benken (Stand 01.09.2026)](https://oerebdocs.zh.ch/getDoc?docid=11884) |  |
 | Berg am Irchel | Andelfingen | **unsicher** | kt | 1/3 | 0 | 1 | 2/2 | [Bauordnung Gemeinde Berg am Irchel (Stand 04.04.1997)](https://oerebdocs.zh.ch/getDoc?docid=5519) | Gesamtrevision Nutzungsplanung (Festsetzung, 7.11.2025) |
@@ -90,10 +90,10 @@ Zählung: erfasst 74, fehlt 4, geprüft 62, unsicher 20
 | Truttikon | Andelfingen | **erfasst** | kt | 3/4 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Truttikon (Stand 30.08.2017)](https://oerebdocs.zh.ch/getDoc?docid=12418) |  |
 | Trüllikon | Andelfingen | **erfasst** | kt | 5/6 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Trüllikon (Stand 24.06.2010)](https://oerebdocs.zh.ch/getDoc?docid=12295) | Teilrevision BZO Windenergie (Festsetzung, 17.6.2025) |
 | Volken | Andelfingen | **erfasst** | kt | 1/1 | 0 | 0 | 1/1 | [Bauordnung Gemeinde Volken (Stand 05.04.2019)](https://oerebdocs.zh.ch/getDoc?docid=12417) | Teilrevision Nutzungsplanung (Genehmigung, 12.10.2026) |
-| Bachenbülach | Bülach | **erfasst** | kt | 6/7 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Bachenbülach (Stand 26. Juli 2017)](https://oerebdocs.zh.ch/getDoc?docid=6380) | Teilrevision BZO, Genehmigung vom 14.10.2026 (Genehmigung, 14.10.2026) |
-| Bassersdorf | Bülach | **unsicher** | kt | 7/8 | 0 | 1 | 2/2 | [Bauordnung Gemeinde Bassersdorf (Stand 20.06.2022)](https://oerebdocs.zh.ch/getDoc?docid=5390) | Kant. Nutzungszonen/stat. WaG (öff. Auflage 03.10 - 02.12.2025) (Vorpruefung / oeffentlich |
+| Bachenbülach | Bülach | **geprüft** | kt+bzo | 6/7 | 6 | 1 | 2/2 | [Bauordnung Gemeinde Bachenbülach (Stand 26. Juli 2017)](https://oerebdocs.zh.ch/getDoc?docid=6380) | Teilrevision BZO, Genehmigung vom 14.10.2026 (Genehmigung, 14.10.2026) |
+| Bassersdorf | Bülach | **geprüft** | kt+bzo | 7/8 | 8 | 0 | 2/2 | [Bauordnung Gemeinde Bassersdorf (Stand 20.06.2022)](https://oerebdocs.zh.ch/getDoc?docid=5390) | Kant. Nutzungszonen/stat. WaG (öff. Auflage 03.10 - 02.12.2025) (Vorpruefung / oeffentlich |
 | Bülach | Bülach | **unsicher** | kt | 11/17 | 0 | 2 | 2/2 | [Bauordnung Gemeinde Bülach (Stand 08.02.2021)](https://oerebdocs.zh.ch/getDoc?docid=6576) | Teilrevision Umzonung Region. Sportpark Erachfeld, Genehmigung vom 04.03.2025 (Genehmigung |
-| Dietlikon | Bülach | **erfasst** | kt | 7/7 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Dietlikon (Stand 26. November 2021)](https://oerebdocs.zh.ch/getDoc?docid=4027) | Teilrevision Nutzungsplanung (Festsetzung vom 13.04.2026) (Festsetzung, 13.4.2026) |
+| Dietlikon | Bülach | **geprüft** | kt+bzo | 7/7 | 7 | 0 | 2/2 | [Bauordnung Gemeinde Dietlikon (Stand 26. November 2021)](https://oerebdocs.zh.ch/getDoc?docid=4027) | Teilrevision Nutzungsplanung (Festsetzung vom 13.04.2026) (Festsetzung, 13.4.2026) |
 | Eglisau | Bülach | **erfasst** | kt | 8/12 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Eglisau (Stand 09.09.2025)](https://oerebdocs.zh.ch/getDoc?docid=9114) | Festsetzung (1 Flächen) |
 | Embrach | Bülach | **erfasst** | kt | 9/12 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Embrach (Stand 13.12.2021)](https://oerebdocs.zh.ch/getDoc?docid=6884) | Festsetzung (1 Flächen); oeffentliche_Auflage (1 Flächen) |
 | Freienstein-Teufen | Bülach | **unsicher** | kt | 5/6 | 0 | 1 | 2/2 | [Bauordnung Gemeinde Freienstein-Teufen (Stand 26.11.2025)](https://oerebdocs.zh.ch/getDoc?docid=7865) | Kant. Nutzungszonen / Stat. WaG (OeA 24.10.2025-09.01.2026) (Vorpruefung / oeffentliche Au |

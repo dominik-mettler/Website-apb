@@ -1,0 +1,120 @@
+{
+ "bfs": 11,
+ "name": "Ottenbach (ZH)",
+ "modus": "ergaenzen",
+ "docid": 11874,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=11874",
+ "stand": "Bau- und Zonenordnung Ottenbach, Stand 31.01.2020 (in Kraft); altes Recht (Gebäudehöhe, keine IVHB). Revision 28.10.2019 (docid 12265) bereits eingearbeitet.",
+ "artikel": "Art. 9",
+ "grosser_abstand": "gilt für die stärker nach Süden oder Westen gerichtete Hauptwohnseite (Art. 10)",
+ "areal": "",
+ "gewerbe_bonus": "",
+ "laufend": "Teilrevision BZO MWA/IVHB (docid 17175, Festsetzung 10.06.2026) – nicht übernommen.",
+ "zonen": {
+  "K": {
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 7.5,
+   "laenge": 30,
+   "ga_k": 5,
+   "artikel": "Art. 5",
+   "seite": 6,
+   "beleg": "Art. 5 Grundmasse für Neubauten: Vollgeschosse 2; anrechenbare Dachgeschosse 2; anrechenbare Untergeschosse 1; Gebäudehöhe 7,50 m; Gebäudelänge 30,00 m; Gesamtlänge bei geschlossener Überbauung 40,00 m; Grenzabstand min. 5,00 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Gesamtlänge bei geschlossener Überbauung max. 40 m. Einheitlicher Grenzabstand 5 m, kein Mehrlängenzuschlag genannt. Bauen bis an die Strassengrenze unter Vorbehalt möglich (Art. 5 Abs. 2)."
+  },
+  "W2a": {
+   "az": 0.3,
+   "vg": 2,
+   "dg": 1,
+   "gh": 7.5,
+   "firsthoehe": 5.5,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 2,
+   "artikel": "Art. 9",
+   "seite": [
+    7,
+    8
+   ],
+   "beleg": "Art. 9 Grundmasse: Ausnützungsziffer 30; Vollgeschosse 2; anrechenbare Dachgeschosse 1; Gebäudehöhe 7.5; Firsthöhe 5.5; Gebäudelänge 30; Grosser Grundabstand 8; Kleiner Grundabstand 4; Mehrlängenzuschlag ¼ der Mehrlänge ab 15 m Fassadenlänge, jedoch max. 2 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Grosser Grundabstand für die stärker nach Süden/Westen gerichtete Hauptwohnseite (Art. 10); Mehrlängenzuschlag ¼ der Mehrlänge ab 15 m Fassadenlänge, max. 2 m."
+  },
+  "W2b": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 1,
+   "gh": 7.5,
+   "firsthoehe": 5.5,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 2,
+   "artikel": "Art. 9",
+   "seite": [
+    7,
+    8
+   ],
+   "beleg": "Art. 9 Grundmasse: Ausnützungsziffer 40; Vollgeschosse 2; anrechenbare Dachgeschosse 1; Gebäudehöhe 7.5; Firsthöhe 5.5; Gebäudelänge 30; Grosser Grundabstand 10; Kleiner Grundabstand 5; Mehrlängenzuschlag ¼ der Mehrlänge ab 15 m Fassadenlänge, jedoch max. 2 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Grosser Grundabstand für die stärker nach Süden/Westen gerichtete Hauptwohnseite (Art. 10); Mehrlängenzuschlag ¼ der Mehrlänge ab 15 m Fassadenlänge, max. 2 m.",
+   "ug": 1
+  },
+  "W3": {
+   "az": 0.5,
+   "vg": 3,
+   "dg": 2,
+   "gh": 10.5,
+   "firsthoehe": 7.0,
+   "laenge": 40,
+   "ga_k": 6,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 2,
+   "artikel": "Art. 9",
+   "seite": [
+    7,
+    8
+   ],
+   "beleg": "Art. 9 Grundmasse: Ausnützungsziffer 50; Vollgeschosse 3; anrechenbare Dachgeschosse 2; Gebäudehöhe 10.5; Firsthöhe 7.0; Gebäudelänge 40; Grosser Grundabstand 10; Kleiner Grundabstand 6; Mehrlängenzuschlag ¼ der Mehrlänge ab 15 m Fassadenlänge, jedoch max. 2 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Grosser Grundabstand für die stärker nach Süden/Westen gerichtete Hauptwohnseite (Art. 10); Mehrlängenzuschlag ¼ der Mehrlänge ab 15 m Fassadenlänge, max. 2 m. Im 2. Dachgeschoss max. 40 % der Fläche des 1. Dachgeschosses als Wohn-/Schlaf-/Arbeitsfläche nutzbar."
+  },
+  "WG2": {
+   "az": 0.55,
+   "vg": 2,
+   "dg": 2,
+   "gh": 8.1,
+   "firsthoehe": 7.0,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 2,
+   "artikel": "Art. 9",
+   "seite": [
+    7,
+    8
+   ],
+   "beleg": "Art. 9 Grundmasse: Ausnützungsziffer 55; Vollgeschosse 2; anrechenbare Dachgeschosse 2; Gebäudehöhe 8.1; Firsthöhe 7.0; Gebäudelänge 30; Grosser Grundabstand 8; Kleiner Grundabstand 4; Mehrlängenzuschlag ¼ der Mehrlänge ab 15 m Fassadenlänge, jedoch max. 2 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Grosser Grundabstand für die stärker nach Süden/Westen gerichtete Hauptwohnseite (Art. 10); Mehrlängenzuschlag ¼ der Mehrlänge ab 15 m Fassadenlänge, max. 2 m. Anteil Wohnen max. 45 %. Für reine Gewerbebauten kein Mehrlängenzuschlag (Art. 14). Im 2. Dachgeschoss max. 40 % nutzbar.",
+   "ug": 1,
+   "gewerbe": true
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": []
+}

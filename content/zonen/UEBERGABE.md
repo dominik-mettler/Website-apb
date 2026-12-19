@@ -13,7 +13,7 @@ Branch: `claude/busy-hypatia-n8acj7`. `assets/js/potenzial.js` ist **nicht** ge�
   aus dem ÖREB findet in **318 von 318** Fällen den Eintrag in `bzo.json`, mit derselben Logik wie `auswerten()` (`tools/zonen_stichprobe.py`).
   Im Werkzeug selbst (lokal, Login apb/apb110) geöffnet: 6 Parzellen in Zürich, Schwerzenbach, Wetzikon, Dietikon, Bauma und Uster.
   Gemeinde und Zone wurden erkannt, die Werte erscheinen im Rechenweg.
-- Stand je Gemeinde: `content/zonen/STAND.md`. Zählung: **62 geprüft, 74 erfasst, 20 unsicher, 4 fehlt** (160). Bezirke Horgen und Dietikon vollständig mit BZO-Werten, Affoltern teilweise.
+- Stand je Gemeinde: `content/zonen/STAND.md`. Zählung: **70 geprüft, 69 erfasst, 17 unsicher, 4 fehlt** (160). Bezirke Horgen, Dietikon und Affoltern vollständig mit BZO-Werten, Bülach in Arbeit.
 
 ## Was geprüft ist und was nicht
 - **geprüft** (Status in STAND.md): BZO-Ergänzung mit Seitenbeleg. `tools/zonen_belege_pruefen.py` sucht jede Zahl auf der angegebenen
@@ -53,10 +53,13 @@ Branch: `claude/busy-hypatia-n8acj7`. `assets/js/potenzial.js` ist **nicht** ge�
   - Hedingen WG 2.0: In der BZO steht BMZ 2.0, der Kanton führt teils 2.9.
   - Knonau: Die IVHB-Revision ist am 4.11.2026 genehmigt; ob sie in Kraft ist, ist nicht geprüft. Erfasst ist der alte Text.
   - Birmensdorf: Ob nach 2008 Grundmasse geändert wurden, ist nicht geprüft.
+  - Rifferswil: Die BZO kennt keine Dichteziffer und keine Geschosszahl; das Volumen folgt aus Höhe, Länge und Abständen. Der Status bleibt «fehlt», weil das Werkzeug ohne Ziffer nicht rechnen kann.
+  - Obfelden WG2/21: In der Tabellenüberschrift steht «/26»; angenommen ist ein Schreibfehler. Die Grünflächenziffer laut BZO (40 %/30 %) weicht vom Kanton ab.
+  - Mettmenstetten W2b: Der Kanton führt bei einer Fläche Gesamthöhe 10.5 m, die BZO 13.0 m (Schrägdach) bzw. 10.8 m (Attika); erfasst ist 13.0 m.
   - Wädenswil: Die Codes W2A–C kommen doppelt vor und sind nicht erfasst.
 - **Stadt Zürich:** Erfasst ist nur die BZO 2016. In Rekursgebieten gilt noch die BZO 91/99. Kern- und Quartiererhaltungszonen sind nur mit Geschosszahl erfasst.
 - **4 Gemeinden ohne Dichte** im Kantonsdatensatz (Niederhasli, Regensberg, Rifferswil, Schleinikon) brauchen die BZO-Erfassung.
-- Übrige Gemeinden (Bezirke Andelfingen, Bülach, Dielsdorf, Winterthur, Rest Affoltern): nur Kantonsdaten. Die Erfassung geht nach
+- Übrige Gemeinden (Bezirke Andelfingen, Bülach, Dielsdorf, Winterthur): nur Kantonsdaten. Die Erfassung geht nach
   `content/zonen/ANLEITUNG-ERFASSUNG.md` weiter, etwa 3 Gemeinden pro Subagent-Lauf.
 
 ## Für die Potenzial-Session (Wissen / Änderungsvorschläge)

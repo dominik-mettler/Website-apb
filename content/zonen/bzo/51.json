@@ -1,0 +1,146 @@
+{
+ "bfs": 51,
+ "name": "Bachenbülach (ZH)",
+ "modus": "ergaenzen",
+ "docid": 6380,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=6380",
+ "stand": "Bau- und Zonenordnung Bachenbülach, Stand 26.7.2017 (in Kraft; BZO vom 15.9.2016, genehmigt 1.2.2017); altes Recht (Gebäudehöhe, Ausnützungsziffer). Revision 2016 (Bächliwies) darin enthalten.",
+ "artikel": "Art. 29",
+ "grosser_abstand": "gilt vor der Hauptwohnseite; kleiner Grundabstand vor den übrigen Gebäudeseiten (Art. 42 Abs. 2); in Hanglagen ab 15 % Reduktion bis auf den kleinen Grundabstand möglich (Art. 42 Abs. 3)",
+ "areal": "Art. 57: Arealüberbauung nur in W und WG2; Mindestarealfläche 4000 m²; Ausnützungsziffer max. +1/10; Vollgeschosse in W nicht erhöhbar; in WG2 max. 3 Vollgeschosse und Gebäudehöhe 10.5 m; Gebäudelänge unbeschränkt",
+ "gewerbe_bonus": "WG2/45: Ausnützungsbonus max. 15 % für dauernd gewerblich genutzte Gebäudeteile (Art. 30)",
+ "laufend": "Teilrevision BZO (IVHB-Umsetzung, Mehrwertausgleich, Valet-Parking): Gemeindeversammlung 8.6.2026, Genehmigung ARE 14.10.2026 (docid 17205). Inkraftsetzung nicht geprüft – nicht übernommen. Bringt voraussichtlich neues Recht (IVHB).",
+ "zonen": {
+  "K": {
+   "az": 0.5,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 7.5,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 5,
+   "artikel": "Art. 10",
+   "seite": 12,
+   "beleg": "Neubauten Grundmasse Vollgeschosse max. 2 Dachgeschosse max. 2 Anrechenbare Untergeschosse max. 1 Ausnützungsziffer max. % 50 Gebäudehöhe max. m 7.5 Gebäudelänge max. m 30.0 Kleiner Grundabstand min. m 4.0 Grosser Grundabstand min. m 5.0",
+   "hinweis": "Masse für Neubauten. Kein Mehrlängenzuschlag (Art. 11). Gestaltungsbaufluchten im Kernzonenplan gehen den Abstandsvorschriften vor. Im Kernzonenplan rot bezeichnete Gebäude nur unter Beibehaltung der bisherigen Erscheinung (Art. 9)."
+  },
+  "QE": {
+   "gh": null,
+   "gesamthoehe": null,
+   "artikel": "Art. 22",
+   "seite": 14,
+   "beleg": "Es sind nur Ersatzbauten, Umbauten und Ausbauten an der bisherigen Stelle und in den Ausmassen des bestehenden oberirdisch umbauten Raumes",
+   "hinweis": "Nur Ersatz-, Um- und Ausbauten im bestehenden Ausmass (Volumenerweiterung bis 5 %, Art. 22 Abs. 2). Die 19.5 m gelten nur nach Sonderbauvorschriften mit Gestaltungsplan (Art. 24–28, BMZ 3.5 bzw. 4.0)."
+  },
+  "W 2/25": {
+   "az": 0.25,
+   "dg": 1,
+   "ug": 1,
+   "gh": 6.5,
+   "firsthoehe": 4.0,
+   "vg": 2,
+   "laenge": 25,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 29",
+   "seite": 17,
+   "beleg": "Zone W2/25 W2/30 W2/35 W2/40 Vollgeschosse max. 2 Dachgeschosse max. 1 1 2 2 Anrechenbare Untergeschosse max. 1 Gebäudehöhe max. m 6.5 7.5 7.5 7.5 Firsthöhe max. m 4.0 4.5 5.5 5.5 Gebäudelänge max. m 25.0 Ausnützungsziffer max. % 25 30 35 40 Grosser Grundabstand min. m 8.0 Kleiner Grundabstand min. m 4.0",
+   "hinweis": "Grosser Grundabstand vor der Hauptwohnseite (Art. 42). Mehrlängenzuschlag 1/5 der Mehrlänge ab 20 m Fassadenlänge, max. 4 m (Art. 43)."
+  },
+  "W 2/30": {
+   "az": 0.3,
+   "dg": 1,
+   "ug": 1,
+   "gh": 7.5,
+   "firsthoehe": 4.5,
+   "vg": 2,
+   "laenge": 25,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 29",
+   "seite": 17,
+   "beleg": "Zone W2/25 W2/30 W2/35 W2/40 Vollgeschosse max. 2 Dachgeschosse max. 1 1 2 2 Anrechenbare Untergeschosse max. 1 Gebäudehöhe max. m 6.5 7.5 7.5 7.5 Firsthöhe max. m 4.0 4.5 5.5 5.5 Gebäudelänge max. m 25.0 Ausnützungsziffer max. % 25 30 35 40 Grosser Grundabstand min. m 8.0 Kleiner Grundabstand min. m 4.0",
+   "hinweis": "Grosser Grundabstand vor der Hauptwohnseite (Art. 42). Mehrlängenzuschlag 1/5 der Mehrlänge ab 20 m Fassadenlänge, max. 4 m (Art. 43)."
+  },
+  "W 2/35": {
+   "az": 0.35,
+   "dg": 2,
+   "ug": 1,
+   "gh": 7.5,
+   "firsthoehe": 5.5,
+   "vg": 2,
+   "laenge": 25,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 29",
+   "seite": 17,
+   "beleg": "Zone W2/25 W2/30 W2/35 W2/40 Vollgeschosse max. 2 Dachgeschosse max. 1 1 2 2 Anrechenbare Untergeschosse max. 1 Gebäudehöhe max. m 6.5 7.5 7.5 7.5 Firsthöhe max. m 4.0 4.5 5.5 5.5 Gebäudelänge max. m 25.0 Ausnützungsziffer max. % 25 30 35 40 Grosser Grundabstand min. m 8.0 Kleiner Grundabstand min. m 4.0",
+   "hinweis": "Grosser Grundabstand vor der Hauptwohnseite (Art. 42). Mehrlängenzuschlag 1/5 der Mehrlänge ab 20 m Fassadenlänge, max. 4 m (Art. 43)."
+  },
+  "W 2/40": {
+   "az": 0.4,
+   "dg": 2,
+   "ug": 1,
+   "gh": 7.5,
+   "firsthoehe": 5.5,
+   "vg": 2,
+   "laenge": 25,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 29",
+   "seite": 17,
+   "beleg": "Zone W2/25 W2/30 W2/35 W2/40 Vollgeschosse max. 2 Dachgeschosse max. 1 1 2 2 Anrechenbare Untergeschosse max. 1 Gebäudehöhe max. m 6.5 7.5 7.5 7.5 Firsthöhe max. m 4.0 4.5 5.5 5.5 Gebäudelänge max. m 25.0 Ausnützungsziffer max. % 25 30 35 40 Grosser Grundabstand min. m 8.0 Kleiner Grundabstand min. m 4.0",
+   "hinweis": "Grosser Grundabstand vor der Hauptwohnseite (Art. 42). Mehrlängenzuschlag 1/5 der Mehrlänge ab 20 m Fassadenlänge, max. 4 m (Art. 43)."
+  },
+  "WG 2/45": {
+   "az": 0.45,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 7.5,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 8,
+   "ffz": 0.2,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "mlz_max": 4,
+   "gewerbe": true,
+   "artikel": "Art. 30",
+   "seite": 17,
+   "beleg": "Zone WG2/45 Vollgeschosse max. 2 Dachgeschosse max. 2 Anrechenbares Untergeschoss max. 1 Gebäudehöhe max. m 7.5 Gebäudelänge max. m 30.0 Ausnützungsziffer für Wohnen max. % 45 Ausnützungsbonus für dauernd gewerblich genutzte Gebäudeteile max. % 15 Freiflächenziffer min. % 20 Grosser Grundabstand min. m 8.0 Kleiner Grundabstand min. m 4.0",
+   "hinweis": "Ausnützungsziffer 45 % für Wohnen, zusätzlich max. 15 % Bonus für dauernd gewerblich genutzte Gebäudeteile. Mehrlängenzuschlag 1/5 ab 20 m Fassadenlänge, max. 4 m (Art. 43)."
+  }
+ },
+ "abweichungen_kanton": [
+  "QE: Kantonswert 19.5 m stammt aus den Sonderbauvorschriften (Art. 27, nur mit Gestaltungsplan); Regelfall: bestehende Ausmasse (Art. 22) – Wert entfernt.",
+  "W 2/40: Kanton führt eine Fläche ohne anrechenbares UG; BZO erlaubt 1 UG."
+ ],
+ "unsicher": [
+  "QE: keine festen Masse; Höhe/Volumen nur aus dem Bestand bzw. nach Gestaltungsplan.",
+  "Teilrevision 2026 (docid 17205): Inkrafttreten nicht verifiziert; bei Inkraftsetzung gelten voraussichtlich neue Masse (IVHB)."
+ ]
+}

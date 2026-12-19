@@ -1,0 +1,214 @@
+{
+ "bfs": 10,
+ "name": "Obfelden (ZH)",
+ "modus": "ergaenzen",
+ "docid": 11878,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=11878",
+ "stand": "Bau- und Zonenordnung Obfelden, Stand 1.1.2025 (in Kraft); enthält die Teilrevision Nutzungsplanung (Genehmigung 18.7.2024, docid 15431, geprüft per Synopse: gleiche Grundmasse, Begriffe nach IVHB, Fassadenhöhe).",
+ "artikel": "Art. 6, 19",
+ "grosser_abstand": "gilt vor der Hauptwohnseite, in der Regel vor der längeren, am meisten nach Süden gerichteten Gebäudeseite (Art. 30)",
+ "areal": "Art. 25.3–25.6: Arealüberbauung in W2E/21, W2/23, WG2/21, W3/26, WG3/26; min. 3000 m²; Überbauungsziffer +15 % des Grundmasses; Fassadenhöhe +3.3 m für ortsbauliche Akzente; Abstände im Areal bis kantonales Minimum",
+ "gewerbe_bonus": "WG2/21, WG3/26: Überbauungsziffer +5 % bei mind. ¼ dauernd gewerblich genutzter Geschossfläche (Art. 21)",
+ "laufend": "",
+ "zonen": {
+  "K1/36": {
+   "uez": 0.36,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": null,
+   "fh": 7.5,
+   "ga_k": 4.0,
+   "ga_g": 8.0,
+   "artikel": "Art. 6",
+   "seite": 5,
+   "beleg": "Art. 6 Grundmasse: Vollgeschosse max. 2 3 anrechenbare Dachgeschosse max. 2 1 anrechenbares Untergeschoss max. 1 1 Fassadenhöhe max. 7.5 m 10.5 m grosser Grundabstand mind. 8.0 m kleiner Grundabstand mind. 4.0 m Überbauungsziffer Gebäude (Hauptgebäude) max. 36 %",
+   "hinweis": "Kernzone, Neubauten (Art. 6): Überbauungsziffer 36 % (Hauptgebäude), zusätzlich 10 % Klein- und Anbauten, +7 % verglaste Vorbauten. Dachgeschosse nur bei erreichter Vollgeschosszahl. Kein Mehrlängenzuschlag (Art. 31 nur Wohnzonen). Um-/Ersatzbau unter Beibehaltung des Gebäudeprofils (Art. 5). Nur Kernzone K1: Flachdächer verboten (Art. 9)."
+  },
+  "K2/36": {
+   "uez": 0.36,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": null,
+   "fh": 7.5,
+   "ga_k": 4.0,
+   "ga_g": 8.0,
+   "artikel": "Art. 6",
+   "seite": 5,
+   "beleg": "Art. 6 Grundmasse: Vollgeschosse max. 2 3 anrechenbare Dachgeschosse max. 2 1 anrechenbares Untergeschoss max. 1 1 Fassadenhöhe max. 7.5 m 10.5 m grosser Grundabstand mind. 8.0 m kleiner Grundabstand mind. 4.0 m Überbauungsziffer Gebäude (Hauptgebäude) max. 36 %",
+   "hinweis": "Kernzone, Neubauten (Art. 6): Überbauungsziffer 36 % (Hauptgebäude), zusätzlich 10 % Klein- und Anbauten, +7 % verglaste Vorbauten. Dachgeschosse nur bei erreichter Vollgeschosszahl. Kein Mehrlängenzuschlag (Art. 31 nur Wohnzonen). Um-/Ersatzbau unter Beibehaltung des Gebäudeprofils (Art. 5)."
+  },
+  "K3/36": {
+   "uez": 0.36,
+   "vg": 3,
+   "dg": 1,
+   "ug": 1,
+   "gh": null,
+   "fh": 10.5,
+   "ga_k": 4.0,
+   "ga_g": 8.0,
+   "artikel": "Art. 6",
+   "seite": 5,
+   "beleg": "Art. 6 Grundmasse: Vollgeschosse max. 2 3 anrechenbare Dachgeschosse max. 2 1 anrechenbares Untergeschoss max. 1 1 Fassadenhöhe max. 7.5 m 10.5 m grosser Grundabstand mind. 8.0 m kleiner Grundabstand mind. 4.0 m Überbauungsziffer Gebäude (Hauptgebäude) max. 36 %",
+   "hinweis": "Kernzone, Neubauten (Art. 6): Überbauungsziffer 36 % (Hauptgebäude), zusätzlich 10 % Klein- und Anbauten, +7 % verglaste Vorbauten. Dachgeschosse nur bei erreichter Vollgeschosszahl. Kein Mehrlängenzuschlag (Art. 31 nur Wohnzonen). Um-/Ersatzbau unter Beibehaltung des Gebäudeprofils (Art. 5). In K3 Überbauungsziffer +5 % bei ≥ ¼ dauernder Gewerbenutzung (Art. 6 Abs. 3)."
+  },
+  "W1/26": {
+   "uez": 0.26,
+   "vg": 1,
+   "dg": 1,
+   "ug": 1,
+   "gh": null,
+   "fh": 4.8,
+   "ga_k": 4.0,
+   "ga_g": 8.0,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 6,
+   "gfz_gruen": 0.4,
+   "artikel": "Art. 19, 31",
+   "seite": [
+    8,
+    9,
+    14
+   ],
+   "beleg": "Art. 19 Grundmasse: Überbauungsziffer max. Gebäude (Hauptgebäude) 26 21 23 21 26 26 Grünflächenziffer min. 40 % 40 % 40 % 30 %* 40 % 30 %* Vollgeschosse max. 1 2 2 2 3 3 Dachgeschosse 1 1 2 2 2 2 Fassadenhöhe max. m 4.8 7.5 8.1 8.1 10.5 10.5 Gesamtlänge Hauptgebäude max. m 24 24 Gesamtlänge inkl. Klein- und Anbauten max. m 36 36 Kleiner Grundabstand mind. m 4 4 5 5 6 6 Grosser Grundabstand mind. m 8 8 10 10 12 12; Art. 31 bei Fassaden von mehr als 16 m Länge ¼ der Mehrlänge, jedoch höchstens um 6 m",
+   "hinweis": "Überbauungsziffer (Gebäude) zzgl. 10 % Klein- und Anbauten, +7 % verglaste Vorbauten. Mehrlängenzuschlag ¼ der Mehrlänge ab 16 m Fassadenlänge, max. 6 m, wirkt auf kleinen und grossen Grundabstand (Art. 31). Grosser Grundabstand vor der Hauptwohnseite, i. d. R. Südseite (Art. 30). Attika: Fassadenhöhe +1 m, wenn Absturzsicherung nicht zurückversetzt (Art. 19). Gesamtlänge Hauptgebäude max. 24 m (inkl. Klein- und Anbauten 36 m); bei Gebäudeabstand < 5 m werden Fassadenlängen zusammengezählt (Art. 32).",
+   "laenge": 24
+  },
+  "W2E/21": {
+   "uez": 0.21,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": null,
+   "fh": 7.5,
+   "ga_k": 4.0,
+   "ga_g": 8.0,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 6,
+   "gfz_gruen": 0.4,
+   "artikel": "Art. 19, 31",
+   "seite": [
+    8,
+    9,
+    14
+   ],
+   "beleg": "Art. 19 Grundmasse: Überbauungsziffer max. Gebäude (Hauptgebäude) 26 21 23 21 26 26 Grünflächenziffer min. 40 % 40 % 40 % 30 %* 40 % 30 %* Vollgeschosse max. 1 2 2 2 3 3 Dachgeschosse 1 1 2 2 2 2 Fassadenhöhe max. m 4.8 7.5 8.1 8.1 10.5 10.5 Gesamtlänge Hauptgebäude max. m 24 24 Gesamtlänge inkl. Klein- und Anbauten max. m 36 36 Kleiner Grundabstand mind. m 4 4 5 5 6 6 Grosser Grundabstand mind. m 8 8 10 10 12 12; Art. 31 bei Fassaden von mehr als 16 m Länge ¼ der Mehrlänge, jedoch höchstens um 6 m",
+   "hinweis": "Überbauungsziffer (Gebäude) zzgl. 10 % Klein- und Anbauten, +7 % verglaste Vorbauten. Mehrlängenzuschlag ¼ der Mehrlänge ab 16 m Fassadenlänge, max. 6 m, wirkt auf kleinen und grossen Grundabstand (Art. 31). Grosser Grundabstand vor der Hauptwohnseite, i. d. R. Südseite (Art. 30). Attika: Fassadenhöhe +1 m, wenn Absturzsicherung nicht zurückversetzt (Art. 19). Gesamtlänge Hauptgebäude max. 24 m (inkl. Klein- und Anbauten 36 m); bei Gebäudeabstand < 5 m werden Fassadenlängen zusammengezählt (Art. 32).",
+   "laenge": 24
+  },
+  "W2/23": {
+   "uez": 0.23,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": null,
+   "fh": 8.1,
+   "ga_k": 5.0,
+   "ga_g": 10.0,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 6,
+   "gfz_gruen": 0.4,
+   "artikel": "Art. 19, 31",
+   "seite": [
+    8,
+    9,
+    14
+   ],
+   "beleg": "Art. 19 Grundmasse: Überbauungsziffer max. Gebäude (Hauptgebäude) 26 21 23 21 26 26 Grünflächenziffer min. 40 % 40 % 40 % 30 %* 40 % 30 %* Vollgeschosse max. 1 2 2 2 3 3 Dachgeschosse 1 1 2 2 2 2 Fassadenhöhe max. m 4.8 7.5 8.1 8.1 10.5 10.5 Gesamtlänge Hauptgebäude max. m 24 24 Gesamtlänge inkl. Klein- und Anbauten max. m 36 36 Kleiner Grundabstand mind. m 4 4 5 5 6 6 Grosser Grundabstand mind. m 8 8 10 10 12 12; Art. 31 bei Fassaden von mehr als 16 m Länge ¼ der Mehrlänge, jedoch höchstens um 6 m",
+   "hinweis": "Überbauungsziffer (Gebäude) zzgl. 10 % Klein- und Anbauten, +7 % verglaste Vorbauten. Mehrlängenzuschlag ¼ der Mehrlänge ab 16 m Fassadenlänge, max. 6 m, wirkt auf kleinen und grossen Grundabstand (Art. 31). Grosser Grundabstand vor der Hauptwohnseite, i. d. R. Südseite (Art. 30). Attika: Fassadenhöhe +1 m, wenn Absturzsicherung nicht zurückversetzt (Art. 19)."
+  },
+  "WG2/21": {
+   "uez": 0.21,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": null,
+   "fh": 8.1,
+   "ga_k": 5.0,
+   "ga_g": 10.0,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 6,
+   "gfz_gruen": 0.3,
+   "artikel": "Art. 19, 31",
+   "seite": [
+    8,
+    9,
+    14
+   ],
+   "beleg": "Art. 19 Grundmasse: Überbauungsziffer max. Gebäude (Hauptgebäude) 26 21 23 21 26 26 Grünflächenziffer min. 40 % 40 % 40 % 30 %* 40 % 30 %* Vollgeschosse max. 1 2 2 2 3 3 Dachgeschosse 1 1 2 2 2 2 Fassadenhöhe max. m 4.8 7.5 8.1 8.1 10.5 10.5 Gesamtlänge Hauptgebäude max. m 24 24 Gesamtlänge inkl. Klein- und Anbauten max. m 36 36 Kleiner Grundabstand mind. m 4 4 5 5 6 6 Grosser Grundabstand mind. m 8 8 10 10 12 12; Art. 31 bei Fassaden von mehr als 16 m Länge ¼ der Mehrlänge, jedoch höchstens um 6 m",
+   "hinweis": "Überbauungsziffer (Gebäude) zzgl. 10 % Klein- und Anbauten, +7 % verglaste Vorbauten. Mehrlängenzuschlag ¼ der Mehrlänge ab 16 m Fassadenlänge, max. 6 m, wirkt auf kleinen und grossen Grundabstand (Art. 31). Grosser Grundabstand vor der Hauptwohnseite, i. d. R. Südseite (Art. 30). Attika: Fassadenhöhe +1 m, wenn Absturzsicherung nicht zurückversetzt (Art. 19). Mässig störendes Gewerbe zulässig (Art. 20); Überbauungsziffer +5 % bei ≥ ¼ dauernder Gewerbenutzung (Art. 21); Grünflächenziffer um Gewerbeanteil reduzierbar, mind. 10 %.",
+   "gewerbe": true
+  },
+  "W3/26": {
+   "uez": 0.26,
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "gh": null,
+   "fh": 10.5,
+   "ga_k": 6.0,
+   "ga_g": 12.0,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 6,
+   "gfz_gruen": 0.4,
+   "artikel": "Art. 19, 31",
+   "seite": [
+    8,
+    9,
+    14
+   ],
+   "beleg": "Art. 19 Grundmasse: Überbauungsziffer max. Gebäude (Hauptgebäude) 26 21 23 21 26 26 Grünflächenziffer min. 40 % 40 % 40 % 30 %* 40 % 30 %* Vollgeschosse max. 1 2 2 2 3 3 Dachgeschosse 1 1 2 2 2 2 Fassadenhöhe max. m 4.8 7.5 8.1 8.1 10.5 10.5 Gesamtlänge Hauptgebäude max. m 24 24 Gesamtlänge inkl. Klein- und Anbauten max. m 36 36 Kleiner Grundabstand mind. m 4 4 5 5 6 6 Grosser Grundabstand mind. m 8 8 10 10 12 12; Art. 31 bei Fassaden von mehr als 16 m Länge ¼ der Mehrlänge, jedoch höchstens um 6 m",
+   "hinweis": "Überbauungsziffer (Gebäude) zzgl. 10 % Klein- und Anbauten, +7 % verglaste Vorbauten. Mehrlängenzuschlag ¼ der Mehrlänge ab 16 m Fassadenlänge, max. 6 m, wirkt auf kleinen und grossen Grundabstand (Art. 31). Grosser Grundabstand vor der Hauptwohnseite, i. d. R. Südseite (Art. 30). Attika: Fassadenhöhe +1 m, wenn Absturzsicherung nicht zurückversetzt (Art. 19)."
+  },
+  "WG3/26": {
+   "uez": 0.26,
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "gh": null,
+   "fh": 10.5,
+   "ga_k": 6.0,
+   "ga_g": 12.0,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 6,
+   "gfz_gruen": 0.3,
+   "artikel": "Art. 19, 31",
+   "seite": [
+    8,
+    9,
+    14
+   ],
+   "beleg": "Art. 19 Grundmasse: Überbauungsziffer max. Gebäude (Hauptgebäude) 26 21 23 21 26 26 Grünflächenziffer min. 40 % 40 % 40 % 30 %* 40 % 30 %* Vollgeschosse max. 1 2 2 2 3 3 Dachgeschosse 1 1 2 2 2 2 Fassadenhöhe max. m 4.8 7.5 8.1 8.1 10.5 10.5 Gesamtlänge Hauptgebäude max. m 24 24 Gesamtlänge inkl. Klein- und Anbauten max. m 36 36 Kleiner Grundabstand mind. m 4 4 5 5 6 6 Grosser Grundabstand mind. m 8 8 10 10 12 12; Art. 31 bei Fassaden von mehr als 16 m Länge ¼ der Mehrlänge, jedoch höchstens um 6 m",
+   "hinweis": "Überbauungsziffer (Gebäude) zzgl. 10 % Klein- und Anbauten, +7 % verglaste Vorbauten. Mehrlängenzuschlag ¼ der Mehrlänge ab 16 m Fassadenlänge, max. 6 m, wirkt auf kleinen und grossen Grundabstand (Art. 31). Grosser Grundabstand vor der Hauptwohnseite, i. d. R. Südseite (Art. 30). Attika: Fassadenhöhe +1 m, wenn Absturzsicherung nicht zurückversetzt (Art. 19). Mässig störendes Gewerbe zulässig (Art. 20); Überbauungsziffer +5 % bei ≥ ¼ dauernder Gewerbenutzung (Art. 21); Grünflächenziffer um Gewerbeanteil reduzierbar, mind. 10 %.",
+   "gewerbe": true
+  }
+ },
+ "abweichungen_kanton": [
+  "Kanton führt teils Gebäudehöhe (gh); BZO hat Fassadenhöhe (IVHB) mit gleichen Zahlen – gh entfernt, fh gesetzt.",
+  "Kanton gfz_gruen 0.2/0.3 bei einzelnen Flächen: BZO Grünflächenziffer W 40 %, WG 30 % (mind. 10 %)."
+ ],
+ "unsicher": [
+  "Spaltenkopf der Tabelle Art. 19 nennt WG2 «/26», Zonencode ist WG2/21 (Überbauungsziffer 21 %) – Tippfehler im Kopf angenommen.",
+  "Gesamtlänge (24 m) nur in den Spalten W1/26 und W2E/21 angegeben; andere Wohnzonen ohne Längenbegrenzung in der BZO.",
+  "Kernzonen: Gebäudelänge nicht geregelt."
+ ]
+}
