@@ -27,9 +27,9 @@ Neue Felder (Gemeinde-Ebene; in einer Zone unter gleichem Namen überschreibbar;
   dachaufbauten        max. Anteil der Fassadenlänge für Dachaufbauten
   rechtsstand          'in_kraft' | 'festgesetzt' | 'teilweise' | 'pruefen' (siehe BZO-FORMAT.md)
   pp_regel             Pflichtparkplätze (Kurztext mit Artikel); ug_wohnen = Text zu Wohnnutzung im Untergeschoss
-Ausgabe: python3 content/potenzial/bzo_daten.py -> content/potenzial/bzo.json + assets/data/bzo.json
+Ausgabe: python3 content/potenzial/bzo_daten.py -> content/potenzial/bzo.json (Handerfassung; assets/data/bzo.json erzeugt tools/zonen_bzo_bauen.py, nur mit --web auch hier)
 """
-import json, os
+import json, sys, os
 G = {}
 G['uster'] = {'name': 'Uster', 'stand': 'Teilrevision Nutzungsplanung, festgesetzt 13.4.2026 (IVHB; gilt mit Vorwirkung, Genehmigung ausstehend)', 'quelle': 'https://oerebdocs.zh.ch/getDoc?docid=17301', 'artikel': 'Art. 29 + 33',
   'grosser_abstand': 'kein grosser/kleiner Abstand: Grundabstand + Mehrlängenzuschlag 1/3 bis Höchstmass',
@@ -442,6 +442,7 @@ for _k, _r in {'uster': 'festgesetzt', 'gossau': 'in_kraft', 'volketswil': 'in_k
 if __name__ == '__main__':
     out = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'bzo.json')
     json.dump(G, open(out, 'w'), ensure_ascii=False, indent=1)
-    web = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'assets', 'data', 'bzo.json')   # für das Tool im Browser
-    json.dump(G, open(web, 'w'), ensure_ascii=False, separators=(',', ':'))
+    if '--web' in sys.argv:   # nur zum Testen ohne Zonen-Generator; sonst erzeugt tools/zonen_bzo_bauen.py assets/data/bzo.json (160 Gemeinden)
+        web = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'assets', 'data', 'bzo.json')
+        json.dump(G, open(web, 'w'), ensure_ascii=False, separators=(',', ':'))
     print(len(G), 'Gemeinden,', sum(len(g['zonen']) for g in G.values()), 'Wohnzonen')
