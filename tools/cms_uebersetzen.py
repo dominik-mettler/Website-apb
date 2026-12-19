@@ -119,6 +119,10 @@ def main():
     gid = glossar()
     try:
         ergebnis = uebersetzen([a[3] for a in auftraege], gid)
+    except Exception as e:   # DeepL nicht erreichbar: Website trotzdem bauen (englische Seite zeigt vorerst Deutsch)
+        print('Englisch: DeepL nicht erreichbar (%s) – %d Texte bleiben vorerst deutsch' % (type(e).__name__, len(auftraege)))
+        if alt: json.dump(cms, open(PFAD, 'w', encoding='utf-8'), ensure_ascii=False, indent=1); print('geändert')
+        return
     finally:
         if gid:
             try: anfrage('glossaries/' + gid, None, 'DELETE')

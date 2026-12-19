@@ -150,8 +150,10 @@ def _dims(stem):
         f = os.path.join(R, stem + ext)
         if os.path.exists(f): return list(Image.open(f).size)
     return [1600, 1067]
+def _stem_ok(stem): return bool(re.fullmatch(r'assets/img/[A-Za-z0-9_-]+(/[A-Za-z0-9_-]+)*', stem or ''))   # nur Bildordner, kein «..»
 def _varianten(stem, plan=False):
     """Hochgeladenes Original aus dem CMS (<stem>-orig.jpg/png) -> Web-Grössen wie bei allen anderen Bildern."""
+    if not _stem_ok(stem): return
     orig = next((os.path.join(R, stem + '-orig' + e) for e in ('.jpg', '.png', '.webp') if os.path.exists(os.path.join(R, stem + '-orig' + e))), None)
     if not orig: return
     if plan:
@@ -181,7 +183,7 @@ def _cms_anwenden(p, c):
         else: p.pop('seo', None)
     if 'desc' in c and c.get('_desc_orig') is not None: p['cms_desc_orig'] = c['_desc_orig']
     if 'bilder' in c:                     # Reihenfolge, Bildunterschriften, ausgeblendete und neue Bilder
-        b = [x for x in c['bilder'] if x.get('src') and not x.get('aus')]
+        b = [x for x in c['bilder'] if _stem_ok(x.get('src')) and not x.get('aus')]
         for x in b: _varianten(x['src'])
         p['files'] = [x['src'] for x in b]; p['img'] = [_dims(x['src']) for x in b]
         p['cap'] = {str(i + 1): x['cap'] for i, x in enumerate(b) if x.get('cap')}
@@ -189,7 +191,7 @@ def _cms_anwenden(p, c):
         if not p['alt']: del p['alt']
         p.pop('base', None) if not b else None
     if 'plaene' in c:
-        b = [x for x in c['plaene'] if x.get('src') and not x.get('aus')]
+        b = [x for x in c['plaene'] if _stem_ok(x.get('src')) and not x.get('aus')]
         for x in b: _varianten(x['src'], True)
         p['planfiles'] = [x['src'] for x in b]; p['plans'] = [x.get('cap', '') for x in b]
 for _m in (CMS.get('buero') or {}).get('team') or []:   # Porträts aus dem CMS
