@@ -10,15 +10,16 @@
 | Geschosszahl aus Höhe mit 0.6 m Sockel (Annahme, sichtbar) | § 275 Abs. 3 PBG | keine Überschätzung bei Zonen ohne VG-Zahl |
 | Mehrlängenzuschlag je Fassade | §§ 21–27 ABV, BZO; BRGE I 0115/2018 | lange Bauten korrekt weiter weg |
 | Abstand zu nahen Nachbarbauten | § 274 PBG | Baufeld kleiner neben Grenzbauten |
+| Kantonaler Mindestabstand ab 12 m Höhe + Mehrhöhe | § 270 Abs. 2 PBG | hohe Zonen: weniger Fläche (Uster Z5 99 % → 87 %) |
 | Strassenabstand 6 m nur ohne Baulinie | § 265 PBG | Baufeld grösser an Strassen mit Baulinie |
 | Wald-/Gewässerabstandslinien, Gewässerraum | §§ 67, 262 PBG; Art. 41c GSchV | Baufeld korrekt beschnitten |
 | Grosser Grundabstand frei wählbar | Gossau Art. 26, Fällanden Art. 25 | Gossau: Baufeld +16 % (Testparzelle) |
 | Kleinerer Abstand je weggelassenes Geschoss als Variante | Uster Art. 45 Abs. 2 u. a. | z. T. grösste Fläche |
 | Rechtsstand je BZO mit Warnung | §§ 234 f. PBG | Uster/Wetzikon: festgesetzt, nicht in Kraft |
-| Hebel-Panel (15 Hebel mit Status und Paragraph) | PBG/ABV/BZO, siehe `BAURECHT-RECHENKERN.md` | Nachvollziehbarkeit |
+| Hebel-Panel (18 Hebel mit Status und Paragraph) | PBG/ABV/BZO, siehe `BAURECHT-RECHENKERN.md` | Nachvollziehbarkeit |
 | Limitierende Regel je Variante | – | Nachvollziehbarkeit |
 | PDF mit Hebel-Seite, Rechtsstand, PBG/ABV-Quellen | – | Bericht |
-| BZO-Daten 13 Gemeinden korrigiert/erweitert (110 Zonen) | BZO je Gemeinde | siehe `bzo_daten.py` |
+| BZO-Daten 13 Gemeinden korrigiert/erweitert (123 Zonen, inkl. Kernzonen Volketswil, Greifensee, Egg, Wetzikon, Seegräben) | BZO je Gemeinde | siehe `bzo_daten.py` |
 
 ## 2. Offene Auslegungsfragen (für Thomas oder Pia)
 1. **Rechtsstand Uster/Wetzikon:** Mit welcher BZO rechnen wir in Studien bis zur Genehmigung – alte, neue oder strengere von beiden?
@@ -26,7 +27,9 @@
 3. **Grosser Grundabstand bei schräg stehenden Bauten** (Greifensee «die beiden am meisten gegen Süden gerichteten Seiten»): Wie wird bei 45° gemessen?
 4. **Gossau Art. 26:** Darf der grosse Abstand zur Strasse gelegt werden, sodass dort nur der Strassenabstand gilt – bestätigt das Bauamt diese Lesart?
 5. **Waldabstands-/Gewässerabstandslinien:** Das Werkzeug nimmt den kleineren Parzellenteil als verbotene Seite. Gibt es Fälle, in denen das falsch ist?
-6. **Untergeschoss am Hang:** Wann gilt ein Hanggeschoss als UG (§ 275 Abs. 3 PBG) – Erfahrungswerte aus Projekten?
+6. **§ 270 Abs. 2 PBG bei hohen Bauten:** Wächst der Mindestabstand ab 12 m Höhe auch dort, wo die BZO einen eigenen Grundabstand festlegt (z. B. W4 Uster, 5 m), und zählt die Attika mit?
+7. **Volketswil Kernzone II:** AZ 60 % (Volketswil/Hegnau) oder 50 % (Gutenswil). Das Werkzeug rechnet 50 %.
+8. **Untergeschoss am Hang:** Wann gilt ein Hanggeschoss als UG (§ 275 Abs. 3 PBG) – Erfahrungswerte aus Projekten?
 
 ## 3. Testergebnisse
 Siehe `TESTS.md` (Vorher/Nachher mit limitierender Regel).
@@ -42,6 +45,6 @@ Siehe `TESTS.md` (Vorher/Nachher mit limitierender Regel).
 ## 5. Zusammenführen in die Hauptseite
 1. Dateien aus Abschnitt 4 vom Branch übernehmen. Bei `style.css` und `OFFENE-PUNKTE.md` nur die angehängten Blöcke übernehmen, nicht die ganze Datei.
 2. Bauen wie in `CLAUDE.md`.
-3. Prüfen: `potenzial.html` mit einer Uster-Adresse öffnen. Erwartet werden Hebel-Panel, Varianten mit «begrenzt durch …» und ein PDF mit 4 Seiten.
+3. Prüfen: `potenzial.html` mit einer Uster-Adresse öffnen. Erwartet werden Hebel-Panel, Varianten mit «begrenzt durch …» und ein PDF mit 5–6 Seiten.
 4. Danach `varianten/potenzial/` löschen.
 5. `assets/data/bzo-zh-neu.json` (Zonen-Session) wird automatisch mitgeladen. Gemeinden in `bzo.json` gehen vor.

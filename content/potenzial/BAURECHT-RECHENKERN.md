@@ -18,6 +18,7 @@ Für Gemeinden ohne IVHB-Anpassung der BZO gilt das alte Recht (vor 1.3.2017). D
 | Gebäudeabstand | auf der eigenen Parzelle: Summe der beiden Grenzabstände (inkl. Zuschlag) | § 271 PBG |
 | Nachbarbaute zu nah | steht ein Nachbargebäude näher als 3.5 m an der Grenze, muss der Neubau Grenzabstand + 3.5 m zum Gebäude einhalten | § 274 PBG |
 | Weniger Geschosse, kleinerer Abstand | wenn die BZO das vorsieht (z. B. Uster −1.0 m je weggelassenes VG): zusätzliche Variante mit kleinerem Abstand | BZO, z. B. Uster Art. 45 Abs. 2 |
+| Kantonaler Mindestabstand | 3.5 m; ab 12 m Fassadenhöhe hinten/rückwärtig + Mehrhöhe (max. 16.5 m), seitlich innerhalb 20 m ab Strasse nicht; ohne BZO-Abstand gilt 3.5 m | § 270 Abs. 1–2 PBG |
 | Strassenabstand | 6 m nur, wo keine Baulinie besteht; sonst gilt die Baulinie | § 265 Abs. 1 PBG |
 | Wald/Gewässer | Waldabstands- und Gewässerabstandslinien wie Baulinien; Gewässerraum-Flächen ausgeschlossen | §§ 66, 67, 262 PBG; Art. 41c GSchV |
 | Grosser Grundabstand frei | Gossau, Fällanden: alle vier Seiten probiert, grösstes Baufeld gewählt; Gossau an der Strasse nur Strassenabstand | Gossau Art. 26, Fällanden Art. 25 |

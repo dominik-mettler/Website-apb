@@ -62,3 +62,13 @@ Das Werkzeug rechnet zusätzliche Varianten mit 1 bzw. 2 Geschossen weniger, nie
 **Folge:** Eine festgesetzte, aber nicht genehmigte BZO (Uster, Wetzikon) wirkt nur einschränkend (negative Vorwirkung). Grosszügigere neue Werte gelten erst ab Inkraftsetzung.
 **Auslegung:** Eine positive Vorwirkung ist nach herrschender Praxis unzulässig. Das Werkzeug rechnet nach der neuen BZO und warnt sichtbar.
 **Offen:** die bisherige BZO Uster erfassen und die beiden Fassungen vergleichen.
+
+## 7. Kantonaler Mindestabstand bei hohen Bauten (§ 270 Abs. 2 PBG)
+**Wortlaut (gelesen):** «Der Abstand von 3,5 m gilt ohne Rücksicht auf Lage und Tiefe der beteiligten Grundstücke seitlich innerhalb von 20 m ab der Verkehrsbaulinie oder der sie ersetzenden Baubegrenzungslinie; ab 12 m über dem massgebenden Terrain vergrössert er sich weiter hinten und rückwärtig um das Mass der Mehrhöhe, unter Vorbehalt der Bestimmungen für Hochhäuser, jedoch höchstens auf 16,5 m.»
+**Wirkung:** Uster Z5 (FH 21.5 m, Abstände nach kantonalem Recht): rückwärtig 13 m statt 3.5 m. Seestrasse 99 % → 87 %, Gschwaderstrasse W4/70 94 % → 87 %.
+**Auslegung:**
+- Gerechnet mit der zulässigen Fassadenhöhe; ein zurückversetztes Attika ist nicht eingerechnet.
+- Die Strassengrenze ersetzt die Verkehrsbaulinie.
+- «Seitlich innerhalb 20 m» ist vereinfacht als «Zelle näher als 20 m an einer Strassenkante».
+- Gebäudeabstände zwischen eigenen Bauten noch ohne diese Erhöhung.
+- Mit Bauamt klären.
