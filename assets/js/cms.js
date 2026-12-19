@@ -50,7 +50,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
   // Wurde inzwischen veröffentlicht (z. B. von jemand anderem oder das automatische Englisch)? Unberührtes nachführen, eigene Änderungen behalten.
   // Zusammenführen Feld für Feld: Unberührtes übernimmt den neueren Stand, eigene Änderungen bleiben.
   // Haben beide dasselbe Feld geändert, entscheidet die Person (Konflikt) – nie stillschweigend überschreiben.
-  var FELDNAME = { name: "Name", ort: "Ort", sub: "Untertitel", text: "Kurztext", year: "Jahr", status: "Status", cats: "Kategorien", sel: "Auswahl", versteckt: "Ausblenden", bilder: "Fotos", plaene: "Pläne", facts: "Fakten", desc: "Projektbeschrieb", quellen: "Nachweise", team: "Beteiligte", geo: "Standort", seo: "Suchmaschinen", hero: "Startbilder", leiste: "Projektauswahl", lehre: "Lehrstelle" };
+  var FELDNAME = { name: "Name", ort: "Ort", sub: "Untertitel", text: "Kurztext", year: "Jahr", status: "Status", cats: "Kategorien", sel: "Auswahl", versteckt: "Ausblenden", bilder: "Fotos", plaene: "Pläne", facts: "Fakten", desc: "Projektbeschrieb", quellen: "Nachweise", team: "Beteiligte", geo: "Standort", seo: "Suchmaschinen", hero: "Startbilder", leiste: "Projektauswahl", kennzahlen: "Kennzahlen", lehre: "Lehrstelle" };
   function nachfuehren(alt, neu, ziel) {
     var konflikt = [], J = JSON.stringify;
     function drei(a, n, z, aufKonflikt) {   // liefert neuen Wert für z
@@ -97,7 +97,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
         lehre: drei(sa.lehre, sn.lehre, sz.lehre, function () { konflikt.push({ pfad: ["lehre"], fremd: clone(sn.lehre || null) }); }) };
       if (!ziel.stellen.lehre) delete ziel.stellen.lehre;
     }
-    ["startseite", "seiten", "en_texte", "en_hand"].forEach(function (g) { ziel[g] = objekt(alt[g], neu[g], ziel[g], [g], /^en_/.test(g) ? Object.keys(Object.assign({}, neu[g], ziel[g])) : null); if (/^en_/.test(g) && !Object.keys(ziel[g]).length && !neu[g]) delete ziel[g]; });
+    ["startseite", "seiten", "buero", "en_texte", "en_hand"].forEach(function (g) { ziel[g] = objekt(alt[g], neu[g], ziel[g], [g], /^en_/.test(g) ? Object.keys(Object.assign({}, neu[g], ziel[g])) : null); if (/^en_/.test(g) && !Object.keys(ziel[g]).length && !neu[g]) delete ziel[g]; });
     return konflikt;
   }
   var KONF = (function () { try { return JSON.parse(localStorage.getItem("apb-cms-konflikte") || "[]"); } catch (e) { return []; } })();
@@ -111,7 +111,8 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
     if (g === "aktuell") { var n = akt().filter(function (y) { return y.id === p[1]; })[0] || x.fremd || {}; return { name: n.titel || "Meldung", t: "wurde inzwischen auch von jemand anderem geändert.", tab: "aktuell", sel: p[1] }; }
     if (g === "stellen") { var j = stl().liste.filter(function (y) { return y.id === p[1]; })[0] || x.fremd || {}; return { name: j.label || "Stelle", t: "wurde inzwischen auch von jemand anderem geändert.", tab: "stellen", sel: p[1] }; }
     if (g === "lehre") return { name: "Lehrstelle", t: "wurde inzwischen auch von jemand anderem geändert.", tab: "stellen", sel: "__lehre" };
-    return { name: g === "startseite" ? "Startseite" : g === "seiten" ? "Startseiten-Blöcke" : "Englisch", t: "«" + (FELDNAME[p[1]] || p[1]) + "» wurde inzwischen auch von jemand anderem geändert.", tab: g === "en_texte" ? "veroeffentlichen" : "startseite" };
+    if (g === "buero") return { name: "Büro", t: "«" + ({ team: "Team", kontakt: "Kontakt" }[p[1]] || p[1]) + "» wurde inzwischen auch von jemand anderem geändert.", tab: "buero" };
+    return { name: g === "startseite" ? "Startseite" : g === "seiten" ? "Startseiten-Blöcke" : "Englisch", t: "«" + (FELDNAME[p[1]] || p[1]) + "» wurde inzwischen auch von jemand anderem geändert.", tab: /^en_/.test(g) ? "veroeffentlichen" : "startseite" };
   }
   function konfliktLoesen(i, fremdNehmen) {
     var x = KONF[i]; if (!x) return;
@@ -181,7 +182,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
   // Meldungen, Stellen, Englisch dazu: je eine Änderung
   function bereicheGeaendert() {
     var J = JSON.stringify;
-    return [["aktuell", "Aktuell", "Meldungen"], ["stellen", "Stellen", "Stellen und Lehrstelle"], ["en_texte", "Englisch", "Korrekturen bei Meldungen/Stellen"]].filter(function (b) { return J(DRAFT[b[0]] || null) !== J(PUB[b[0]] || null); });
+    return [["aktuell", "Aktuell", "Meldungen"], ["stellen", "Stellen", "Stellen und Lehrstelle"], ["buero", "Büro", "Team und Kontakt"], ["en_texte", "Englisch", "Korrekturen bei Meldungen, Stellen, Team"]].filter(function (b) { return J(DRAFT[b[0]] || null) !== J(PUB[b[0]] || null); });
   }
   function bildUrl(src, klein, plan) {
     if (window.APB_BLOB[src]) return window.APB_BLOB[src];
@@ -192,7 +193,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
   /* ---------- Gerüst ---------- */
   root.innerHTML =
     '<div class="cms-bar"><nav class="cms-tabs" role="tablist">' +
-    [["projekte", "Projekte"], ["medien", "Medien"], ["startseite", "Startseite"], ["aktuell", "Aktuell"], ["stellen", "Stellen"], ["veroeffentlichen", "Veröffentlichen"]].map(function (t) { return '<button type="button" role="tab" data-tab="' + t[0] + '">' + t[1] + "</button>"; }).join("") +
+    [["projekte", "Projekte"], ["medien", "Medien"], ["startseite", "Startseite"], ["aktuell", "Aktuell"], ["stellen", "Stellen"], ["buero", "Büro"], ["veroeffentlichen", "Veröffentlichen"]].map(function (t) { return '<button type="button" role="tab" data-tab="' + t[0] + '">' + t[1] + "</button>"; }).join("") +
     '</nav><span class="cms-status" aria-live="polite"></span><button type="button" class="cms-btn ghost" data-cms-out>Abmelden</button></div>' +
     '<div class="cms-testband" role="note" hidden></div><div class="cms-lauf" role="status" aria-live="polite" hidden></div><div class="cms-meldung" role="status" hidden></div><div class="cms-body"></div>';
   var body = $(".cms-body", root);
@@ -235,7 +236,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
   }
   function zeichnen() {
     $$(".cms-tabs button", root).forEach(function (b) { b.setAttribute("aria-selected", b.dataset.tab === tab); });
-    ({ projekte: projekteTab, medien: medienTab, startseite: startTab, aktuell: aktuellTab, stellen: stellenTab, veroeffentlichen: pubTab })[tab]();
+    ({ projekte: projekteTab, medien: medienTab, startseite: startTab, aktuell: aktuellTab, stellen: stellenTab, buero: bueroTab, veroeffentlichen: pubTab })[tab]();
     status();
   }
 
@@ -570,13 +571,13 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
     }; im.src = url;
   }
   // Zuschneiden: Rahmen mit festem Seitenverhältnis (3:2 quer, 4:5 hoch), verschieben, an den Ecken ziehen, 90° drehen
-  function zuschneiden(url, fertig, titel, abbruch) {
+  function zuschneiden(url, fertig, titel, abbruch, quadrat) {
     var dlg = el('<div class="cms-dlg" role="dialog" aria-modal="true" aria-label="Bild zuschneiden"><div class="cms-dlg-in crop">' +
-      '<div class="cms-crop-kopf"><b>Zuschneiden' + (titel ? " · " + esc(titel) : "") + '</b><div class="cms-seg"><button type="button" data-v="1.5" aria-pressed="true">3:2 quer</button><button type="button" data-v="0.8" aria-pressed="false">4:5 hoch</button></div>' +
+      '<div class="cms-crop-kopf"><b>Zuschneiden' + (titel ? " · " + esc(titel) : "") + '</b><div class="cms-seg"' + (quadrat ? " hidden" : "") + '><button type="button" data-v="1.5" aria-pressed="true">3:2 quer</button><button type="button" data-v="0.8" aria-pressed="false">4:5 hoch</button></div>' +
       '<button type="button" class="cms-btn ghost" data-dreh>⟳ 90°</button></div><div class="cms-crop-flaeche"><canvas></canvas></div>' +
       '<div class="cms-crop-fuss"><span class="cms-hilfe">Rahmen verschieben, an den Ecken grösser/kleiner ziehen.</span><button type="button" class="cms-btn ghost" data-abbr>Abbrechen</button><button type="button" class="cms-btn" data-ok>Übernehmen</button></div></div></div>');
     document.body.appendChild(dlg);
-    var cv = $("canvas", dlg), g = cv.getContext("2d"), im = new Image(), ratio = 1.5, rot = 0, src = null, sk = 1, r = null, drag = null;
+    var cv = $("canvas", dlg), g = cv.getContext("2d"), im = new Image(), ratio = quadrat ? 1 : 1.5, rot = 0, src = null, sk = 1, r = null, drag = null;
     function quelle() {   // gedrehte Quelle als Canvas
       var c = document.createElement("canvas"), w = im.naturalWidth, h = im.naturalHeight;
       c.width = rot % 180 ? h : w; c.height = rot % 180 ? w : h;
@@ -693,6 +694,24 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
   /* ================= Startseite ================= */
   var HERO_STD = (function () { var h = document.querySelector("[data-hero-std]"); return h ? h.getAttribute("data-hero-std").split(",") : ["333-kff", "319-sag", "308-mzu", "310-gws", "313-gbw", "327-sdu"]; })();
   var LEISTE_STD = D.rail || ["319-sag", "333-kff", "310-gws", "292-mlw", "313-gbw", "318-epu", "263-piu"];
+  function kz() { return clone((DRAFT.startseite || {}).kennzahlen || STD.kennzahlen || []); }
+  function kzHTML() {
+    return '<p class="cms-hilfe">Vier Zahlen mit kurzem Text; die Zahl zählt beim Erscheinen hoch. Nur geprüfte Angaben.</p><div class="cms-kz">' + kz().map(function (k, i) {
+      return '<div class="cms-kz-z" data-i="' + i + '">' + feld("Zahl", '<input class="cms-in" type="number" min="0" max="999999" data-kz="0" value="' + esc(k[0]) + '">') + feld("Zusatz", '<input class="cms-in" data-kz="1" maxlength="12" value="' + esc(k[1]) + '" placeholder="z. B. + oder Mio. Fr.">') +
+        feld("Text", '<textarea class="cms-in" rows="2" data-kz="2" maxlength="140">' + esc(k[2]) + "</textarea>", 2) + "</div>";
+    }).join("") + '</div><div class="cms-en-box">' + enListe(kz().reduce(function (a, k) { return a.concat([k[1], k[2]]); }, [])) + "</div>";
+  }
+  function kzBinden() {
+    enFelder(body);
+    $$("[data-kz]", body).forEach(function (inp) { inp.addEventListener("change", function () {
+      var a = kz(), i = +inp.closest(".cms-kz-z").dataset.i, j = +inp.dataset.kz, v = inp.value.trim();
+      if (j === 0) { if (!/^\d{1,6}$/.test(v)) { inp.classList.add("fehlt"); meldung("Bitte eine ganze Zahl ohne Leerzeichen eingeben, z. B. 120.", true); return; } v = +v; }
+      if (j === 2 && !v) { inp.classList.add("fehlt"); meldung("Der Text zur Zahl darf nicht leer sein.", true); return; }
+      inp.classList.remove("fehlt"); a[i][j] = v;
+      var st = DRAFT.startseite = Object.assign({}, DRAFT.startseite);
+      if (JSON.stringify(a) === JSON.stringify(STD.kennzahlen)) delete st.kennzahlen; else st.kennzahlen = a; speichern();
+    }); });
+  }
   function startTab() {
     var st = DRAFT.startseite, bl = DRAFT.seiten["index.html"] || {};
     var hero = st.hero || HERO_STD, leiste = st.leiste || LEISTE_STD;
@@ -703,8 +722,9 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
       sek("Startbilder (Karussell oben)", '<p class="cms-hilfe">3–8 Projekte. Gezeigt wird jeweils das Titelbild. Ziehen zum Sortieren.</p><ul class="cms-pliste raster" data-l="hero"></ul>' + waehler("hero")) +
       sek("Projektauswahl (Leiste «Ausgewählte Arbeiten»)", '<p class="cms-hilfe">4–10 Projekte, ziehen zum Sortieren.</p><ul class="cms-pliste raster" data-l="leiste"></ul>' + waehler("leiste")) +
       sek("Blöcke der Startseite", '<p class="cms-hilfe">Reihenfolge der Abschnitte ziehen oder mit den Pfeilen ändern, einzelne ausblenden. Startbilder und Abschluss bleiben fest – so kann die Seite nicht «kaputt» gehen.</p><ul class="cms-bloecke"></ul>') +
+      sek("Kennzahlen (Abschnitt «Über uns»)", kzHTML()) +
       sek("Projekte in «Auswahl»", '<p class="cms-hilfe">Filter «Auswahl» auf der Projektseite. Antippen zum Ein-/Ausschalten.</p><div class="cms-chips">' + alleIds().map(function (id) { return '<button type="button" class="cms-chip" data-sel="' + esc(id) + '" aria-pressed="' + !!wert(id, "sel") + '">' + esc(wert(id, "name")) + "</button>"; }).join("") + "</div>") + "</div>";
-    projListe("hero", hero); projListe("leiste", leiste);
+    projListe("hero", hero); projListe("leiste", leiste); kzBinden();
     var ul = $(".cms-bloecke", body);
     ul.innerHTML = reih.map(function (k, i) {
       var b = BLOECKE.filter(function (x) { return x[0] === k; })[0]; if (!b) return "";
@@ -821,7 +841,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
   }
 
   /* ---------- Englisch für Meldungen und Stellen ---------- */
-  var STD_TEXTE = (function () { var t = {}; (STD.aktuell || []).forEach(function (n) { t[n.titel] = t[n.text] = t[n.linktext] = 1; }); (STD.stellen || []).forEach(function (j) { [j.label, j.titel, j.pensum].concat(j.abschnitte).forEach(function (x) { t[x] = 1; }); }); return t; })();
+  var STD_TEXTE = (function () { var t = {}; (STD.aktuell || []).forEach(function (n) { t[n.titel] = t[n.text] = t[n.linktext] = 1; }); (STD.stellen || []).forEach(function (j) { [j.label, j.titel, j.pensum].concat(j.abschnitte).forEach(function (x) { t[x] = 1; }); }); (STD.team || []).forEach(function (m) { t[m.ausbildung] = t[m.funktion] = 1; }); (STD.kennzahlen || []).forEach(function (k) { t[k[1]] = t[k[2]] = 1; }); return t; })();
   function enListe(texte) {
     var et = DRAFT.en_texte || {}, eh = DRAFT.en_hand || {}, z = [];
     texte.filter(function (t) { return t && /[A-Za-zÄÖÜäöü]{3,}/.test(t); }).forEach(function (t) {
@@ -841,6 +861,54 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
       if (v) { et[t] = v; eh[t] = true; } else { delete et[t]; delete eh[t]; }
       if (!Object.keys(eh).length) delete DRAFT.en_hand;
       speichern(); var info = inp.parentNode.querySelector(".cms-en-info"); if (info) info.innerHTML = v ? '<span class="cms-en-st hand">von Hand</span>' : '<span class="cms-en-st offen">wird beim Veröffentlichen übersetzt</span>';
+    }); });
+  }
+
+  /* ================= Büro: Team und Kontakt ================= */
+  function bue(quelle) { var b = (quelle || DRAFT).buero || {}; return { team: b.team || clone(STD.team || []), kontakt: Object.assign({}, STD.kontakt, b.kontakt) }; }
+  function bueSetzen(b) {
+    var o = {}; if (JSON.stringify(b.team) !== JSON.stringify(STD.team)) o.team = b.team;
+    var k = {}; Object.keys(b.kontakt).forEach(function (x) { if (b.kontakt[x] !== (STD.kontakt || {})[x]) k[x] = b.kontakt[x]; }); if (Object.keys(k).length) o.kontakt = k;
+    if (Object.keys(o).length) DRAFT.buero = o; else delete DRAFT.buero; speichern();
+  }
+  function telOk(v) { var d = String(v || "").replace(/\D/g, "").replace(/^0041/, "").replace(/^41(?=\d{9}$)/, "").replace(/^0/, ""); return /^[1-9]\d{8}$/.test(d); }
+  function mailOk(v) { return /^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/.test(String(v || "").trim()); }
+  function bueroTab() {
+    var b = bue();
+    body.innerHTML = '<div class="cms-buero"><div class="cms-ed-kopf"><div><span class="eyebrow">Büro</span><h2>Team und Kontakt</h2></div><div class="cms-ed-aktion"><button type="button" class="cms-btn ghost" data-vorschau="buero.html#team">Seite «Büro» ansehen</button></div></div>' +
+      sek("Team", '<p class="cms-hilfe">Reihenfolge wie auf der Seite «Büro» – ziehen oder mit den Pfeilen. Porträts werden quadratisch zugeschnitten. Wer das Büro verlässt: ausblenden oder entfernen.</p><ul class="cms-team">' +
+        b.team.map(function (m, i) {
+          return '<li data-i="' + i + '" class="' + (m.aus ? "aus" : "") + '"><span class="cms-griff" title="Ziehen zum Sortieren">⋮⋮</span><div class="cms-portrait"><img src="' + esc(bildUrl(m.bild, false)) + '" alt="" onerror="this.src=\'assets/img/team/platzhalter.jpg\'"><button type="button" class="cms-btn ghost" data-bild="' + i + '">Porträt ändern</button></div>' +
+            '<div class="cms-grid">' + feld("Name", '<input class="cms-in" data-t="name" value="' + esc(m.name || "") + '">') + feld("Ausbildung", '<input class="cms-in" data-t="ausbildung" value="' + esc(m.ausbildung || "") + '" placeholder="z. B. Dipl. Architektin FH">') +
+            feld("Funktion", '<input class="cms-in" data-t="funktion" value="' + esc(m.funktion || "") + '" placeholder="z. B. Planung, Bauleitung">', 2) + "</div>" +
+            '<div class="cms-mini"><button type="button" data-schieb="-1" aria-label="nach oben">↑</button><button type="button" data-schieb="1" aria-label="nach unten">↓</button><button type="button" data-aus>' + (m.aus ? "Einblenden" : "Ausblenden") + '</button><button type="button" data-weg>Entfernen</button></div></li>';
+        }).join("") + '</ul><button type="button" class="cms-btn ghost" data-plus-team>+ Person</button>') +
+      sek("Kontakt", '<p class="cms-hilfe">Gilt überall auf der Website (Kopf, Fuss, Seite «Kontakt», Suchmaschinen). Die Adresse ändert sich nur bei einem Umzug – dafür bitte Dominik melden.</p><div class="cms-grid">' +
+        feld("Telefon", '<input class="cms-in" type="tel" data-k="telefon" value="' + esc(b.kontakt.telefon || "") + '" placeholder="+41 44 944 60 80">') +
+        feld("Fax", '<input class="cms-in" type="tel" data-k="fax" value="' + esc(b.kontakt.fax || "") + '">') +
+        feld("E-Mail", '<input class="cms-in" type="email" data-k="email" value="' + esc(b.kontakt.email || "") + '">', 2) + '</div><p class="cms-feldfehler" role="alert" hidden></p>') +
+      sek("Englisch", '<div class="cms-en-box">' + enListe(b.team.reduce(function (a, m) { return a.concat([m.ausbildung, m.funktion]); }, [])) + "</div>") + "</div>";
+    enFelder(body);
+    var ul = $(".cms-team", body);
+    function aendern(i, f) { var x = bue(); f(x.team, i); bueSetzen(x); }
+    $$("li", ul).forEach(function (li) {
+      var i = +li.dataset.i;
+      $$("[data-t]", li).forEach(function (inp) { inp.addEventListener("change", function () { aendern(i, function (t) { t[i][inp.dataset.t] = inp.value.trim(); }); }); });
+      $("[data-aus]", li).addEventListener("click", function () { aendern(i, function (t) { if (t[i].aus) delete t[i].aus; else t[i].aus = true; }); bueroTab(); });
+      $("[data-weg]", li).addEventListener("click", function () { var m = bue().team[i]; if (!confirm("«" + (m.name || "Ohne Namen") + "» aus dem Team entfernen? (Ausblenden geht auch.)")) return; aendern(i, function (t) { t.splice(i, 1); }); bueroTab(); });
+      $("[data-bild]", li).addEventListener("click", function () {
+        var f = document.createElement("input"); f.type = "file"; f.accept = "image/jpeg,image/png,image/webp";
+        f.onchange = function () { if (!f.files[0]) return; zuschneiden(URL.createObjectURL(f.files[0]), function (blob) { var stem = "assets/img/cms/team/" + Date.now().toString(36) + Math.random().toString(36).slice(2, 5); ablegen(stem, blob, "-orig.jpg"); aendern(i, function (t) { t[i].bild = stem; }); bueroTab(); }, bue().team[i].name, null, true); };
+        f.click();
+      });
+    });
+    sortierbar(ul, function (ord) { var x = bue(); x.team = umordnen(x.team, ord); bueSetzen(x); bueroTab(); });
+    $("[data-plus-team]", body).addEventListener("click", function () { var x = bue(); x.team.push({ id: neueId("person-"), name: "", ausbildung: "", funktion: "", bild: "assets/img/team/platzhalter" }); bueSetzen(x); bueroTab(); var l = $$(".cms-team li", body); $('[data-t="name"]', l[l.length - 1]).focus(); });
+    $$("[data-k]", body).forEach(function (inp) { inp.addEventListener("change", function () {
+      var v = inp.value.trim(), k = inp.dataset.k, ok = k === "email" ? mailOk(v) : telOk(v), fe = $(".cms-feldfehler", body);
+      inp.classList.toggle("fehlt", !ok); inp.setAttribute("aria-invalid", !ok);
+      if (!ok) { fe.hidden = false; fe.textContent = k === "email" ? "Diese E-Mail-Adresse sieht nicht vollständig aus (Beispiel: info@apb-architekten.ch). Sie wird erst übernommen, wenn sie stimmt." : "Bitte eine Schweizer Nummer mit Vorwahl eingeben, z. B. 044 944 60 80 oder +41 44 944 60 80. Sie wird erst übernommen, wenn sie stimmt."; return; }
+      fe.hidden = true; var x = bue(); x.kontakt[k] = v; bueSetzen(x);
     }); });
   }
 

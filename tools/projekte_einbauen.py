@@ -192,6 +192,8 @@ def _cms_anwenden(p, c):
         b = [x for x in c['plaene'] if x.get('src') and not x.get('aus')]
         for x in b: _varianten(x['src'], True)
         p['planfiles'] = [x['src'] for x in b]; p['plans'] = [x.get('cap', '') for x in b]
+for _m in (CMS.get('buero') or {}).get('team') or []:   # Porträts aus dem CMS
+    if re.fullmatch(r'assets/img/cms/team/[a-z0-9-]+', _m.get('bild') or ''): _varianten(_m['bild'])
 for _n in CMS.get('aktuell') or []:   # Bilder zu Meldungen, im CMS hochgeladen (ohne Dateiendung)
     if _n.get('bild') and not re.search(r'\.\w{3,4}$', _n['bild']): _varianten(_n['bild'])
 for pid, c in (CMS.get('neu') or {}).items():

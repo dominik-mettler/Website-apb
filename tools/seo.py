@@ -274,7 +274,8 @@ def llms_txt(themen):
           '- [Leistungen](%s): Planung, SIA-Phasen, Bauherrenberatung, Käuferbetreuung, Liegenschaftsanalyse' % abs_url('de', 'leistungen.html'),
           '- [Büro & Team](%s)' % abs_url('de', 'buero.html'), '- [30 Jahre apb](%s)' % abs_url('de', 'chronik.html'),
           '- [Kontakt](%s)' % abs_url('de', 'kontakt.html'), '- [English version](%s)' % abs_url('en', 'index.html'), '']
-    open(os.path.join(R, 'llms.txt'), 'w', encoding='utf-8').write('\n'.join(z))
+    import cms_inhalte as CI
+    open(os.path.join(R, 'llms.txt'), 'w', encoding='utf-8').write(CI.kontakt_ersetzen('\n'.join(z)))
 
 # alte generierte Projektseiten entfernen (falls Projekte umbenannt wurden)
 for d in (R, os.path.join(R, 'en')):

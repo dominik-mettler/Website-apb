@@ -31,6 +31,10 @@ for _da, _dn, _ea, _en in CI.lehre_ersatz(CI.stellen()[1]):
             if _da in _k: ALLE.setdefault(_k.replace(_da, _dn), _v.replace(_ea, _en))
 MUSTER = [(re.compile(a), b) for a, b in getattr(S, 'MUSTER', [])]
 IGNOR = set(getattr(S, 'IGNOR', []))
+_KP = CI.kontakt_paare()   # geänderte Telefonnummer/E-Mail aus dem CMS auch im Wörterbuch nachführen
+if _KP:
+    ALLE = {CI.kontakt_ersetzen(k, _KP): CI.kontakt_ersetzen(v, _KP) for k, v in ALLE.items()}
+    IGNOR = {CI.kontakt_ersetzen(k, _KP) for k in IGNOR}
 fehlend = {}
 
 def tr(txt, wo):

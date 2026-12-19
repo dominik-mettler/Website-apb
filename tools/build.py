@@ -103,7 +103,7 @@ def page(fn, cur, title, desc, body, pg, dark=False, leaflet=False, extra_head='
 </html>
 '''
     doc = doc.replace('Alle 39 Projekte', 'Alle %d Projekte' % len(_dat['projects']))
-    open(os.path.join(OUT, fn), 'w').write(doc)
+    open(os.path.join(OUT, fn), 'w').write(CI.kontakt_ersetzen(doc, KONTAKT))
 
 def cta(title, label='Kontakt aufnehmen', stone=False):
     return f'''<section class="section{' stone' if stone else ''}">
@@ -173,6 +173,11 @@ HERO_PRELOAD = '<link rel="preload" as="image" href="%s" media="(min-width: 900p
 # ---------------------------------------------------------------- AKTUELL (Daten)
 import sys; sys.path.insert(0, S); import cms_inhalte as CI   # Meldungen und Stellen: CMS oder bisherige Quellen
 AKTUELL = CI.aktuell()
+KONTAKT = CI.kontakt_paare()
+STATS = '\n'.join('      <div class="stat rv"%s><div class="num"%s</div><p>%s</p></div>' % (
+    ' style="--d:.%02ds"' % (i * 8) if i else '',
+    ' data-count="%d">%d' % (n, n) if not z else '><span data-count="%d">%d</span><small>%s</small>' % (n, n, html.escape(z)), html.escape(t))
+    for i, (n, z, t) in enumerate(CI.kennzahlen()))
 _dat = json.loads(open(os.path.join(OUT, 'assets/js/data.js')).read().split('window.APB = ', 1)[1].rstrip().rstrip(';'))
 _P = {p['id']: p for p in _dat['projects']}
 MONATE = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember']
@@ -202,10 +207,7 @@ home = f'''
     <span class="eyebrow rv">apb architekten ag · Uster · seit 1996</span>
     <p class="statement" style="margin-top:32px">Wir sind ein Dienstleistungs&shy;unternehmen für Architektur und Bau&shy;management – und verstehen unsere Tätigkeit als integralen, interdisziplinären Prozess auf der Suche nach der architektonisch anspruchsvollen und funktional sinnvollen Lösung.</p>
     <div class="stats">
-      <div class="stat rv"><div class="num" data-count="1996">1996</div><p>gegründet von Peter Brader, seit 2011 im Besitz von Pia Kiebel und Thomas Schinkhof</p></div>
-      <div class="stat rv" style="--d:.08s"><div class="num"><span data-count="100">100</span><small>+</small></div><p>realisierte Projekte aus dem öffentlichen und privaten Sektor</p></div>
-      <div class="stat rv" style="--d:.16s"><div class="num"><span data-count="200">200</span><small>Mio. Fr.</small></div><p>geplante und beaufsichtigte Handwerkerleistungen</p></div>
-      <div class="stat rv" style="--d:.24s"><div class="num"><span data-count="10">10</span><small>+</small></div><p>Schulhaus- und Kindergartenprojekte</p></div>
+{STATS}
     </div>
   </div>
 </section>
@@ -496,15 +498,8 @@ leist = f'''
 page('leistungen.html', 'leistungen.html', 'Leistungen: Planung & Beratung – apb architekten ag', 'Planung nach SIA 112, Bauleitung, Bauherrenberatung, Käuferbetreuung und Liegenschaftsanalyse – apb architekten ag, Uster.', leist, 'leistungen')
 
 # ---------------------------------------------------------------- BÜRO
-team = [('pia-kiebel','Pia Kiebel','Dipl. Architektin TH SIA REG. A','Inhaberin – Planung, Bauleitung'),
-('thomas-schinkhof','Thomas Schinkhof','Dipl. Architekt TH SIA REG. A','Inhaber – Planung, Bauleitung'),
-('andrea-abegg','Andrea Abegg','Dipl. Architektin FH','Planung'),
-('maike-brasse','Maike Brasse','Dipl. Architektin TH','Planung, Bauleitung'),
-('daniel-dammann','Daniel Dammann','Hochbauzeichner','Planung, Bauleitung'),
-('laura-keller','Laura Keller','Lernende Zeichnerin Architektur','Planung'),
-('dominik-mettler','Dominik Mettler','Bachelor of Arts in Architektur','Planung'),
-('claudia-wintsch','Claudia Wintsch','Dipl. Architektin FH','Planung')]
-tm = ''.join(f'<article class="member rv" style="--d:{(i%4)*.06:.2f}s"><div class="media"><img src="assets/img/team/{s}.jpg" alt="Portrait {n}" loading="lazy" width="640" height="640"></div><h3>{n}</h3><p>{a}<br>{b}</p></article>' for i,(s,n,a,b) in enumerate(team))
+team = CI.team()
+tm = ''.join(f'<article class="member rv" style="--d:{(i%4)*.06:.2f}s"><div class="media"><img src="{html.escape(s)}.jpg" alt="Portrait {html.escape(n)}" loading="lazy" width="640" height="640"></div><h3>{html.escape(n)}</h3><p>{html.escape(a)}<br>{html.escape(b)}</p></article>' for i,(s,n,a,b) in enumerate(team))
 tm += '<a class="member join rv" href="karriere.html" data-cursor="Bewerben"><div class="media"><span>Hier könnte<br>Ihr Name<br>stehen …</span></div><h3>Sie?</h3><p>Initiativbewerbungen sind jederzeit willkommen</p></a>'
 buero = f'''
 <section class="page-hero">
@@ -828,7 +823,7 @@ cms_body = """
   document.addEventListener("cms-logout",function(){try{sessionStorage.removeItem(K);sessionStorage.removeItem("apb-cms-token")}catch(x){}zeig(false);location.reload()});
 })();
 </script>
-""".replace('__HERO__', _hero_std) + '<script type="application/json" id="cms-std">' + json.dumps({'aktuell': CI.aktuell_std(), 'stellen': CI.stellen_std(), 'lehre': CI.LEHRE_STD, 'arten': list(CI.ARTEN)}, ensure_ascii=False).replace('</', '<\\/') + '</script>\n<script src="' + V('assets/js/cms.js') + '" defer></script>\n'
+""".replace('__HERO__', _hero_std) + '<script type="application/json" id="cms-std">' + json.dumps({'aktuell': CI.aktuell_std(), 'stellen': CI.stellen_std(), 'lehre': CI.LEHRE_STD, 'arten': list(CI.ARTEN), 'team': CI.team_std(), 'kennzahlen': CI.KENNZAHLEN_STD, 'kontakt': CI.KONTAKT_STD}, ensure_ascii=False).replace('</', '<\\/') + '</script>\n<script src="' + V('assets/js/cms.js') + '" defer></script>\n'
 page('cms.html', 'cms.html', 'CMS · apb architekten', 'Interner Bereich: Inhalte der Website bearbeiten.', cms_body, 'cms', extra_head='<meta name="robots" content="noindex, nofollow"><link rel="stylesheet" href="' + V('assets/css/cms.css') + '">')
 
 page('potenzial.html', 'potenzial.html', 'Potenzial – Machbarkeit & Areal-Check · apb architekten', 'Interner Bereich der apb architekten ag: Machbarkeitsstudien und Potenzialanalysen für Grundstücke.', potenzial, 'potenzial', extra_head='' if PREVIEW else '<meta name="robots" content="noindex, nofollow">')

@@ -107,6 +107,63 @@ def lehre_ersatz(lehre):
             (gespraeche(s['gespraeche']), gespraeche(lehre['gespraeche']), gespraeche(s['gespraeche'], True), gespraeche(lehre['gespraeche'], True))]
 
 
+# ---------------------------------------------------------------- Büro: Team, Kontakt; Startseite: Kennzahlen
+TEAM_STD = [('pia-kiebel', 'Pia Kiebel', 'Dipl. Architektin TH SIA REG. A', 'Inhaberin – Planung, Bauleitung'),
+            ('thomas-schinkhof', 'Thomas Schinkhof', 'Dipl. Architekt TH SIA REG. A', 'Inhaber – Planung, Bauleitung'),
+            ('andrea-abegg', 'Andrea Abegg', 'Dipl. Architektin FH', 'Planung'),
+            ('maike-brasse', 'Maike Brasse', 'Dipl. Architektin TH', 'Planung, Bauleitung'),
+            ('daniel-dammann', 'Daniel Dammann', 'Hochbauzeichner', 'Planung, Bauleitung'),
+            ('laura-keller', 'Laura Keller', 'Lernende Zeichnerin Architektur', 'Planung'),
+            ('dominik-mettler', 'Dominik Mettler', 'Bachelor of Arts in Architektur', 'Planung'),
+            ('claudia-wintsch', 'Claudia Wintsch', 'Dipl. Architektin FH', 'Planung')]
+def team_std(): return [{'id': t[0], 'name': t[1], 'ausbildung': t[2], 'funktion': t[3], 'bild': 'assets/img/team/' + t[0]} for t in TEAM_STD]
+def team(c=None):
+    """[(bild ohne Endung, Name, Ausbildung, Funktion)] – aus dem CMS oder der bisherige Stand."""
+    c = cms() if c is None else c
+    L = (c.get('buero') or {}).get('team') or team_std()
+    ok = lambda b: bool(re.fullmatch(r'assets/img/(team|cms/team)/[a-z0-9-]+', b or ''))
+    return [((m['bild'] if ok(m.get('bild')) else 'assets/img/team/platzhalter'), m['name'].strip(), (m.get('ausbildung') or '').strip(), (m.get('funktion') or '').strip())
+            for m in L if not m.get('aus') and (m.get('name') or '').strip()]
+
+KENNZAHLEN_STD = [[1996, '', 'gegründet von Peter Brader, seit 2011 im Besitz von Pia Kiebel und Thomas Schinkhof'],
+                  [100, '+', 'realisierte Projekte aus dem öffentlichen und privaten Sektor'],
+                  [200, 'Mio. Fr.', 'geplante und beaufsichtigte Handwerkerleistungen'],
+                  [10, '+', 'Schulhaus- und Kindergartenprojekte']]
+def kennzahlen(c=None):
+    c = cms() if c is None else c
+    L = (c.get('startseite') or {}).get('kennzahlen') or KENNZAHLEN_STD
+    out = []
+    for k in L:
+        try: n = int(k[0])
+        except (TypeError, ValueError): continue
+        if 0 <= n < 1000000 and str(k[2] or '').strip(): out.append([n, str(k[1] or '').strip(), str(k[2]).strip()])
+    return out[:6] or KENNZAHLEN_STD
+
+KONTAKT_STD = {'telefon': '+41 44 944 60 80', 'fax': '+41 44 944 60 81', 'email': 'info@apb-architekten.ch'}
+def _nummer(v):
+    d = re.sub(r'\D', '', v or '')
+    if d.startswith('0041'): d = d[4:]
+    elif d.startswith('41') and len(d) == 11: d = d[2:]
+    elif d.startswith('0'): d = d[1:]
+    return d if re.fullmatch(r'[1-9]\d{8}', d) else None
+def _formen(d):   # 449446080 -> Schreibweisen auf der Seite
+    a, b, c_, e = d[:2], d[2:5], d[5:7], d[7:]
+    return ['+41 (0)%s %s %s %s' % (a, b, c_, e), '+41 %s %s %s %s' % (a, b, c_, e), '+41' + d]
+def kontakt_paare(c=None):
+    """Ersetzungen (alt, neu) für Telefon, Fax und E-Mail – leer, solange nichts geändert ist."""
+    c = cms() if c is None else c
+    k = (c.get('buero') or {}).get('kontakt') or {}
+    paare = []
+    for f in ('telefon', 'fax'):
+        alt, neu = _nummer(KONTAKT_STD[f]), _nummer(k.get(f))
+        if neu and neu != alt: paare += list(zip(_formen(alt), _formen(neu)))
+    m = (k.get('email') or '').strip()
+    if re.fullmatch(r'[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}', m) and m != KONTAKT_STD['email']: paare.append((KONTAKT_STD['email'], m))
+    return paare
+def kontakt_ersetzen(text, paare=None):
+    for a, b in (kontakt_paare() if paare is None else paare): text = text.replace(a, b)
+    return text
+
 def texte_de(c=None):
     """Alle deutschen Texte aus Meldungen und Stellen, die übersetzt werden müssen (Feste Begriffe ausgenommen)."""
     c = cms() if c is None else c
@@ -114,6 +171,10 @@ def texte_de(c=None):
     for n in aktuell(c): t += [n.get('titel'), n.get('text'), n.get('linktext')]
     liste, _ = stellen(c)
     for j in liste: t += [j['label'], j['titel'], j.get('pensum')] + j['abschnitte']
+    if (c.get('buero') or {}).get('team'):
+        for m in team(c): t += [m[2], m[3]]
+    if (c.get('startseite') or {}).get('kennzahlen'):
+        for k in kennzahlen(c): t += [k[1], k[2]]
     return [re.sub(r'\s+', ' ', x).strip() for x in t if x and re.search(r'[A-Za-zÄÖÜäöü]{3,}', x) and x not in ARTEN and x not in FEST_EN]
 
 
@@ -121,4 +182,5 @@ def en_woerterbuch(c=None):
     """Zusätzliche Einträge fürs Wörterbuch der englischen Seite."""
     c = cms() if c is None else c
     w = dict(ARTEN); w.update(FEST_EN); w.update(c.get('en_texte') or {})
+    for m in team(c): w.setdefault(m[1], m[1]); w.setdefault('Portrait ' + m[1], 'Portrait ' + m[1])   # Namen bleiben
     return w
