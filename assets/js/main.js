@@ -640,11 +640,11 @@
     var gal = "";
     for (var i = 2; i <= n; i++) {
       var cap = p.cap[String(i)];
-      gal += '<figure class="rv" data-i="' + i + '" data-cursor="Vergrössern"><img src="' + img(p, i, true) + '" width="' + p.img[i - 1][0] + '" height="' + p.img[i - 1][1] + '" alt="' + esc(p.name + " – Bild " + i + (cap ? ": " + cap : "")) + '" loading="lazy" decoding="async">' + (cap ? "<figcaption>" + esc(cap) + "</figcaption>" : "") + "</figure>";
+      gal += '<figure class="rv" data-i="' + i + '" data-cursor="Vergrössern"><img src="' + img(p, i, true) + '" width="' + p.img[i - 1][0] + '" height="' + p.img[i - 1][1] + '" alt="' + esc((p.alt && p.alt[String(i)]) || p.name + " – Bild " + i + (cap ? ": " + cap : "")) + '" loading="lazy" decoding="async">' + (cap ? "<figcaption>" + esc(cap) + "</figcaption>" : "") + "</figure>";
     }
 
     root.innerHTML =
-      '<section class="p-hero" data-cursor="Vergrössern"><img src="' + img(p, 1) + '" alt="' + esc(p.name + ", " + p.ort) + '" fetchpriority="high">' +
+      '<section class="p-hero" data-cursor="Vergrössern"><img src="' + img(p, 1) + '" alt="' + esc((p.alt && p.alt["1"]) || p.name + ", " + p.ort) + '" fetchpriority="high">' +
       '<div class="wrap"><span class="eyebrow">Projekt ' + p.nr + " · " + p.cats.map(function (c) { return catLabel[c]; }).join(" · ") + "</span>" +
       '<h1><span class="split-line in"><span>' + esc(p.name) + '</span></span><span class="split-line in ort"><span style="--d:.1s">' + esc(p.ort) + "</span></span></h1></div></section>" +
       '<div class="wrap"><div class="p-crumbs"><nav aria-label="Brotkrumen"><a href="index.html">Start</a><span>/</span><a href="projekte.html">Projekte</a><span>/</span><span aria-current="page">' + esc(p.name) + "</span></nav>" +

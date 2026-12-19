@@ -32,3 +32,8 @@
 .cms-en-st.warn { background: #fdf1dc; color: #7a4a00; font-weight: 600; }
 .cms-en-st.offen { background: none; padding: 0; font-style: italic; color: var(--mute); }
 @media (max-width: 900px) { .cms-en-info { grid-column: 1; } }
+.cms-btn.gefahr { color: #a32020; } .cms-btn.gefahr:hover { border-color: #a32020; }
+.cms-alt { font-size: 13px; margin-top: 4px; resize: vertical; }
+.cms-in.fehlt { border-color: #c0392b; background: #fff6f5; }
+.cms-plaene .cms-reihe { gap: 6px; } .cms-plaene .cms-reihe select { flex: 0 0 auto; max-width: 48%; }
+details.cms-hilfe summary { cursor: pointer; color: var(--ink); }

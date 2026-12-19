@@ -200,7 +200,9 @@ def daten():
                 if n: p['cap'][k] = n
                 else: fehlend.setdefault(v, set()).add(wo + ' cap')
         if p.get('plans'):
-            p['plans'] = [F.plan(x) or fehlend.setdefault(x, set()).add(wo + ' plan') or x for x in p['plans']]
+            p['plans'] = [F.plan(x) or TM.get(x) or fehlend.setdefault(x, set()).add(wo + ' plan') or x for x in p['plans']]
+        if p.get('alt'):
+            p['alt'] = {k: TM[v] for k, v in p['alt'].items() if v in TM}   # ohne Übersetzung: Standard-Alt-Text auf Englisch
         def _fk(a, b):   # geprüfte Übersetzung (content/en/fakten.py) zuerst, sonst die aus dem CMS
             f = {}; k, n = F.fakt(a, b, f, wo)
             if a not in F.SCHLUESSEL and a in TM: k = TM[a]

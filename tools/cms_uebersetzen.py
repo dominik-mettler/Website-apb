@@ -86,6 +86,9 @@ def main():
             for k, b in enumerate(c.get('bilder') or []):
                 sl = 'cap.%d' % k
                 if b.get('cap') and not F.cap(b['cap']) and braucht(sl, b['cap']): auftraege.append((en, sl, None, b['cap']))
+                if (b.get('alt') or '').strip() and braucht('alt.%d' % k, b['alt'].strip()): auftraege.append((en, 'alt.%d' % k, None, b['alt'].strip()))
+            for k, b in enumerate(c.get('plaene') or []):
+                if b.get('cap') and not F.plan(b['cap']) and braucht('plan.%d' % k, b['cap']): auftraege.append((en, 'plan.%d' % k, None, b['cap']))
     # Meldungen und Stellen: Texte, die weder im Wörterbuch der Seite noch schon übersetzt sind
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import cms_inhalte as CI
     S = _modul('seiten'); norm = lambda t: re.sub(r'\s+', ' ', t).strip()

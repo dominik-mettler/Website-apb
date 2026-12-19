@@ -180,6 +180,8 @@ def _cms_anwenden(p, c):
         for x in b: _varianten(x['src'])
         p['files'] = [x['src'] for x in b]; p['img'] = [_dims(x['src']) for x in b]
         p['cap'] = {str(i + 1): x['cap'] for i, x in enumerate(b) if x.get('cap')}
+        p['alt'] = {str(i + 1): x['alt'].strip() for i, x in enumerate(b) if (x.get('alt') or '').strip()}
+        if not p['alt']: del p['alt']
         p.pop('base', None) if not b else None
     if 'plaene' in c:
         b = [x for x in c['plaene'] if x.get('src') and not x.get('aus')]

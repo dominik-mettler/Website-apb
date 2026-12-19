@@ -295,7 +295,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
     box.innerHTML =
       '<div class="cms-ed-kopf"><div><span class="eyebrow">' + (istNeu(id) ? "Neues Projekt" : "Projekt") + " " + esc(id) + '</span><h2>' + esc(wert(id, "name")) + ' <span>' + esc(wert(id, "ort") || "") + "</span></h2></div>" +
       '<div class="cms-ed-aktion"><a class="cms-btn ghost" target="_blank" rel="noopener" href="projekt.html?p=' + encodeURIComponent(id) + '&cms=1">Vorschau ↗</a>' +
-      (geaendert(id) ? '<button type="button" class="cms-btn ghost" data-verwerfen>Änderungen verwerfen</button>' : "") + "</div></div>" +
+      (geaendert(id) ? '<button type="button" class="cms-btn ghost" data-verwerfen>Änderungen verwerfen</button>' : "") + (istNeu(id) ? '<button type="button" class="cms-btn ghost gefahr" data-loeschen>Projekt löschen</button>' : "") + "</div></div>" +
       sek("Grunddaten", '<div class="cms-grid">' +
         feld("Name", '<input class="cms-in" data-k="name" value="' + esc(wert(id, "name")) + '">') + feld("Ort", '<input class="cms-in" data-k="ort" value="' + esc(wert(id, "ort") || "") + '">') +
         feld("Untertitel (eine Zeile)", '<input class="cms-in" data-k="sub" value="' + esc(wert(id, "sub") || "") + '">', 2) +
@@ -305,7 +305,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
         feld("Kategorien", '<div class="cms-chips">' + D.cats.map(function (c) { return '<button type="button" class="cms-chip" data-cat="' + c[0] + '" aria-pressed="' + (cats.indexOf(c[0]) > -1) + '">' + esc(c[1]) + "</button>"; }).join("") + "</div>", 2) +
         feld("Sichtbarkeit", '<label class="cms-chk"><input type="checkbox" data-k="sel"' + (wert(id, "sel") ? " checked" : "") + '> In «Auswahl» zeigen</label><label class="cms-chk"><input type="checkbox" data-k="versteckt"' + (o.versteckt ? " checked" : "") + "> Projekt auf der Website ausblenden</label>", 2) +
         "</div>") +
-      sek("Fotos", '<p class="cms-hilfe">Ziehen zum Sortieren – das erste sichtbare Bild ist das Titelbild. Bildunterschrift nur bei Innenaufnahmen (Raum benennen). Neue Fotos werden zugeschnitten (3:2 quer oder 4:5 hoch).</p><ul class="cms-bilder raster"></ul>' +
+      sek("Fotos", '<p class="cms-hilfe">Ziehen zum Sortieren – das erste sichtbare Bild ist das Titelbild. Bildunterschrift nur bei Innenaufnahmen (Raum benennen). Neue Fotos werden zugeschnitten (3:2 quer oder 4:5 hoch); beim Veröffentlichen entstehen automatisch platzsparende Fassungen für Bildschirm und Handy (WebP).</p><details class="cms-hilfe"><summary>Bildbeschreibung (Alt-Text) – wozu?</summary>Blinde Menschen hören diesen Text vorgelesen, Google liest ihn auch. Ein Satz, was zu sehen ist – nicht «Bild von …». Beispiele: «Treppenhaus mit Oberlicht, Blick nach oben», «Westfassade mit Holzschalung im Abendlicht». Bei neuen Fotos Pflicht; ohne Beschreibung nennt die Seite Projektname und Bildnummer.</details><ul class="cms-bilder raster"></ul>' +
         '<label class="cms-drop"><input type="file" accept="image/jpeg,image/png,image/webp" multiple hidden data-upload="foto"><b>Fotos hinzufügen</b><span>hierher ziehen oder klicken</span></label>') +
       sek("Pläne", '<p class="cms-hilfe">Pläne werden nie zugeschnitten. Auswahl: Situation, 1–2 Grundrisse, 1–2 Schnitte, 1–2 Ansichten – ohne Planbeschriftung.</p><ul class="cms-plaene raster"></ul>' +
         '<label class="cms-drop"><input type="file" accept="image/jpeg,image/png,image/webp" multiple hidden data-upload="plan"><b>Pläne hinzufügen</b><span>als Bild (JPG/PNG), hierher ziehen oder klicken</span></label>') +
@@ -327,6 +327,10 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
     });
     $$(".cms-chip", box).forEach(function (b) { b.addEventListener("click", function () { var c = (wert(id, "cats") || []).slice(), i = c.indexOf(b.dataset.cat); if (i > -1) c.splice(i, 1); else c.push(b.dataset.cat); setze(id, "cats", c); b.setAttribute("aria-pressed", i < 0); }); });
     projektEnBinden(id, box);
+    var lo = $("[data-loeschen]", box); if (lo) lo.addEventListener("click", function () {
+      if (!confirm("Projekt «" + (wert(id, "name") || id) + "» löschen?\n\nEs verschwindet nach dem Veröffentlichen von der Website. Zurückholen geht über «Frühere Veröffentlichungen».")) return;
+      delete DRAFT.neu[id]; aktuell = null; speichern(); projekteTab(); meldung("Projekt gelöscht (im Entwurf).");
+    });
     var vw = $("[data-verwerfen]", box); if (vw) vw.addEventListener("click", function () {
       if (!confirm("Alle nicht veröffentlichten Änderungen an diesem Projekt verwerfen?")) return;
       var pub = (PUB.projekte || {})[id], pubN = (PUB.neu || {})[id];
@@ -363,7 +367,8 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
     function zl(schl, de, gross, neu) { if (de && (en[schl] || hand[schl] != null || neu)) z(schl, de, gross); }
     (o.desc || []).forEach(function (d, k) { zl("desc." + k + ".0", d[0], false, !orig[d[0]]); zl("desc." + k + ".1", d[1], true, !orig[d[1]]); });
     (o.facts || []).forEach(function (d, k) { zl("facts." + k + ".0", d[0]); zl("facts." + k + ".1", d[1]); });
-    (o.bilder || []).forEach(function (b, k) { zl("cap." + k, b.cap); });
+    (o.bilder || []).forEach(function (b, k) { zl("cap." + k, b.cap); zl("alt." + k, b.alt, true, true); });
+    (o.plaene || []).forEach(function (b, k) { zl("plan." + k, b.cap); });
     return '<p class="cms-hilfe">Englisch entsteht beim Veröffentlichen automatisch (DeepL mit eurem Glossar) und ist als «Vorschlag» markiert. Sie können jeden Vorschlag überschreiben – dann gilt «von Hand», und die automatische Übersetzung ersetzt ihn nie. Ändern Sie später den deutschen Text, werden Sie hier gebeten, das Englisch zu prüfen. Texte, die nicht im CMS geändert wurden, haben schon ihre geprüfte Übersetzung.</p>' +
       (zeilen.length ? '<div class="cms-en">' + zeilen.join("") + "</div>" : '<p class="cms-hilfe">Noch keine im CMS geänderten Texte.</p>');
   }
@@ -376,7 +381,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
     $$("[data-en-ok]", box).forEach(function (b) { b.addEventListener("click", function () { var e = clone(wert(id, "en")); e._quelle[b.dataset.enOk] = b.dataset.de; setze(id, "en", e); enNeu(id, box); }); });
     $$("[data-en-neu]", box).forEach(function (b) { b.addEventListener("click", function () { var e = clone(wert(id, "en")), k = b.dataset.enNeu; delete e[k]; delete e._quelle[k]; e._hand = e._hand || {}; e._hand[k] = false; setze(id, "en", e); enNeu(id, box); }); });
   }
-  function deVon(id, k) { var t = k.split("."), v = wert(id, t[0] === "cap" ? "bilder" : t[0]); if (t[0] === "cap") return ((v || [])[+t[1]] || {}).cap; if (t.length === 1) return v; return ((v || [])[+t[1]] || [])[+t[2]]; }
+  function deVon(id, k) { var t = k.split("."), B = { cap: ["bilder", "cap"], alt: ["bilder", "alt"], plan: ["plaene", "cap"] }[t[0]], v = wert(id, B ? B[0] : t[0]); if (B) return ((v || [])[+t[1]] || {})[B[1]]; if (t.length === 1) return v; return ((v || [])[+t[1]] || [])[+t[2]]; }
   function enNeu(id, box) { var b = $(".cms-en-box", box); if (!b) return; b.innerHTML = enHTML(id, wert(id, "en") || {}); projektEnBinden(id, box); }
   // Englisch zusammenführen (a = gemeinsame Basis, s = neuerer Stand, t = eigener Entwurf): eigene Änderungen seit der Basis an
   // von Hand Übersetztem gewinnen, sonst gilt der neuere Stand mit den automatischen Übersetzungen.
@@ -410,23 +415,31 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
     var ul = $(".cms-bilder", body), b = wert(id, "bilder"), titel = b.findIndex(function (x) { return !x.aus; });
     ul.innerHTML = b.map(function (x, i) {
       return '<li data-i="' + i + '" class="' + (x.aus ? "aus" : "") + '"><div class="cms-thumb"><img src="' + esc(bildUrl(x.src, true)) + '" alt="" loading="lazy">' + (i === titel ? '<i class="tag">Titelbild</i>' : "") + (UPL[x.src + "-orig.jpg"] ? '<i class="tag neu">neu</i>' : "") + "</div>" +
-        '<input class="cms-in" placeholder="Bildunterschrift (optional)" value="' + esc(x.cap || "") + '" data-cap="' + i + '">' +
+        '<input class="cms-in" placeholder="Bildunterschrift (optional)" aria-label="Bildunterschrift Bild ' + (i + 1) + '" value="' + esc(x.cap || "") + '" data-cap="' + i + '">' +
+        '<textarea class="cms-in cms-alt' + (UPL[x.src + "-orig.jpg"] && !(x.alt || "").trim() ? " fehlt" : "") + '" rows="2" placeholder="Was ist zu sehen?' + (UPL[x.src + "-orig.jpg"] ? " (Pflicht)" : "") + '" aria-label="Bildbeschreibung (Alt-Text) Bild ' + (i + 1) + '" data-alt="' + i + '">' + esc(x.alt || "") + "</textarea>" +
         '<div class="cms-mini"><button type="button" data-schieb="-1" title="nach vorne">←</button><button type="button" data-schieb="1" title="nach hinten">→</button><button type="button" data-crop="' + i + '">Zuschneiden</button><button type="button" data-aus="' + i + '">' + (x.aus ? "Einblenden" : "Ausblenden") + "</button></div></li>";
     }).join("") || '<li class="cms-leer">Noch keine Fotos.</li>';
     sortierbar(ul, function (ord) { setze(id, "bilder", umordnen(wert(id, "bilder"), ord)); bilderListe(id); liste(); });
     $$("[data-cap]", ul).forEach(function (inp) { inp.addEventListener("change", function () { var a = clone(wert(id, "bilder")); a[+inp.dataset.cap].cap = inp.value; setze(id, "bilder", a); }); });
+    $$("[data-alt]", ul).forEach(function (inp) { inp.addEventListener("change", function () { var a = clone(wert(id, "bilder")), v = inp.value.trim(); if (v) a[+inp.dataset.alt].alt = v; else delete a[+inp.dataset.alt].alt; setze(id, "bilder", a); enNeu(id, body); inp.classList.toggle("fehlt", !v && !!UPL[a[+inp.dataset.alt].src + "-orig.jpg"]); }); });
     $$("[data-aus]", ul).forEach(function (bt) { bt.addEventListener("click", function () { var a = clone(wert(id, "bilder")), k = +bt.dataset.aus; if (a[k].aus) delete a[k].aus; else a[k].aus = true; setze(id, "bilder", a); bilderListe(id); }); });
     $$("[data-crop]", ul).forEach(function (bt) { bt.addEventListener("click", function () { var a = wert(id, "bilder"), k = +bt.dataset.crop; zuschneiden(bildUrl(a[k].src, false), function (blob, dim) { var s = neuerPfad(id, "foto"); ablegen(s, blob, "-orig.jpg"); var n = clone(wert(id, "bilder")); n[k] = { src: s, cap: n[k].cap, dim: dim }; setze(id, "bilder", n); bilderListe(id); liste(); }); }); });
   }
+  var PLANARTEN = ["Situation", "Grundriss", "Schnitt", "Längsschnitt", "Querschnitt", "Ansicht", "Detail"];
+  function planArt(cap) { cap = cap || ""; var w = cap.split(" ")[0]; return PLANARTEN.indexOf(w) > -1 ? [w, cap.slice(w.length).trim()] : ["", cap]; }
   function planListe(id) {
     var ul = $(".cms-plaene", body), b = wert(id, "plaene");
     ul.innerHTML = b.map(function (x, i) {
       return '<li data-i="' + i + '" class="plan ' + (x.aus ? "aus" : "") + '"><div class="cms-thumb plan"><img src="' + esc(bildUrl(x.src, true, true)) + '" alt="" loading="lazy"></div>' +
-        '<input class="cms-in" placeholder="z. B. Situation, Grundriss EG" value="' + esc(x.cap || "") + '" data-cap="' + i + '">' +
+        '<div class="cms-reihe"><select class="cms-in" data-art="' + i + '" aria-label="Planart Plan ' + (i + 1) + '"><option value="">Planart wählen</option>' + PLANARTEN.map(function (a) { return "<option" + (planArt(x.cap)[0] === a ? " selected" : "") + ">" + a + "</option>"; }).join("") + "</select>" +
+        '<input class="cms-in" placeholder="Zusatz, z. B. Erdgeschoss" aria-label="Zusatz zur Planart Plan ' + (i + 1) + '" value="' + esc(planArt(x.cap)[1]) + '" data-zusatz="' + i + '"></div>' +
         '<div class="cms-mini"><button type="button" data-schieb="-1">←</button><button type="button" data-schieb="1">→</button><button type="button" data-aus="' + i + '">' + (x.aus ? "Einblenden" : "Ausblenden") + "</button></div></li>";
     }).join("") || '<li class="cms-leer">Noch keine Pläne.</li>';
     sortierbar(ul, function (ord) { setze(id, "plaene", umordnen(wert(id, "plaene"), ord)); planListe(id); });
-    $$("[data-cap]", ul).forEach(function (inp) { inp.addEventListener("change", function () { var a = clone(wert(id, "plaene")); a[+inp.dataset.cap].cap = inp.value; setze(id, "plaene", a); }); });
+    $$("[data-art],[data-zusatz]", ul).forEach(function (inp) { inp.addEventListener("change", function () {
+      var k = +(inp.dataset.art || inp.dataset.zusatz), li = inp.closest("li"), a = clone(wert(id, "plaene"));
+      a[k].cap = [$("[data-art]", li).value, $("[data-zusatz]", li).value.trim()].filter(Boolean).join(" "); setze(id, "plaene", a);
+    }); });
     $$("[data-aus]", ul).forEach(function (bt) { bt.addEventListener("click", function () { var a = clone(wert(id, "plaene")), k = +bt.dataset.aus; if (a[k].aus) delete a[k].aus; else a[k].aus = true; setze(id, "plaene", a); planListe(id); }); });
   }
   function zeilen(id, k) {
@@ -473,7 +486,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
       if (art === "plan") {
         verkleinern(url, 3600, function (blob) {
           var s = neuerPfad(id, "plan"); ablegen(s, blob, "-orig.png");
-          var n = clone(wert(id, "plaene")); n.push({ src: s, cap: f.name.replace(/\.[^.]+$/, "").replace(/[_-]+/g, " ") }); setze(id, "plaene", n); planListe(id); weiter();
+          var n = clone(wert(id, "plaene")); var c = f.name.replace(/\.[^.]+$/, "").replace(/[_-]+/g, " ").trim(); n.push({ src: s, cap: planArt(c)[0] ? c : "" }); setze(id, "plaene", n); planListe(id); weiter();
         }, "image/png");
       } else zuschneiden(url, function (blob, dim) {
         var s = neuerPfad(id, "foto"); ablegen(s, blob, "-orig.jpg");
@@ -857,6 +870,8 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
       if (fa.some(function (z) { return !!z[0] !== !!z[1]; })) f("hinweis", id, "Fakten-Zeile ohne Bezeichnung oder Wert – wird weggelassen.");
       if (de.some(function (z) { return z[0] && !z[1]; })) f("hinweis", id, "Beschrieb-Abschnitt ohne Text – wird weggelassen.");
       if ((wert(id, "quellen") || []).some(function (z) { return z[1] && !/^https:\/\//.test(z[1]); })) f("hinweis", id, "Nachweis ohne https-Adresse – wird weggelassen.");
+      if (bi.some(function (x) { return UPL[x.src + "-orig.jpg"] && !(x.alt || "").trim(); })) f("fehler", id, "Neues Foto ohne Bildbeschreibung (Alt-Text) – kurz beschreiben, was zu sehen ist.");
+      if ((wert(id, "plaene") || []).some(function (x) { return !x.aus && !planArt(x.cap)[0]; })) f("hinweis", id, "Plan ohne Planart (Situation, Grundriss, Schnitt, Ansicht).");
       var en = wert(id, "en") || {}, eq = en._quelle || {};
       if (Object.keys(en._hand || {}).some(function (k) { var d = deVon(id, k); return en._hand[k] === true && d && eq[k] !== d; })) f("hinweis", id, "Englisch prüfen: Der deutsche Text wurde geändert, die englische Übersetzung von Hand noch nicht (unter «Englisch»).");
     });
