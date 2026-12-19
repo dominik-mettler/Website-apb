@@ -134,3 +134,6 @@ Alle drei Gemeinden sind jetzt `in_kraft` (vorher `pruefen`).
 - **Mönchaltorf:** Der WFS zeigt noch die Zonenplan-Daten von 1993 bis 2010, weil die Revision den Zonenplan dort nicht neu erfasst hat. Massgebend für den Rechtsstand ist der ÖREB-Auszug. Ein Inkraftsetzungsdatum ist nicht publiziert gefunden worden.
 - Damit stehen keine Hand-Gemeinden mehr auf `pruefen`. Maur und Pfäffikon bleiben `teilweise` (Teile nicht genehmigt).
 - Die Zonen-Session muss `bzo.json` neu erzeugen, damit die neuen Stand-Texte übernommen werden.
+- **Nachtrag Zonen ohne Ziffer** (Zonen-Session a6f329e):
+  - Eine Ziffer, die nicht erfasst ist, trägt jetzt `ziffer_offen` und damit q "kt". Dort rechnet das Tool keine Baufeld-Obergrenze. Beispiele: Höri WG 2 und Rickenbach WG2 haben neu AZ 0.5; Winterthur W2G und Bülach ZA haben q "kt".
+  - Die rund 150 Kernzonen sind nicht einzeln gegen den Text geprüft. Ihre Baufeld-Obergrenze bleibt deshalb ausdrücklich eine Obergrenze und braucht eine Prüfung beim Bauamt.
