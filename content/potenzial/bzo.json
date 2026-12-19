@@ -661,6 +661,51 @@
     "areal_laenge": 60,
     "areal_vg": 6,
     "areal_fh": 22.5
+   },
+   "KI": {
+    "vg": 2,
+    "dg": 2,
+    "ug": 1,
+    "attika": 0,
+    "fh": 7.5,
+    "laenge": 28,
+    "tiefe_max": 14,
+    "ga_k": 3.5,
+    "gfz_gruen": 0.2,
+    "gf_modus": "baufeld",
+    "dachform": "sattel",
+    "dachaufbauten": 0.3333333333333333,
+    "mlz": [
+     0.25,
+     16
+    ],
+    "mlz_max": 5,
+    "ug_wohnen": "Art. 5 Abs. 2: anrechenbares Untergeschoss nur gewerblich",
+    "hinweis": "Kernzone I (Art. 4–10; Neubau-Grundmasse Art. 9 Abs. 6): keine Ausnützungsziffer. Neubauten nur nach Kernzonen-Detailplan; rot/blau/grau bezeichnete Bauten nur mit Erhalt von Lage/Profil/Dach (Art. 9). Keine eingeschossigen Hauptgebäude, Kniestock 2. VG min. 2.0 m (Abs. 7); Sattel- und Tonziegeldach (Art. 5 Abs. 7, Art. 10 Abs. 4); geschlossene Bauweise möglich, dann gliedern (Art. 5 Abs. 3); Bauen an die Strassengrenze nur wenn es das Orts-/Strassenbild verbessert (Art. 5 Abs. 4, Bewilligungsfrage, daher kein Vorzonenmass erfasst); Hegnau: Hauptbauten auf die Baubegrenzungs-/Baulinien (Abs. 8); Länge/Bautiefe 28 m/14 m, Grünflächenziffer 20 % (Art. 35 Abs. 4 vorbehalten). Terrain max. ±1.0 m.",
+    "artikel": "Art. 4–10"
+   },
+   "KII": {
+    "az": 0.5,
+    "vg": 2,
+    "dg": 2,
+    "ug": 1,
+    "attika": 0,
+    "fh": 7.5,
+    "laenge": 32,
+    "tiefe_max": 14,
+    "ga_k": 3.5,
+    "ga_g": 7,
+    "gfz_gruen": 0.3,
+    "dachform": "sattel",
+    "dachaufbauten": 0.3333333333333333,
+    "mlz": [
+     0.25,
+     22
+    ],
+    "mlz_max": 5,
+    "ug_wohnen": "Art. 5 Abs. 2: anrechenbares Untergeschoss nur gewerblich",
+    "hinweis": "Kernzone II (Art. 4–5, 11–14; Neubau-Grundmasse Art. 12): AZ 60 % in Volketswil und Hegnau, 50 % in Gutenswil – hier vorsichtig 50 % erfasst, Ortsteil prüfen. Grosser Grundabstand (7 m) nur für die am meisten nach Südost–Südwest gerichtete Hauptwohnseite, sonst 3.5 m. Strassenabstand §§ 265/272 PBG, Näherbauen nur wenn Orts-/Strassenbild verbessert (Art. 5 Abs. 4). Terrain max. 1.2 m verändert. Länge 32 m, bei geschlossener Bauweise gliedern (Art. 5 Abs. 3). Q (Quartiererhaltungszone) nicht erfasst: Art. 14bis verweist auf W2/35, W2/45, W3/55.",
+    "artikel": "Art. 4–5, 11–14"
    }
   },
   "ivhb": false,
@@ -830,6 +875,45 @@
     "gf_modus": "baufeld",
     "hinweis": "Zentrumszone (Art. 23/24): keine Wohnungen im Erdgeschoss; keine Dichteziffer.",
     "artikel": "Art. 23–24"
+   },
+   "K I": {
+    "vg": 2,
+    "dg": 2,
+    "ug": 1,
+    "fh": 7.0,
+    "laenge": 30,
+    "tiefe_max": 14,
+    "ga_k": 3.5,
+    "gf_modus": "baufeld",
+    "dachform": "sattel",
+    "hinweis": "Kernzone I Städtli (Art. 3–9; Neubau-Grundmasse Art. 5): keine Ausnützungsziffer. Schwarz umrandete Bauten nur im bisherigen Profil (Art. 4); Satteldach 35–45°, Tonziegel; Dachaufbauten nur klein (Frontfläche begrenzt), keine Dachflächenfenster/-einschnitte (Art. 7); Balkone nur traufseitig (Art. 8). Abstände §§ 265/267 PBG dürfen bei Verkehrssicherheit/Einordnung unterschritten werden (Art. 5 Abs. 2, Bewilligungsfrage). Klein-/Anbauten Flachdach max. 3.0 m (Art. 46). Kernzonenplan beachten.",
+    "artikel": "Art. 3–9, 46",
+    "ug_wohnen": "Art. 41: max. 1 Untergeschoss, nicht sichtbar (nur untergeordnete Abgrabungen)"
+   },
+   "K II": {
+    "az": 0.55,
+    "vg": 2,
+    "dg": 2,
+    "ug": 1,
+    "fh": 7.0,
+    "gesamthoehe": 13.5,
+    "laenge": 30,
+    "tiefe_max": 18,
+    "ga_k": 3.5,
+    "ga_g": 6,
+    "mlz": [
+     0.2,
+     12
+    ],
+    "mlz_g": [
+     0.2,
+     18
+    ],
+    "dachform": "sattel",
+    "dachaufbauten": 0.25,
+    "hinweis": "Kernzone II (Art. 10–18; Neubau-Grundmasse Art. 12): Satteldach 35–40°, Tonziegel; Dachaufbauten nur im 1. Dachgeschoss, max. ¼ der Fassadenlänge (Art. 16). Schwarz umrandete Bauten nur im bisherigen Profil (Art. 11). Abstände §§ 265/267 PBG dürfen bei Verkehrssicherheit/Einordnung unterschritten werden (Art. 12 Abs. 2, Bewilligungsfrage). Kernzonenplan beachten.",
+    "artikel": "Art. 10–18",
+    "ug_wohnen": "Art. 41: max. 1 Untergeschoss, nicht sichtbar (nur untergeordnete Abgrabungen)"
    }
   },
   "ivhb": true,
@@ -1418,6 +1502,48 @@
     "dachaufbauten": 0.4,
     "hinweis": "Zentrumszone (Art. 16bis–18): Wohnen max. 70 %; keine Wohnungen im EG zur Strasse (Art. 17); Gebäudebreite EG 24 m, OG 14 m; FH +1.0 m für Brüstung (Flachdach); Dach- oder Attikageschoss.",
     "artikel": "Art. 16bis–18"
+   },
+   "K I": {
+    "az": 0.65,
+    "vg": 2,
+    "dg": 2,
+    "fh": 8.1,
+    "fh_giebel": 15.1,
+    "laenge": 40,
+    "tiefe_max": 16,
+    "ga_k": 5,
+    "ga_g": 8,
+    "gfz_gruen": 0.25,
+    "dachform": "sattel",
+    "dachaufbauten": 0.4,
+    "mlz": [
+     0.25,
+     15
+    ],
+    "mlz_max": 6,
+    "hinweis": "Kernzone I (Art. 4–13; Neubau Art. 11): Um-/Ersatzbauten nur unter Beibehaltung von Grundfläche, Kubatur, Fassade und Dach (Art. 10); AZ 65 % gilt für Neu- und Ersatzbauten auf demselben Grundstück. Schrägdach 30–43° (Art. 6), Dachaufbauten max. 2/5 der Fassadenlänge, nur 1. Dachgeschoss. Bauen bis Strassengrenze nur bei besserer Ortsbildeinordnung (Art. 5 Abs. 2, daher kein Vorzonenmass). Kein Freilegen von Untergeschossen (Art. 7). Auslegung: Art. 11 verweist auf den Mehrlängenzuschlag (Art. 30 Abs. 3), dieser nennt aber nur Wohnzonen und K II – mit Bauamt klären. K I Usser-Vollikon (Art. 15bis ff.): Neubauten nach K II, Dachaufbauten max. 1/3 und 10 %/15 % der Dachflächenansicht (Art. 15bis).",
+    "artikel": "Art. 4–13, 30, 41"
+   },
+   "K II": {
+    "az": 0.65,
+    "vg": 2,
+    "dg": 2,
+    "fh": 8.1,
+    "fh_giebel": 15.1,
+    "laenge": 40,
+    "tiefe_max": 16,
+    "ga_k": 5,
+    "ga_g": 8,
+    "gfz_gruen": 0.25,
+    "dachform": "sattel",
+    "dachaufbauten": 0.4,
+    "mlz": [
+     0.25,
+     15
+    ],
+    "mlz_max": 6,
+    "hinweis": "Kernzone II (Art. 4–9, 14–15; Neubau Art. 15): Um-/Ersatzbauten unter Beibehaltung von Grundfläche und Gliederung (Art. 14); AZ 65 % auch für Ersatzbauten. Mehrlängenzuschlag Art. 30 Abs. 3 (¼ der Mehrlänge ab 15 m, max. 6 m). Schrägdach 30–43°, Dachaufbauten max. 2/5, nur 1. Dachgeschoss (Art. 6). Bauen bis Strassengrenze nur bei besserer Ortsbildeinordnung (Art. 5 Abs. 2).",
+    "artikel": "Art. 4–9, 14–15, 30, 41"
    }
   },
   "ivhb": true,
@@ -1697,6 +1823,41 @@
     "areal_fh_plus": 3.0,
     "hinweis": "Zentrumszone B (Art. 15/17): geschlossene Bauweise zulässig; Nutzweise: EG-Streifen gewerblich. Grenzabstand allseitig 5.0 m.",
     "artikel": "Art. 15, 17"
+   },
+   "KA": {
+    "ga_k": 5,
+    "dachaufbauten": 0.3333333333333333,
+    "vorzone": 3.5,
+    "fh": 13.5,
+    "fh_giebel": 20.5,
+    "laenge": 50,
+    "gf_modus": "baufeld",
+    "hinweis": "Kernzone A (Art. 22): keine Baumassenziffer – Baufeld × Geschosse. Art. 24: Strassenabstand 3.5 m, Bauen bis zur Strassengrenze nur bei besonders guter Gesamtwirkung (Bewilligungsfrage). Geschlossene Bauweise zulässig (Art. 24 Abs. 1). Aufteilung Dach-/Unter-/Vollgeschosse frei innerhalb der Fassadenhöhen (Art. 22 Abs. 2). Satteldach vorgesehen, andere Formen nur bei Rechtfertigung (Art. 25); Dachaufbauten nur im 1. Dachgeschoss, max. 1/3. Kernzonenplan (Art. 20/21): speziell bezeichnete Gebäude nur im bisherigen Profil, punkt-gerasterte Flächen ohne neue Hauptgebäude (Art. 24 Abs. 3). Werte aus dem Entwurf (Rechtsstand Gemeinde prüfen). Art. 23 Abs. 2: Erdgeschoss an Bahnhof-/Zürcher-/Rapperswilerstrasse und anrechenbare UG nur gewerblich.",
+    "artikel": "Art. 19–25"
+   },
+   "KB": {
+    "ga_k": 5,
+    "dachaufbauten": 0.3333333333333333,
+    "vorzone": 3.5,
+    "bmz": 3.5,
+    "fh": 10.5,
+    "fh_giebel": 17.5,
+    "laenge": 40,
+    "kleinbauten_bmz": 0.3,
+    "hinweis": "Kernzone B (Art. 22): BMZ 3.5 Hauptgebäude + 0.3 Klein-/Anbauten. Art. 24: Strassenabstand 3.5 m, Bauen bis zur Strassengrenze nur bei besonders guter Gesamtwirkung (Bewilligungsfrage). Geschlossene Bauweise zulässig (Art. 24 Abs. 1). Aufteilung Dach-/Unter-/Vollgeschosse frei innerhalb der Fassadenhöhen (Art. 22 Abs. 2). Satteldach vorgesehen, andere Formen nur bei Rechtfertigung (Art. 25); Dachaufbauten nur im 1. Dachgeschoss, max. 1/3. Kernzonenplan (Art. 20/21): speziell bezeichnete Gebäude nur im bisherigen Profil, punkt-gerasterte Flächen ohne neue Hauptgebäude (Art. 24 Abs. 3). Werte aus dem Entwurf (Rechtsstand Gemeinde prüfen). Art. 23 Abs. 2: EG an Bahnhof-/Zürcher-/Rapperswilerstrasse und anrechenbare UG nur gewerblich.",
+    "artikel": "Art. 19–25"
+   },
+   "KC": {
+    "ga_k": 5,
+    "dachaufbauten": 0.3333333333333333,
+    "vorzone": 3.5,
+    "bmz": 1.6,
+    "fh": 7.5,
+    "fh_giebel": 13.5,
+    "laenge": 30,
+    "kleinbauten_bmz": 0.2,
+    "hinweis": "Kernzone C (Art. 22): BMZ 1.6 Hauptgebäude + 0.2 Klein-/Anbauten. Art. 24: Strassenabstand 3.5 m, Bauen bis zur Strassengrenze nur bei besonders guter Gesamtwirkung (Bewilligungsfrage). Geschlossene Bauweise zulässig (Art. 24 Abs. 1). Aufteilung Dach-/Unter-/Vollgeschosse frei innerhalb der Fassadenhöhen (Art. 22 Abs. 2). Satteldach vorgesehen, andere Formen nur bei Rechtfertigung (Art. 25); Dachaufbauten nur im 1. Dachgeschoss, max. 1/3. Kernzonenplan (Art. 20/21): speziell bezeichnete Gebäude nur im bisherigen Profil, punkt-gerasterte Flächen ohne neue Hauptgebäude (Art. 24 Abs. 3). Werte aus dem Entwurf (Rechtsstand Gemeinde prüfen).",
+    "artikel": "Art. 19–25"
    }
   },
   "ivhb": true,
@@ -1946,6 +2107,60 @@
     "areal_min": 3000,
     "hinweis": "Art. 31: BMZ gilt für Hauptgebäude + besondere Gebäude; Wohnen max. 60 % des oberirdisch umbauten Raums; mässig störende Betriebe, keine verkehrsintensiven Einrichtungen; Gebiet Aathal: Gebäude-/Gesamthöhe 21.5 m.",
     "artikel": "Art. 28, 31"
+   },
+   "K I": {
+    "gh": 7.5,
+    "vg": 2,
+    "dg": 2,
+    "ug": 1,
+    "laenge": 30,
+    "tiefe_max": 12,
+    "gf_modus": "baufeld",
+    "dachform": "sattel",
+    "dachaufbauten": 0.2,
+    "hinweis": "Kernzone Seegräben (Art. 3–23, Grundmasse Art. 5; vor IVHB: Gebäudehöhe, Firsthöhe nur nach § 281 PBG): keine Ausnützungs-/Baumassenziffer. Um-/Ersatzbauten im bisherigen Profil (Art. 4) oder Neubau nach Art. 5. K I Seegräben Dorf: Grenzabstand «--», massgebend ist die Mantellinie des Kernzonenplans; Neubauten nur innerhalb der Mantellinie, eine Fassade im strassenseitigen Mantellinienbereich (Art. 14 Abs. 3). Satteldach 35–45°, Dachaufbauten nur in besonderen Fällen max. 1/5 (Art. 17).",
+    "artikel": "Art. 3–6, 14–19"
+   },
+   "K II": {
+    "gh": 7.5,
+    "vg": 2,
+    "dg": 2,
+    "ug": 1,
+    "laenge": 30,
+    "tiefe_max": 12,
+    "gf_modus": "baufeld",
+    "dachform": "sattel",
+    "ga_k": 3.5,
+    "dachaufbauten": 0.2,
+    "hinweis": "Kernzone Seegräben (Art. 3–23, Grundmasse Art. 5; vor IVHB: Gebäudehöhe, Firsthöhe nur nach § 281 PBG): keine Ausnützungs-/Baumassenziffer. Um-/Ersatzbauten im bisherigen Profil (Art. 4) oder Neubau nach Art. 5. K II Ottenhausen: Entlang der Usterstrasse Hauptfirst/-fassade parallel zur Strasse; Bauen an die Strassengrenze nur ohne Beeinträchtigung von Ortsbild/Verkehr (Art. 14a, Bewilligungsfrage). Satteldach 35–45°, Dachaufbauten max. 1/5 (Art. 17).",
+    "artikel": "Art. 3–6, 14a–19"
+   },
+   "K III": {
+    "gh": 7.5,
+    "vg": 2,
+    "dg": 2,
+    "ug": 1,
+    "laenge": 30,
+    "tiefe_max": 12,
+    "gf_modus": "baufeld",
+    "dachform": "sattel",
+    "ga_k": 3.5,
+    "dachaufbauten": 0.25,
+    "hinweis": "Kernzone Seegräben (Art. 3–23, Grundmasse Art. 5; vor IVHB: Gebäudehöhe, Firsthöhe nur nach § 281 PBG): keine Ausnützungs-/Baumassenziffer. Um-/Ersatzbauten im bisherigen Profil (Art. 4) oder Neubau nach Art. 5. K III Sack, Aretshalden, Ober-Aathal: Gebäudeabstand südlich/nördlich min. 10 m (nicht in Ober-Aathal). Satteldach 30–45°, Dachaufbauten max. 1/4 (Art. 20/21).",
+    "artikel": "Art. 3–6, 20–21"
+   },
+   "K IV": {
+    "gh": 10.5,
+    "vg": 3,
+    "dg": 1,
+    "ug": 1,
+    "laenge": 40,
+    "tiefe_max": 12,
+    "ga_k": 3.5,
+    "gf_modus": "baufeld",
+    "dachform": "sattel",
+    "hinweis": "Kernzone Seegräben (Art. 3–23, Grundmasse Art. 5; vor IVHB: Gebäudehöhe, Firsthöhe nur nach § 281 PBG): keine Ausnützungs-/Baumassenziffer. Um-/Ersatzbauten im bisherigen Profil (Art. 4) oder Neubau nach Art. 5. K IV Unter-Aathal: 3 VG, 1 DG, GH 10.5 m, Länge 40 m (Fussnote 1: für reine Industrie-/Gewerbebauten südlich der Zürichstrasse gelten die Masse der IG 5.0). Satteldach/Quergiebel 30–40°, Dachaufbauten nur Giebellukarnen (Art. 22/23).",
+    "artikel": "Art. 3–6, 22–23"
    }
   },
   "rechtsstand": "in_kraft"
