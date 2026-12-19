@@ -215,7 +215,8 @@
    "artikel": "Ziff. 3.1",
    "seite": 19,
    "beleg": "Gebäudehöhe max. m 13.50 16.50 keine Gesamthöhe max. m 16.50 19.50 19.50 Gebäude- bzw. Gesamtlänge max. m frei frei frei Baumassenziffer max. m3/m² frei 1) 6.5 frei Freiflächenziffer min. % 10 10 0 Grundabstand min. m 3.50 5.00 5.00 Grosser Grundabstand für Wohngebäude oder Wohngebäudeteile min. m 7.00 10.00 10.00 Bereich der Zentrumszone ZA eine Baumassenziffer von maximal 6.0 m3/m2",
-   "hinweis": "Baumassenziffer grundsätzlich frei; nur im Zonenplan gekennzeichneten Bereich max. 6.0 m³/m² (nicht eingetragen). Wohnungen nur in Obergeschossen; Wohnanteil mind. 20 % (Ziff. 3.3). Kein Mehrlängenzuschlag."
+   "hinweis": "Baumassenziffer grundsätzlich frei; nur im Zonenplan gekennzeichneten Bereich max. 6.0 m³/m² (nicht eingetragen). Wohnungen nur in Obergeschossen; Wohnanteil mind. 20 % (Ziff. 3.3). Kein Mehrlängenzuschlag.",
+   "ziffer_offen": true
   },
   "ZB": {
    "bmz": 6.5,

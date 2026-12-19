@@ -177,6 +177,7 @@ def main():
                     alt = {k: v for k, v in alt.items() if k not in ("gh", "firsthoehe")}
                 eintrag["zonen"][ziel] = dict(alt, **zv, q="bzo" if not alt or alt.get("q") != "kt" else "kt+bzo")
                 eintrag["zonen"][ziel] = {k: v for k, v in eintrag["zonen"][ziel].items() if v is not None}
+                if eintrag["zonen"][ziel].pop("ziffer_offen", None): eintrag["zonen"][ziel]["q"] = "kt"
                 nz = eintrag["zonen"][ziel]
                 konflikt = [k for k in KERN if alt.get("q") == "kt" and k in alt and k in zv and alt[k] != zv[k]]
                 if konflikt:

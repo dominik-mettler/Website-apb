@@ -14,40 +14,107 @@
  "laufend": "Gesamtrevision Nutzungsplanung (docid 16993), von der Gemeinde festgesetzt 18.9.2025, noch nicht in Kraft – nicht übernommen.",
  "zonen": {
   "KK": {
-   "az": 0.7, "vg": 2, "dg": 2, "gh": 7.5, "laenge": 30, "ga_k": 3.5,
-   "artikel": "Art. 6", "seite": 8, "beleg_bild": true,
+   "az": 0.7,
+   "vg": 2,
+   "dg": 2,
+   "gh": 7.5,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "artikel": "Art. 6",
+   "seite": 8,
+   "beleg_bild": true,
    "beleg": "Art. 6 Neu- oder Anbauten: Ausnützungsziffer max. 70 %; Vollgeschosse max. 2; anrechenbare Dachgeschosse KK max. 2; Gebäudelänge max. 30 m; Gebäudetiefe max. 14 m; Gebäudehöhe max. 7,50 m; Grundabstand min. 3,50 m",
    "hinweis": "Nur für Neu- und Anbauten. Gebäudetiefe max. 14 m. Bei Umbau, Ersatzbau und im Kernzonenplan bezeichneten Gebäuden gelten Stellung und Abmessung des Bestands (Art. 3–5); Gestaltungsvorschriften Art. 9–11."
   },
   "KÜ": {
-   "az": 0.7, "vg": 2, "dg": 1, "gh": 7.5, "laenge": 30, "ga_k": 3.5,
-   "artikel": "Art. 6", "seite": 8, "beleg_bild": true,
+   "az": 0.7,
+   "vg": 2,
+   "dg": 1,
+   "gh": 7.5,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "artikel": "Art. 6",
+   "seite": 8,
+   "beleg_bild": true,
    "beleg": "Art. 6 Neu- oder Anbauten: Ausnützungsziffer max. 70 %; Vollgeschosse max. 2; anrechenbare Dachgeschosse KÜ max. 1; Gebäudelänge max. 30 m; Gebäudetiefe max. 14 m; Gebäudehöhe max. 7,50 m; Grundabstand min. 3,50 m",
    "hinweis": "Überkommunale Kernzone: nur 1 Dachgeschoss. Gebäudetiefe max. 14 m. Bauvorhaben im Inventar der schützenswerten Ortsbilder werden mit den kantonalen Instanzen beurteilt."
   },
   "W2/35": {
-   "az": 0.35, "vg": 2, "dg": 2, "ug": 1, "gh": 8.1, "laenge": 25, "ga_k": 5, "mlz": [0.3333, 18], "ga_max": 7,
-   "artikel": "Art. 15", "seite": 11, "beleg_bild": true,
+   "az": 0.35,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 8.1,
+   "laenge": 25,
+   "ga_k": 5,
+   "mlz": [
+    0.3333,
+    18
+   ],
+   "ga_max": 7,
+   "artikel": "Art. 15",
+   "seite": 11,
+   "beleg_bild": true,
    "beleg": "Art. 15 Grundmasse W2/35: Ausnützungsziffer 35; Vollgeschosse 2; Dachgeschosse 2; Untergeschosse 1; Gebäudehöhe 8,10; Gebäudelänge 25; Grundabstand min. 5; Mehrlängenzuschlag ab 18 m 1/3; Höchstmass 7",
    "hinweis": "Mehrlängenzuschlag 1/3 der Mehrlänge ab 18 m Fassadenlänge; Grenzabstand höchstens 7 m."
   },
   "W2/50": {
-   "az": 0.5, "vg": 2, "dg": 2, "ug": 1, "gh": 8.1, "laenge": 30, "ga_k": 5, "mlz": [0.3333, 18], "ga_max": 8,
-   "artikel": "Art. 15", "seite": 11, "beleg_bild": true,
+   "az": 0.5,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 8.1,
+   "laenge": 30,
+   "ga_k": 5,
+   "mlz": [
+    0.3333,
+    18
+   ],
+   "ga_max": 8,
+   "artikel": "Art. 15",
+   "seite": 11,
+   "beleg_bild": true,
    "beleg": "Art. 15 Grundmasse W2/50: Ausnützungsziffer 50; Vollgeschosse 2; Dachgeschosse 2; Untergeschosse 1; Gebäudehöhe 8,10; Gebäudelänge 30; Grundabstand min. 5; Mehrlängenzuschlag ab 18 m 1/3; Höchstmass 8",
    "hinweis": "Mehrlängenzuschlag 1/3 der Mehrlänge ab 18 m Fassadenlänge; Grenzabstand höchstens 8 m."
   },
   "W3/60": {
-   "az": 0.6, "vg": 3, "dg": 2, "ug": 1, "gh": 11.4, "laenge": 40, "ga_k": 5, "mlz": [0.3333, 18], "ga_max": 10,
-   "artikel": "Art. 15", "seite": 11, "beleg_bild": true,
+   "az": 0.6,
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "gh": 11.4,
+   "laenge": 40,
+   "ga_k": 5,
+   "mlz": [
+    0.3333,
+    18
+   ],
+   "ga_max": 10,
+   "artikel": "Art. 15",
+   "seite": 11,
+   "beleg_bild": true,
    "beleg": "Art. 15 Grundmasse W3/60: Ausnützungsziffer 60; Vollgeschosse 3; Dachgeschosse 2; Untergeschosse 1; Gebäudehöhe 11,40; Gebäudelänge 40; Grundabstand min. 5; Mehrlängenzuschlag ab 18 m 1/3; Höchstmass 10",
    "hinweis": "Mehrlängenzuschlag 1/3 der Mehrlänge ab 18 m Fassadenlänge; Grenzabstand höchstens 10 m."
   },
   "WG2": {
-   "vg": 2, "dg": 2, "ug": 1, "gh": 8.1, "laenge": 35, "ga_k": 5, "mlz": [0.3333, 18], "ga_max": 7, "gewerbe": true,
-   "artikel": "Art. 17", "seite": 12, "beleg_bild": true,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 8.1,
+   "laenge": 35,
+   "ga_k": 5,
+   "mlz": [
+    0.3333,
+    18
+   ],
+   "ga_max": 7,
+   "gewerbe": true,
+   "artikel": "Art. 17",
+   "seite": 12,
+   "beleg_bild": true,
    "beleg": "Art. 17 Grundmasse: Ausnützungsziffer max. % reine Wohnnutzung 50; Wohn- und Gewerbenutzung 60; reine Gewerbenutzung 60; Freiflächenziffer min. 20; Vollgeschosse 2; Dachgeschosse 2; Untergeschosse 1; Gebäudehöhe 8,10; Gebäudelänge 35; Grundabstand min. 5; Mehrlängenzuschlag ab 18 m 1/3; Höchstmass 7",
-   "hinweis": "Ausnützungsziffer nutzungsabhängig: 50 % bei reinem Wohnen, 60 % bei Wohnen und Gewerbe oder reinem Gewerbe. Freiflächenziffer min. 20 %. Nur mässig störende Betriebe. Mehrlängenzuschlag gilt nicht für dauernd gewerblich genutzte Erdgeschosse bis 6 m Gebäudehöhe (Art. 18)."
+   "hinweis": "Ausnützungsziffer nutzungsabhängig: 50 % bei reinem Wohnen, 60 % bei Wohnen und Gewerbe oder reinem Gewerbe. Freiflächenziffer min. 20 %. Nur mässig störende Betriebe. Mehrlängenzuschlag gilt nicht für dauernd gewerblich genutzte Erdgeschosse bis 6 m Gebäudehöhe (Art. 18).",
+   "az": 0.5
   }
  },
  "abweichungen_kanton": [],

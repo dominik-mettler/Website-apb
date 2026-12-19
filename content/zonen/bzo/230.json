@@ -198,7 +198,8 @@
     24
    ],
    "beleg": "traufseitige Fassadenhöhe 8,1 m ... Gewerbeerleichterung ... zusätzliche Baumasse in der Höhe von 20% der Grundziffer",
-   "hinweis": "Wohnzone 2-geschossig mit Gewerbeerleichterung: Die BZO nennt kein eigenes Mass zu W2G; Baumassenziffer, Gebäudelänge und Grundabstand hängen von der zugrunde liegenden W2-Zone (1,0/1,2/1,6/2,0) ab und sind daher nicht erfasst. Bei dauernd gewerblicher Nutzung +20 % der Baumassenziffer (Art. 57 Abs. 1 c)."
+   "hinweis": "Wohnzone 2-geschossig mit Gewerbeerleichterung: Die BZO nennt kein eigenes Mass zu W2G; Baumassenziffer, Gebäudelänge und Grundabstand hängen von der zugrunde liegenden W2-Zone (1,0/1,2/1,6/2,0) ab und sind daher nicht erfasst. Bei dauernd gewerblicher Nutzung +20 % der Baumassenziffer (Art. 57 Abs. 1 c).",
+   "ziffer_offen": true
   },
   "W3G": {
    "bmz": 2.6,

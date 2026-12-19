@@ -48,3 +48,5 @@ Grundsatz: **nichts erfinden.** Nur Werte, die im rechtsgültigen BZO-Text stehe
 - Kernzonen/Quartiererhaltungszonen ohne Ziffer: Geschosse, Höhen, Abstände, Länge erfassen; Grenzabstand nur, wenn BZO ihn nennt oder ausdrücklich auf das PBG verweist (dann `hinweis`: «Grenzabstand nach § 270 PBG»).
 - `modus`: `ergaenzen` (Standard). `ersetzen` nur, wenn eine bestehende Handerfassung in `content/potenzial/bzo_daten.py` veraltet ist.
 - Nicht anfassen: `assets/js/potenzial.js`, `assets/data/*`, andere Gemeinden. Nicht committen.
+
+- `ziffer_offen: true` je Zone: Die BZO hat eine Ziffer, sie ist aber nicht eindeutig erfassbar (z. B. abhängig von einer Grundzone oder nur in bezeichneten Teilgebieten). Der Generator setzt dann `q: "kt"`, damit das Potenzial-Werkzeug nicht von «BZO ohne Ziffer» ausgeht. Fehlt az/bmz/uez bei `q: "kt+bzo"`, heisst das: Die BZO hat keine Ziffer.
