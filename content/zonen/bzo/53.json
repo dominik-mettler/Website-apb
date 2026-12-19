@@ -1,0 +1,262 @@
+{
+ "bfs": 53,
+ "name": "Bülach (ZH)",
+ "modus": "ergaenzen",
+ "docid": 6576,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=6576",
+ "stand": "Bau- und Zonenordnung Stadt Bülach, Änderungen bis 8.2.2021 (in Kraft); altes Recht (Gebäudehöhe/Baumassenziffer). Teilrevision Mehrwertausgleich (in Kraft 17.5.2021) ändert Grundmasse nicht.",
+ "artikel": "Ziff. 4.1.1",
+ "grosser_abstand": "gilt vor der Hauptwohnseite, in der Regel vor der längeren, am meisten nach Süden gerichteten Gebäudeseite (Ziff. 11.2); in ZA/ZB/ZC nur für Wohngebäude oder Wohngebäudeteile",
+ "areal": "",
+ "gewerbe_bonus": "",
+ "laufend": "Teilrevision Umzonung Regionaler Sportpark Erachfeld (Genehmigung 4.3.2025, docid 16129) und Teilrevision Valet Parking (öffentliche Auflage 2021/22, docid 14956) – nicht übernommen.",
+ "zonen": {
+  "KA": {
+   "wohnanteil_min": 0.25,
+   "artikel": "Ziff. 2.2",
+   "seite": [
+    10,
+    11
+   ],
+   "beleg": "Die Geschosszahl, die Gebäude- und Firsthöhe sowie die Fassaden von Neubauten müssen dem Erscheinungsbild der Altstadt sowie den bestehenden Baufluchten entsprechen. Der Wohnanteil muss mindestens 25 %",
+   "hinweis": "Altstadt: Neubauten müssen sich nach Bestand und Baufluchten richten; keine festen Masse. Umbau/Wiederaufbau nur im bisherigen Gebäudeprofil. Wohnanteil mind. 25 %."
+  },
+  "KB": {
+   "dg": 2,
+   "ug": 1,
+   "gh": 10.5,
+   "ga_k": 3.5,
+   "wohnanteil_min": 0.25,
+   "artikel": "Ziff. 2.3",
+   "seite": [
+    13
+   ],
+   "beleg": "Grundmasse für Neubauten Anrechenbares Untergeschoss max. 1 Anrechenbare Dachgeschosse max. 2 Gebäudehöhe max. m 10.50 Grundabstand min. m 3.50 Wohnanteil mindestens 25%",
+   "hinweis": "Offene Überbauung vorgeschrieben (geschlossene nur ausnahmsweise). Umbau/Wiederaufbau im bisherigen Gebäudeprofil ohne Anwendung der Masse (Ziff. 2.1.2). Wohnanteil mind. 25 %."
+  },
+  "KC": {
+   "dg": 2,
+   "ug": 1,
+   "gh": 11.4,
+   "ga_k": 3.5,
+   "wohnanteil_min": 0.2,
+   "artikel": "Ziff. 2.4",
+   "seite": [
+    14,
+    15
+   ],
+   "beleg": "Grundmasse für Neubauten Anrechenbares Untergeschoss max. 1 Anrechenbare Dachgeschosse max. 2 Gebäudehöhe max. m 11.40 Grundabstand min. m 3.50 Wohnanteil mindestens 20%",
+   "hinweis": "Gebäudelänge entlang Kasernenstrasse und östlich Strasse Kreuzareal bis Bahnhofstrasse max. 40 m, westlich Strasse Kreuzareal max. 15 m (Ziff. 2.4.1 Abs. 2). Aussichtsschutz südlich/westlich Areal Volleberen: höchster Punkt max. 431.50 m ü. M. Wohnanteil mind. 20 %."
+  },
+  "KW": {
+   "artikel": "Ziff. 2.5",
+   "seite": [
+    15
+   ],
+   "beleg": "Ausser Besonderen Gebäuden im Sinn des PBG und landwirtschaftlichen Gebäuden sind keine Neubauten zugelassen.",
+   "hinweis": "Weilerkernzone: keine Neubauten ausser besonderen und landwirtschaftlichen Gebäuden; Um-/Ersatzbauten nur im Rahmen der Hausbereiche im Kernzonenplan; Erweiterung einmalig 20 % (max. 100 m² BGF)."
+  },
+  "W 1.3": {
+   "bmz": 1.3,
+   "gh": 4.5,
+   "firsthoehe": 5.0,
+   "laenge": 20,
+   "ffz": 0.3,
+   "ga_k": 4,
+   "ga_g": 8,
+   "artikel": "Ziff. 4.1.1",
+   "seite": 21,
+   "beleg": "Gebäudehöhe max. m. 4.50 7.50 7.50 7.50 10.50 Firsthöhe max. m. 5.00 5.00 5.00 5.00 7.00 Gebäude- bzw. Gesamtlänge max. m. 20.00 25.00 30.00 35.00 50.00 Baumassenziffer für Hauptgebäude max. m3/m2 1.30 1.60 1.90 2.20 3.00 Freiflächenziffer min. % 30 30 30 30 25 Kleiner Grundabstand min. m 4.00 4.00 4.00 4.00 5.00 Grosser Grundabstand min. m 8.00 8.00 8.00 8.00 10.00",
+   "hinweis": "Gebäudehöhe (altes Recht). Aufteilung auf Voll- und Dachgeschosse frei im Rahmen von Gebäude- und Firsthöhe. Ausbau Untergeschoss bis 1/4 des darüberliegenden Vollgeschosses (Ziff. 4.1.3). Mehrlängenzuschlag wirkt erst bei Gebäudehöhen ab 10.5 m (Ziff. 11.1), hier nicht relevant."
+  },
+  "W 1.6": {
+   "bmz": 1.6,
+   "gh": 7.5,
+   "firsthoehe": 5.0,
+   "laenge": 25,
+   "ffz": 0.3,
+   "ga_k": 4,
+   "ga_g": 8,
+   "artikel": "Ziff. 4.1.1",
+   "seite": 21,
+   "beleg": "Gebäudehöhe max. m. 4.50 7.50 7.50 7.50 10.50 Firsthöhe max. m. 5.00 5.00 5.00 5.00 7.00 Gebäude- bzw. Gesamtlänge max. m. 20.00 25.00 30.00 35.00 50.00 Baumassenziffer für Hauptgebäude max. m3/m2 1.30 1.60 1.90 2.20 3.00 Freiflächenziffer min. % 30 30 30 30 25 Kleiner Grundabstand min. m 4.00 4.00 4.00 4.00 5.00 Grosser Grundabstand min. m 8.00 8.00 8.00 8.00 10.00",
+   "hinweis": "Gebäudehöhe (altes Recht). Aufteilung auf Voll- und Dachgeschosse frei im Rahmen von Gebäude- und Firsthöhe. Ausbau Untergeschoss bis 1/4 des darüberliegenden Vollgeschosses (Ziff. 4.1.3). Mehrlängenzuschlag wirkt erst bei Gebäudehöhen ab 10.5 m (Ziff. 11.1), hier nicht relevant."
+  },
+  "W 1.9": {
+   "bmz": 1.9,
+   "gh": 7.5,
+   "firsthoehe": 5.0,
+   "laenge": 30,
+   "ffz": 0.3,
+   "ga_k": 4,
+   "ga_g": 8,
+   "artikel": "Ziff. 4.1.1",
+   "seite": 21,
+   "beleg": "Gebäudehöhe max. m. 4.50 7.50 7.50 7.50 10.50 Firsthöhe max. m. 5.00 5.00 5.00 5.00 7.00 Gebäude- bzw. Gesamtlänge max. m. 20.00 25.00 30.00 35.00 50.00 Baumassenziffer für Hauptgebäude max. m3/m2 1.30 1.60 1.90 2.20 3.00 Freiflächenziffer min. % 30 30 30 30 25 Kleiner Grundabstand min. m 4.00 4.00 4.00 4.00 5.00 Grosser Grundabstand min. m 8.00 8.00 8.00 8.00 10.00",
+   "hinweis": "Gebäudehöhe (altes Recht). Aufteilung auf Voll- und Dachgeschosse frei im Rahmen von Gebäude- und Firsthöhe. Ausbau Untergeschoss bis 1/4 des darüberliegenden Vollgeschosses (Ziff. 4.1.3). Mehrlängenzuschlag wirkt erst bei Gebäudehöhen ab 10.5 m (Ziff. 11.1), hier nicht relevant."
+  },
+  "W 2.2": {
+   "bmz": 2.2,
+   "gh": 7.5,
+   "firsthoehe": 5.0,
+   "laenge": 35,
+   "ffz": 0.3,
+   "ga_k": 4,
+   "ga_g": 8,
+   "artikel": "Ziff. 4.1.1",
+   "seite": 21,
+   "beleg": "Gebäudehöhe max. m. 4.50 7.50 7.50 7.50 10.50 Firsthöhe max. m. 5.00 5.00 5.00 5.00 7.00 Gebäude- bzw. Gesamtlänge max. m. 20.00 25.00 30.00 35.00 50.00 Baumassenziffer für Hauptgebäude max. m3/m2 1.30 1.60 1.90 2.20 3.00 Freiflächenziffer min. % 30 30 30 30 25 Kleiner Grundabstand min. m 4.00 4.00 4.00 4.00 5.00 Grosser Grundabstand min. m 8.00 8.00 8.00 8.00 10.00",
+   "hinweis": "Gebäudehöhe (altes Recht). Aufteilung auf Voll- und Dachgeschosse frei im Rahmen von Gebäude- und Firsthöhe. Ausbau Untergeschoss bis 1/4 des darüberliegenden Vollgeschosses (Ziff. 4.1.3). Mehrlängenzuschlag wirkt erst bei Gebäudehöhen ab 10.5 m (Ziff. 11.1), hier nicht relevant."
+  },
+  "W 3.0": {
+   "bmz": 3.0,
+   "gh": 10.5,
+   "firsthoehe": 7.0,
+   "laenge": 50,
+   "ffz": 0.25,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    25
+   ],
+   "mlz_max": 5,
+   "artikel": "Ziff. 4.1.1",
+   "seite": 21,
+   "beleg": "Gebäudehöhe max. m. 4.50 7.50 7.50 7.50 10.50 Firsthöhe max. m. 5.00 5.00 5.00 5.00 7.00 Gebäude- bzw. Gesamtlänge max. m. 20.00 25.00 30.00 35.00 50.00 Baumassenziffer für Hauptgebäude max. m3/m2 1.30 1.60 1.90 2.20 3.00 Freiflächenziffer min. % 30 30 30 30 25 Kleiner Grundabstand min. m 4.00 4.00 4.00 4.00 5.00 Grosser Grundabstand min. m 8.00 8.00 8.00 8.00 10.00",
+   "hinweis": "Gebäudehöhe (altes Recht). Aufteilung auf Voll- und Dachgeschosse frei im Rahmen von Gebäude- und Firsthöhe. Ausbau Untergeschoss bis 1/4 des darüberliegenden Vollgeschosses (Ziff. 4.1.3). Mehrlängenzuschlag: 1/4 der Mehrlänge ab 25 m Fassadenlänge, max. 5 m (Ziff. 11.1). Im Gebiet Cholplatz gelten Sonderbauvorschriften."
+  },
+  "WG 2.2": {
+   "bmz": 2.2,
+   "gh": 7.5,
+   "firsthoehe": 5.0,
+   "laenge": 40,
+   "ffz": 0.25,
+   "ga_k": 4,
+   "ga_g": 8,
+   "wohnanteil_min": 0.5,
+   "gewerbe": true,
+   "artikel": "Ziff. 5.1.1",
+   "seite": 23,
+   "beleg": "Gebäudehöhe max. m 7.50 10.50 10.50 - Firsthöhe max. m 5.00 7.00 7.00 - Gesamthöhe max. m - - - 13.50 Gebäude- bzw. Gesamtlänge max. m 40.00 60.00 60.00 50.00 Baumassenziffer für Hauptgebäude und -gebäudeteile max. m3/m2 2.20 3.00 3.00 4.00 Freiflächenziffer min. % 25 25 10 10 Kleiner Grundabstand min. m 4.00 5.00 - - Grosser Grundabstand min. m 8.00 10.00 - - Grundabstand allseitig min. m - - 5.00 5.00",
+   "hinweis": "Gebäudehöhe (altes Recht). Aufteilung auf Voll- und Dachgeschosse frei. Verkehrsintensive Einrichtungen nicht zulässig. Mindestens die Hälfte der Baumasse muss dem Wohnen dienen (Ziff. 5.1.2)."
+  },
+  "WG 3.0A": {
+   "bmz": 3.0,
+   "gh": 10.5,
+   "firsthoehe": 7.0,
+   "laenge": 60,
+   "ffz": 0.25,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    25
+   ],
+   "mlz_max": 5,
+   "wohnanteil_min": 0.5,
+   "gewerbe": true,
+   "artikel": "Ziff. 5.1.1",
+   "seite": 23,
+   "beleg": "Gebäudehöhe max. m 7.50 10.50 10.50 - Firsthöhe max. m 5.00 7.00 7.00 - Gesamthöhe max. m - - - 13.50 Gebäude- bzw. Gesamtlänge max. m 40.00 60.00 60.00 50.00 Baumassenziffer für Hauptgebäude und -gebäudeteile max. m3/m2 2.20 3.00 3.00 4.00 Freiflächenziffer min. % 25 25 10 10 Kleiner Grundabstand min. m 4.00 5.00 - - Grosser Grundabstand min. m 8.00 10.00 - - Grundabstand allseitig min. m - - 5.00 5.00",
+   "hinweis": "Gebäudehöhe (altes Recht). Aufteilung auf Voll- und Dachgeschosse frei. Verkehrsintensive Einrichtungen nicht zulässig. Wohnanteil mind. 50 % der Baumasse. Mehrlängenzuschlag 1/4 ab 25 m Fassadenlänge, max. 5 m (Ziff. 11.1). Im Gebiet Cholplatz Sonderbauvorschriften; westlich Areal Volleberen Aussichtsschutz."
+  },
+  "WG 3.0B": {
+   "bmz": 3.0,
+   "gh": 10.5,
+   "firsthoehe": 7.0,
+   "laenge": 60,
+   "ffz": 0.1,
+   "ga_k": 5,
+   "mlz": [
+    0.25,
+    25
+   ],
+   "mlz_max": 5,
+   "gewerbe": true,
+   "artikel": "Ziff. 5.1.1",
+   "seite": 23,
+   "beleg": "Gebäudehöhe max. m 7.50 10.50 10.50 - Firsthöhe max. m 5.00 7.00 7.00 - Gesamthöhe max. m - - - 13.50 Gebäude- bzw. Gesamtlänge max. m 40.00 60.00 60.00 50.00 Baumassenziffer für Hauptgebäude und -gebäudeteile max. m3/m2 2.20 3.00 3.00 4.00 Freiflächenziffer min. % 25 25 10 10 Kleiner Grundabstand min. m 4.00 5.00 - - Grosser Grundabstand min. m 8.00 10.00 - - Grundabstand allseitig min. m - - 5.00 5.00",
+   "hinweis": "Gebäudehöhe (altes Recht). Aufteilung auf Voll- und Dachgeschosse frei. Verkehrsintensive Einrichtungen nicht zulässig. Allseitig 5 m Grundabstand (kein grosser/kleiner). Mehrlängenzuschlag 1/4 ab 25 m Fassadenlänge, max. 5 m (Ziff. 11.1). Kein Wohnanteil vorgeschrieben."
+  },
+  "WG 4.0": {
+   "bmz": 4.0,
+   "gesamthoehe": 13.5,
+   "laenge": 50,
+   "ffz": 0.1,
+   "ga_k": 5,
+   "wohnanteil_min": 0.5,
+   "gewerbe": true,
+   "artikel": "Ziff. 5.1.1",
+   "seite": 23,
+   "beleg": "Gebäudehöhe max. m 7.50 10.50 10.50 - Firsthöhe max. m 5.00 7.00 7.00 - Gesamthöhe max. m - - - 13.50 Gebäude- bzw. Gesamtlänge max. m 40.00 60.00 60.00 50.00 Baumassenziffer für Hauptgebäude und -gebäudeteile max. m3/m2 2.20 3.00 3.00 4.00 Freiflächenziffer min. % 25 25 10 10 Kleiner Grundabstand min. m 4.00 5.00 - - Grosser Grundabstand min. m 8.00 10.00 - - Grundabstand allseitig min. m - - 5.00 5.00",
+   "hinweis": "Gesamthöhe 13.5 m, keine Gebäudehöhe. Allseitig 5 m Grundabstand. Wohnanteil mind. 50 % der Baumasse (Ziff. 5.1.2). Verkehrsintensive Einrichtungen nicht zulässig."
+  },
+  "WI 6.0": {
+   "bmz": 6.0,
+   "gh": 16.5,
+   "firsthoehe": 3.0,
+   "ffz": 0.05,
+   "ga_k": 5,
+   "gewerbe": true,
+   "gewerbeanteil_min": 0.8,
+   "artikel": "Ziff. 5.2.1",
+   "seite": 25,
+   "beleg": "Gebäudehöhe max. m 16.50 Firsthöhe max. m 3.00 Gebäude- bzw. Gesamtlänge max. m frei Baumassenziffer max. m3/m2 6.00 Freiflächenziffer min. % 5 Grundabstand min. m 5.00 Westlich des Unterweges: Baumassenziffer max. 8.00 m3/m2 und Freiflächenziffer min. 10 %",
+   "hinweis": "Westlich des Unterweges gilt BMZ 8.0 und Freiflächenziffer 10 % (abweichend, nicht eingetragen). Gegenüber Wohn- und WG-Zonen Grundabstand mind. 10 m (Ziff. 5.2.1 Abs. 3). Mind. 4/5 des Bauvolumens gewerblich. Mehrlängenzuschlag nur gegenüber Wohn-/WG-/Zentrums-/öffentlichen Zonen."
+  },
+  "ZA": {
+   "gh": 13.5,
+   "gesamthoehe": 16.5,
+   "ffz": 0.1,
+   "ga_k": 3.5,
+   "ga_g": 7,
+   "wohnanteil_min": 0.2,
+   "artikel": "Ziff. 3.1",
+   "seite": 19,
+   "beleg": "Gebäudehöhe max. m 13.50 16.50 keine Gesamthöhe max. m 16.50 19.50 19.50 Gebäude- bzw. Gesamtlänge max. m frei frei frei Baumassenziffer max. m3/m² frei 1) 6.5 frei Freiflächenziffer min. % 10 10 0 Grundabstand min. m 3.50 5.00 5.00 Grosser Grundabstand für Wohngebäude oder Wohngebäudeteile min. m 7.00 10.00 10.00 Bereich der Zentrumszone ZA eine Baumassenziffer von maximal 6.0 m3/m2",
+   "hinweis": "Baumassenziffer grundsätzlich frei; nur im Zonenplan gekennzeichneten Bereich max. 6.0 m³/m² (nicht eingetragen). Wohnungen nur in Obergeschossen; Wohnanteil mind. 20 % (Ziff. 3.3). Kein Mehrlängenzuschlag."
+  },
+  "ZB": {
+   "bmz": 6.5,
+   "gh": 16.5,
+   "gesamthoehe": 19.5,
+   "ffz": 0.1,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "mlz_max": 5,
+   "wohnanteil_min": 0.2,
+   "artikel": "Ziff. 3.1",
+   "seite": [
+    19,
+    33
+   ],
+   "beleg": "Gebäudehöhe max. m 13.50 16.50 keine Gesamthöhe max. m 16.50 19.50 19.50 Gebäude- bzw. Gesamtlänge max. m frei frei frei Baumassenziffer max. m3/m² frei 1) 6.5 frei Freiflächenziffer min. % 10 10 0 Grundabstand min. m 3.50 5.00 5.00 Grosser Grundabstand für Wohngebäude oder Wohngebäudeteile min. m 7.00 10.00 10.00 Bereich der Zentrumszone ZA eine Baumassenziffer von maximal 6.0 m3/m2 Mehrlängenzuschlag Viertel der Mehrlänge höchstens 5.00 m Gebäudeseiten länger als 20.00 m",
+   "hinweis": "Hochhäuser (Gesamthöhe max. 60 m) im gekennzeichneten Bereich zulässig. Mehrlängenzuschlag 1/4 ab 20 m Fassadenlänge (Gebäudehöhe >13.5 m), max. 5 m; bei 10.5–13.5 m ab 25 m (Ziff. 11.1). Wohnanteil mind. 20 %."
+  },
+  "ZC": {
+   "gesamthoehe": 19.5,
+   "ga_k": 5,
+   "ga_g": 10,
+   "artikel": "Ziff. 3.1",
+   "seite": 19,
+   "beleg": "Gebäudehöhe max. m 13.50 16.50 keine Gesamthöhe max. m 16.50 19.50 19.50 Gebäude- bzw. Gesamtlänge max. m frei frei frei Baumassenziffer max. m3/m² frei 1) 6.5 frei Freiflächenziffer min. % 10 10 0 Grundabstand min. m 3.50 5.00 5.00 Grosser Grundabstand für Wohngebäude oder Wohngebäudeteile min. m 7.00 10.00 10.00 Bereich der Zentrumszone ZA eine Baumassenziffer von maximal 6.0 m3/m2",
+   "hinweis": "Keine Gebäudehöhe, nur Gesamthöhe 19.5 m; Baumasse frei, keine Freiflächenziffer. Grosser Grundabstand nur für Wohngebäude(-teile)."
+  }
+ },
+ "abweichungen_kanton": [
+  "ZA: Kanton hat eine Fläche mit BMZ 6.0; BZO: BMZ frei, 6.0 nur im gekennzeichneten Bereich.",
+  "WI 6.0: Kanton hat zweite Fläche mit BMZ 8.0/Freiflächenziffer 10 % – gilt nur westlich des Unterweges (Ziff. 5.2.1 Fn. 2)."
+ ],
+ "unsicher": [
+  "WG 4.0: Mehrlängenzuschlag nicht eingetragen (Ziff. 11.1 knüpft an «Höhe»; bei Gesamthöhe 13.5 m unklar).",
+  "W/WG: Anzahl Voll-/Dachgeschosse nicht begrenzt (frei im Rahmen der Höhen).",
+  "ZA: BMZ nicht eingetragen (frei/6.0 je Bereich).",
+  "KA/KW: keine Masse für Neubauten festgelegt.",
+  "Teilrevision Spital Bülach (Genehmigung 8.11.2022, docid 14661, in Kraft): PDF nicht lesbar (Download defekt), nicht geprüft; betrifft vermutlich nur das Spitalareal."
+ ]
+}
