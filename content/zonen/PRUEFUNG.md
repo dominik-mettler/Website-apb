@@ -665,6 +665,20 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - WG2/45: Belege ok
 - K: Belege ok
 
+## Pfungen (BFS 224)
+
+- W 1.1: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: ja
+- Wa 1.3: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: ja
+- Wb 1.3: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: ja
+- W 1.6: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: ja
+- WG 2.0: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: ja
+- W 2.4: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: ja
+- WG 2.4: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: ja
+- WG 3.0: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: ja
+- Z: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: ja
+- KA: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: ja
+- KB: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: ja
+
 ## Aesch (ZH) (BFS 241)
 
 - W1A: Belege ok
@@ -857,6 +871,21 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - WG3B: Belege ok
 - K I: Belege ok
 - K II: Belege ok
+
+## Elgg (ZH) (BFS 294)
+
+- Kl: Belege ok
+- Kll: Belege ok
+- Klll: Belege ok
+- KIV: Belege ok
+- KV: Belege ok · Abweichung zum Kanton: az BZO 0.4 / Kanton 0.5
+- W1: Belege ok
+- W2A: Belege ok
+- W2B: Belege ok
+- W2C: Belege ok
+- W3: Belege ok
+- WG3: Belege ok
+- GW3: Belege ok
 
 ## Horgen (BFS 295)
 

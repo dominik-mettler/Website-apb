@@ -1,0 +1,35 @@
+{
+ "bfs": 221,
+ "name": "Hettlingen",
+ "modus": "ergaenzen",
+ "docid": 8232,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=8232",
+ "stand": "Bau- und Zonenordnung Hettlingen vom 3.3.2013, in Kraft seit 1.9.2026 (nachgeführt bis 28.9.2025, inkl. Teilrevision Harmonisierung Baubegriffe, ARE-Genehmigung 29.5.2026); neues Recht (Fassadenhöhe)",
+ "artikel": "Art. 13",
+ "grosser_abstand": "gilt für die am stärksten gegen Süden oder Westen orientierte längere Gebäudeseite (Art. 15 Abs. 1)",
+ "areal": "Art. 20: Arealüberbauung nur in W2; Arealfläche mind. 3000 m²; AZ-Bonus max. 1/5; Gebäudelänge frei; Voraussetzung mind. 80 % erneuerbare Energie",
+ "gewerbe_bonus": "",
+ "laufend": "",
+ "zonen": {
+  "W1/20": {
+   "az": 0.2, "vg": 1, "dg": 1, "ug": 1, "attika": 1, "fh": 4.6, "laenge": 25, "ga_k": 3.5, "ga_g": 7,
+   "artikel": "Art. 13", "seite": 8,
+   "beleg": "Ausnützungsziffer max. % 20 35; Kleiner Grundabstand von Fassaden ohne vorspringende Gebäudeteile 3.5 4.0; Grosser Grundabstand 7.0 8.0; Fassadenhöhe (traufseitig) 4.6 7.9; Gebäudelänge 25.0 40.0",
+   "hinweis": "Kleiner Grundabstand 3.5 m (4.5 m bei Fassaden mit vorspringenden Gebäudeteilen). Grosser Grundabstand 7.0 m gegen Süden/Westen. Mehrlängenzuschlag bei Fassaden über 16 m: 1/6 der Mehrlänge bei Gesamthöhe unter 8 m, 1/3 bei über 8 m, höchstens bis zum 1.5-fachen Grundmass (Art. 15 Abs. 3)."
+  },
+  "W2/35": {
+   "az": 0.35, "vg": 2, "dg": 2, "attika": 1, "fh": 7.9, "laenge": 40, "ga_k": 4, "ga_g": 8,
+   "artikel": "Art. 13", "seite": 8,
+   "beleg": "Ausnützungsziffer max. % 20 35; Kleiner Grundabstand von Fassaden ohne vorspringende Gebäudeteile 3.5 4.0; Grosser Grundabstand 7.0 8.0; Fassadenhöhe (traufseitig) 4.6 7.9; Gebäudelänge 25.0 40.0",
+   "hinweis": "Kleiner Grundabstand 4.0 m (5.0 m bei Fassaden mit vorspringenden Gebäudeteilen). Grosser Grundabstand 8.0 m gegen Süden/Westen. Verzicht auf Attikageschoss bei Flachdach: AZ um max. Faktor 1.2 höher (Art. 14). Mehrlängenzuschlag bei Fassaden über 16 m: 1/6 der Mehrlänge bei Gesamthöhe unter 8 m, 1/3 bei über 8 m, höchstens bis zum 1.5-fachen Grundmass (Art. 15 Abs. 3)."
+  },
+  "K": {
+   "vg": 2, "dg": 2, "fh": 7.3, "ga_k": 4.5,
+   "artikel": "Art. 5", "seite": 5,
+   "beleg": "Neubauten dürfen höchstens 2 Vollgeschosse und 2 Dachgeschosse aufweisen. traufseitige Fassadenhöhe erfordert, beträgt dieselbe max. 7.3 m. Der allseitige Grenzabstand beträgt mind. 4.5 m.",
+   "hinweis": "Kernzone: keine Ausnützungsziffer, keine Gebäudelängenbeschränkung. Allseitiger Grenzabstand mind. 4.5 m, 3.5 m bei Fassaden ganz ohne vorspringende Gebäudeteile. Fassadenhöhe kann wegen bestehender Nachbargebäude geringer sein. Strenge Gestaltungsvorschriften (Art. 3–10)."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": []
+}

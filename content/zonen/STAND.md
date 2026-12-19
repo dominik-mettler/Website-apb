@@ -4,7 +4,7 @@ Erzeugt von `tools/zonen_stand.py`. Reihenfolge: apb-Orte und Nachbarn, Bezirke 
 
 Status: **geprüft** = Abstände/Längen aus BZO-Text mit Seitenbeleg (`tools/zonen_belege_pruefen.py`) und Stichprobe ok · **erfasst** = Kennwerte aus dem kantonalen Datensatz (Dichte, Geschosse, Höhen; keine Abstände/Längen) · **unsicher** = abweichende Werte im Datensatz oder Stichprobe ohne Treffer · **fehlt** = keine Dichte.
 
-Zählung: erfasst 31, fehlt 4, geprüft 117, unsicher 8
+Zählung: erfasst 30, fehlt 4, geprüft 119, unsicher 7
 
 | Gemeinde | Bezirk | Status | Daten | Wohnzonen mit Dichte | mit Abstand | unsicher | Stichprobe | Quelle | Laufend |
 |---|---|---|---|---|---|---|---|---|---|
@@ -154,13 +154,13 @@ Zählung: erfasst 31, fehlt 4, geprüft 117, unsicher 8
 | Dinhard | Winterthur | **geprüft** | kt+bzo | 3/4 | 4 | 0 | 2/2 | [Bauordnung Gemeinde Dinhard (Stand 20.01.2015)](https://oerebdocs.zh.ch/getDoc?docid=12394) | Teilrevision Nutzungsplanung (Festsetzung, 17.11.2025); Kant. Nutzungszonen/Stat. Waldgren |
 | Dägerlen | Winterthur | **geprüft** | kt+bzo | 2/3 | 3 | 0 | 2/2 | [Bauordnung Gemeinde Dägerlen (Stand 01.09.2017)](https://oerebdocs.zh.ch/getDoc?docid=11876) | Gesamtrevision Nutzungsplanung (Festsetzung, 17.12.2025); Genehmigung vom 9. Mai 2016 (Anp |
 | Dättlikon | Winterthur | **geprüft** | kt+bzo | 3/5 | 5 | 0 | 2/2 | [–](https://oerebdocs.zh.ch/getDoc?docid=16738) | Teilrevision Nutzungsplanung (Genehmigung, 3.7.2026) |
-| Elgg | Winterthur | **unsicher** | kt | 11/12 | 0 | 1 | 2/2 | [Bau- und Zonenordnung der Gemeinde Elgg (Stand 24.06.2023)](https://oerebdocs.zh.ch/getDoc?docid=12419) |  |
+| Elgg | Winterthur | **geprüft** | kt+bzo | 11/12 | 10 | 2 | 2/2 | [Bau- und Zonenordnung der Gemeinde Elgg (Stand 24.06.2023)](https://oerebdocs.zh.ch/getDoc?docid=12419) |  |
 | Ellikon an der Thur | Winterthur | **geprüft** | kt+bzo | 2/3 | 3 | 0 | 2/2 | [Bauordnung Gemeinde Ellikon an der Thur (Stand 13.02.2025)](https://oerebdocs.zh.ch/getDoc?docid=12445) |  |
 | Elsau | Winterthur | **geprüft** | kt+bzo | 5/7 | 5 | 2 | 2/2 | [Bauordnung Gemeinde Elsau (Stand 29.11.2025)](https://oerebdocs.zh.ch/getDoc?docid=5989) |  |
 | Hagenbuch | Winterthur | **geprüft** | kt+bzo | 3/5 | 5 | 1 | 2/2 | [Bau- und Zonenordnung der Gemeinde Hagenbuch (Stand 16.09.2026)](https://oerebdocs.zh.ch/getDoc?docid=12840) |  |
 | Hettlingen | Winterthur | **geprüft** | kt+bzo | 2/3 | 3 | 0 | 2/2 | [Bauordnung Gemeinde Hettlingen (Stand 01.09.2026)](https://oerebdocs.zh.ch/getDoc?docid=8232) |  |
 | Neftenbach | Winterthur | **geprüft** | kt+bzo | 6/6 | 6 | 0 | 2/2 | [Bauordnung Gemeinde Neftenbach (Stand 15.07.2021)](https://oerebdocs.zh.ch/getDoc?docid=8249) | Teilrevision BZO Mehrwertabgaben (öffentl. Auflage 05.12.2025 bis 03.02.2026) (Vorpruefung |
-| Pfungen | Winterthur | **erfasst** | kt | 11/11 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Pfungen (Stand 26.01.2018)](https://oerebdocs.zh.ch/getDoc?docid=8242) | Aufhebung Waldabstandslinie Gebiet Bruni (Festsetzung vom 3. Dezember 2026) (Festsetzung,  |
+| Pfungen | Winterthur | **geprüft** | kt+bzo | 11/11 | 9 | 0 | 2/2 | [Bauordnung Gemeinde Pfungen (Stand 26.01.2018)](https://oerebdocs.zh.ch/getDoc?docid=8242) | Aufhebung Waldabstandslinie Gebiet Bruni (Festsetzung vom 3. Dezember 2026) (Festsetzung,  |
 | Rickenbach (ZH) | Winterthur | **erfasst** | kt | 5/6 | 0 | 0 | 2/2 | [Bauordnung Rickenbach (Stand 09.05.2022)](https://oerebdocs.zh.ch/getDoc?docid=12266) | Gesamtrevision Nutzungsplanung (Festsetzung, 18.9.2025) |
 | Schlatt (ZH) | Winterthur | **erfasst** | kt | 2/4 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Schlatt (Stand 09.08.2025)](https://oerebdocs.zh.ch/getDoc?docid=12393) |  |
 | Seuzach | Winterthur | **erfasst** | kt | 7/8 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Seuzach (Stand 01. August 2025)](https://oerebdocs.zh.ch/getDoc?docid=6108) | Gesamtrevision Nutzungsplanung (Festsetzung, 3.11.2025); Kant. Nutzungszonen / Stat. Waldg |

@@ -1,0 +1,144 @@
+{
+ "bfs": 223,
+ "name": "Neftenbach",
+ "modus": "ergaenzen",
+ "docid": 8249,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=8249",
+ "stand": "Bau- und Zonenordnung 2020 Neftenbach, Stand 15.7.2021 (in Kraft, inkl. Teilrevision Nutzungsplanung 2021); neues Recht (Fassadenhöhe)",
+ "artikel": "Art. 12",
+ "grosser_abstand": "gilt für die Hauptwohnseite (Art. 17)",
+ "areal": "",
+ "gewerbe_bonus": "",
+ "laufend": "Teilrevision BZO Mehrwertabgaben, öffentliche Auflage 5.12.2025–3.2.2026 (docid 17433) – nicht übernommen",
+ "zonen": {
+  "W2/25": {
+   "artikel": "Art. 12",
+   "seite": [
+    8,
+    9
+   ],
+   "beleg": "Zone W2/25 W2/30 W2/40 WG2/45 W3/60: Vollgeschosse 2 2 2 2 3; Dachgeschosse 1 1 2 2 2; Ausnützungsziffer 25 % 30 % 40 % 45 % 60 %; Fassadenhöhe 8.1 8.1 8.1 8.1 11.4; kleiner Grundabstand 4 4 5 5 5; grosser Grundabstand 8; Mehrlängenzuschlag 1/4; Gebäudelänge 20 m 25 m 40 m 40 m 40 m | Art. 18: Bei Fassaden von mehr als 16 m Länge ist der Grundabstand um einen Viertel der Mehrlänge, jedoch höchstens um 5 m zu erhöhen.",
+   "hinweis": "Fassadenhöhe giebelseitig: Zuschlag um die Höhe aus 45° Dachneigung, höchstens 7 m; bei Flachdach mit Attikageschoss +3.3 m auf fassadenbündigen Seiten (Art. 12). Grosser Grundabstand gilt für die Hauptwohnseite, sonst kleiner (Art. 17). Mehrlängenzuschlag 1/4 der Mehrlänge ab 16 m Fassadenlänge, max. 5 m (Art. 18). Terrassenhäuser in bezeichneten Hanglagen mit eigenen Massen (Art. 15).",
+   "az": 0.25,
+   "vg": 2,
+   "dg": 1,
+   "attika": 1,
+   "fh": 8.1,
+   "laenge": 20,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 5
+  },
+  "W2/30": {
+   "artikel": "Art. 12",
+   "seite": [
+    8,
+    9
+   ],
+   "beleg": "Zone W2/25 W2/30 W2/40 WG2/45 W3/60: Vollgeschosse 2 2 2 2 3; Dachgeschosse 1 1 2 2 2; Ausnützungsziffer 25 % 30 % 40 % 45 % 60 %; Fassadenhöhe 8.1 8.1 8.1 8.1 11.4; kleiner Grundabstand 4 4 5 5 5; grosser Grundabstand 8; Mehrlängenzuschlag 1/4; Gebäudelänge 20 m 25 m 40 m 40 m 40 m | Art. 18: Bei Fassaden von mehr als 16 m Länge ist der Grundabstand um einen Viertel der Mehrlänge, jedoch höchstens um 5 m zu erhöhen.",
+   "hinweis": "Fassadenhöhe giebelseitig: Zuschlag um die Höhe aus 45° Dachneigung, höchstens 7 m; bei Flachdach mit Attikageschoss +3.3 m auf fassadenbündigen Seiten (Art. 12). Grosser Grundabstand gilt für die Hauptwohnseite, sonst kleiner (Art. 17). Mehrlängenzuschlag 1/4 der Mehrlänge ab 16 m Fassadenlänge, max. 5 m (Art. 18). Terrassenhäuser in bezeichneten Hanglagen mit eigenen Massen (Art. 15).",
+   "az": 0.3,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "attika": 1,
+   "fh": 8.1,
+   "laenge": 25,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 5
+  },
+  "W2/40": {
+   "artikel": "Art. 12",
+   "seite": [
+    8,
+    9
+   ],
+   "beleg": "Zone W2/25 W2/30 W2/40 WG2/45 W3/60: Vollgeschosse 2 2 2 2 3; Dachgeschosse 1 1 2 2 2; Ausnützungsziffer 25 % 30 % 40 % 45 % 60 %; Fassadenhöhe 8.1 8.1 8.1 8.1 11.4; kleiner Grundabstand 4 4 5 5 5; grosser Grundabstand 8; Mehrlängenzuschlag 1/4; Gebäudelänge 20 m 25 m 40 m 40 m 40 m | Art. 18: Bei Fassaden von mehr als 16 m Länge ist der Grundabstand um einen Viertel der Mehrlänge, jedoch höchstens um 5 m zu erhöhen.",
+   "hinweis": "Fassadenhöhe giebelseitig: Zuschlag um die Höhe aus 45° Dachneigung, höchstens 7 m; bei Flachdach mit Attikageschoss +3.3 m auf fassadenbündigen Seiten (Art. 12). Grosser Grundabstand gilt für die Hauptwohnseite, sonst kleiner (Art. 17). Mehrlängenzuschlag 1/4 der Mehrlänge ab 16 m Fassadenlänge, max. 5 m (Art. 18). Terrassenhäuser in bezeichneten Hanglagen mit eigenen Massen (Art. 15).",
+   "az": 0.4,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "attika": 1,
+   "fh": 8.1,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 5
+  },
+  "W3/60": {
+   "artikel": "Art. 12",
+   "seite": [
+    8,
+    9
+   ],
+   "beleg": "Zone W2/25 W2/30 W2/40 WG2/45 W3/60: Vollgeschosse 2 2 2 2 3; Dachgeschosse 1 1 2 2 2; Ausnützungsziffer 25 % 30 % 40 % 45 % 60 %; Fassadenhöhe 8.1 8.1 8.1 8.1 11.4; kleiner Grundabstand 4 4 5 5 5; grosser Grundabstand 8; Mehrlängenzuschlag 1/4; Gebäudelänge 20 m 25 m 40 m 40 m 40 m | Art. 18: Bei Fassaden von mehr als 16 m Länge ist der Grundabstand um einen Viertel der Mehrlänge, jedoch höchstens um 5 m zu erhöhen.",
+   "hinweis": "Fassadenhöhe giebelseitig: Zuschlag um die Höhe aus 45° Dachneigung, höchstens 7 m; bei Flachdach mit Attikageschoss +3.3 m auf fassadenbündigen Seiten (Art. 12). Grosser Grundabstand gilt für die Hauptwohnseite, sonst kleiner (Art. 17). Mehrlängenzuschlag 1/4 der Mehrlänge ab 16 m Fassadenlänge, max. 5 m (Art. 18). Terrassenhäuser in bezeichneten Hanglagen mit eigenen Massen (Art. 15).",
+   "az": 0.6,
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "attika": 1,
+   "fh": 11.4,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 5
+  },
+  "WG2/45": {
+   "artikel": "Art. 12",
+   "seite": [
+    8,
+    9
+   ],
+   "beleg": "Zone W2/25 W2/30 W2/40 WG2/45 W3/60: Vollgeschosse 2 2 2 2 3; Dachgeschosse 1 1 2 2 2; Ausnützungsziffer 25 % 30 % 40 % 45 % 60 %; Fassadenhöhe 8.1 8.1 8.1 8.1 11.4; kleiner Grundabstand 4 4 5 5 5; grosser Grundabstand 8; Mehrlängenzuschlag 1/4; Gebäudelänge 20 m 25 m 40 m 40 m 40 m | Art. 18: Bei Fassaden von mehr als 16 m Länge ist der Grundabstand um einen Viertel der Mehrlänge, jedoch höchstens um 5 m zu erhöhen.",
+   "hinweis": "Fassadenhöhe giebelseitig: Zuschlag um die Höhe aus 45° Dachneigung, höchstens 7 m; bei Flachdach mit Attikageschoss +3.3 m auf fassadenbündigen Seiten (Art. 12). Grosser Grundabstand gilt für die Hauptwohnseite, sonst kleiner (Art. 17). Mehrlängenzuschlag 1/4 der Mehrlänge ab 16 m Fassadenlänge, max. 5 m (Art. 18). Terrassenhäuser in bezeichneten Hanglagen mit eigenen Massen (Art. 15).",
+   "az": 0.45,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "attika": 1,
+   "fh": 8.1,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 5,
+   "gewerbe": true
+  },
+  "K": {
+   "az": 0.45,
+   "vg": 2,
+   "dg": 2,
+   "fh": 7.5,
+   "laenge": 40,
+   "ga_k": 5,
+   "artikel": "Art. 5",
+   "seite": 4,
+   "beleg": "Für die Neubauten gelten folgende Grundmasse: Vollgeschosse max. 2 Dachgeschosse max. 2 Fassadenhöhe max. 7.5 m (traufseitig) Ausnützungsziffer max. 45% Grundabstand min. 5.0 m Gebäudelänge max. 40.0 m",
+   "hinweis": "Gilt für Neubauten; bestehende Gebäude dürfen in den alten Ausmassen um- oder wiederaufgebaut werden, ohne Ausnützungsziffer (Art. 5 Abs. 1). Giebelseitig erhöht sich die Fassadenhöhe um die Höhe aus 45° Dachneigung, höchstens 7 m. Zweites Dachgeschoss nur soweit belichtbar (Art. 7). Kernzonenplan und Gestaltungsvorschriften beachten (Art. 4–11)."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": []
+}

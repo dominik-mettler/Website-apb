@@ -1,0 +1,211 @@
+{
+ "bfs": 224,
+ "name": "Pfungen",
+ "modus": "ergaenzen",
+ "docid": 8242,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=8242",
+ "stand": "Bau- und Zonenordnung Pfungen, Stand 26.1.2018 (in Kraft, inkl. Revision Bahnhof: Z und WG 3.0); altes Recht (Gebäudehöhe). PDF ohne Textlayer, Seiten visuell geprüft. Teilrevision Vorbruggen 2018 betrifft nur den Zonenplan.",
+ "artikel": "Art. 4.1",
+ "grosser_abstand": "gilt vor der am meisten gegen Süden orientierten längeren Fassade (Art. 4.4 Abs. 1)",
+ "areal": "",
+ "gewerbe_bonus": "Bei dauernder gewerblicher Nutzung des Erdgeschosses höhere Gebäudehöhe: WG 2.0 8.1 m, WG 2.4 11.4 m, WG 3.0 14.7 m (Fussnote Art. 4.1)",
+ "laufend": "BZO-Revision, öffentliche Auflage 2.10.–1.12.2026 (docid 17963); Teilrevision BZO MWA, Festsetzung 3.12.2026 (docid 17807); Aufhebung Waldabstandslinie Bruni (docid 17808) – nicht übernommen",
+ "zonen": {
+  "W 1.1": {
+   "bmz": 1.1,
+   "gh": 6.0,
+   "firsthoehe": 5.0,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 8,
+   "mlz": [
+    0.3333,
+    15
+   ],
+   "mlz_max": 3,
+   "artikel": "Art. 4.1",
+   "seite": [
+    14,
+    15
+   ],
+   "beleg_bild": true,
+   "beleg": "Grundmasse Wohnzonen: W 1.1 | Wa 1.3 | Wb 1.3 | W 1.6 | WG 2.0 | W 2.4 | WG 2.4 | WG 3.0; Gebäudehöhe 6.0 6.0 7.5 7.5 7.5 10.5 10.5 13.5; Firsthöhe 5.0 5.0 7.0 7.0 7.0 7.0 7.0 5.0; BMZ Hauptgebäude 1.1 1.3 1.3 1.6 2.0 2.4 2.4 3.0; kleiner Grundabstand 5.0 5.0 5.0 5.0 5.0 5.0 4.0 4.0; grosser 8.0 8.0 8.0 10.0 10.0 12.0 8.0 8.0; Gebäudelänge 30 30 30 40 40 50 50 60; Gesamtlänge 30 40 40 50 50 50 50 60 | Art. 4.4 Abs. 3: Gegenüber Fassaden von mehr als 15,00 m Länge ist der Grundabstand um 1/3 der Mehrlänge, höchstens jedoch um 3,00 m zu erhöhen.",
+   "hinweis": "Gebäudehöhe nach altem Recht (kein Fassadenhöhen-System). Grosser Grundabstand vor der am meisten gegen Süden orientierten Längsfassade, sonst kleiner (Art. 4.4). Geschosszahl frei innerhalb der Gebäude- und Firsthöhe (Art. 4.3). Nur Schrägdächer, ausser im bezeichneten Gebiet (Art. 4.5). Mehrlängenzuschlag: 1/3 der Mehrlänge bei Fassaden über 15 m, max. 3 m. "
+  },
+  "Wa 1.3": {
+   "bmz": 1.3,
+   "gh": 6.0,
+   "firsthoehe": 5.0,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 8,
+   "mlz": [
+    0.3333,
+    15
+   ],
+   "mlz_max": 3,
+   "artikel": "Art. 4.1",
+   "seite": [
+    14,
+    15
+   ],
+   "beleg_bild": true,
+   "beleg": "Grundmasse Wohnzonen: W 1.1 | Wa 1.3 | Wb 1.3 | W 1.6 | WG 2.0 | W 2.4 | WG 2.4 | WG 3.0; Gebäudehöhe 6.0 6.0 7.5 7.5 7.5 10.5 10.5 13.5; Firsthöhe 5.0 5.0 7.0 7.0 7.0 7.0 7.0 5.0; BMZ Hauptgebäude 1.1 1.3 1.3 1.6 2.0 2.4 2.4 3.0; kleiner Grundabstand 5.0 5.0 5.0 5.0 5.0 5.0 4.0 4.0; grosser 8.0 8.0 8.0 10.0 10.0 12.0 8.0 8.0; Gebäudelänge 30 30 30 40 40 50 50 60; Gesamtlänge 30 40 40 50 50 50 50 60 | Art. 4.4 Abs. 3: Gegenüber Fassaden von mehr als 15,00 m Länge ist der Grundabstand um 1/3 der Mehrlänge, höchstens jedoch um 3,00 m zu erhöhen.",
+   "hinweis": "Gebäudehöhe nach altem Recht (kein Fassadenhöhen-System). Grosser Grundabstand vor der am meisten gegen Süden orientierten Längsfassade, sonst kleiner (Art. 4.4). Geschosszahl frei innerhalb der Gebäude- und Firsthöhe (Art. 4.3). Nur Schrägdächer, ausser im bezeichneten Gebiet (Art. 4.5). Mehrlängenzuschlag: 1/3 der Mehrlänge bei Fassaden über 15 m, max. 3 m. Schrägdach nur 20–50° alter Teilung (Art. 4.5 Abs. 2). "
+  },
+  "Wb 1.3": {
+   "bmz": 1.3,
+   "gh": 7.5,
+   "firsthoehe": 7.0,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 8,
+   "mlz": [
+    0.3333,
+    15
+   ],
+   "mlz_max": 3,
+   "artikel": "Art. 4.1",
+   "seite": [
+    14,
+    15
+   ],
+   "beleg_bild": true,
+   "beleg": "Grundmasse Wohnzonen: W 1.1 | Wa 1.3 | Wb 1.3 | W 1.6 | WG 2.0 | W 2.4 | WG 2.4 | WG 3.0; Gebäudehöhe 6.0 6.0 7.5 7.5 7.5 10.5 10.5 13.5; Firsthöhe 5.0 5.0 7.0 7.0 7.0 7.0 7.0 5.0; BMZ Hauptgebäude 1.1 1.3 1.3 1.6 2.0 2.4 2.4 3.0; kleiner Grundabstand 5.0 5.0 5.0 5.0 5.0 5.0 4.0 4.0; grosser 8.0 8.0 8.0 10.0 10.0 12.0 8.0 8.0; Gebäudelänge 30 30 30 40 40 50 50 60; Gesamtlänge 30 40 40 50 50 50 50 60 | Art. 4.4 Abs. 3: Gegenüber Fassaden von mehr als 15,00 m Länge ist der Grundabstand um 1/3 der Mehrlänge, höchstens jedoch um 3,00 m zu erhöhen.",
+   "hinweis": "Gebäudehöhe nach altem Recht (kein Fassadenhöhen-System). Grosser Grundabstand vor der am meisten gegen Süden orientierten Längsfassade, sonst kleiner (Art. 4.4). Geschosszahl frei innerhalb der Gebäude- und Firsthöhe (Art. 4.3). Nur Schrägdächer, ausser im bezeichneten Gebiet (Art. 4.5). Mehrlängenzuschlag: 1/3 der Mehrlänge bei Fassaden über 15 m, max. 3 m. "
+  },
+  "W 1.6": {
+   "bmz": 1.6,
+   "gh": 7.5,
+   "firsthoehe": 7.0,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.3333,
+    15
+   ],
+   "mlz_max": 3,
+   "artikel": "Art. 4.1",
+   "seite": [
+    14,
+    15
+   ],
+   "beleg_bild": true,
+   "beleg": "Grundmasse Wohnzonen: W 1.1 | Wa 1.3 | Wb 1.3 | W 1.6 | WG 2.0 | W 2.4 | WG 2.4 | WG 3.0; Gebäudehöhe 6.0 6.0 7.5 7.5 7.5 10.5 10.5 13.5; Firsthöhe 5.0 5.0 7.0 7.0 7.0 7.0 7.0 5.0; BMZ Hauptgebäude 1.1 1.3 1.3 1.6 2.0 2.4 2.4 3.0; kleiner Grundabstand 5.0 5.0 5.0 5.0 5.0 5.0 4.0 4.0; grosser 8.0 8.0 8.0 10.0 10.0 12.0 8.0 8.0; Gebäudelänge 30 30 30 40 40 50 50 60; Gesamtlänge 30 40 40 50 50 50 50 60 | Art. 4.4 Abs. 3: Gegenüber Fassaden von mehr als 15,00 m Länge ist der Grundabstand um 1/3 der Mehrlänge, höchstens jedoch um 3,00 m zu erhöhen.",
+   "hinweis": "Gebäudehöhe nach altem Recht (kein Fassadenhöhen-System). Grosser Grundabstand vor der am meisten gegen Süden orientierten Längsfassade, sonst kleiner (Art. 4.4). Geschosszahl frei innerhalb der Gebäude- und Firsthöhe (Art. 4.3). Nur Schrägdächer, ausser im bezeichneten Gebiet (Art. 4.5). Mehrlängenzuschlag: 1/3 der Mehrlänge bei Fassaden über 15 m, max. 3 m. "
+  },
+  "WG 2.0": {
+   "bmz": 2.0,
+   "gh": 7.5,
+   "firsthoehe": 7.0,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.3333,
+    15
+   ],
+   "mlz_max": 3,
+   "gewerbe": true,
+   "artikel": "Art. 4.1",
+   "seite": [
+    14,
+    15
+   ],
+   "beleg_bild": true,
+   "beleg": "Grundmasse Wohnzonen: W 1.1 | Wa 1.3 | Wb 1.3 | W 1.6 | WG 2.0 | W 2.4 | WG 2.4 | WG 3.0; Gebäudehöhe 6.0 6.0 7.5 7.5 7.5 10.5 10.5 13.5; Firsthöhe 5.0 5.0 7.0 7.0 7.0 7.0 7.0 5.0; BMZ Hauptgebäude 1.1 1.3 1.3 1.6 2.0 2.4 2.4 3.0; kleiner Grundabstand 5.0 5.0 5.0 5.0 5.0 5.0 4.0 4.0; grosser 8.0 8.0 8.0 10.0 10.0 12.0 8.0 8.0; Gebäudelänge 30 30 30 40 40 50 50 60; Gesamtlänge 30 40 40 50 50 50 50 60 | Art. 4.4 Abs. 3: Gegenüber Fassaden von mehr als 15,00 m Länge ist der Grundabstand um 1/3 der Mehrlänge, höchstens jedoch um 3,00 m zu erhöhen.",
+   "hinweis": "Gebäudehöhe nach altem Recht (kein Fassadenhöhen-System). Grosser Grundabstand vor der am meisten gegen Süden orientierten Längsfassade, sonst kleiner (Art. 4.4). Geschosszahl frei innerhalb der Gebäude- und Firsthöhe (Art. 4.3). Nur Schrägdächer, ausser im bezeichneten Gebiet (Art. 4.5). Mehrlängenzuschlag: 1/3 der Mehrlänge bei Fassaden über 15 m, max. 3 m. Bei dauernder gewerblicher Nutzung des Erdgeschosses beträgt die max. Gebäudehöhe 8.1 m. "
+  },
+  "W 2.4": {
+   "bmz": 2.4,
+   "gh": 10.5,
+   "firsthoehe": 7.0,
+   "laenge": 50,
+   "ga_k": 5,
+   "ga_g": 12,
+   "mlz": [
+    0.3333,
+    15
+   ],
+   "mlz_max": 3,
+   "artikel": "Art. 4.1",
+   "seite": [
+    14,
+    15
+   ],
+   "beleg_bild": true,
+   "beleg": "Grundmasse Wohnzonen: W 1.1 | Wa 1.3 | Wb 1.3 | W 1.6 | WG 2.0 | W 2.4 | WG 2.4 | WG 3.0; Gebäudehöhe 6.0 6.0 7.5 7.5 7.5 10.5 10.5 13.5; Firsthöhe 5.0 5.0 7.0 7.0 7.0 7.0 7.0 5.0; BMZ Hauptgebäude 1.1 1.3 1.3 1.6 2.0 2.4 2.4 3.0; kleiner Grundabstand 5.0 5.0 5.0 5.0 5.0 5.0 4.0 4.0; grosser 8.0 8.0 8.0 10.0 10.0 12.0 8.0 8.0; Gebäudelänge 30 30 30 40 40 50 50 60; Gesamtlänge 30 40 40 50 50 50 50 60 | Art. 4.4 Abs. 3: Gegenüber Fassaden von mehr als 15,00 m Länge ist der Grundabstand um 1/3 der Mehrlänge, höchstens jedoch um 3,00 m zu erhöhen.",
+   "hinweis": "Gebäudehöhe nach altem Recht (kein Fassadenhöhen-System). Grosser Grundabstand vor der am meisten gegen Süden orientierten Längsfassade, sonst kleiner (Art. 4.4). Geschosszahl frei innerhalb der Gebäude- und Firsthöhe (Art. 4.3). Nur Schrägdächer, ausser im bezeichneten Gebiet (Art. 4.5). Mehrlängenzuschlag: 1/3 der Mehrlänge bei Fassaden über 15 m, max. 3 m. "
+  },
+  "WG 2.4": {
+   "bmz": 2.4,
+   "gh": 10.5,
+   "firsthoehe": 7.0,
+   "laenge": 50,
+   "ga_k": 4,
+   "ga_g": 8,
+   "gewerbe": true,
+   "artikel": "Art. 4.1",
+   "seite": 14,
+   "beleg_bild": true,
+   "beleg": "Grundmasse Wohnzonen: W 1.1 | Wa 1.3 | Wb 1.3 | W 1.6 | WG 2.0 | W 2.4 | WG 2.4 | WG 3.0; Gebäudehöhe 6.0 6.0 7.5 7.5 7.5 10.5 10.5 13.5; Firsthöhe 5.0 5.0 7.0 7.0 7.0 7.0 7.0 5.0; BMZ Hauptgebäude 1.1 1.3 1.3 1.6 2.0 2.4 2.4 3.0; kleiner Grundabstand 5.0 5.0 5.0 5.0 5.0 5.0 4.0 4.0; grosser 8.0 8.0 8.0 10.0 10.0 12.0 8.0 8.0; Gebäudelänge 30 30 30 40 40 50 50 60; Gesamtlänge 30 40 40 50 50 50 50 60",
+   "hinweis": "Gebäudehöhe nach altem Recht (kein Fassadenhöhen-System). Grosser Grundabstand vor der am meisten gegen Süden orientierten Längsfassade, sonst kleiner (Art. 4.4). Geschosszahl frei innerhalb der Gebäude- und Firsthöhe (Art. 4.3). Nur Schrägdächer, ausser im bezeichneten Gebiet (Art. 4.5). Bei dauernder gewerblicher Nutzung des Erdgeschosses beträgt die max. Gebäudehöhe 11.4 m. Im Gebiet Dorfstrasse/Breiteackerstrasse gilt 11.4 m auch bei reiner Wohnnutzung und kein Mehrlängenzuschlag (abweichend, deshalb hier nicht erfasst). "
+  },
+  "WG 3.0": {
+   "bmz": 3.0,
+   "gh": 13.5,
+   "firsthoehe": 5.0,
+   "laenge": 60,
+   "ga_k": 4,
+   "ga_g": 8,
+   "gewerbe": true,
+   "artikel": "Art. 4.1",
+   "seite": 14,
+   "beleg_bild": true,
+   "beleg": "Grundmasse Wohnzonen: W 1.1 | Wa 1.3 | Wb 1.3 | W 1.6 | WG 2.0 | W 2.4 | WG 2.4 | WG 3.0; Gebäudehöhe 6.0 6.0 7.5 7.5 7.5 10.5 10.5 13.5; Firsthöhe 5.0 5.0 7.0 7.0 7.0 7.0 7.0 5.0; BMZ Hauptgebäude 1.1 1.3 1.3 1.6 2.0 2.4 2.4 3.0; kleiner Grundabstand 5.0 5.0 5.0 5.0 5.0 5.0 4.0 4.0; grosser 8.0 8.0 8.0 10.0 10.0 12.0 8.0 8.0; Gebäudelänge 30 30 30 40 40 50 50 60; Gesamtlänge 30 40 40 50 50 50 50 60",
+   "hinweis": "Gebäudehöhe nach altem Recht (kein Fassadenhöhen-System). Grosser Grundabstand vor der am meisten gegen Süden orientierten Längsfassade, sonst kleiner (Art. 4.4). Geschosszahl frei innerhalb der Gebäude- und Firsthöhe (Art. 4.3). Nur Schrägdächer, ausser im bezeichneten Gebiet (Art. 4.5). Bei dauernder gewerblicher Nutzung des Erdgeschosses beträgt die max. Gebäudehöhe 14.7 m. Mehrlängenzuschlag gilt in dieser Zone nicht. Bei Neubauten mind. 80 % der max. Ausnützung zu realisieren. "
+  },
+  "Z": {
+   "bmz": 4.0,
+   "gh": 15.4,
+   "firsthoehe": 3.0,
+   "laenge": 60,
+   "ga_k": 4,
+   "ga_g": 8,
+   "artikel": "Art. 3.1",
+   "seite": 12,
+   "beleg_bild": true,
+   "beleg": "Zentrumszonen Grundmasse: Gebäudehöhe max. 15,40 m; Firsthöhe 3,00 m; Baumassenziffer Hauptgebäude 4.0 m3/m2; kleiner Grundabstand 4,00 m; grosser 8,00 m; Gebäudelänge 60,00 m; Gesamtlänge 70,00 m",
+   "hinweis": "Gebäudehöhe nach altem Recht. Gesamtlänge max. 70 m. Bei Neubauten mind. 80 % der max. Ausnützung zu realisieren. Grosser Grundabstand vor der am meisten gegen Süden orientierten Längsfassade (Art. 3.4). Geschosszahl frei (Art. 3.3). Kein Mehrlängenzuschlag im Text der Zone geregelt."
+  },
+  "KA": {
+   "bmz": 2.0,
+   "vg": 2,
+   "dg": 1,
+   "gh": 6.5,
+   "firsthoehe": 7.0,
+   "laenge": 50,
+   "artikel": "Art. 2.4",
+   "seite": 8,
+   "beleg_bild": true,
+   "beleg": "Neubauten Grundmasse KA | KB: Vollgeschosse 2 2; Dachgeschosse 1 1; Baumassenziffer Hauptgebäude 2,0 m3/m2; Gebäudehöhe 6,50 m | 7,50 m; Firsthöhe 7,00 m; Gebäudelänge / Gesamtlänge 50,00 m",
+   "hinweis": "Gebäudehöhe nach altem Recht. Hauptgebäude nur in den Baubereichen des Kernzonenplans; Ersatzbauten dürfen in den Ausmassen des Altbaus erstellt werden (Art. 2.3). Kein Grundabstand in der Kernzone festgelegt; gegenüber Nachbargrundstücken bei Baubereichen über mehrere Grundstücke 3.5 m (Art. 2.3 Abs. 3). Gestaltungsvorschriften (Art. 2.1–2.11) beachten."
+  },
+  "KB": {
+   "bmz": 2.0,
+   "vg": 2,
+   "dg": 1,
+   "gh": 7.5,
+   "firsthoehe": 7.0,
+   "laenge": 50,
+   "artikel": "Art. 2.4",
+   "seite": 8,
+   "beleg_bild": true,
+   "beleg": "Neubauten Grundmasse KA | KB: Vollgeschosse 2 2; Dachgeschosse 1 1; Baumassenziffer Hauptgebäude 2,0 m3/m2; Gebäudehöhe 6,50 m | 7,50 m; Firsthöhe 7,00 m; Gebäudelänge / Gesamtlänge 50,00 m",
+   "hinweis": "Gebäudehöhe nach altem Recht. Hauptgebäude nur in den Baubereichen des Kernzonenplans; Ersatzbauten dürfen in den Ausmassen des Altbaus erstellt werden (Art. 2.3). Kein Grundabstand in der Kernzone festgelegt; gegenüber Nachbargrundstücken bei Baubereichen über mehrere Grundstücke 3.5 m (Art. 2.3 Abs. 3). Gestaltungsvorschriften (Art. 2.1–2.11) beachten."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": []
+}

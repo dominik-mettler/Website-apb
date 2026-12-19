@@ -1,0 +1,80 @@
+{
+ "bfs": 216,
+ "name": "Dinhard (ZH)",
+ "modus": "ergaenzen",
+ "docid": 12394,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=12394",
+ "stand": "Bauordnung Gemeinde Dinhard (Stand 20.01.2015, in Kraft); altes Recht (Gebäudehöhe). Keine jüngere Revision in Kraft.",
+ "artikel": "Art. 33",
+ "grosser_abstand": "gilt vor der Hauptwohnseite, in der Regel vor der längeren, am meisten nach Süden gerichteten Gebäudeseite (Art. 42)",
+ "areal": "Art. 49: Arealüberbauung in allen Wohnzonen; Arealfläche mind. 2'000 m²; Nutzungsziffer max. +10 %; zonengemässe Grenzabstände gegenüber Nachbarparzellen",
+ "gewerbe_bonus": "",
+ "laufend": "Teilrevision Nutzungsplanung (IVHB, Fassadenhöhen), von der Gemeindeversammlung am 17.11.2025 festgesetzt (docid 17022), Genehmigung nicht belegt – nicht übernommen. Vorgesehen u. a.: Fassadenhöhe traufseitig W1 4.8 m / W2, WG2 7.8 m / K 8.1 m; giebelseitig W1 11.8 m / W2, WG2 14.8 m / K 15.1 m. Dazu kantonale Nutzungszonen/Waldgrenzen (öffentliche Auflage 2025, docid 17327).",
+ "zonen": {
+  "W1": {
+   "uez": 0.3,
+   "vg": 1,
+   "dg": 1,
+   "ug": 1,
+   "laenge": 25,
+   "ga_k": 4,
+   "ga_g": 7,
+   "artikel": "Art. 33, 42",
+   "seite": [
+    10,
+    12
+   ],
+   "beleg": "Art. 33 Grundmasse: Überbauungsziffer max. 30%; Vollgeschoss max. 1; Anrechenbare Dachgeschosse 1; Anrechenbare Untergeschosse 1; Gebäudelänge max. 25.00 m; grosser Grundabstand mind. 7.00 m; kleiner Grundabstand mind. 4.00 m",
+   "hinweis": "Die BZO nennt für die Wohnzonen keine Gebäudehöhe und keinen Mehrlängenzuschlag. Grosser Grundabstand vor der Hauptwohnseite, in der Regel gegen Süden (Art. 42). Besondere Gebäude: 2.0 m Abstand."
+  },
+  "W2": {
+   "uez": 0.3,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 7,
+   "artikel": "Art. 33, 42",
+   "seite": [
+    10,
+    12
+   ],
+   "beleg": "Art. 33 Grundmasse: Überbauungsziffer max. 30%; Vollgeschoss max. 2; Anrechenbare Dachgeschosse 2; Anrechenbare Untergeschosse 1; Gebäudelänge max. 30.00 m; grosser Grundabstand mind. 7.00 m; kleiner Grundabstand mind. 4.00 m",
+   "hinweis": "Die BZO nennt für die Wohnzonen keine Gebäudehöhe und keinen Mehrlängenzuschlag. Grosser Grundabstand vor der Hauptwohnseite, in der Regel gegen Süden (Art. 42). Besondere Gebäude: 2.0 m Abstand."
+  },
+  "WG2": {
+   "uez": 0.3,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 7,
+   "artikel": "Art. 33, 42",
+   "seite": [
+    10,
+    12
+   ],
+   "beleg": "Art. 33 Grundmasse: Überbauungsziffer max. 30%; Vollgeschoss max. 2; Anrechenbare Dachgeschosse 2; Anrechenbare Untergeschosse 1; Gebäudelänge max. 30.00 m; grosser Grundabstand mind. 7.00 m; kleiner Grundabstand mind. 4.00 m",
+   "hinweis": "Die BZO nennt für die Wohnzonen keine Gebäudehöhe und keinen Mehrlängenzuschlag. Grosser Grundabstand vor der Hauptwohnseite, in der Regel gegen Süden (Art. 42). Besondere Gebäude: 2.0 m Abstand.",
+   "gewerbe": true
+  },
+  "K": {
+   "vg": 2,
+   "dg": 2,
+   "gh": 8.1,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "artikel": "Art. 12, 13",
+   "seite": 6,
+   "beleg": "Art. 12: allseitig ein minimaler Grenzabstand von 3.50 m. Art. 13: a) Vollgeschosse max. 2 b) Anrechenbare Dachgeschosse max. 2 c) Gebäudelänge max. 30.00 m d) Gebäudehöhe max. 8.10 m",
+   "hinweis": "Altes Recht (Gebäudehöhe 8.1 m, in Hanglagen Ausnahmen bei guter Einordnung). Grenzabstand 3.5 m nur, wenn im Kernzonenplan keine anderen Masse, Fassadenrichtungen oder Freiräume eingetragen sind. Freiraumflächen: keine Hauptbauten."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Ob die Teilrevision 2025 inzwischen genehmigt/in Kraft ist, ist nicht geprüft; dann gälten Fassadenhöhen statt Gebäudehöhe.",
+  "Wohnzonen: BZO enthält keine Höhenvorschrift und keinen Mehrlängenzuschlag – es gelten die PBG-Vorgaben."
+ ]
+}

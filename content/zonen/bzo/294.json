@@ -1,0 +1,181 @@
+{
+ "bfs": 294,
+ "name": "Elgg (ZH)",
+ "modus": "ergaenzen",
+ "docid": 12419,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=12419",
+ "stand": "Bau- und Zonenordnung Elgg, Stand 23./24.6.2023 (in Kraft, inkl. Revision Nutzungsplanung vom 17.3.2023); neues Recht (Fassadenhöhe).",
+ "artikel": "Art. 47",
+ "grosser_abstand": "nicht näher definiert; Werte je Zone in der Grundmasse-Tabelle",
+ "areal": "Art. 59/60: Arealüberbauung in W2C (ab 4000 m²) sowie W3, WG3, GW3 (ab 8000 m²); Ausnützungsziffer +1/10; Gebäudelängen +1/5 bei guter Gliederung; in W2C ein Vollgeschoss mehr",
+ "gewerbe_bonus": "Kll: AZ 60 % bei dauernd gewerblicher Mehrfläche (Art. 20); WG3: AZ 66 % (Art. 52)",
+ "laufend": "",
+ "zonen": {
+  "Kl": {
+   "vg": 2,
+   "dg": 2,
+   "fh": 7.0,
+   "artikel": "Art. 8",
+   "seite": 7,
+   "beleg": "Art. 8 Grundmasse: Vollgeschosse max. 2; Dachgeschosse max. 2; Untergeschosse; ein anrechenbares Untergeschoss; Traufseitige Fassadenhöhe 7.0 m; bei Geschosszahl von 3 Geschossen ... auf 10.2 m",
+   "hinweis": "Neubauten auf die roten Baubegrenzungslinien des Ergänzungsplans «Ortskern Elgg»; wo keine besteht, Strassenabstand 1.5 m; Grenzbau zu Nachbarn zugelassen. Keine Ausnützungsziffer, keine Gebäudelänge. Traufseitige Fassadenhöhe 7.0 m (10.2 m bei im Plan bezeichneten 3-geschossigen Gebäuden). Ein anrechenbares Untergeschoss nur als Sockelgeschoss unter Bedingungen."
+  },
+  "Kll": {
+   "az": 0.5,
+   "vg": 2,
+   "dg": 2,
+   "fh": 8.1,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 8,
+   "artikel": "Art. 20",
+   "seite": [
+    13,
+    14
+   ],
+   "beleg": "Art. 20: Ausnützungsziffer max. 50 %; erhöht sich auf 60 %; Vollgeschosse max. 2; Dachgeschosse max. 2; kleiner Grundabstand min. 4.0 m; grosser Grundabstand min. 8.0 m; traufseitige Fassadenhöhe 8.1 m; Gebäudelänge max. 30.0 m; geschlossene Bauweise bis zur Gesamtlänge von 35.0 m",
+   "hinweis": "Ausnützung 60 %, wenn die Mehrfläche dauernd gewerblich genutzt wird. Anrechenbares Untergeschoss nur in Hanglage. Geschlossene Bauweise bis 35 m Gesamtlänge."
+  },
+  "Klll": {
+   "az": 0.2,
+   "vg": 1,
+   "dg": 1,
+   "ug": 1,
+   "fh": 5.5,
+   "laenge": 20,
+   "ga_k": 5,
+   "ga_g": 10,
+   "artikel": "Art. 30",
+   "seite": 17,
+   "beleg": "Art. 30: Ausnützungsziffer max. 20 %; Untergeschosse 1; Vollgeschosse 1; Dachgeschosse 1; kleiner Grundabstand min. 5.0 m; grosser Grundabstand min. 10.0 m; traufseitige Fassadenhöhe max. 5.5 m; Gebäudelänge max. 20.0 m; geschlossene Bauweise bis ... 24.0 m",
+   "hinweis": "Geschlossene Bauweise bis 24 m Gesamtlänge."
+  },
+  "KIV": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 2,
+   "fh": 7.5,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "mlz": [
+    0.2,
+    15
+   ],
+   "artikel": "Art. 39",
+   "seite": 20,
+   "beleg": "Art. 39 Abs. 1: Kernzone IV Ausnützungsziffer max. 40%; Vollgeschosse max. 2; Dachgeschosse max. 2; allseitiger Grundabstand min. 3.5 m; traufseitige Fassadenhöhe max. 7.5 m; Gebäudelänge max. 30.0 m; Gebäudebreite max. 14.0 m; Mehrlängenzuschlag ab 15 m Gebäudelänge 1/5 der Mehrlänge",
+   "hinweis": "Allseitiger Grundabstand 3.5 m; Gebäudebreite max. 14 m; Mehrlängenzuschlag 1/5 der Mehrlänge ab 15 m Gebäudelänge (Höchstmass nicht genannt). Mantellinien im Ergänzungsplan gehen vor (Art. 37). Landwirtschaftliche Ökonomiegebäude: Länge bis 50 m."
+  },
+  "KV": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 2,
+   "fh": 7.5,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "ga_g": 7,
+   "artikel": "Art. 39",
+   "seite": 20,
+   "beleg": "Art. 39 Abs. 1: Kernzone V Ausnützungsziffer max. 40%*; Vollgeschosse max. 2; Dachgeschosse max. 2; kleiner/grosser Grundabstand min. 3.5/7.0 m; traufseitige Fassadenhöhe max. 7.5 m; Gebäudelänge max. 30.0 m; * im Ortsteil Dickbuch gilt eine Ausnützungsziffer von 50%",
+   "hinweis": "Zwei Kernzonen V mit gleichem Code: Hofstetten AZ 40 %, Dickbuch (Perimeter ehemaliger Gestaltungsplan) AZ 50 %. Hier Wert von Hofstetten. Kein Mehrlängenzuschlag in KV."
+  },
+  "W1": {
+   "az": 0.2,
+   "vg": 1,
+   "dg": 1,
+   "ug": 1,
+   "fh": 5.5,
+   "laenge": 28,
+   "ga_k": 5,
+   "ga_g": 10,
+   "artikel": "Art. 47",
+   "seite": 24,
+   "beleg": "Art. 47 Grundmasse: Ausnützungsziffer max. 20%; Untergeschosse 1; Vollgeschosse 1; Dach- und Attikageschosse 1; kleiner Grundabstand 5.0 m; grosser Grundabstand 10.0 m; Fassadenhöhe (traufseitig) 5.5 m; Gebäudelänge max. 28.0 m",
+   "hinweis": "Kein Mehrlängenzuschlag in der BZO."
+  },
+  "W2A": {
+   "az": 0.3,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "fh": 8.1,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 8,
+   "artikel": "Art. 47",
+   "seite": 24,
+   "beleg": "Art. 47 Grundmasse: Ausnützungsziffer max. 30%; Untergeschosse 1; Vollgeschosse 2; Dach- und Attikageschosse 1; kleiner Grundabstand 4.0 m; grosser Grundabstand 8.0 m; Fassadenhöhe (traufseitig) 8.1 m; Gebäudelänge max. 30.0 m",
+   "hinweis": "Kein Mehrlängenzuschlag in der BZO."
+  },
+  "W2B": {
+   "az": 0.35,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "fh": 8.1,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 8,
+   "artikel": "Art. 47",
+   "seite": 24,
+   "beleg": "Art. 47 Grundmasse: Ausnützungsziffer max. 35%; Untergeschosse 1; Vollgeschosse 2; Dach- und Attikageschosse 1; kleiner Grundabstand 4.0 m; grosser Grundabstand 8.0 m; Fassadenhöhe (traufseitig) 8.1 m; Gebäudelänge max. 30.0 m",
+   "hinweis": "Kein Mehrlängenzuschlag in der BZO."
+  },
+  "W2C": {
+   "az": 0.45,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "fh": 8.1,
+   "laenge": 35,
+   "ga_k": 5,
+   "ga_g": 10,
+   "artikel": "Art. 47",
+   "seite": 24,
+   "beleg": "Art. 47 Grundmasse: Ausnützungsziffer max. 45%; Untergeschosse 1; Vollgeschosse 2; Dach- und Attikageschosse 1; kleiner Grundabstand 5.0 m; grosser Grundabstand 10.0 m; Fassadenhöhe (traufseitig) 8.1 m; Gebäudelänge max. 35.0 m",
+   "hinweis": "Kein Mehrlängenzuschlag in der BZO. Arealüberbauung ab 4000 m² (Art. 59/60): AZ +1/10, Gebäudelängen +1/5, ein Vollgeschoss mehr."
+  },
+  "W3": {
+   "unsicher": true,
+   "artikel": "Art. 49",
+   "seite": 24,
+   "beleg": "Art. 49 Nutzweise, Wohnzonen W2C und W3",
+   "hinweis": "Die BZO (Stand 23.6.2023) enthält keine Grundmasse für die Wohnzone W3 (Art. 47 nennt nur W1, W2A, W2B, W2C). Arealüberbauung ab 8000 m² (Art. 59)."
+  },
+  "WG3": {
+   "az": 0.55,
+   "vg": 3,
+   "dg": 1,
+   "ug": 1,
+   "fh": 11.4,
+   "laenge": 40,
+   "ga_k": 6,
+   "ga_g": 12,
+   "gewerbe": true,
+   "artikel": "Art. 50",
+   "seite": 25,
+   "beleg": "Art. 50 Grundmasse WG3: Ausnützungsziffer 55%; Untergeschosse 1; Vollgeschosse 3; Dach- und Attikageschosse 1; Fassadenhöhe (traufseitig) 11.4 m; Gebäudelänge 40.0 m; grosser Grundabstand* 12.0 m; kleiner Grundabstand 6.0 m",
+   "hinweis": "Grosser Grundabstand nur für Gebäude mit Wohnungen, sonst wie kleiner. Art. 52: Ausnützung 66 %, wenn Mehrfläche dauernd gewerblich genutzt; Länge 60 m bei mind. 1/3 gewerblicher Nutzfläche."
+  },
+  "GW3": {
+   "bmz": 5.5,
+   "vg": 2,
+   "fh": 11.5,
+   "laenge": 70,
+   "ga_k": 4,
+   "gewerbe": true,
+   "artikel": "Art. 53",
+   "seite": 26,
+   "beleg": "Art. 53 Grundmasse GW3 mit reiner Gewerbenutzung: Baumassenziffer max. 5.5 m3/m2; Vollgeschosse max. 2; traufseitige Fassadenhöhe 11.5 m; Gebäudelänge 70.0 m; kleiner Grundabstand 4.0 m",
+   "hinweis": "Nur Spalte «reine Gewerbenutzung» gültig; Spalte «mit zulässigem Wohnanteil» (3 Vollgeschosse, 30 m) und Art. 54 2. Satz sind nicht genehmigt/gestrichen. Wohnen nur für standortgebundene Betriebsangehörige nach PBG."
+  }
+ },
+ "abweichungen_kanton": [
+  "KV: Kanton führt zwei Flächen mit AZ 0.5 (Dickbuch) und 0.4 (Hofstetten); BZO Art. 39: 40 %, Dickbuch 50 % – erfasst ist 0.4."
+ ],
+ "unsicher": [
+  "W3: BZO enthält keine Grundmasse; kantonale Werte nicht belegbar.",
+  "Art. 12 (Solaranlagen Kernzone I) und Teile von Art. 53/54 (GW3) nicht genehmigt.",
+  "Kernzone I/II/III-Masse gelten nur im Rahmen des Ergänzungsplans «Ortskern Elgg» (Baubegrenzungslinien, Freiräume)."
+ ]
+}
