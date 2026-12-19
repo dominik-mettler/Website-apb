@@ -74,7 +74,7 @@ G['volketswil'] = {'name': 'Volketswil', 'stand': 'BZO konsolidiert (inkl. Parkp
     'W2/35': {'az': .35, 'vg': 2, 'dg': 1, 'ga_k': 4.5, 'ga_g': 9, 'laenge': 32, 'fh': 7.5, 'mlz': [1/4, 20], 'mlz_max': 5},
     'W2/45': {'az': .45, 'vg': 2, 'dg': 2, 'ga_k': 5, 'ga_g': 10, 'laenge': 35, 'fh': 7.8, 'mlz': [1/4, 18], 'mlz_max': 5},
     'W3/55': {'az': .55, 'vg': 3, 'dg': 2, 'ga_k': 6, 'ga_g': 12, 'laenge': 40, 'fh': 11.0, 'mlz': [1/4, 16], 'mlz_max': 5}}}
-G['greifensee'] = {'name': 'Greifensee', 'stand': 'BZO vom 26.11.2025 (IVHB)', 'quelle': 'https://oerebdocs.zh.ch/getDoc?docid=4793', 'artikel': 'Art. 25–27',
+G['greifensee'] = {'name': 'Greifensee', 'stand': 'BZO festgesetzt 26.11.2025, genehmigt 17.4.2026 (BDV 0071/25), in Kraft 10.7.2026 (IVHB)', 'quelle': 'https://oerebdocs.zh.ch/getDoc?docid=4793', 'artikel': 'Art. 25–27',
   'grosser_abstand': 'für die beiden am meisten gegen Süden gerichteten Gebäudeseiten (Art. 26)',
   'zonen': {
     'W1': {'uez': .20, 'vg': 1, 'dg': 1, 'fh': 4.5, 'gesamthoehe': 8.5, 'ga_g': 8, 'ga_k': 3.5, 'mlz': [1/5, 12], 'mlz_g': [1/5, 18], 'mlz_max': 5},
@@ -95,14 +95,14 @@ G['faellanden'] = {'name': 'Fällanden', 'stand': 'BZO 1994, Teilrevisionen bis 
     'W2D': {'bmz': 1.8, 'vg': 2, 'dg': 1, 'ug': 1, 'laenge': 30, 'fh': 7.5, 'fh_giebel': 12.5, 'ga_g': 9, 'ga_k': 5},
     'W3L': {'bmz': 2.1, 'vg': 3, 'dg': 1, 'laenge': 40, 'fh': 10.5, 'fh_giebel': 17.5, 'ga_g': 10, 'ga_k': 5},
     'W3D': {'bmz': 2.5, 'vg': 3, 'dg': 1, 'laenge': 40, 'fh': 10.5, 'fh_giebel': 17.5, 'ga_g': 10, 'ga_k': 5}}}
-G['moenchaltorf'] = {'name': 'Mönchaltorf', 'stand': 'BZO 2026 (IVHB)', 'quelle': 'https://oerebdocs.zh.ch/getDoc?docid=5981', 'artikel': 'Art. 35–37',
+G['moenchaltorf'] = {'name': 'Mönchaltorf', 'stand': 'BZO 2026, festgesetzt 8.12.2025, genehmigt 22.5. und 16.9.2026 (BDV 0014/26, 0013/26), im ÖREB-Kataster in Kraft (Stand 1.9.2026) (IVHB)', 'quelle': 'https://oerebdocs.zh.ch/getDoc?docid=5981', 'artikel': 'Art. 35–37',
   'grosser_abstand': 'für die stärker gegen Süden gerichtete längere Gebäudeseite (Art. 36); Mehrlängenzuschlag ab 16 m (Art. 37)',
   'zonen': {
     'W2E/30': {'az': .30, 'vg': 2, 'dg': 0, 'ug': 0, 'fh': 6.0, 'fh_giebel': 9.0, 'laenge': 25, 'ga_k': 5, 'ga_g': 10},
     'W2/30': {'az': .30, 'vg': 2, 'dg': 1, 'ug': 0, 'fh': 7.5, 'fh_giebel': 12.5, 'fh_attika': 10.5, 'laenge': 25, 'ga_k': 5, 'ga_g': 10},
     'W3/50': {'az': .50, 'vg': 3, 'dg': 1, 'ug': 0, 'fh': 10.5, 'fh_giebel': 15.5, 'fh_attika': 13.5, 'laenge': 30, 'ga_k': 5, 'ga_g': 10},
     'WG3/50': {'az': .50, 'vg': 3, 'dg': 1, 'ug': 0, 'fh': 10.5, 'fh_giebel': 15.5, 'fh_attika': 13.5, 'laenge': 30, 'ga_k': 5, 'ga_g': 10, 'gewerbe': True}}}
-G['egg'] = {'name': 'Egg', 'stand': 'BZO vom 2.9.2024 (IVHB)', 'quelle': 'https://oerebdocs.zh.ch/getDoc?docid=8223', 'artikel': 'Art. 19bis–20',
+G['egg'] = {'name': 'Egg', 'stand': 'BZO festgesetzt 2.9.2024, genehmigt 6.8.2025 (KS-0175/25), in Kraft 1.10.2025 (IVHB)', 'quelle': 'https://oerebdocs.zh.ch/getDoc?docid=8223', 'artikel': 'Art. 19bis–20',
   'dach': 'Steildächer 25°–40° und Flachdächer zulässig',
   'zonen': {
     'W30': {'az': .30, 'vg': 1, 'dg': 2, 'attika': 1, 'ug': 1, 'laenge': 35, 'fh': 4.8, 'fh_giebel': 11.8, 'fh_attika': 8.1, 'ga_k': 5, 'ga_g': 10},
@@ -434,8 +434,8 @@ _sg['K IV'] = {'gh': 10.5, 'vg': 3, 'dg': 1, 'ug': 1, 'laenge': 40, 'tiefe_max':
   'hinweis': _SKH + 'K IV Unter-Aathal: 3 VG, 1 DG, GH 10.5 m, Länge 40 m (Fussnote 1: für reine Industrie-/Gewerbebauten südlich der Zürichstrasse gelten die Masse der IG 5.0). Satteldach/Quergiebel 30–40°, Dachaufbauten nur Giebellukarnen (Art. 22/23).', 'artikel': 'Art. 3–6, 22–23'}
 
 # Rechtsstand (§§ 234 f. PBG): 'in_kraft' | 'festgesetzt' (nicht genehmigt: wirkt nur einschränkend) | 'teilweise' (Teile nicht genehmigt) | 'pruefen' (Stand nicht belegt)
-for _k, _r in {'uster': 'festgesetzt', 'gossau': 'in_kraft', 'volketswil': 'in_kraft', 'greifensee': 'pruefen', 'schwerzenbach': 'teilweise',
-               'faellanden': 'in_kraft', 'moenchaltorf': 'pruefen', 'egg': 'pruefen', 'maur': 'teilweise', 'wetzikon': 'festgesetzt',
+for _k, _r in {'uster': 'festgesetzt', 'gossau': 'in_kraft', 'volketswil': 'in_kraft', 'greifensee': 'in_kraft', 'schwerzenbach': 'teilweise',
+               'faellanden': 'in_kraft', 'moenchaltorf': 'in_kraft', 'egg': 'in_kraft', 'maur': 'teilweise', 'wetzikon': 'festgesetzt',
                'grueningen': 'in_kraft', 'pfaeffikon': 'teilweise', 'seegraeben': 'in_kraft'}.items():
     G[_k]['rechtsstand'] = _r
 
