@@ -158,7 +158,7 @@ def _g(g, **kw):
 _U = G['uster']['zonen']
 del _U['W2/50']   # Art. 1/41 kennen nur W2/50G; Synopse-Kopf «W2/50» in Art. 29 mehrdeutig
 _UW = [k for k in _U if k[:2] in ('W2', 'W3', 'W4')]
-_g('uster', ivhb=True, abstand_red_vg=1.0, dachaufbauten=1/3,
+_g('uster', ivhb=True, abstand_red_vg=1.0, abstand_red_artikel='Art. 45 Abs. 2', dachaufbauten=1/3,
    areal_zonen=_UW + ['Z3', 'Z5'], areal_min=4000, areal_vg_plus=2, areal_laenge='frei',
    hinweis='Art. 33 lit. c: dauernd gewerblich genutzte eingeschossige Gebäude bis 4.0 m Höhe ohne Längenbeschränkung, Grenzbau oder 3.5 m Grundabstand (Mehrlängenzuschlag 1/5 ab 15 m, max. 7 m). Art. 41: Ausnützungsverschiebung im Areal max. +1/5. Art. 45: Grundabstand je weggelassenem Vollgeschoss -1.0 m (nicht unter kantonales Minimum). L2/30 nach Art. 40/41 nicht arealfähig. Art. 50: Klein- und Anbauten gesondert.')
 for _k in _UW + ['L2/30']:
@@ -233,7 +233,7 @@ _GR.pop('W1')
 _w1 = {'uez': .20, 'vg': 1, 'dg': 1, 'fh': 4.5, 'gesamthoehe': 8.5, 'ga_g': 8, 'ga_k': 3.5, 'mlz': [1/5, 12], 'mlz_g': [1/5, 18], 'mlz_max': 5, 'laenge': 20}
 _GR['W1 Ost'] = dict(_w1, hinweis='Art. 32: Summe der seitlichen Grundabstände mind. 15 m; Untergeschoss nur sichtbar bei Höhenunterschied ≥ 1.4 m. Länge max. 20 m.', artikel='Art. 25, 32')
 _GR['W1 West'] = dict(_w1, hinweis='Art. 32: Flachdächer zulässig, Schrägdach max. 30°. Länge max. 20 m.', artikel='Art. 25, 32')
-_g('greifensee', ivhb=True, grosser_abstand_seiten=2, abstand_red_vg=1.0,
+_g('greifensee', ivhb=True, grosser_abstand_seiten=2, abstand_red_artikel='Art. 27 Abs. 3', abstand_red_vg=1.0,
    pp_regel='Art. 42: Wohnungen/REFH 1.25 PP/Wohnung + Besucher 1 PP je 4 Wohnungen; EFH 2 PP + 1 Besucher',
    hinweis='Art. 41: Untergeschoss max. 1, ohne Wohnnutzung (nur untergeordnete Abgrabungen). Art. 46: Klein-/Anbauten zusammen bis 5 % der anrechenbaren Grundstücksfläche. Art. 33 (WG): AZ + gewerbliche Fläche (max. 1/5); überhohes EG (≥ 3.5 m Raumhöhe) FH +1.0 m; Grenzabstand für das ganze Gebäude 3.5 m ohne Mehrlängenzuschlag. QEZ (Art. 19–22): keine Neubaukapazität.')
 for _k, _n, _dg in (('WG2', 'W2', 1), ('WG3', 'W3', 2), ('WG4', 'W4', 1)):
@@ -247,7 +247,7 @@ for _k in _GR:
 
 # Schwerzenbach (BZO, vor IVHB): Art. 15 Grundmasse, 17/19 WG, 24–26 Areal, 28 Mlz, 29 Abstandsreduktion, 32/33 UG
 _S = G['schwerzenbach']
-_g('schwerzenbach', ivhb=False, kleinbauten_bmz=0.3, abstand_red_3m=1.0, mlz_max=6,
+_g('schwerzenbach', ivhb=False, kleinbauten_bmz=0.3, abstand_red_3m=1.0, abstand_red_artikel='Art. 29', mlz_max=6,
    hinweis='Art. 15: Zuschlag besondere Gebäude 0.3 (W1L: nicht südlich der Greifenseestrasse; dort ÜZ 15 % + 5 % für besondere Gebäude). Art. 28: Mehrlängenzuschlag gilt nicht für dauernd gewerblich genutzte EG/UG der Kern-/WG-Zonen. Art. 33: bei hohem Grundwasserstand GH +1.0 m, Basis-BMZ +0.2. Art. 36: Parkplätze nach Parkplatzverordnung (nicht im Text).',
    areal_zonen=['W1D', 'W2', 'W3', 'WG3', 'W4', 'WG4'], areal_vg_frei=True, areal_laenge='+10',
    areal='Art. 24–26: ab 3000 m2 (W1D, W2) bzw. 4000 m2 (W3, WG3, W4, WG4); Vollgeschosszahl frei innerhalb Gebäude-/Firsthöhe; in den 2-/3-geschossigen Zonen GH +3.0 m ab 6000 m2 (nur ohne zusätzliches UG nach Art. 32); Gesamtlänge +10 m; Zuschlag besondere Gebäude +0.1; Nutzungsverschiebung max. 1/5')
