@@ -19,7 +19,7 @@
     "ga_max": 9,
     "mlz": [
      0.3333333333333333,
-     null
+     12
     ],
     "fh": 8.1,
     "fh_flach": 9.1
@@ -35,10 +35,11 @@
     "ga_max": 9,
     "mlz": [
      0.3333333333333333,
-     null
+     12
     ],
     "fh": 8.1,
-    "fh_flach": 9.1
+    "fh_flach": 9.1,
+    "areal_vg_plus": 0
    },
    "W2/30G": {
     "az": 0.3,
@@ -51,12 +52,14 @@
     "ga_max": 9,
     "mlz": [
      0.3333333333333333,
-     null
+     12
     ],
     "fh": 8.1,
     "fh_flach": 9.1,
     "gewerbe": true,
-    "az_bonus": 0.2
+    "az_bonus": 0.2,
+    "gewerbe_bonus_rel": 0.2,
+    "areal_vg_plus": 0
    },
    "W2/40": {
     "az": 0.4,
@@ -69,10 +72,11 @@
     "ga_max": 9,
     "mlz": [
      0.3333333333333333,
-     null
+     12
     ],
     "fh": 8.1,
-    "fh_flach": 9.1
+    "fh_flach": 9.1,
+    "areal_vg_plus": 0
    },
    "W2/40G": {
     "az": 0.4,
@@ -85,28 +89,14 @@
     "ga_max": 9,
     "mlz": [
      0.3333333333333333,
-     null
+     12
     ],
     "fh": 8.1,
     "fh_flach": 9.1,
     "gewerbe": true,
-    "az_bonus": 0.2
-   },
-   "W2/50": {
-    "az": 0.5,
-    "vg": 2,
-    "dg": 1,
-    "attika": 1,
-    "ug": 1,
-    "laenge": 40,
-    "ga_k": 4,
-    "ga_max": 9,
-    "mlz": [
-     0.3333333333333333,
-     null
-    ],
-    "fh": 8.1,
-    "fh_flach": 9.1
+    "az_bonus": 0.2,
+    "gewerbe_bonus_rel": 0.2,
+    "areal_vg_plus": 0
    },
    "W2/50G": {
     "az": 0.5,
@@ -119,12 +109,14 @@
     "ga_max": 9,
     "mlz": [
      0.3333333333333333,
-     null
+     12
     ],
     "fh": 8.1,
     "fh_flach": 9.1,
     "gewerbe": true,
-    "az_bonus": 0.2
+    "az_bonus": 0.2,
+    "gewerbe_bonus_rel": 0.2,
+    "areal_vg_plus": 0
    },
    "W3/50": {
     "az": 0.5,
@@ -137,10 +129,12 @@
     "ga_max": 10,
     "mlz": [
      0.3333333333333333,
-     null
+     12
     ],
     "fh": 11.4,
-    "fh_flach": 12.4
+    "fh_flach": 12.4,
+    "areal_fh_plus": 6.6,
+    "ug_wohnen": "Art. 32: keine Wohnnutzung in Untergeschossen, die mehrheitlich unter dem massgebenden Terrain liegen; Art. 47: Abgrabungen max. 1.0 m und max. halber Gebäudeumfang"
    },
    "W3/50G": {
     "az": 0.5,
@@ -153,12 +147,15 @@
     "ga_max": 10,
     "mlz": [
      0.3333333333333333,
-     null
+     12
     ],
     "fh": 11.4,
     "fh_flach": 12.4,
     "gewerbe": true,
-    "az_bonus": 0.2
+    "az_bonus": 0.2,
+    "gewerbe_bonus_rel": 0.2,
+    "areal_fh_plus": 6.6,
+    "ug_wohnen": "Art. 32: keine Wohnnutzung in Untergeschossen, die mehrheitlich unter dem massgebenden Terrain liegen; Art. 47: Abgrabungen max. 1.0 m und max. halber Gebäudeumfang"
    },
    "W3/70": {
     "az": 0.7,
@@ -171,10 +168,12 @@
     "ga_max": 10,
     "mlz": [
      0.3333333333333333,
-     null
+     12
     ],
     "fh": 11.4,
-    "fh_flach": 12.4
+    "fh_flach": 12.4,
+    "areal_fh_plus": 6.6,
+    "ug_wohnen": "Art. 32: keine Wohnnutzung in Untergeschossen, die mehrheitlich unter dem massgebenden Terrain liegen; Art. 47: Abgrabungen max. 1.0 m und max. halber Gebäudeumfang"
    },
    "W3/70G": {
     "az": 0.7,
@@ -187,12 +186,15 @@
     "ga_max": 10,
     "mlz": [
      0.3333333333333333,
-     null
+     12
     ],
     "fh": 11.4,
     "fh_flach": 12.4,
     "gewerbe": true,
-    "az_bonus": 0.2
+    "az_bonus": 0.2,
+    "gewerbe_bonus_rel": 0.2,
+    "areal_fh_plus": 6.6,
+    "ug_wohnen": "Art. 32: keine Wohnnutzung in Untergeschossen, die mehrheitlich unter dem massgebenden Terrain liegen; Art. 47: Abgrabungen max. 1.0 m und max. halber Gebäudeumfang"
    },
    "W4/70": {
     "az": 0.7,
@@ -205,10 +207,12 @@
     "ga_max": 12,
     "mlz": [
      0.3333333333333333,
-     null
+     12
     ],
     "fh": 14.7,
-    "fh_flach": 15.7
+    "fh_flach": 15.7,
+    "areal_fh_plus": 6.6,
+    "ug_wohnen": "Art. 32: keine Wohnnutzung in Untergeschossen, die mehrheitlich unter dem massgebenden Terrain liegen; Art. 47: Abgrabungen max. 1.0 m und max. halber Gebäudeumfang"
    },
    "W4/70G": {
     "az": 0.7,
@@ -221,12 +225,15 @@
     "ga_max": 12,
     "mlz": [
      0.3333333333333333,
-     null
+     12
     ],
     "fh": 14.7,
     "fh_flach": 15.7,
     "gewerbe": true,
-    "az_bonus": 0.2
+    "az_bonus": 0.2,
+    "gewerbe_bonus_rel": 0.2,
+    "areal_fh_plus": 6.6,
+    "ug_wohnen": "Art. 32: keine Wohnnutzung in Untergeschossen, die mehrheitlich unter dem massgebenden Terrain liegen; Art. 47: Abgrabungen max. 1.0 m und max. halber Gebäudeumfang"
    },
    "K3/4": {
     "vorzone": 0,
@@ -269,7 +276,8 @@
     "gf_modus": "baufeld",
     "dachform": "sattel",
     "hinweis": "Dorfzone (Nänikon, Werrikon, Winikon, Freudwil, Wermatswil, Nossikon, Sulzbach, Riedikon): Gebäudebreite 10–14 m, Länge 15–30 m, Satteldach mit First parallel zur Längsfassade, Dachaufbauten max. 1/4 (Freudwil/Winikon 1/6) der Fassadenlänge, Terrainveränderung max. 1.0 m. Kernzone: keine Ausnützungsziffer – massgebend sind Geschosse, Gebäudelänge, Grenzabstand und Fassadenhöhe. Gestaltungsvorschriften (Art. 6 ff.): First parallel zur längeren Fassade, Dachaufbauten begrenzt, hochrechteckige Fenster; Kernzonenplan beachten.",
-    "artikel": "Art. 18–25"
+    "artikel": "Art. 18–25",
+    "dachaufbauten": 0.25
    },
    "Z3": {
     "vorzone": 0,
@@ -283,7 +291,9 @@
     "ga_k": 3.5,
     "wohnanteil_min": 0.2,
     "hinweis": "Zentrumszone: Wohnanteil mind. 20 %, keine Wohnungen im Untergeschoss; Abstände nach kantonalem Recht (§ 265 PBG), Baufluchten möglich.",
-    "artikel": "Art. 26–28"
+    "artikel": "Art. 26–28",
+    "areal_fh_plus": 8.0,
+    "ug_wohnen": "Art. 28: keine Wohnnutzung im Untergeschoss"
    },
    "Z5": {
     "vorzone": 0,
@@ -297,7 +307,9 @@
     "ga_k": 3.5,
     "wohnanteil_min": 0.2,
     "hinweis": "Zentrumszone: Wohnanteil mind. 20 %, keine Wohnungen im Untergeschoss; seitlicher Grenzbau bis 20 m Bautiefe ohne Zustimmung der Nachbarn; Abstände nach kantonalem Recht (§ 265 PBG).",
-    "artikel": "Art. 26–28"
+    "artikel": "Art. 26–28",
+    "areal_fh_plus": 8.0,
+    "ug_wohnen": "Art. 28: keine Wohnnutzung im Untergeschoss"
    },
    "G2": {
     "wohnen": false,
@@ -336,7 +348,29 @@
     "hinweis": "Erholungszone: keine Wohnbauten.",
     "artikel": "Art. 39"
    }
-  }
+  },
+  "ivhb": true,
+  "abstand_red_vg": 1.0,
+  "dachaufbauten": 0.3333333333333333,
+  "areal_zonen": [
+   "W2/30",
+   "W2/30G",
+   "W2/40",
+   "W2/40G",
+   "W2/50G",
+   "W3/50",
+   "W3/50G",
+   "W3/70",
+   "W3/70G",
+   "W4/70",
+   "W4/70G",
+   "Z3",
+   "Z5"
+  ],
+  "areal_min": 4000,
+  "areal_vg_plus": 2,
+  "areal_laenge": "frei",
+  "hinweis": "Art. 33 lit. c: dauernd gewerblich genutzte eingeschossige Gebäude bis 4.0 m Höhe ohne Längenbeschränkung, Grenzbau oder 3.5 m Grundabstand (Mehrlängenzuschlag 1/5 ab 15 m, max. 7 m). Art. 41: Ausnützungsverschiebung im Areal max. +1/5. Art. 45: Grundabstand je weggelassenem Vollgeschoss -1.0 m (nicht unter kantonales Minimum). L2/30 nach Art. 40/41 nicht arealfähig. Art. 50: Klein- und Anbauten gesondert."
  },
  "gossau": {
   "name": "Gossau ZH",
@@ -352,7 +386,9 @@
     "fh_giebel": 9.3,
     "fh_attika": 8.1,
     "ga_k": 6,
-    "ga_g": 12
+    "ga_g": 12,
+    "dg": 1,
+    "attika": 1
    },
    "W 1.7": {
     "bmz": 1.7,
@@ -361,7 +397,10 @@
     "fh_giebel": 15.1,
     "fh_attika": 11.4,
     "ga_k": 5,
-    "ga_g": 10
+    "ga_g": 10,
+    "dg": 1,
+    "attika": 1,
+    "areal_min": 4000
    },
    "WG 1.7": {
     "bmz": 1.7,
@@ -371,7 +410,11 @@
     "fh_attika": 11.4,
     "ga_k": 5,
     "ga_g": 10,
-    "gewerbe": true
+    "gewerbe": true,
+    "dg": 1,
+    "attika": 1,
+    "areal_min": 4000,
+    "gewerbe_bonus_rel": 0.2
    },
    "W 2.4": {
     "bmz": 2.4,
@@ -380,7 +423,10 @@
     "fh_giebel": 18.4,
     "fh_attika": 14.8,
     "ga_k": 6,
-    "ga_g": 12
+    "ga_g": 12,
+    "dg": 1,
+    "attika": 1,
+    "areal_min": 6000
    },
    "WG 2.4": {
     "bmz": 2.4,
@@ -390,13 +436,64 @@
     "fh_attika": 14.8,
     "ga_k": 6,
     "ga_g": 12,
-    "gewerbe": true
+    "gewerbe": true,
+    "dg": 1,
+    "attika": 1,
+    "areal_min": 6000,
+    "gewerbe_bonus_rel": 0.2
+   },
+   "KA": {
+    "vg": 2,
+    "dg": 2,
+    "ug": 1,
+    "laenge": 40,
+    "tiefe_max": 13,
+    "fh": 8.1,
+    "fh_giebel": 14.1,
+    "ga_k": 5,
+    "gf_modus": "baufeld",
+    "dachform": "sattel",
+    "dachaufbauten": 0.3333333333333333,
+    "hinweis": "Kernzone A (Art. 4): keine BMZ; 3. Vollgeschoss (FH 11.4 m) nur ohne Dachgeschoss (Abs. 3); Satteldach ist vorzusehen (Art. 6).",
+    "artikel": "Art. 4, 6"
+   },
+   "KB": {
+    "bmz": 2.0,
+    "vg": 2,
+    "dg": 2,
+    "ug": 1,
+    "laenge": 30,
+    "tiefe_max": 13,
+    "fh": 8.1,
+    "fh_giebel": 14.1,
+    "ga_k": 5,
+    "dachform": "sattel",
+    "dachaufbauten": 0.3333333333333333,
+    "hinweis": "Kernzone B (Art. 4): 3. Vollgeschoss (FH 11.4 m) nur ohne Dachgeschoss (Abs. 3); Satteldach ist vorzusehen (Art. 6).",
+    "artikel": "Art. 4, 6"
    }
-  }
+  },
+  "ivhb": true,
+  "grosser_abstand_frei": true,
+  "dachaufbauten": 0.5,
+  "kleinbauten_bmz": 0.3,
+  "grosser_abstand": "Art. 26: ein grosser Grundabstand, Gebäudeseite frei wählbar",
+  "pp_regel": "Art. 32: Wohnungen bis 2½ Zi 1.0 PP/Wohnung, ab 3 Zi 1.5 PP/Wohnung, EFH 1.5; Besucher 1 PP je 5 Wohnungen, min. 1 PP je Gebäude",
+  "areal_zonen": [
+   "W 1.7",
+   "WG 1.7",
+   "W 2.4",
+   "WG 2.4"
+  ],
+  "areal_bonus_abs": 0.7,
+  "areal_fh_plus": 3.3,
+  "areal_vg_plus": 1,
+  "areal_laenge": "x2",
+  "hinweis": "Art. 24: Geschosszahl frei. Dach-/Attikageschoss-Anzahl ist in der BZO nicht festgelegt (Art. 27a erlaubt Dachaufbauten nur im ersten Dach-/Attikageschoss): 1 angenommen. Art. 22: im Areal Gebäudelänge max. doppelt, kleiner Grundabstand +1.0 m; Zone W 1.7 «Weidholz» (Grüt) ausgenommen. Art. 30: Kleinbauten BMZ +0.3 (min. 180 m3). Art. 28: bei Gestaltungsplanpflicht Grundabstand -1.5 m je 3.0 m Fassadenhöhe (min. 3.5 m). Zentrumszone Z: BZO ohne eigene Masse (kantonales Recht)."
  },
  "volketswil": {
   "name": "Volketswil",
-  "stand": "BZO konsolidiert (inkl. Parkplatzverordnung), IVHB-Teilrevision genehmigt 19.3.2024",
+  "stand": "BZO konsolidiert (Änderungen bis GV 8.12.2023, genehmigt 19.3.2024; Begriffe AZ/Vollgeschoss – noch nicht an IVHB angepasst, vor IVHB), inkl. Parkplatzverordnung",
   "quelle": "https://www.volketswil.ch/public/upload/assets/11757/70.1%2B70.2%20BZO%20Bau-%20und%20Zonenordnung%20inkl.%20Parkplatzverordnung.pdf?fp=2",
   "artikel": "Art. 18",
   "zonen": {
@@ -413,7 +510,9 @@
      0.25,
      20
     ],
-    "mlz_max": 5
+    "mlz_max": 5,
+    "attika": 1,
+    "ug_wohnen": "Art. 19 Abs. 2: 1 Untergeschoss zulässig"
    },
    "W2/30": {
     "az": 0.3,
@@ -427,7 +526,9 @@
      0.25,
      20
     ],
-    "mlz_max": 5
+    "mlz_max": 5,
+    "attika": 1,
+    "ug_wohnen": "Art. 19 Abs. 2: zweites Vollgeschoss nur als Untergeschoss bei Hanglage > 10°"
    },
    "W2/35": {
     "az": 0.35,
@@ -441,7 +542,12 @@
      0.25,
      20
     ],
-    "mlz_max": 5
+    "mlz_max": 5,
+    "attika": 1,
+    "ug": 1,
+    "ug_wohnen": "Art. 19 Abs. 2: Untergeschoss zulässig, aber max. 1/3 für Wohn-/Arbeitszwecke",
+    "areal_min": 4000,
+    "areal_laenge": 38
    },
    "W2/45": {
     "az": 0.45,
@@ -455,7 +561,13 @@
      0.25,
      18
     ],
-    "mlz_max": 5
+    "mlz_max": 5,
+    "attika": 1,
+    "ug_wohnen": "Art. 19 Abs. 2: Untergeschoss nur, wenn ein Vollgeschoss weggelassen wird",
+    "areal_min": 4000,
+    "areal_laenge": 42,
+    "areal_vg": 3,
+    "areal_fh": 11.0
    },
    "W3/55": {
     "az": 0.55,
@@ -469,9 +581,98 @@
      0.25,
      16
     ],
-    "mlz_max": 5
+    "mlz_max": 5,
+    "attika": 1,
+    "ug_wohnen": "Art. 19 Abs. 2: Untergeschoss nur, wenn ein Vollgeschoss weggelassen wird",
+    "areal_min": 5000,
+    "areal_laenge": 50,
+    "areal_vg": 4,
+    "areal_fh": 14.0
+   },
+   "WG2/45": {
+    "az": 0.45,
+    "vg": 2,
+    "dg": 2,
+    "attika": 1,
+    "ga_k": 4.5,
+    "ga_g": 9,
+    "laenge": 28,
+    "fh": 8.1,
+    "mlz": [
+     0.25,
+     20
+    ],
+    "mlz_max": 5,
+    "gewerbe": true,
+    "ug_wohnen": "Untergeschoss (1) nur gewerblich",
+    "hinweis": "Art. 21: Länge 28 m (Wohnbauten), 40 m für gewerblich genutzte Bauten.",
+    "artikel": "Art. 21",
+    "areal_min": 4000,
+    "areal_laenge": 42,
+    "areal_vg": 3,
+    "areal_fh": 11.4
+   },
+   "WG3/55": {
+    "az": 0.55,
+    "vg": 3,
+    "dg": 2,
+    "attika": 1,
+    "ga_k": 5,
+    "ga_g": 10,
+    "laenge": 35,
+    "fh": 11.4,
+    "mlz": [
+     0.25,
+     18
+    ],
+    "mlz_max": 5,
+    "gewerbe": true,
+    "hinweis": "Art. 21: Länge 35 m (Wohnbauten), 50 m für gewerblich genutzte Bauten.",
+    "artikel": "Art. 21",
+    "areal_min": 5000,
+    "areal_laenge": 50,
+    "areal_vg": 4,
+    "areal_fh": 14.7
+   },
+   "Z": {
+    "az": 0.9,
+    "vg": 4,
+    "dg": 1,
+    "attika": 1,
+    "gfz_gruen": 0.25,
+    "ga_k": 4.5,
+    "ga_g": 9,
+    "laenge": 50,
+    "fh": 16.0,
+    "tiefe_max": 28,
+    "mlz": [
+     0.2,
+     18
+    ],
+    "mlz_max": 5.5,
+    "ug_wohnen": "Untergeschoss (1) nur gewerblich",
+    "wohnanteil_max": 0.6666666666666666,
+    "hinweis": "Zentrumszone (Art. 15/16): DG oder Attika; grosser Grundabstand nur bei Bauten mit Wohnungen; mind. 1/3 gewerblich in Vollgeschossen, im unüberbauten Teil keine reine Wohnnutzung.",
+    "artikel": "Art. 15–16",
+    "areal_min": 5000,
+    "areal_laenge": 60,
+    "areal_vg": 6,
+    "areal_fh": 22.5
    }
-  }
+  },
+  "ivhb": false,
+  "dachaufbauten": 0.3333333333333333,
+  "areal_bonus_rel": 0.1,
+  "pp_regel": "PP-VO Art. 4/5: Wohnen 1 PP/Wohnung, bei Wohnungen > 80 m2 1 PP je 80 m2 AF; Besucher 1 PP je 4 Wohnungen; Reduktion nach ÖV-Güteklasse B/C/D (Bewohner-PP min. 70/80/90 %, ohne Güteklasse 100 %)",
+  "areal_zonen": [
+   "W2/35",
+   "W2/45",
+   "W3/55",
+   "WG2/45",
+   "WG3/55",
+   "Z"
+  ],
+  "hinweis": "Art. 32/33 Areal: W2/35 nur in den im Zonenplan bezeichneten Gebieten (dort Vollgeschosse nicht erhöht); Abstände arealintern bis kantonales Minimum. Art. 41: Klein-/Anbauten. W1/30 und W2/30: Länge 20 m, bis 25 m bei Gliederung (Art. 19 Abs. 3); W2/30 FH 8.1 m am Huzlenhang, W1/30 FH 5.5 m in Gutenswil."
  },
  "greifensee": {
   "name": "Greifensee",
@@ -480,24 +681,6 @@
   "artikel": "Art. 25–27",
   "grosser_abstand": "für die beiden am meisten gegen Süden gerichteten Gebäudeseiten (Art. 26)",
   "zonen": {
-   "W1": {
-    "uez": 0.2,
-    "vg": 1,
-    "dg": 1,
-    "fh": 4.5,
-    "gesamthoehe": 8.5,
-    "ga_g": 8,
-    "ga_k": 3.5,
-    "mlz": [
-     0.2,
-     12
-    ],
-    "mlz_g": [
-     0.2,
-     18
-    ],
-    "mlz_max": 5
-   },
    "W2": {
     "az": 0.4,
     "vg": 2,
@@ -514,7 +697,8 @@
      0.2,
      18
     ],
-    "mlz_max": 5
+    "mlz_max": 5,
+    "ug_wohnen": "Art. 41: max. 1 Untergeschoss, nicht sichtbar (nur untergeordnete Abgrabungen)"
    },
    "W3": {
     "az": 0.55,
@@ -532,7 +716,8 @@
      0.2,
      18
     ],
-    "mlz_max": 5
+    "mlz_max": 5,
+    "ug_wohnen": "Art. 41: max. 1 Untergeschoss, nicht sichtbar (nur untergeordnete Abgrabungen)"
    },
    "W4": {
     "az": 0.65,
@@ -550,9 +735,103 @@
      0.2,
      18
     ],
-    "mlz_max": 5
+    "mlz_max": 5,
+    "ug_wohnen": "Art. 41: max. 1 Untergeschoss, nicht sichtbar (nur untergeordnete Abgrabungen)"
+   },
+   "W1 Ost": {
+    "uez": 0.2,
+    "vg": 1,
+    "dg": 1,
+    "fh": 4.5,
+    "gesamthoehe": 8.5,
+    "ga_g": 8,
+    "ga_k": 3.5,
+    "mlz": [
+     0.2,
+     12
+    ],
+    "mlz_g": [
+     0.2,
+     18
+    ],
+    "mlz_max": 5,
+    "laenge": 20,
+    "hinweis": "Art. 32: Summe der seitlichen Grundabstände mind. 15 m; Untergeschoss nur sichtbar bei Höhenunterschied ≥ 1.4 m. Länge max. 20 m.",
+    "artikel": "Art. 25, 32",
+    "ug_wohnen": "Art. 41: max. 1 Untergeschoss, nicht sichtbar (nur untergeordnete Abgrabungen)"
+   },
+   "W1 West": {
+    "uez": 0.2,
+    "vg": 1,
+    "dg": 1,
+    "fh": 4.5,
+    "gesamthoehe": 8.5,
+    "ga_g": 8,
+    "ga_k": 3.5,
+    "mlz": [
+     0.2,
+     12
+    ],
+    "mlz_g": [
+     0.2,
+     18
+    ],
+    "mlz_max": 5,
+    "laenge": 20,
+    "hinweis": "Art. 32: Flachdächer zulässig, Schrägdach max. 30°. Länge max. 20 m.",
+    "artikel": "Art. 25, 32",
+    "ug_wohnen": "Art. 41: max. 1 Untergeschoss, nicht sichtbar (nur untergeordnete Abgrabungen)"
+   },
+   "WG2": {
+    "az": 0.4,
+    "vg": 2,
+    "dg": 1,
+    "fh": 7.5,
+    "gesamthoehe": 12,
+    "ga_k": 3.5,
+    "gewerbe": true,
+    "gewerbe_bonus_rel": 0.2,
+    "artikel": "Art. 33",
+    "ug_wohnen": "Art. 41: max. 1 Untergeschoss, nicht sichtbar (nur untergeordnete Abgrabungen)"
+   },
+   "WG3": {
+    "az": 0.55,
+    "vg": 3,
+    "dg": 2,
+    "fh": 10.5,
+    "gesamthoehe": 17,
+    "ga_k": 3.5,
+    "gewerbe": true,
+    "gewerbe_bonus_rel": 0.2,
+    "artikel": "Art. 33",
+    "ug_wohnen": "Art. 41: max. 1 Untergeschoss, nicht sichtbar (nur untergeordnete Abgrabungen)"
+   },
+   "WG4": {
+    "az": 0.65,
+    "vg": 4,
+    "dg": 1,
+    "fh": 13.5,
+    "gesamthoehe": 18.5,
+    "ga_k": 3.5,
+    "gewerbe": true,
+    "gewerbe_bonus_rel": 0.2,
+    "artikel": "Art. 33",
+    "ug_wohnen": "Art. 41: max. 1 Untergeschoss, nicht sichtbar (nur untergeordnete Abgrabungen)"
+   },
+   "Z": {
+    "vg": 2,
+    "dg": 1,
+    "fh": 8.5,
+    "ga_k": 5,
+    "gf_modus": "baufeld",
+    "hinweis": "Zentrumszone (Art. 23/24): keine Wohnungen im Erdgeschoss; keine Dichteziffer.",
+    "artikel": "Art. 23–24"
    }
-  }
+  },
+  "ivhb": true,
+  "abstand_red_vg": 1.0,
+  "pp_regel": "Art. 42: Wohnungen/REFH 1.25 PP/Wohnung + Besucher 1 PP je 4 Wohnungen; EFH 2 PP + 1 Besucher",
+  "hinweis": "Art. 41: Untergeschoss max. 1, ohne Wohnnutzung (nur untergeordnete Abgrabungen). Art. 46: Klein-/Anbauten zusammen bis 5 % der anrechenbaren Grundstücksfläche. Art. 33 (WG): AZ + gewerbliche Fläche (max. 1/5); überhohes EG (≥ 3.5 m Raumhöhe) FH +1.0 m; Grenzabstand für das ganze Gebäude 3.5 m ohne Mehrlängenzuschlag. QEZ (Art. 19–22): keine Neubaukapazität."
  },
  "schwerzenbach": {
   "name": "Schwerzenbach",
@@ -568,7 +847,12 @@
     "gh": 7.5,
     "firsthoehe": 5,
     "ga_g": 10,
-    "ga_k": 4.5
+    "ga_k": 4.5,
+    "mlz": [
+     0.2,
+     18
+    ],
+    "hinweis": "Art. 24: keine Arealüberbauung in W1L."
    },
    "W1D": {
     "bmz": 1.5,
@@ -579,7 +863,15 @@
     "gh": 7.5,
     "firsthoehe": 5,
     "ga_g": 10,
-    "ga_k": 4.5
+    "ga_k": 4.5,
+    "mlz": [
+     0.2,
+     18
+    ],
+    "areal_min": 3000,
+    "areal_fh_plus": 3.0,
+    "areal_fh_min_areal": 6000,
+    "ug_wohnen": "Art. 32: Untergeschoss nur in Hanglagen"
    },
    "W2": {
     "bmz": 1.8,
@@ -590,7 +882,15 @@
     "gh": 7.5,
     "firsthoehe": 5,
     "ga_g": 10,
-    "ga_k": 4.5
+    "ga_k": 4.5,
+    "mlz": [
+     0.2,
+     18
+    ],
+    "areal_min": 3000,
+    "areal_fh_plus": 3.0,
+    "areal_fh_min_areal": 6000,
+    "ug_wohnen": "Art. 32: Untergeschoss nur in Hanglagen"
    },
    "W3": {
     "bmz": 2.5,
@@ -601,7 +901,15 @@
     "gh": 10.5,
     "firsthoehe": 6,
     "ga_g": 12,
-    "ga_k": 4.5
+    "ga_k": 4.5,
+    "mlz": [
+     0.2,
+     18
+    ],
+    "areal_min": 4000,
+    "areal_fh_plus": 3.0,
+    "areal_fh_min_areal": 6000,
+    "ug_wohnen": "Art. 32: Untergeschoss nur in Hanglagen"
    },
    "W4": {
     "bmz": 3.1,
@@ -611,9 +919,108 @@
     "gh": 13.5,
     "firsthoehe": 6,
     "ga_g": 14,
-    "ga_k": 4.5
+    "ga_k": 4.5,
+    "mlz": [
+     0.16666666666666666,
+     18
+    ],
+    "areal_min": 4000
+   },
+   "WG3": {
+    "bmz": 2.5,
+    "vg": 3,
+    "dg": 1,
+    "laenge": 40,
+    "gh": 10.5,
+    "firsthoehe": 6,
+    "ga_g": 10,
+    "ga_k": 5,
+    "mlz": [
+     0.2,
+     18
+    ],
+    "gewerbe": true,
+    "gewerbe_bonus_rel": 0.1,
+    "areal_min": 4000,
+    "areal_fh_plus": 3.0,
+    "areal_fh_min_areal": 6000,
+    "ug_wohnen": "Art. 32: Untergeschoss in Hanglagen; gewerblich auch im Flachen (sichtbar max. 1.5 m)",
+    "hinweis": "Art. 17/19: Länge im EG für dauernd betrieblich genutzte Gebäudeteile unbeschränkt; Grenzabstand 4.0 m rundum für betrieblich genutztes EG; BMZ-Zuschlag nur für dauernd betriebliche Gebäudeteile.",
+    "artikel": "Art. 17, 19"
+   },
+   "WG4": {
+    "bmz": 3.1,
+    "vg": 4,
+    "dg": 1,
+    "laenge": 50,
+    "gh": 13.5,
+    "firsthoehe": 6,
+    "ga_g": 10,
+    "ga_k": 5,
+    "mlz": [
+     0.16666666666666666,
+     18
+    ],
+    "gewerbe": true,
+    "gewerbe_bonus_rel": 0.2,
+    "areal_min": 4000,
+    "ug_wohnen": "Art. 32: Untergeschoss in Hanglagen; gewerblich auch im Flachen (sichtbar max. 1.5 m)",
+    "hinweis": "Art. 17/19: Länge im EG für dauernd betrieblich genutzte Gebäudeteile unbeschränkt; Grenzabstand 4.0 m rundum für betrieblich genutztes EG; BMZ-Zuschlag nur für dauernd betriebliche Gebäudeteile.",
+    "artikel": "Art. 17, 19"
+   },
+   "KA": {
+    "vg": 2,
+    "dg": 2,
+    "laenge": 24,
+    "tiefe_max": 14,
+    "gh": 7.5,
+    "firsthoehe": 7,
+    "ga_k": 4.5,
+    "ga_g": 10,
+    "mlz": [
+     0.2,
+     18
+    ],
+    "gf_modus": "baufeld",
+    "dachform": "sattel",
+    "hinweis": "Kernzone A (Art. 7/9): Neubauten nur in den Baubereichen des Kernzonenplans; Ausnützung 35 % der massgeblichen Grundfläche (Geschossnutzfläche inkl. Erschliessung, Art. 35); kein anrechenbares UG; Hauptfirst parallel zur längeren Fassade, Ziegel; Dachaufbauten max. 10 % je Dachflächenansicht.",
+    "artikel": "Art. 7, 9, 35"
+   },
+   "KB": {
+    "vg": 2,
+    "dg": 2,
+    "laenge": 24,
+    "tiefe_max": 14,
+    "gh": 7.5,
+    "firsthoehe": 7,
+    "ga_k": 4.5,
+    "ga_g": 10,
+    "mlz": [
+     0.2,
+     18
+    ],
+    "gf_modus": "baufeld",
+    "dachform": "sattel",
+    "hinweis": "Kernzone B (Art. 7/9): Neubauten nur in den Baubereichen; Ausnützung 70 % der massgeblichen Grundfläche (Geschossnutzfläche inkl. Erschliessung, Art. 35), mind. 50 % gewerblich; kein anrechenbares UG; Hauptfirst parallel zur längeren Fassade, Ziegel; Dachaufbauten max. 10 % je Dachflächenansicht.",
+    "artikel": "Art. 7, 9, 35"
    }
-  }
+  },
+  "ivhb": false,
+  "kleinbauten_bmz": 0.3,
+  "abstand_red_3m": 1.0,
+  "mlz_max": 6,
+  "hinweis": "Art. 15: Zuschlag besondere Gebäude 0.3 (W1L: nicht südlich der Greifenseestrasse; dort ÜZ 15 % + 5 % für besondere Gebäude). Art. 28: Mehrlängenzuschlag gilt nicht für dauernd gewerblich genutzte EG/UG der Kern-/WG-Zonen. Art. 33: bei hohem Grundwasserstand GH +1.0 m, Basis-BMZ +0.2. Art. 36: Parkplätze nach Parkplatzverordnung (nicht im Text).",
+  "areal_zonen": [
+   "W1D",
+   "W2",
+   "W3",
+   "WG3",
+   "W4",
+   "WG4"
+  ],
+  "areal_vg_frei": true,
+  "areal_laenge": "+10",
+  "areal": "Art. 24–26: ab 3000 m2 (W1D, W2) bzw. 4000 m2 (W3, WG3, W4, WG4); Vollgeschosszahl frei innerhalb Gebäude-/Firsthöhe; in den 2-/3-geschossigen Zonen GH +3.0 m ab 6000 m2 (nur ohne zusätzliches UG nach Art. 32); Gesamtlänge +10 m; Zuschlag besondere Gebäude +0.1; Nutzungsverschiebung max. 1/5"
  },
  "faellanden": {
   "name": "Fällanden",
@@ -630,7 +1037,9 @@
     "fh": 4.5,
     "fh_giebel": 9.5,
     "ga_g": 9,
-    "ga_k": 5
+    "ga_k": 5,
+    "areal_min": 3000,
+    "ug_wohnen": "Art. 14/30: Untergeschoss (Hanglage) bei max. 2 Vollgeschossen"
    },
    "W2L": {
     "bmz": 1.5,
@@ -641,7 +1050,9 @@
     "fh": 7.5,
     "fh_giebel": 12.5,
     "ga_g": 9,
-    "ga_k": 5
+    "ga_k": 5,
+    "areal_min": 3000,
+    "ug_wohnen": "Art. 14/30: Untergeschoss (Hanglage) bei max. 2 Vollgeschossen"
    },
    "W2D": {
     "bmz": 1.8,
@@ -652,7 +1063,9 @@
     "fh": 7.5,
     "fh_giebel": 12.5,
     "ga_g": 9,
-    "ga_k": 5
+    "ga_k": 5,
+    "areal_min": 3000,
+    "ug_wohnen": "Art. 14/30: Untergeschoss (Hanglage) bei max. 2 Vollgeschossen"
    },
    "W3L": {
     "bmz": 2.1,
@@ -662,7 +1075,9 @@
     "fh": 10.5,
     "fh_giebel": 17.5,
     "ga_g": 10,
-    "ga_k": 5
+    "ga_k": 5,
+    "areal_min": 4000,
+    "ug_wohnen": "Art. 14/30: Untergeschoss (Hanglage) bei max. 2 Vollgeschossen"
    },
    "W3D": {
     "bmz": 2.5,
@@ -672,9 +1087,108 @@
     "fh": 10.5,
     "fh_giebel": 17.5,
     "ga_g": 10,
-    "ga_k": 5
+    "ga_k": 5,
+    "areal_min": 4000,
+    "ug_wohnen": "Art. 14/30: Untergeschoss (Hanglage) bei max. 2 Vollgeschossen"
+   },
+   "WG3L": {
+    "bmz": 2.1,
+    "vg": 3,
+    "dg": 1,
+    "laenge": 40,
+    "fh": 10.5,
+    "fh_giebel": 17.5,
+    "ga_g": 10,
+    "ga_k": 5,
+    "areal_min": 4000,
+    "gewerbe": true,
+    "gewerbe_bmz_anrechnung": 0.75,
+    "artikel": "Art. 15, 17",
+    "attika": 1,
+    "hinweis": "Art. 17: Gewerbeanteil max. 60 % der mGF (100 % via Gestaltungsplan); dauernd als Arbeitsplatz genutzte Räume zählen nur zu 75 % zur BMZ. Dach- oder Attikageschoss."
+   },
+   "WG3D": {
+    "bmz": 2.5,
+    "vg": 3,
+    "dg": 1,
+    "laenge": 40,
+    "fh": 10.5,
+    "fh_giebel": 17.5,
+    "ga_g": 10,
+    "ga_k": 5,
+    "areal_min": 4000,
+    "gewerbe": true,
+    "gewerbe_bmz_anrechnung": 0.75,
+    "artikel": "Art. 15, 17",
+    "attika": 1,
+    "hinweis": "Art. 17: Gewerbeanteil max. 60 % der mGF (100 % via Gestaltungsplan); dauernd als Arbeitsplatz genutzte Räume zählen nur zu 75 % zur BMZ. Dach- oder Attikageschoss."
+   },
+   "KA": {
+    "dg": 2,
+    "ug_wohnen": "Art. 8/30: Untergeschoss (1) nur in Hanglage",
+    "dachaufbauten": 0.3333333333333333,
+    "ga_g": 6,
+    "ga_k": 4,
+    "laenge": 30,
+    "tiefe_max": 14,
+    "fh": 10.5,
+    "fh_giebel": 17.5,
+    "vg": 3,
+    "dachform": "sattel",
+    "gf_modus": "baufeld",
+    "hinweis": "Kernzone A (Art. 8/10): Neubauten nur in den Baubereichen I des Kernzonenplans; keine BMZ; 3 Vollgeschosse, wenn der Kernzonenplan nichts anderes festlegt; Dachaufbauten max. 1/3 (und 10 %/15 % je Dachflächenansicht), Schrägdach.",
+    "artikel": "Art. 8, 10"
+   },
+   "KB": {
+    "dg": 2,
+    "ug_wohnen": "Art. 8/30: Untergeschoss (1) nur in Hanglage",
+    "dachaufbauten": 0.3333333333333333,
+    "ga_g": 7,
+    "ga_k": 5,
+    "laenge": 40,
+    "tiefe_max": 14,
+    "fh": 7.5,
+    "fh_giebel": 14.5,
+    "vg": 2,
+    "dachform": "sattel",
+    "bmz": 2.5,
+    "hinweis": "Kernzone B (Art. 8/10): Dachaufbauten max. 1/3 (und 10 %/15 % je Dachflächenansicht), Schrägdach.",
+    "artikel": "Art. 8, 10"
+   },
+   "KC": {
+    "dg": 2,
+    "ug_wohnen": "Art. 8/30: Untergeschoss (1) nur in Hanglage",
+    "dachaufbauten": 0.3333333333333333,
+    "ga_g": 7,
+    "ga_k": 5,
+    "laenge": 40,
+    "tiefe_max": 14,
+    "fh": 7.5,
+    "fh_giebel": 14.5,
+    "vg": 2,
+    "dachform": "sattel",
+    "bmz": 1.6,
+    "hinweis": "Kernzone B (Art. 8/10): Dachaufbauten max. 1/3 (und 10 %/15 % je Dachflächenansicht), Schrägdach.",
+    "artikel": "Art. 8, 10"
    }
-  }
+  },
+  "ivhb": true,
+  "grosser_abstand_frei": true,
+  "abstand_red_3m": 1.0,
+  "areal_laenge": "frei",
+  "areal_bonus_rel": 0.1,
+  "areal_vg_plus": 1,
+  "areal_zonen": [
+   "W1",
+   "W2L",
+   "W2D",
+   "W3L",
+   "W3D",
+   "WG3L",
+   "WG3D"
+  ],
+  "pp_regel": "Art. 34: Wohnungen/EFH 1 PP/Wohnung, bei Wohnungen > 80 m2 1 PP je 80 m2 mGF; Besucher 1 PP je 5 Wohnungen; Reduktion möglich (Abs. 2)",
+  "hinweis": "Art. 25: ein grosser Grundabstand auf einer Gebäudeseite. Art. 26: Klein-/Anbauten zählen nicht zur BMZ. Art. 27: Grundabstand je weggelassene 3.0 m Fassadenhöhe -1.0 m (min. kantonal). Art. 28a: FH bei Flachdach mit Absturzsicherung offen: W1 5.5, W2 8.5, W3/WG3 11.5. Areal (Art. 22–24): +1 Vollgeschoss (Ortsteil Fällanden innerhalb der FH; Pfaffhausen/Benglen max. 3 VG + 2 DG oder 1 Attika), FH +3.0 m nur ab 6000 m2 (mit UG nach Art. 30 gelten die normalen FH), Nutzungsverschiebung max. 1/5. Art. 23 nennt «W3GL/W3GD», Art. 1 «WG3L/WG3D»."
  },
  "moenchaltorf": {
   "name": "Mönchaltorf",
@@ -692,7 +1206,13 @@
     "fh_giebel": 9.0,
     "laenge": 25,
     "ga_k": 5,
-    "ga_g": 10
+    "ga_g": 10,
+    "mlz": [
+     0.25,
+     16
+    ],
+    "gfz_gruen": 0.4,
+    "areal_min": 4000
    },
    "W2/30": {
     "az": 0.3,
@@ -704,7 +1224,17 @@
     "fh_attika": 10.5,
     "laenge": 25,
     "ga_k": 5,
-    "ga_g": 10
+    "ga_g": 10,
+    "mlz": [
+     0.25,
+     16
+    ],
+    "gfz_gruen": 0.4,
+    "areal_min": 4000,
+    "areal_bonus_rel": 0.1,
+    "areal_vg": 3,
+    "areal_fh": 9.0,
+    "areal_fh_giebel": 14.0
    },
    "W3/50": {
     "az": 0.5,
@@ -716,7 +1246,14 @@
     "fh_attika": 13.5,
     "laenge": 30,
     "ga_k": 5,
-    "ga_g": 10
+    "ga_g": 10,
+    "mlz": [
+     0.25,
+     16
+    ],
+    "gfz_gruen": 0.4,
+    "areal_min": 6000,
+    "areal_bonus_rel": 0.1
    },
    "WG3/50": {
     "az": 0.5,
@@ -729,9 +1266,28 @@
     "laenge": 30,
     "ga_k": 5,
     "ga_g": 10,
-    "gewerbe": true
+    "gewerbe": true,
+    "mlz": [
+     0.25,
+     16
+    ],
+    "gfz_gruen": 0.4,
+    "areal_min": 6000,
+    "areal_bonus_rel": 0.1,
+    "hinweis": "Art. 73: Grünflächenziffer um den Gewerbeanteil reduzierbar (min. 15 %)."
    }
-  }
+  },
+  "ivhb": true,
+  "mlz_max": 6,
+  "areal_zonen": [
+   "W2E/30",
+   "W2/30",
+   "W3/50",
+   "WG3/50"
+  ],
+  "areal_laenge": "frei",
+  "pp_regel": "Art. 58/59: Wohnbauten 1.0 PP/Wohnung, bei Wohnungen > 100 m2 1.0 PP je 100 m2 GF; Besucher 1.0 PP je 10 Wohnungen; Reduktion in ÖV-Güteklasse C/D",
+  "hinweis": "Art. 37: Fassadenlängen von Gebäuden mit < 7 m Gebäudeabstand werden zusammengezählt; bei dauernd gewerblich genutztem EG in WG3/50 kann der Mehrlängenzuschlag entfallen (Art. 41). Nichtstörendes Gewerbe in W: max. 1/2 (W2E/30, W2/30) bzw. 1/3 (W3/50) der GF. Areal (Art. 48–50): Nutzungsverschiebung max. 1/5."
  },
  "egg": {
   "name": "Egg",
@@ -751,7 +1307,15 @@
     "fh_giebel": 11.8,
     "fh_attika": 8.1,
     "ga_k": 5,
-    "ga_g": 10
+    "ga_g": 10,
+    "mlz": [
+     0.25,
+     15
+    ],
+    "gfz_gruen": 0.4,
+    "areal_min": 3000,
+    "areal_vg_plus": 0,
+    "ug_wohnen": "Art. 21: Untergeschoss darf bergseitig nicht freigelegt werden"
    },
    "W40": {
     "az": 0.4,
@@ -763,7 +1327,13 @@
     "fh_giebel": 15.1,
     "fh_attika": 11.4,
     "ga_k": 5,
-    "ga_g": 8
+    "ga_g": 8,
+    "mlz": [
+     0.25,
+     15
+    ],
+    "gfz_gruen": 0.4,
+    "areal_min": 3000
    },
    "W60": {
     "az": 0.6,
@@ -775,7 +1345,13 @@
     "fh_giebel": 17.5,
     "fh_attika": 13.8,
     "ga_k": 5,
-    "ga_g": 10
+    "ga_g": 10,
+    "mlz": [
+     0.25,
+     15
+    ],
+    "gfz_gruen": 0.4,
+    "areal_min": 5000
    },
    "WG40": {
     "az": 0.4,
@@ -788,7 +1364,13 @@
     "fh_attika": 11.4,
     "ga_k": 6,
     "ga_g": 12,
-    "gewerbe": true
+    "gewerbe": true,
+    "mlz": [
+     0.25,
+     15
+    ],
+    "gfz_gruen": 0.35,
+    "areal_min": 3000
    },
    "WG60": {
     "az": 0.6,
@@ -801,9 +1383,48 @@
     "fh_attika": 13.8,
     "ga_k": 6,
     "ga_g": 12,
-    "gewerbe": true
+    "gewerbe": true,
+    "mlz": [
+     0.25,
+     15
+    ],
+    "gfz_gruen": 0.35,
+    "areal_min": 5000
+   },
+   "Z 100": {
+    "az": 1.0,
+    "wohnanteil_max": 0.7,
+    "gfz_gruen": 0.25,
+    "vg": 3,
+    "dg": 1,
+    "attika": 1,
+    "laenge": 45,
+    "fh": 9.5,
+    "fh_giebel": 15.5,
+    "fh_attika": 12.8,
+    "ga_k": 5,
+    "ga_g": 10,
+    "dachaufbauten": 0.4,
+    "hinweis": "Zentrumszone (Art. 16bis–18): Wohnen max. 70 %; keine Wohnungen im EG zur Strasse (Art. 17); Gebäudebreite EG 24 m, OG 14 m; FH +1.0 m für Brüstung (Flachdach); Dach- oder Attikageschoss.",
+    "artikel": "Art. 16bis–18"
    }
-  }
+  },
+  "ivhb": true,
+  "mlz_max": 6,
+  "dachaufbauten": 0.4,
+  "areal_vg_plus": 1,
+  "areal_fh_plus": 3.3,
+  "areal_laenge": "+10",
+  "areal_bonus_rel": 0.1,
+  "areal_zonen": [
+   "W30",
+   "W40",
+   "W60",
+   "WG40",
+   "WG60"
+  ],
+  "pp_regel": "Art. 33/34: EFH 2 PP + 1 Besucher; REFH 2 PP + 1 je 3 Wohnungen; MFH 1 PP je 80 m2 GNF, min. 1 PP/Wohnung, Besucher 1 PP je 3 Wohnungen; Reduktion nach Güteklasse B/C/D",
+  "hinweis": "Art. 22: dauernd gewerblich genutzte eingeschossige Gebäudeteile bis FH 4.0 m: nur kleiner Grundabstand. Art. 30 Abs. 3: Mehrlängenzuschlag in WG-Zonen ohne gewerblich genutztes EG. Art. 41: Grünflächenziffer in WG reduzierbar um Gewerbeanteil (min. 15 %). Wohnzonen: Dachneigung 25–40°, Flachdach zulässig."
  },
  "maur": {
   "name": "Maur",
@@ -821,7 +1442,11 @@
     "laenge": 25,
     "fh": 5.4,
     "ga_g": 10,
-    "ga_k": 6
+    "ga_k": 6,
+    "mlz": [
+     0.3333333333333333,
+     18
+    ]
    },
    "W2/35": {
     "az": 0.35,
@@ -832,7 +1457,11 @@
     "laenge": 25,
     "fh": 7.5,
     "ga_g": 10,
-    "ga_k": 6
+    "ga_k": 6,
+    "mlz": [
+     0.3333333333333333,
+     18
+    ]
    },
    "W2/45": {
     "az": 0.45,
@@ -843,7 +1472,11 @@
     "laenge": 30,
     "fh": 7.5,
     "ga_g": 8,
-    "ga_k": 4
+    "ga_k": 4,
+    "mlz": [
+     0.3333333333333333,
+     18
+    ]
    },
    "W3/60": {
     "az": 0.6,
@@ -854,13 +1487,79 @@
     "laenge": 40,
     "fh": 10.5,
     "ga_g": 10,
-    "ga_k": 6
+    "ga_k": 6,
+    "mlz": [
+     0.3333333333333333,
+     18
+    ]
+   },
+   "WG2/45": {
+    "az": 0.45,
+    "gfz_gruen": 0.4,
+    "vg": 2,
+    "dg": 2,
+    "ug": 1,
+    "laenge": 45,
+    "fh": 8.1,
+    "ga_g": 8,
+    "ga_k": 4,
+    "gewerbe": true,
+    "mlz": [
+     0.3333333333333333,
+     18
+    ],
+    "artikel": "Art. 15"
+   },
+   "WG3/60": {
+    "az": 0.6,
+    "gfz_gruen": 0.4,
+    "vg": 3,
+    "dg": 2,
+    "ug": 1,
+    "laenge": 45,
+    "fh": 11.4,
+    "ga_g": 10,
+    "ga_k": 6,
+    "gewerbe": true,
+    "mlz": [
+     0.3333333333333333,
+     18
+    ],
+    "artikel": "Art. 15"
+   },
+   "K": {
+    "vg": 3,
+    "dg": 1,
+    "laenge": 30,
+    "fh": 9.5,
+    "fh_giebel": 14.5,
+    "ga_g": 6,
+    "ga_k": 4,
+    "gf_modus": "baufeld",
+    "ug_wohnen": "Art. 7: Untergeschoss 1",
+    "hinweis": "Kernzone (Art. 7): keine AZ; im Ortsbildschutzperimeter Neubauten aus ortsbaulicher Analyse; Kernzone Weiler (KW) nicht in Kraft.",
+    "artikel": "Art. 7"
    }
-  }
+  },
+  "ivhb": true,
+  "mlz_max": 6,
+  "dachaufbauten": 0.5,
+  "grosser_abstand": "Art. 29: Hauptwohnseite im Sektor Südost–Südwest",
+  "areal_zonen": [
+   "W2/35",
+   "W2/45",
+   "W3/60",
+   "WG2/45",
+   "WG3/60"
+  ],
+  "areal_min": 4000,
+  "areal_bonus_rel": 0.1,
+  "pp_regel": "Art. 41: Wohngebäude 1 PP je 80 m2 GNF, min. 1 PP/Wohneinheit (überdacht); Besucher 1 PP je 4 Wohneinheiten; Reduktion ÖV-Güteklasse B/C (Bewohner min. 80 %)",
+  "hinweis": "Areal (Art. 23–27): ausser K und W1; Fachgutachten nötig; Nutzungsverschiebung ±10 %; keine VG-/FH-/Längenerhöhung. Art. 34: W1 ohne anrechenbares UG AZ 30 %. Dachaufbauten Art. 39 Abs. 4, Attika-Rückversetzung Art. 40."
  },
  "wetzikon": {
   "name": "Wetzikon",
-  "stand": "ENTWURF Teilrevision 2024 (öffentliche Auflage 16.1.2025) – noch nicht rechtskräftig, geltende BZO prüfen",
+  "stand": "Teilrevision BZO zur IVHB: vom Parlament am 10.11.2025 festgesetzt, Referendumsfrist am 14.1.2026 ungenutzt abgelaufen; kantonale Genehmigung ausstehend (bis zur Inkraftsetzung gilt die BZO vom 3.10.2022). Zahlen aus dem Entwurf 16.1.2025, laut Synopse identisch mit der BZO 3.10.2022",
   "quelle": "https://wetzikon.ch/wAssets/docs/Amtliche-Publikationen/Teilrevision-BZO-zur-IVHB-neue-BZO.pdf",
   "artikel": "Art. 8",
   "zonen": {
@@ -871,7 +1570,9 @@
     "fh_flach": 7.5,
     "laenge": 25,
     "ga_k": 5,
-    "ga_g": 8
+    "ga_g": 8,
+    "kleinbauten_bmz": 0.2,
+    "areal_min": 3000
    },
    "W1.3 B": {
     "bmz": 1.3,
@@ -880,7 +1581,9 @@
     "fh_flach": 10.5,
     "laenge": 30,
     "ga_k": 5,
-    "ga_g": 8
+    "ga_g": 8,
+    "kleinbauten_bmz": 0.2,
+    "areal_min": 3000
    },
    "W1.6": {
     "bmz": 1.6,
@@ -889,7 +1592,9 @@
     "fh_flach": 11.4,
     "laenge": 40,
     "ga_k": 5,
-    "ga_g": 8
+    "ga_g": 8,
+    "kleinbauten_bmz": 0.3,
+    "areal_min": 3000
    },
    "W2.4": {
     "bmz": 2.4,
@@ -898,7 +1603,10 @@
     "fh_flach": 14.7,
     "laenge": 40,
     "ga_k": 5,
-    "ga_g": 8
+    "ga_g": 8,
+    "kleinbauten_bmz": 0.3,
+    "areal_min": 6000,
+    "areal_fh_plus": 3.0
    },
    "WG2.4": {
     "bmz": 2.4,
@@ -908,7 +1616,10 @@
     "laenge": 40,
     "ga_k": 5,
     "ga_g": 8,
-    "gewerbe": true
+    "gewerbe": true,
+    "kleinbauten_bmz": 0.3,
+    "areal_min": 6000,
+    "eg_bonus_bmz": 0.2
    },
    "WG2.9": {
     "bmz": 2.9,
@@ -918,7 +1629,11 @@
     "laenge": 50,
     "ga_k": 5,
     "ga_g": 8,
-    "gewerbe": true
+    "gewerbe": true,
+    "kleinbauten_bmz": 0.3,
+    "areal_min": 6000,
+    "areal_fh_plus": 3.0,
+    "eg_bonus_bmz": 0.2
    },
    "W2.8": {
     "bmz": 2.8,
@@ -927,7 +1642,10 @@
     "fh_flach": 18.0,
     "laenge": 40,
     "ga_k": 5,
-    "ga_g": 8
+    "ga_g": 8,
+    "kleinbauten_bmz": 0.3,
+    "areal_min": 6000,
+    "areal_fh_plus": 3.0
    },
    "WG3.3": {
     "bmz": 3.3,
@@ -937,9 +1655,55 @@
     "laenge": 50,
     "ga_k": 5,
     "ga_g": 8,
-    "gewerbe": true
+    "gewerbe": true,
+    "kleinbauten_bmz": 0.3,
+    "areal_min": 6000,
+    "areal_fh_plus": 3.0,
+    "eg_bonus_bmz": 0.2,
+    "hinweis": "Bahnhofstrasse (ZA/WG3.3): traufseitige FH Areal +4.5 m bei EG ≥ 4.0 m lichter Höhe. Überhohes EG (lichte Höhe ≥ 4.0 m): BMZ +0.2 (WG2.4, WG2.9, WG3.3)."
+   },
+   "ZA": {
+    "fh": 17.5,
+    "fh_giebel": 24.5,
+    "fh_flach": 21.5,
+    "ga_k": 5,
+    "gf_modus": "baufeld",
+    "kleinbauten_bmz": 0.3,
+    "areal_min": 6000,
+    "hinweis": "Zentrumszone A (Art. 15/17): keine BMZ, keine Längenbeschränkung im Text; geschlossene Bauweise zulässig; Nutzweise: EG-Streifen gewerblich. Grenzabstand allseitig 5.0 m.",
+    "artikel": "Art. 15, 17"
+   },
+   "ZB": {
+    "bmz": 3.5,
+    "fh": 13.5,
+    "fh_giebel": 20.5,
+    "fh_flach": 17.5,
+    "ga_k": 5,
+    "kleinbauten_bmz": 0.3,
+    "areal_min": 6000,
+    "areal_fh_plus": 3.0,
+    "hinweis": "Zentrumszone B (Art. 15/17): geschlossene Bauweise zulässig; Nutzweise: EG-Streifen gewerblich. Grenzabstand allseitig 5.0 m.",
+    "artikel": "Art. 15, 17"
    }
-  }
+  },
+  "ivhb": true,
+  "dachaufbauten": 0.5,
+  "grosser_abstand": "Art. 40: stärker südlich gerichtete Hauptwohnseite",
+  "areal_zonen": [
+   "W1.3 A",
+   "W1.3 B",
+   "W1.6",
+   "W2.4",
+   "WG2.4",
+   "WG2.9",
+   "W2.8",
+   "WG3.3",
+   "ZA",
+   "ZB"
+  ],
+  "areal_bonus_rel": 0.1,
+  "areal_laenge": "frei",
+  "hinweis": "Art. 8 Abs. 2: Aufteilung auf Dach/Attika/UG/Vollgeschosse frei innerhalb der Fassadenhöhen. Art. 10 Abs. 2: geschlossene Bauweise Gesamtlänge bis +10 m (nicht W1.3 A/B). Art. 8 Abs. 3: dauernd gewerblich genutzte Gebäudeteile mit giebelseitiger FH ≤ 5.0 m: nur kleiner Grenzabstand. Art. 33 Areal: Bonus +10 % nur bei max. 50 % fossiler Energie, Heizwärmebedarf ≤ 90 %, Rad-/Fusswegnetz (+5 % bei ≤ 70 % und ohne fossil); Antrag bezeichnet diese Bedingungen als überholt. Art. 44 Abs. 2 wurde auf Wunsch des Kantons gestrichen; Festsetzungsfassung 24.4.2025 nicht gesehen."
  },
  "grueningen": {
   "name": "Grüningen",
@@ -959,7 +1723,8 @@
     "fh": 4.8,
     "laenge": 30,
     "ga_g": 10,
-    "ga_k": 5
+    "ga_k": 5,
+    "attika": 0
    },
    "W2/50": {
     "az": 0.5,
@@ -969,7 +1734,9 @@
     "fh": 8.1,
     "laenge": 30,
     "ga_g": 10,
-    "ga_k": 5
+    "ga_k": 5,
+    "attika": 0,
+    "hinweis": "Art. 33: Tabelle nennt anrechenbares UG nur für W1/25."
    },
    "W3/65": {
     "az": 0.65,
@@ -979,9 +1746,48 @@
     "fh": 11.4,
     "laenge": 40,
     "ga_g": 10,
-    "ga_k": 5
+    "ga_k": 5,
+    "attika": 0,
+    "hinweis": "Art. 33: Tabelle nennt anrechenbares UG nur für W1/25."
+   },
+   "K2/65": {
+    "az": 0.65,
+    "vg": 2,
+    "dg": 2,
+    "laenge": 40,
+    "ga_k": 3.5,
+    "ga_g": 7.0,
+    "fh": 7.5,
+    "dachform": "sattel",
+    "hinweis": "Kernzone K2 Stedtli/Binzikon (Art. 19): grosser Abstand wahlweise Süd- oder Westseite; FH giebelseitig + Mass aus 45°, max. +6 m; Satteldach 30–50°; Dachaufbauten max. 1/3 (Art. 22 Abs. 4); Länge 40 m (geschlossene Bauweise).",
+    "artikel": "Art. 19, 22"
+   },
+   "K2/50": {
+    "az": 0.5,
+    "vg": 2,
+    "dg": 1,
+    "laenge": 30,
+    "ga_k": 3.5,
+    "ga_g": 7.0,
+    "fh": 7.5,
+    "dachform": "sattel",
+    "hinweis": "Kernzone K2 Itzikon/Büel (Art. 19): grosser Abstand wahlweise Süd- oder Westseite; FH giebelseitig + Mass aus 45°, max. +6 m; Satteldach 30–50°; Dachaufbauten max. 1/3 (Art. 22 Abs. 4); Länge 30 m.",
+    "artikel": "Art. 19, 22"
    }
-  }
+  },
+  "ivhb": true,
+  "mindest_az_anteil": 0.8,
+  "dachaufbauten": 0.3333333333333333,
+  "areal_zonen": [
+   "W1/25",
+   "W2/50",
+   "W3/65"
+  ],
+  "areal_min": 3000,
+  "areal_bonus_rel": 0.1,
+  "areal_laenge": "+10",
+  "pp_regel": "Art. 41: 1 PP je 80 m2 mGF je Wohneinheit, EFH min. 2; Besucher +10 % bei MFH, min. 1",
+  "hinweis": "Art. 33 Abs. 7: mind. 80 % der zulässigen Ausnützung realisieren. Abs. 3: Anbauten (§ 2a ABV) zählen nur zur Hälfte zur Gebäudelänge; Abs. 4: Mehrlängenzuschlag 1/4 nur bei Unterschreitung des Gebäudeabstands per Nachbarvereinbarung. Art. 35: Dachaufbauten nur bei Giebeldächern ≥ 25°, Quergiebel ≤ 1/2 Fassadenlänge. Art. 36 Areal: Abstände zu Nachbarn zonengemäss; +1/10 weiterer Bonus für ökologische Projekte (§ 10a EnerG +10 % besser). K1/Weiler: keine Neubauten (Art. 11/29). Art. 45: Gewerbe-Erleichterung."
  },
  "pfaeffikon": {
   "name": "Pfäffikon ZH",
@@ -995,42 +1801,132 @@
     "fh": 8.5,
     "gesamthoehe": 12.5,
     "ga_k": 5,
-    "ga_g": 9
+    "ga_g": 9,
+    "wohnanteil_min": 0.66
    },
    "W1.45": {
     "bmz": 1.45,
     "fh": 8.5,
     "gesamthoehe": 12.5,
     "ga_k": 5,
-    "ga_g": 9
+    "ga_g": 9,
+    "wohnanteil_min": 0.66
    },
    "W1.7": {
     "bmz": 1.7,
     "fh": 8.5,
     "gesamthoehe": 12.5,
     "ga_k": 5,
-    "ga_g": 9
+    "ga_g": 9,
+    "wohnanteil_min": 0.66
    },
    "W2.2": {
     "bmz": 2.2,
     "fh": 9.0,
     "gesamthoehe": 13,
     "ga_k": 5,
-    "ga_g": 10
+    "ga_g": 10,
+    "wohnanteil_min": 0.66
    },
    "W2.7": {
     "bmz": 2.7,
     "fh": 12.0,
     "gesamthoehe": 18,
     "ga_k": 5,
-    "ga_g": 10
+    "ga_g": 10,
+    "wohnanteil_min": 0.66
+   },
+   "Z3.5": {
+    "bmz": 3.5,
+    "fh": 12,
+    "gesamthoehe": 15,
+    "ga_k": 3.5,
+    "ga_g": 3.5,
+    "hinweis": "Zentrumszone (Art. 24–26): BMZ inkl. Klein-/Anbauten; Geschosszahl frei; verglaste Balkone BMZ +0.3; geschlossene Bauweise zulässig; Dachaufbauten max. 1/3 (Art. 26).",
+    "artikel": "Art. 24–26"
+   },
+   "Z4.0": {
+    "bmz": 4.0,
+    "fh": 14.5,
+    "gesamthoehe": 18,
+    "ga_k": 5,
+    "ga_g": 10,
+    "hinweis": "Zentrumszone (Art. 24–26): BMZ inkl. Klein-/Anbauten; Geschosszahl frei; verglaste Balkone BMZ +0.3; geschlossene Bauweise nur beim Anbau an ein Nachbargebäude; Dachaufbauten max. 1/3 (Art. 26).",
+    "artikel": "Art. 24–26"
+   },
+   "K": {
+    "vg": 2,
+    "dg": 2,
+    "laenge": 50,
+    "fh": 7.5,
+    "ga_k": 3.5,
+    "gf_modus": "baufeld",
+    "dachform": "sattel",
+    "ug_wohnen": "Art. 4: Untergeschoss 1",
+    "hinweis": "Kernzone (Art. 4/8/11): im Gebiet Dorf Pfäffikon laut Detailplan 3 VG + 2 DG mit FH 10.5 m; Dachaufbauten 1/3 (1/4 in den Ortsbildern Pfäffikon/Hermatswil). Kernzone Weiler: keine Neubauten (Art. 22).",
+    "artikel": "Art. 4, 8, 11"
    }
-  }
+  },
+  "ivhb": true,
+  "dachaufbauten": 0.3333333333333333,
+  "areal_zonen": [],
+  "areal": "Die BZO enthält keine Arealüberbauungs-Bestimmungen; ob § 69 PBG unmittelbar gilt, ist nicht belegt",
+  "hinweis": "Art. 28: Wohnen min. 66 % der realisierten Baumasse in den Wohnzonen; BMZ +0.1 (W1.25–W2.2) bzw. +0.2 (W2.7) für verglaste Balkone; Abs. 3: BMZ +1/10 bei Raumhöhen > 2.40 m in Gewerbe-EG an Kempttalstrasse/Hochstrasse. Parkplätze: Parkplatz-Verordnung (nicht im Text)."
  },
  "seegraeben": {
   "name": "Seegräben",
-  "stand": "OFFEN – BZO-PDF auf seegraeben.ch nicht abrufbar (404); nachtragen",
-  "quelle": "https://seegraeben.ch",
-  "zonen": {}
+  "stand": "BZO vom 1.7.1997, nachgeführt bis 7.12.2017 (vor IVHB: Gebäudehöhe/Firsthöhe)",
+  "quelle": "https://seegraeben.ch/_doc/2544823",
+  "artikel": "Art. 28",
+  "ivhb": false,
+  "kleinbauten_bmz": 0.3,
+  "mlz": [
+   0.3333333333333333,
+   16
+  ],
+  "mlz_max": 5,
+  "dachaufbauten": 0.3333333333333333,
+  "areal_zonen": [
+   "W 1.4",
+   "W 1.8",
+   "WG 3.0"
+  ],
+  "areal_min": 3000,
+  "areal_bonus_rel": 0.1,
+  "areal_laenge": "frei",
+  "areal": "Art. 39–41: ab 3000 m2 Bauzonenfläche; BMZ +1/10 (auch für besondere Gebäude); Länge frei; arealintern kantonale Mindestabstände (§ 270 Abs. 3 PBG), gegen Nachbarn zonengemäss; WG 3.0 nur im Gebiet Aathal",
+  "pp_regel": "Art. 48/49: EFH 2 PP; Wohngebäude bis 4 Zi 1 PP/Wohnung, ab 4 Zi 1.5 PP/Wohnung; ab 5 PP ein Besucherplatz je 5 PP",
+  "hinweis": "Art. 28: Aufteilung der Nutzung auf Dach-/Unter-/Vollgeschosse frei innerhalb des Volumens. Art. 29: höchstens die Hälfte der BMZ für besondere Gebäude darf dem Hauptgebäude zugeschlagen werden, wenn die Pflichtparkplätze im Hauptgebäude liegen. Art. 32: geneigte Dächer min. 25°. Art. 45: besondere Gebäude Grenzabstand 3.5 m. Firsthöhe der Wohnzonen: nur nach § 281 PBG (nicht in der BZO-Tabelle). Kern-, Quartiererhaltungs- und Industriezonen nicht erfasst.",
+  "zonen": {
+   "W 1.4": {
+    "bmz": 1.4,
+    "gh": 4.5,
+    "laenge": 25,
+    "ga_k": 5,
+    "areal_min": 3000,
+    "artikel": "Art. 28"
+   },
+   "W 1.8": {
+    "bmz": 1.8,
+    "gh": 7.5,
+    "laenge": 40,
+    "ga_k": 5,
+    "areal_min": 3000,
+    "hinweis": "Gebiet Chnebler: Firsthöhe max. 4 m.",
+    "artikel": "Art. 28"
+   },
+   "WG 3.0": {
+    "bmz": 3.0,
+    "gh": 17.5,
+    "gesamthoehe": 17.5,
+    "laenge": 40,
+    "ga_k": 5,
+    "gewerbe": true,
+    "wohnanteil_max": 0.6,
+    "areal_min": 3000,
+    "hinweis": "Art. 31: BMZ gilt für Hauptgebäude + besondere Gebäude; Wohnen max. 60 % des oberirdisch umbauten Raums; mässig störende Betriebe, keine verkehrsintensiven Einrichtungen; Gebiet Aathal: Gebäude-/Gesamthöhe 21.5 m.",
+    "artikel": "Art. 28, 31"
+   }
+  }
  }
 }
