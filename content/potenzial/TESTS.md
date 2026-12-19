@@ -29,15 +29,15 @@ Lauf: lokales Prüfskript (Playwright) gegen die Live-Dienste ÖREB ZH, AV und G
 | Itziker Dorf-Str. 5 8627 Grüningen | Grüningen | K2/50 | ca. 202 m² | ca. 46 m² | zu klein/schmal |  |  | – |
 | Hochstrasse 10 8330 Pfäffikon ZH | Pfäffikon | K | ca. 92 m² | ca. 17 m² | zu klein/schmal |  |  | – |
 | Dorfstrasse 10.1 8607 Aathal-Seegräben | Seegräben | Fk | – | – | nicht erfasst |  |  | – |
-| Seestrasse 1 8610 Uster | Uster | Z5 | ca. 11'010 m² | ca. 5'159 m² | 11'101 m² (87 %) | Vollgeschosse + Baufeld (Abstände, Baulinien) | 12'121 m² | 4'530 m² (41 %) |
+| Seestrasse 1 8610 Uster | Uster | Z5 | ca. 11'010 m² | ca. 5'159 m² | 6'601 m² (52 %) | Vollgeschosse + Baufeld (Abstände, Baulinien) | 7'273 m² | 4'530 m² (41 %) |
 | Gschwaderstrasse 3c 8610 Uster | Uster | W4/70 | ca. 1'436 m² | ca. 956 m² | 1'568 m² (87 %) | Geschosse (Variante mit kleinerem Abstand) + Baufeld (Abstände, Baulinien) |  | 1'329 m² (93 %) |
 | Grütstrasse 140 8624 Grüt (Gossau ZH) | Gossau (Zh) | WG2.4 | ca. 483 m² | ca. 124 m² | zu klein/schmal |  |  | neu |
 | Obere Galtbergstrasse 10 8625 Gossau ZH | Gossau (Zh) | W1.3 | ca. 186 m² | ca. 40 m² | zu klein/schmal |  |  | neu |
 | Huzlenstrasse 5 8604 Volketswil | Volketswil | W2/30 | ca. 286 m² | ca. 252 m² | zu klein/schmal |  |  | neu |
-| Alte Gasse 10 8604 Volketswil | Volketswil | KII | ca. 3'267 m² | ca. 2'253 m² | 2'122 m² (51 %) | Vollgeschosse + Baufeld (Abstände, Baulinien) |  | neu |
+| Alte Gasse 10 8604 Volketswil | Volketswil | KII | ca. 3'267 m² | ca. 2'253 m² | 1'856 m² (45 %) | Vollgeschosse + Baufeld (Abstände, Baulinien) |  | neu |
 | Breitistrasse 10 8606 Greifensee | Greifensee | K II | ca. 174 m² | ca. 1 m² | zu klein/schmal |  |  | neu |
 | Im Hof 10 8606 Greifensee | Greifensee | K II | ca. 191 m² | ca. 51 m² | zu klein/schmal |  |  | neu |
-| Einhard-Weg 10 8603 Schwerzenbach | Schwerzenbach | W2 | ca. 6'509 m² | ca. 7'659 m² | 6'354 m² (98 %) | Baumassenziffer | 6'458 m² | neu |
+| Einhard-Weg 10 8603 Schwerzenbach | Schwerzenbach | W2 | ca. 6'509 m² | ca. 7'659 m² | 5'408 m² (83 %) | Vollgeschosse + Gebäudelänge | 6'178 m² | neu |
 | Im Breiteli 10 8117 Fällanden | Fällanden | W3D | ca. 153 m² | ca. 0 m² | zu klein/schmal |  |  | neu |
 | Rietwisstrasse 4 8617 Mönchaltorf | Mönchaltorf | öB | – | – | nicht erfasst |  |  | neu |
 | Esslingerstrasse 10 8617 Mönchaltorf | Mönchaltorf | W2/30 | ca. 221 m² | ca. 192 m² | 303 m² (99 %) | Ausnützungsziffer |  | neu |
@@ -56,8 +56,8 @@ Lauf: lokales Prüfskript (Playwright) gegen die Live-Dienste ÖREB ZH, AV und G
 
 ## Wichtigste Änderungen und Gründe
 - **Wermatswil L2/30, Loren-Allee W4/70G, Gossau W1.3:** Dach/Attika werden zusätzlich gebaut (§ 255 Abs. 3 PBG). Ausnützung 58–80 % → 95–99 %.
-- **Seestrasse Uster Z5:** Der Typ «Zeilenbebauung» mit mehreren Zeilen nach § 271 PBG bringt 41 % → 99 %. Mit dem kantonalen Mindestabstand nach Höhe (§ 270 Abs. 2 PBG, ab 12 m Höhe seitlich ausserhalb 20 m ab Verkehrsbaulinie und hinten zusätzlich die Mehrhöhe) sinkt das Baufeld 6'179 → 5'159 m² und die Ausnützung auf 87 %. Ob die BZO-Abstände Uster § 270 Abs. 2 verdrängen, ist Auslegung (BELEGE.md Abschnitt 7).
-- **Schwerzenbach W2 (grosse Parzelle):** Der neue Typ «Siedlung» bringt 98 %. Die Arealüberbauung ergibt etwas mehr (Geschosszahl frei, Länge +10 m) und ist als bedingte Variante ausgewiesen.
+- **Seestrasse Uster Z5:** Der Typ «Zeilenbebauung» mit mehreren Zeilen nach § 271 PBG bringt 41 % → 99 %. Mit dem kantonalen Mindestabstand nach Höhe (§ 270 Abs. 2 PBG, ab 12 m Höhe seitlich ausserhalb 20 m ab Verkehrsbaulinie und hinten zusätzlich die Mehrhöhe) sinkt das Baufeld 6'179 → 5'159 m² und die Ausnützung auf 87 %. Seit der Abstand zwischen den eigenen Zeilen nach § 271 PBG als Summe der beidseitig nötigen Grenzabstände gerechnet wird (Hauptseite gross, Rückseite klein, hinter der 20-m-Zone je mindestens der Abstand nach § 270 Abs. 2), brauchen die rund 19 m hohen Zeilen etwa 21 m Abstand: **52 %**. Niedrigere Zwischenzeilen (unter 12 m) könnten enger stehen, das rechnet das Werkzeug noch nicht. Ob die BZO-Abstände Uster § 270 Abs. 2 verdrängen, ist Auslegung (BELEGE.md Abschnitt 7).
+- **Schwerzenbach W2 (grosse Parzelle):** Der neue Typ «Siedlung» brachte 98 %; mit grossem + kleinem Abstand zwischen den Bauten (§ 271 PBG) statt zweimal dem kleinen sind es korrekt 83 %. Die Arealüberbauung ergibt etwas mehr (Geschosszahl frei, Länge +10 m) und ist als bedingte Variante ausgewiesen.
 - **Gschwaderstrasse W4/70:** Der Mehrlängenzuschlag hat das frühere, zu optimistische Punkthaus (93 %) korrigiert. Die Variante «−1 VG, Abstand −1 m» (Uster Art. 45) ergibt 94 %.
 - **Wilstrasse W4/70G:** Seit die doppelten ÖREB-Einträge ihre Geometrie behalten, schneiden die Baulinien das Baufeld auf einen schmalen Streifen. Das apb-MFH von 2002 steht dort. Ob es vor den heutigen Baulinien entstand oder mit Ausnahme, ist im Baulinienplan zu prüfen (offen).
 - **Gschwaderstrasse W4/70:** ebenfalls § 270 Abs. 2, 94 % → 87 %.

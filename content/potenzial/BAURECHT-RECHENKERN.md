@@ -15,7 +15,7 @@ Für Gemeinden ohne IVHB-Anpassung der BZO gilt das alte Recht (vor 1.3.2017). D
 | Geschosse aus Höhe | Geschosszahl = ⌊(FH − 0.6 m Sockel) / 3.0 m⌋; mit Vollgeschoss-Vorgabe das Minimum von beidem | § 275 Abs. 3 PBG (UG max. 2.5 m im Mittel über Terrain) |
 | Grenzabstand | Abstand aus der Zone, min. 3.5 m, gegenüber Strassen Strassenabstand/Baulinie | § 270 Abs. 1, § 265 PBG |
 | Mehrlängenzuschlag | je Fassade senkrecht gemessen: (Länge − zuschlagsfreie Länge) × Faktor, mit Maximum aus der BZO; gilt nur gegen Nachbarn, nicht gegen Strassen | §§ 21–27 ABV; BRGE I 0115/2018 (abgewinkelte Fassaden) |
-| Gebäudeabstand | auf der eigenen Parzelle: Summe der beiden Grenzabstände (inkl. Zuschlag) | § 271 PBG |
+| Gebäudeabstand | auf der eigenen Parzelle: «Summe der beidseitig nötigen Grenzabstände», als läge eine Grenze dazwischen: vor der Hauptseite (Richtung des grossen Abstands) der grosse, gegenüber der kleine Abstand, je mit Mehrlängenzuschlag; Bauten mehr als 20 m hinter der Strasse mindestens den Abstand nach § 270 Abs. 2 je Seite (Auslegung) | § 271 PBG (Wortlaut gelesen, Stand 1.1.2026) |
 | Nachbarbaute zu nah | steht ein Nachbargebäude näher als 3.5 m an der Grenze, muss der Neubau Grenzabstand + 3.5 m zum Gebäude einhalten | § 274 PBG |
 | Weniger Geschosse, kleinerer Abstand | wenn die BZO das vorsieht (z. B. Uster −1.0 m je weggelassenes VG): zusätzliche Variante mit kleinerem Abstand | BZO, z. B. Uster Art. 45 Abs. 2 |
 | Kantonaler Mindestabstand | 3.5 m; ab 12 m Fassadenhöhe hinten/rückwärtig + Mehrhöhe (max. 16.5 m), seitlich innerhalb 20 m ab Strasse nicht; ohne BZO-Abstand gilt 3.5 m | § 270 Abs. 1–2 PBG |

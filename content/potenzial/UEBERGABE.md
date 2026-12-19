@@ -11,6 +11,7 @@
 | Mehrlängenzuschlag je Fassade | §§ 21–27 ABV, BZO; BRGE I 0115/2018 | lange Bauten korrekt weiter weg |
 | Abstand zu nahen Nachbarbauten | § 274 PBG | Baufeld kleiner neben Grenzbauten |
 | Kantonaler Mindestabstand ab 12 m Höhe + Mehrhöhe | § 270 Abs. 2 PBG | hohe Zonen: weniger Fläche (Uster Z5 99 % → 87 %) |
+| Abstand zwischen eigenen Bauten: grosser + kleiner Abstand statt 2 × kleiner | § 271 PBG («beidseitig nötige Grenzabstände») | Zeilen/Siedlungen nicht mehr zu dicht |
 | Strassenabstand 6 m nur ohne Baulinie | § 265 PBG | Baufeld grösser an Strassen mit Baulinie |
 | Wald-/Gewässerabstandslinien, Gewässerraum | §§ 67, 262 PBG; Art. 41c GSchV | Baufeld korrekt beschnitten |
 | Grosser Grundabstand frei wählbar | Gossau Art. 26, Fällanden Art. 25 | Gossau: Baufeld +16 % (Testparzelle) |
@@ -30,6 +31,7 @@
 6. **§ 270 Abs. 2 PBG bei hohen Bauten:** Wächst der Mindestabstand ab 12 m Höhe auch dort, wo die BZO einen eigenen Grundabstand festlegt (z. B. W4 Uster, 5 m), und zählt die Attika mit?
 7. **Volketswil Kernzone II:** AZ 60 % (Volketswil/Hegnau) oder 50 % (Gutenswil). Das Werkzeug rechnet 50 %.
 8. **Untergeschoss am Hang:** Wann gilt ein Hanggeschoss als UG (§ 275 Abs. 3 PBG) – Erfahrungswerte aus Projekten?
+9. **Gebäudeabstand zwischen eigenen Bauten (§ 271 PBG):** Das Werkzeug rechnet grossen + kleinen Abstand (Hauptseite gegen Rückseite) und ab 12 m Höhe hinter der 20-m-Zone mindestens den Abstand nach § 270 Abs. 2 je Seite. Entspricht das der Praxis bei Arealüberbauungen und Siedlungen?
 
 ## 3. Testergebnisse
 Siehe `TESTS.md` (Vorher/Nachher mit limitierender Regel).
