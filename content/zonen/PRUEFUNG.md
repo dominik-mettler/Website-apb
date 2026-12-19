@@ -679,6 +679,39 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - KA: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: ja
 - KB: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: ja
 
+## Rickenbach (ZH) (BFS 225)
+
+- KK: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: ja
+- KÜ: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: ja
+- W2/35: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: ja
+- W2/50: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: ja
+- W3/60: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: ja
+- WG2: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: ja
+
+## Schlatt (ZH) (BFS 226)
+
+- K l: Belege ok
+- K ll: Belege ok
+- W1: Belege ok
+- W2: Belege ok
+
+## Seuzach (BFS 227)
+
+- K: Belege ok
+- W1.1: Belege ok
+- W1.3: Belege ok
+- W1.6: Belege ok
+- W2.2: Belege ok
+- WG1.6: Belege ok
+- WG2.2: Belege ok
+- Z2.8: Belege ok
+
+## Buch am Irchel (ZH) (BFS 24)
+
+- KI: Belege ok
+- KII/40: Belege ok
+- W2/40: Belege ok
+
 ## Aesch (ZH) (BFS 241)
 
 - W1A: Belege ok
@@ -794,6 +827,13 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - WG3: Belege ok
 - Z: Belege ok
 
+## Dachsen (ZH) (BFS 25)
+
+- K: Belege ok · Abweichung zum Kanton: bmz BZO 2.5 / Kanton 3.0
+- W/1.4: Belege ok
+- W/1.6: Belege ok
+- W/1.8: Belege ok
+
 ## Urdorf (BFS 250)
 
 - K2/50%: Belege ok
@@ -812,6 +852,13 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - W3 60: Belege ok
 - K: Belege ok
 - Z 80: Belege ok
+
+## Dorf (ZH) (BFS 26)
+
+- KI: Belege ok
+- KII: Belege ok
+- Wa20: Belege ok
+- Wb20: Belege ok
 
 ## Zürich (BFS 261)
 

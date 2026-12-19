@@ -9,7 +9,7 @@
  "grosser_abstand": "",
  "areal": "Art. 40/41: Arealfläche mind. 4000 m²; in Z3, Z5, W2, W3, W4 (sowie G3, I4, I5); zonengemässe Vollgeschosszahl +2 (nicht in W2); gebäudelänge frei; Ausnützungsverschiebung max. +1/5 pro Zonenteil",
  "gewerbe_bonus": "Art. 33: Ausnützung +1/5 (ein Fünftel) bei dauernder Gewerbenutzung der Mehrfläche (mässig störend); in bezeichneten Gebieten, wenn Wohn- und Nichtwohnanteil je mind. 1/3 der Nutzfläche",
- "laufend": "Teilrevision Nutzungsplanung, Festsetzung vom 13.4.2026 (docid 17301) – nicht übernommen.",
+ "laufend": "Teilrevision Nutzungsplanung, Festsetzung vom 13.4.2026 (docid 17301).",
  "zonen": {
   "L2/30": {
    "az": 0.3,
@@ -131,7 +131,8 @@
     17
    ],
    "beleg": "W3/50 Vollgeschosse 3 Dachgeschosse 2 Gebäudelänge 40,0 m Grundabstand 5,0 m Höchstmass 10,0 m",
-   "hinweis": "Mehrlängenzuschlag 1/3 der Fassadenlänge über 12 m (Art. 45), höchstens bis zum Höchstmass."
+   "hinweis": "Mehrlängenzuschlag 1/3 der Fassadenlänge über 12 m (Art. 45), höchstens bis zum Höchstmass.",
+   "areal_vg_plus": 2
   },
   "W3/50G": {
    "az": 0.5,
@@ -152,7 +153,8 @@
    ],
    "beleg": "W3/50 Vollgeschosse 3 Dachgeschosse 2 Gebäudelänge 40,0 m Grundabstand 5,0 m Höchstmass 10,0 m",
    "gewerbe": true,
-   "hinweis": "Mehrlängenzuschlag 1/3 der Fassadenlänge über 12 m (Art. 45), höchstens bis zum Höchstmass. Mit Gewerbeerleichterung (Art. 33): +1/5 Ausnützung bei dauernder Gewerbenutzung der Mehrfläche."
+   "hinweis": "Mehrlängenzuschlag 1/3 der Fassadenlänge über 12 m (Art. 45), höchstens bis zum Höchstmass. Mit Gewerbeerleichterung (Art. 33): +1/5 Ausnützung bei dauernder Gewerbenutzung der Mehrfläche.",
+   "areal_vg_plus": 2
   },
   "W3/70G": {
    "az": 0.7,
@@ -173,7 +175,8 @@
    ],
    "beleg": "W3/70 Ausnützungsziffer 70% Dachgeschosse 1 Gebäudelänge 60,0 m Grundabstand 4,0 m Höchstmass 10,0 m",
    "gewerbe": true,
-   "hinweis": "Mehrlängenzuschlag 1/3 der Fassadenlänge über 12 m (Art. 45), höchstens bis zum Höchstmass. Mit Gewerbeerleichterung (Art. 33): +1/5 Ausnützung bei dauernder Gewerbenutzung der Mehrfläche."
+   "hinweis": "Mehrlängenzuschlag 1/3 der Fassadenlänge über 12 m (Art. 45), höchstens bis zum Höchstmass. Mit Gewerbeerleichterung (Art. 33): +1/5 Ausnützung bei dauernder Gewerbenutzung der Mehrfläche.",
+   "areal_vg_plus": 2
   },
   "W4/70": {
    "az": 0.7,
@@ -193,7 +196,8 @@
     17
    ],
    "beleg": "W4/70 Vollgeschosse 4 Dachgeschosse 2 Gebäudelänge 60,0 m Grundabstand 5,0 m Höchstmass 12,0 m",
-   "hinweis": "Mehrlängenzuschlag 1/3 der Fassadenlänge über 12 m (Art. 45), höchstens bis zum Höchstmass."
+   "hinweis": "Mehrlängenzuschlag 1/3 der Fassadenlänge über 12 m (Art. 45), höchstens bis zum Höchstmass.",
+   "areal_vg_plus": 2
   },
   "W4/70G": {
    "az": 0.7,
@@ -214,7 +218,8 @@
    ],
    "beleg": "W4/70 Vollgeschosse 4 Dachgeschosse 2 Gebäudelänge 60,0 m Grundabstand 5,0 m Höchstmass 12,0 m",
    "gewerbe": true,
-   "hinweis": "Mehrlängenzuschlag 1/3 der Fassadenlänge über 12 m (Art. 45), höchstens bis zum Höchstmass. Mit Gewerbeerleichterung (Art. 33): +1/5 Ausnützung bei dauernder Gewerbenutzung der Mehrfläche."
+   "hinweis": "Mehrlängenzuschlag 1/3 der Fassadenlänge über 12 m (Art. 45), höchstens bis zum Höchstmass. Mit Gewerbeerleichterung (Art. 33): +1/5 Ausnützung bei dauernder Gewerbenutzung der Mehrfläche.",
+   "areal_vg_plus": 2
   },
   "Z3": {
    "az": 1.0,
@@ -225,7 +230,8 @@
    "artikel": "Art. 26, Art. 28",
    "seite": 11,
    "beleg": "Ausnützungsziffer max. 100 % Vollgeschosse max. 3 Dachgeschosse max. 2 Untergeschosse max. 1 Wohnflächenanteil beträgt mindestens 20 %",
-   "hinweis": "Grenzabstände nach kantonalem Recht (§ 265 PBG), Art. 27. Wohnflächenanteil mind. 20 %."
+   "hinweis": "Grenzabstände nach kantonalem Recht (§ 265 PBG), Art. 27. Wohnflächenanteil mind. 20 %.",
+   "areal_vg_plus": 2
   },
   "Z5": {
    "az": 1.5,
@@ -236,7 +242,8 @@
    "artikel": "Art. 26, Art. 28",
    "seite": 11,
    "beleg": "Ausnützungsziffer max. 100 % 150 % Vollgeschosse max. 3 5 Dachgeschosse max. 2 Untergeschosse max. 1 Wohnflächenanteil beträgt mindestens 20 %",
-   "hinweis": "Grenzabstände nach kantonalem Recht (§ 265 PBG), Art. 27; seitlicher Grenzbau innerhalb Bautiefe 20 m ohne Zustimmung der Nachbarn. Wohnflächenanteil mind. 20 %."
+   "hinweis": "Grenzabstände nach kantonalem Recht (§ 265 PBG), Art. 27; seitlicher Grenzbau innerhalb Bautiefe 20 m ohne Zustimmung der Nachbarn. Wohnflächenanteil mind. 20 %.",
+   "areal_vg_plus": 2
   },
   "K3": {
    "vg": 3,

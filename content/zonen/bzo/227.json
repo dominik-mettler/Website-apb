@@ -1,0 +1,152 @@
+{
+ "bfs": 227,
+ "name": "Seuzach",
+ "modus": "ergaenzen",
+ "docid": 6108,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=6108",
+ "stand": "Bau- und Zonenordnung Seuzach 2014 (festgesetzt 15.9.2014, genehmigt 24.4.2015, in Kraft 26.6./13.11.2015), konsolidiert Stand 1.8.2025 (in Kraft; inkl. Teilrevision Mehrwertausgleich, die die Grundmasse nicht ändert); altes Recht (Gebäudehöhe, PBG/ABV).",
+ "rechtsstand": "in_kraft",
+ "ivhb": false,
+ "artikel": "Art. 8, 10",
+ "grosser_abstand": "gilt für die nach dem Sektor Ost-Süd-West orientierte Gebäudeseite (Art. 14)",
+ "areal": "Art. 34 (S. 33): Arealüberbauung in allen Bauzonen ausser Kernzonen; min. Arealfläche 3000 m² (Z, W, WG), Gewerbezone 8000 m²; BMZ-Bonus Zentrumszone +0.4, Wohnzonen +0.2 m³/m²; Gebäudelänge frei; Gebäudehöhe +3 m",
+ "gewerbe_bonus": "Art. 13: WG1.6/WG2.2 BMZ +0.2 m³/m² bei dauernd gewerblich genutzter Mehrfläche",
+ "laufend": "Gesamtrevision Nutzungsplanung (docid 16953), Festsetzung 3.11.2025, noch nicht in Kraft – nicht übernommen; Kantonale Nutzungszonen/Waldgrenzen (docid 17281) in Vorprüfung/Auflage.",
+ "zonen": {
+  "K": {
+   "gh": 7.5,
+   "artikel": "Art. 4",
+   "seite": 15,
+   "beleg": "Art. 4 Ergänzende Bestimmungen: Umbauten und Ersatzbauten sind an bisheriger Lage und unter Beibehaltung der bisherigen Gebäudeabmessungen zugelassen. Die maximale Gebäudehöhe für Neubauten beträgt 7.5 m.",
+   "hinweis": "Keine Ziffern: Umbau und Ersatz an bisheriger Lage mit bisherigen Abmessungen; Neubauten max. 7.5 m Gebäudehöhe. Geschlossene Bauweise gestattet. In der Kernzone Forrenberg nur Umbauten und Ersatzbauten (Art. 6). Gestaltungsvorschriften Art. 3–4a. Grenzabstand nach § 270 PBG."
+  },
+  "W1.1": {
+   "bmz": 1.1,
+   "gh": 7.5,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 8,
+   "mlz": [
+    0.3333,
+    20
+   ],
+   "artikel": "Art. 10, 15",
+   "seite": [
+    21,
+    23
+   ],
+   "beleg": "Art. 10 Grundmasse W1.1 W1.3 W1.6 W2.2: Baumassenziffer (BZ) für Hauptgebäude m3/m2 1.1 1.3 1.6 2.2; mit vollflächigem Schrägdach mindestens 30° 1.2 1.4 1.7 2.3; zusätzliche Baumassenziffer für verglaste Balkone, Veranden 0.1 0.1 0.2 0.2; Kleiner Grundabstand m 5.0 5.0 5.0 5.0; Grosser Grundabstand m 8.0 8.0 8.0 8.0; Gebäudelänge m 25.0 25.0 35.0 50.0; Gebäudehöhe m 7.5 7.5 7.5 10.5; Art. 15 Mehrlängenzuschlag: Grundabstände gelten für Fassadenlängen bis 20.0 m; um einen Drittel der Mehrlänge, höchstens bis auf den doppelten Grundabstand",
+   "hinweis": "Baumassenziffer 1.1 m³/m², mit vollflächigem Schrägdach (mind. 30°) 1.2. Zuschlag für verglaste Balkone/Veranden (Energiesparen) 0.1 m³/m². Grosser Grundabstand für die nach Osten/Süden/Westen orientierte Gebäudeseite (Art. 14). Mehrlängenzuschlag 1/3 der Mehrlänge ab 20 m Fassadenlänge, höchstens bis zum doppelten Grundabstand (Art. 15). Geschosszahl frei innerhalb der Gebäudehöhe. Bonus für Familienwohnungen +0.2 m³/m² (Art. 17).  geschlossene Bauweise bis zur max. Gebäudelänge möglich (Art. 11) Nicht störendes Gewerbe max. 1/3 des oberirdischen umbauten Raums (Art. 11); geschlossene Bauweise bis zur max. Gebäudelänge möglich."
+  },
+  "W1.3": {
+   "bmz": 1.3,
+   "gh": 7.5,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 8,
+   "mlz": [
+    0.3333,
+    20
+   ],
+   "artikel": "Art. 10, 15",
+   "seite": [
+    21,
+    23
+   ],
+   "beleg": "Art. 10 Grundmasse W1.1 W1.3 W1.6 W2.2: Baumassenziffer (BZ) für Hauptgebäude m3/m2 1.1 1.3 1.6 2.2; mit vollflächigem Schrägdach mindestens 30° 1.2 1.4 1.7 2.3; zusätzliche Baumassenziffer für verglaste Balkone, Veranden 0.1 0.1 0.2 0.2; Kleiner Grundabstand m 5.0 5.0 5.0 5.0; Grosser Grundabstand m 8.0 8.0 8.0 8.0; Gebäudelänge m 25.0 25.0 35.0 50.0; Gebäudehöhe m 7.5 7.5 7.5 10.5; Art. 15 Mehrlängenzuschlag: Grundabstände gelten für Fassadenlängen bis 20.0 m; um einen Drittel der Mehrlänge, höchstens bis auf den doppelten Grundabstand",
+   "hinweis": "Baumassenziffer 1.3 m³/m², mit vollflächigem Schrägdach (mind. 30°) 1.4. Zuschlag für verglaste Balkone/Veranden (Energiesparen) 0.1 m³/m². Grosser Grundabstand für die nach Osten/Süden/Westen orientierte Gebäudeseite (Art. 14). Mehrlängenzuschlag 1/3 der Mehrlänge ab 20 m Fassadenlänge, höchstens bis zum doppelten Grundabstand (Art. 15). Geschosszahl frei innerhalb der Gebäudehöhe. Bonus für Familienwohnungen +0.2 m³/m² (Art. 17). Geschlossene Bauweise bis zur max. Gebäudelänge möglich (Art. 11). Nicht störendes Gewerbe max. 1/3 des oberirdischen umbauten Raums (Art. 11)."
+  },
+  "W1.6": {
+   "bmz": 1.6,
+   "gh": 7.5,
+   "laenge": 35,
+   "ga_k": 5,
+   "ga_g": 8,
+   "mlz": [
+    0.3333,
+    20
+   ],
+   "artikel": "Art. 10, 15",
+   "seite": [
+    21,
+    23
+   ],
+   "beleg": "Art. 10 Grundmasse W1.1 W1.3 W1.6 W2.2: Baumassenziffer (BZ) für Hauptgebäude m3/m2 1.1 1.3 1.6 2.2; mit vollflächigem Schrägdach mindestens 30° 1.2 1.4 1.7 2.3; zusätzliche Baumassenziffer für verglaste Balkone, Veranden 0.1 0.1 0.2 0.2; Kleiner Grundabstand m 5.0 5.0 5.0 5.0; Grosser Grundabstand m 8.0 8.0 8.0 8.0; Gebäudelänge m 25.0 25.0 35.0 50.0; Gebäudehöhe m 7.5 7.5 7.5 10.5; Art. 15 Mehrlängenzuschlag: Grundabstände gelten für Fassadenlängen bis 20.0 m; um einen Drittel der Mehrlänge, höchstens bis auf den doppelten Grundabstand",
+   "hinweis": "Baumassenziffer 1.6 m³/m², mit vollflächigem Schrägdach (mind. 30°) 1.7. Zuschlag für verglaste Balkone/Veranden (Energiesparen) 0.2 m³/m². Grosser Grundabstand für die nach Osten/Süden/Westen orientierte Gebäudeseite (Art. 14). Mehrlängenzuschlag 1/3 der Mehrlänge ab 20 m Fassadenlänge, höchstens bis zum doppelten Grundabstand (Art. 15). Geschosszahl frei innerhalb der Gebäudehöhe. Bonus für Familienwohnungen +0.2 m³/m² (Art. 17). Geschlossene Bauweise bis zur max. Gebäudelänge möglich (Art. 12)."
+  },
+  "W2.2": {
+   "bmz": 2.2,
+   "gh": 10.5,
+   "laenge": 50,
+   "ga_k": 5,
+   "ga_g": 8,
+   "mlz": [
+    0.3333,
+    20
+   ],
+   "artikel": "Art. 10, 15",
+   "seite": [
+    21,
+    23
+   ],
+   "beleg": "Art. 10 Grundmasse W1.1 W1.3 W1.6 W2.2: Baumassenziffer (BZ) für Hauptgebäude m3/m2 1.1 1.3 1.6 2.2; mit vollflächigem Schrägdach mindestens 30° 1.2 1.4 1.7 2.3; zusätzliche Baumassenziffer für verglaste Balkone, Veranden 0.1 0.1 0.2 0.2; Kleiner Grundabstand m 5.0 5.0 5.0 5.0; Grosser Grundabstand m 8.0 8.0 8.0 8.0; Gebäudelänge m 25.0 25.0 35.0 50.0; Gebäudehöhe m 7.5 7.5 7.5 10.5; Art. 15 Mehrlängenzuschlag: Grundabstände gelten für Fassadenlängen bis 20.0 m; um einen Drittel der Mehrlänge, höchstens bis auf den doppelten Grundabstand",
+   "hinweis": "Baumassenziffer 2.2 m³/m², mit vollflächigem Schrägdach (mind. 30°) 2.3. Zuschlag für verglaste Balkone/Veranden (Energiesparen) 0.2 m³/m². Grosser Grundabstand für die nach Osten/Süden/Westen orientierte Gebäudeseite (Art. 14). Mehrlängenzuschlag 1/3 der Mehrlänge ab 20 m Fassadenlänge, höchstens bis zum doppelten Grundabstand (Art. 15). Geschosszahl frei innerhalb der Gebäudehöhe. Bonus für Familienwohnungen +0.2 m³/m² (Art. 17). Geschlossene Bauweise bis zur max. Gebäudelänge möglich (Art. 12)."
+  },
+  "WG1.6": {
+   "bmz": 1.6,
+   "gh": 7.5,
+   "laenge": 35,
+   "ga_k": 5,
+   "ga_g": 8,
+   "mlz": [
+    0.3333,
+    20
+   ],
+   "artikel": "Art. 10, 15",
+   "seite": [
+    21,
+    23
+   ],
+   "beleg": "Art. 10 Grundmasse W1.1 W1.3 W1.6 W2.2: Baumassenziffer (BZ) für Hauptgebäude m3/m2 1.1 1.3 1.6 2.2; mit vollflächigem Schrägdach mindestens 30° 1.2 1.4 1.7 2.3; zusätzliche Baumassenziffer für verglaste Balkone, Veranden 0.1 0.1 0.2 0.2; Kleiner Grundabstand m 5.0 5.0 5.0 5.0; Grosser Grundabstand m 8.0 8.0 8.0 8.0; Gebäudelänge m 25.0 25.0 35.0 50.0; Gebäudehöhe m 7.5 7.5 7.5 10.5; Art. 15 Mehrlängenzuschlag: Grundabstände gelten für Fassadenlängen bis 20.0 m; um einen Drittel der Mehrlänge, höchstens bis auf den doppelten Grundabstand",
+   "hinweis": "Baumassenziffer 1.6 m³/m², mit vollflächigem Schrägdach (mind. 30°) 1.7. Zuschlag für verglaste Balkone/Veranden (Energiesparen) 0.2 m³/m². Grosser Grundabstand für die nach Osten/Süden/Westen orientierte Gebäudeseite (Art. 14). Mehrlängenzuschlag 1/3 der Mehrlänge ab 20 m Fassadenlänge, höchstens bis zum doppelten Grundabstand (Art. 15). Geschosszahl frei innerhalb der Gebäudehöhe. Bonus für Familienwohnungen +0.2 m³/m² (Art. 17). Gewerbeerleichterung (Art. 13): mässig störendes Gewerbe zulässig; BMZ darf um max. 0.2 m³/m² erhöht werden, wenn die Mehrfläche dauernd gewerblich genutzt wird."
+  },
+  "WG2.2": {
+   "bmz": 2.2,
+   "gh": 10.5,
+   "laenge": 50,
+   "ga_k": 5,
+   "ga_g": 8,
+   "mlz": [
+    0.3333,
+    20
+   ],
+   "artikel": "Art. 10, 15",
+   "seite": [
+    21,
+    23
+   ],
+   "beleg": "Art. 10 Grundmasse W1.1 W1.3 W1.6 W2.2: Baumassenziffer (BZ) für Hauptgebäude m3/m2 1.1 1.3 1.6 2.2; mit vollflächigem Schrägdach mindestens 30° 1.2 1.4 1.7 2.3; zusätzliche Baumassenziffer für verglaste Balkone, Veranden 0.1 0.1 0.2 0.2; Kleiner Grundabstand m 5.0 5.0 5.0 5.0; Grosser Grundabstand m 8.0 8.0 8.0 8.0; Gebäudelänge m 25.0 25.0 35.0 50.0; Gebäudehöhe m 7.5 7.5 7.5 10.5; Art. 15 Mehrlängenzuschlag: Grundabstände gelten für Fassadenlängen bis 20.0 m; um einen Drittel der Mehrlänge, höchstens bis auf den doppelten Grundabstand",
+   "hinweis": "Baumassenziffer 2.2 m³/m², mit vollflächigem Schrägdach (mind. 30°) 2.3. Zuschlag für verglaste Balkone/Veranden (Energiesparen) 0.2 m³/m². Grosser Grundabstand für die nach Osten/Süden/Westen orientierte Gebäudeseite (Art. 14). Mehrlängenzuschlag 1/3 der Mehrlänge ab 20 m Fassadenlänge, höchstens bis zum doppelten Grundabstand (Art. 15). Geschosszahl frei innerhalb der Gebäudehöhe. Bonus für Familienwohnungen +0.2 m³/m² (Art. 17). Gewerbeerleichterung (Art. 13): mässig störendes Gewerbe zulässig; BMZ darf um max. 0.2 m³/m² erhöht werden, wenn die Mehrfläche dauernd gewerblich genutzt wird."
+  },
+  "Z2.8": {
+   "bmz": 2.8,
+   "gh": 15.0,
+   "laenge": 60,
+   "ga_k": 3.5,
+   "ga_g": 7,
+   "mlz": [
+    0.3333,
+    20
+   ],
+   "artikel": "Art. 8, 15",
+   "seite": [
+    19,
+    23
+   ],
+   "beleg": "Art. 8 Grundmasse: Baumassenziffer (BZ) für Hauptgebäude 2.8 m3/m2; vollflächiges Schrägdach mit einer Dachneigung von mindestens 30° 2.9 m3/m2; zusätzliche Baumassenziffer für verglaste Balkone 0.3 m3/m2; Kleiner Grundabstand 3.5 m; Grosser Grundabstand 7.0 m; Gebäudelänge 60.0 m; Gebäudehöhe 15.0 m; Art. 15 Mehrlängenzuschlag: Fassadenlängen bis 20.0 m; um einen Drittel der Mehrlänge",
+   "hinweis": "BMZ 2.8 m³/m², mit vollflächigem Schrägdach (mind. 30°) 2.9; Zuschlag für verglaste Balkone/Veranden 0.3 m³/m². Geschlossene Bauweise bis zur max. Gebäudelänge (Art. 9). Geschosszahl frei innerhalb der Gebäudehöhe. Mehrlängenzuschlag 1/3 der Mehrlänge ab 20 m Fassadenlänge, höchstens bis zum doppelten Grundabstand (Art. 15)."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": []
+}

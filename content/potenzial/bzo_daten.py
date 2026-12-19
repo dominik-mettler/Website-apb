@@ -440,13 +440,17 @@ for _k, _r in {'uster': 'festgesetzt', 'gossau': 'in_kraft', 'volketswil': 'in_k
     G[_k]['rechtsstand'] = _r
 
 # Entscheid Dominik 19.12.2026: Uster und Wetzikon rechnen mit der geltenden BZO (Zonen-Session, content/zonen/bzo/198.json bzw. 121.json);
-# die hier erfassten Werte der festgesetzten Revisionen bleiben für eine spätere Revisions-Variante in bzo-laufend.json.
+# die hier erfassten Werte der festgesetzten Revisionen stehen in L (-> assets/data/bzo-laufend.json); das Werkzeug nimmt je Regel den strengeren Wert (§§ 234 f. PBG).
+# Ist eine Revision genehmigt: L[k] nach G[k] verschieben (rechtsstand 'in_kraft') und aus L streichen.
 # Schwerzenbach: teilweise geltende Revision 2026 in content/zonen/bzo/197.json (Zonen-Session), Gemeindefelder dort aus dem Text.
-LAUFEND = {k: G.pop(k) for k in ('uster', 'wetzikon')}
+L = {k: G.pop(k) for k in ('uster', 'wetzikon')}
+L['uster'].update(bfs=198, verfahren='Teilrevision Nutzungsplanung, festgesetzt 13.4.2026, Genehmigung ausstehend')
+L['wetzikon'].update(bfs=121, verfahren='Teilrevision BZO zur IVHB, festgesetzt 10.11.2025, Genehmigung ausstehend')
 SCHWERZENBACH_ALT = G.pop('schwerzenbach')
 
 if __name__ == '__main__':
-    json.dump(LAUFEND, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'bzo-laufend.json'), 'w'), ensure_ascii=False, indent=1)
+    json.dump(L, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'bzo-laufend.json'), 'w'), ensure_ascii=False, indent=1)
+    json.dump(L, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'assets', 'data', 'bzo-laufend.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
     out = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'bzo.json')
     json.dump(G, open(out, 'w'), ensure_ascii=False, indent=1)
     if '--web' in sys.argv:   # nur zum Testen ohne Zonen-Generator; sonst erzeugt tools/zonen_bzo_bauen.py assets/data/bzo.json (160 Gemeinden)

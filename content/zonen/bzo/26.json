@@ -1,0 +1,84 @@
+{
+ "bfs": 26,
+ "name": "Dorf (ZH)",
+ "modus": "ergaenzen",
+ "docid": 12296,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=12296",
+ "stand": "Bau- und Zonenordnung Gemeinde Dorf, Stand 1.12.2024 (in Kraft seit 30.11.2024, Zonenplan-Verfügung KS-0195/24 vom 23.9.2024); neues Recht (Fassadenhöhe/Gesamthöhe). Revisionen 2022/2024 sind darin konsolidiert.",
+ "artikel": "Art. 9 / Art. 25",
+ "grosser_abstand": "gilt vor der Hauptwohnseite, in der Regel der längeren, am meisten nach Süden gerichteten Gebäudeseite (Art. 32)",
+ "areal": "",
+ "gewerbe_bonus": "",
+ "laufend": "",
+ "rechtsstand": "in_kraft",
+ "ivhb": true,
+ "zonen": {
+  "KI": {
+   "dg": 2,
+   "ug": 1,
+   "fh": 7.6,
+   "ga_k": 4,
+   "artikel": "Art. 9",
+   "seite": 8,
+   "beleg": "Art. 9 Grundmasse Kernzonen: Anrechenbare Dachgeschosse max. 2; Anrechenbare Untergeschosse für gewerbliche Nutzung max. 1; Fassadenhöhe max. 7.6 m; Allseitiger Grundabstand mind. 4 m",
+   "hinweis": "Neues Recht (Fassadenhöhe). Untergeschoss nur bei gewerblicher Nutzung anrechenbar. Allseitiger Grundabstand 4 m, kein Mehrlängenzuschlag in den Kernzonen. Gebäudelänge/-breite nur «ortsüblich» (kein Zahlenwert). Kernzonenplan und Gestaltungsvorschriften (Art. 5–24) beachten."
+  },
+  "KII": {
+   "dg": 2,
+   "ug": 1,
+   "fh": 7.6,
+   "ga_k": 4,
+   "artikel": "Art. 9",
+   "seite": 8,
+   "beleg": "Art. 9 Grundmasse Kernzonen: Anrechenbare Dachgeschosse max. 2; Anrechenbare Untergeschosse für gewerbliche Nutzung max. 1; Fassadenhöhe max. 7.6 m; Allseitiger Grundabstand mind. 4 m",
+   "hinweis": "Neues Recht (Fassadenhöhe). Untergeschoss nur bei gewerblicher Nutzung anrechenbar. Allseitiger Grundabstand 4 m, kein Mehrlängenzuschlag in den Kernzonen. Gebäudelänge/-breite nur «ortsüblich» (kein Zahlenwert). Kernzonenplan und Gestaltungsvorschriften (Art. 5–24) beachten."
+  },
+  "Wa20": {
+   "uez": 0.2,
+   "dg": 1,
+   "ug": 1,
+   "fh": 4.3,
+   "gesamthoehe": 10.3,
+   "laenge": 20,
+   "ga_k": 5,
+   "ga_g": 8,
+   "mlz": [
+    0.2,
+    16
+   ],
+   "artikel": "Art. 25/32/33",
+   "seite": [
+    13,
+    15
+   ],
+   "beleg": "Art. 25 Grundmasse Wa 20: Überbauungsziffer 20; Anrechenbare Dachgeschosse 1; Anrechenbare Untergeschosse 1; Gebäudelänge max. 20 m; grosser Grundabstand 8 m; kleiner Grundabstand 5 m; Fassadenhöhe 4.3 m; Gesamthöhe 10.3 m; Art. 33 Fassadenlängen von mehr als 16.0 m Länge ... 1/5 der Mehrlänge",
+   "hinweis": "Neues Recht (Fassadenhöhe, Gesamthöhe). Überbauungsziffer 20 %. Grosser Grundabstand vor der Hauptwohnseite (meist längere, nach Süden gerichtete Seite). Mehrlängenzuschlag 1/5 der Mehrlänge ab 16 m Fassadenlänge (kein Höchstwert genannt). Anbauten bis 6 m zählen nicht zur Gebäudelänge (Art. 34). Nur Satteldach 30–45°."
+  },
+  "Wb20": {
+   "uez": 0.2,
+   "dg": 1,
+   "ug": 1,
+   "fh": 7.6,
+   "gesamthoehe": 13.6,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 8,
+   "mlz": [
+    0.2,
+    16
+   ],
+   "artikel": "Art. 25/32/33",
+   "seite": [
+    13,
+    15
+   ],
+   "beleg": "Art. 25 Grundmasse Wb 20: Überbauungsziffer 20; Anrechenbare Dachgeschosse 1; Anrechenbare Untergeschosse 1; Gebäudelänge max. 25 m; grosser Grundabstand 8 m; kleiner Grundabstand 5 m; Fassadenhöhe 7.6 m; Gesamthöhe 13.6 m; Art. 33 Fassadenlängen von mehr als 16.0 m Länge ... 1/5 der Mehrlänge",
+   "hinweis": "Neues Recht (Fassadenhöhe, Gesamthöhe). Überbauungsziffer 20 %. Grosser Grundabstand vor der Hauptwohnseite (meist längere, nach Süden gerichtete Seite). Mehrlängenzuschlag 1/5 der Mehrlänge ab 16 m Fassadenlänge (kein Höchstwert genannt). Anbauten bis 6 m zählen nicht zur Gebäudelänge (Art. 34). Nur Satteldach 30–45°."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Kernzonen: Gebäudelänge/-breite nur «ortsüblich» (Art. 9 Abs. 3), kein Zahlenwert",
+  "Kein Höchstwert für den Mehrlängenzuschlag"
+ ]
+}

@@ -78,3 +78,38 @@ Rechtslage: Bis zur Genehmigung gilt die bisherige BZO. Die festgesetzte Revisio
   - `bzo_daten.py` exportiert nur noch 10 Gemeinden. Die Revisionswerte von Uster und Wetzikon stehen in `content/potenzial/bzo-laufend.json`, für eine spätere Variante «nach Revision».
 - Folge für Tests: Die Uster-Testparzellen (Loren, Seestrasse, Gschwader, Brunnen, Wilstrasse …) ändern sich mit der geltenden BZO. `TESTS.md` wird neu gerechnet, sobald 198.json fertig ist.
 - `ivhb` wird zuerst auf der Zone gelesen, dann auf der Gemeinde, sonst aus fh/gh abgeleitet.
+
+## Strengerer Wert je Regel (Entscheid Dominik, 19.12.2026)
+Rechtsgrundlage: §§ 234 f. PBG. Eine festgesetzte, noch nicht genehmigte Revision darf ein Vorhaben nur einschränken (negative Vorwirkung, höchstens 3 Jahre). Wie das im Einzelfall angewendet wird, ist Auslegung: mit dem Bauamt klären.
+- **Daten:**
+  - Die geltende BZO steht in `assets/data/bzo.json`, die Revision in `assets/data/bzo-laufend.json`.
+  - Die Revision stammt aus `bzo_daten.py` (Dict `L`) und hat dieselben Felder wie bzo.json, dazu `verfahren`, `rechtsstand: "festgesetzt"`, `bfs`, `quelle` und `stand`.
+  - Den Zonen-Generator übernimmt `L` unverändert.
+- **Regel im Werkzeug** (`strenger()` in potenzial.js). Grundlage ist die geltende Zone, fehlt dort ein Wert, gilt der Gemeindewert. Pro Feld wird so entschieden:
+
+  | Feldgruppe | Felder | Massgebend | Fehlt in der geltenden BZO |
+  |---|---|---|---|
+  | Ziffern, Geschosse, Länge | az, bmz, uez, vg, dg, laenge, tiefe_max | Minimum | Revisionswert gilt (neue Einschränkung) |
+  | Abstände und Mindestmasse | ga_k, ga_g, vorzone, laenge_min, tiefe_min, wohnanteil_min, gfz_gruen, areal_min | Maximum | Revisionswert gilt (neue Einschränkung) |
+  | Abstand-Höchstmass | ga_max | Maximum | kein Revisionswert, denn eine neue Obergrenze wäre eine Lockerung |
+  | Mehrlängenzuschlag | mlz | grösserer Faktor, kleinere Schwelle | Revisionswert gilt |
+  | Boni | attika, az_bonus, gewerbe_bonus_rel, eg_bonus_bmz, areal_vg_plus, areal_fh_plus, kleinbauten_bmz, dachaufbauten | Minimum | kein Revisionswert, denn die geltende BZO gewährt den Bonus nicht |
+
+  - **Höhen** (fh, fh_flach, fh_giebel, gh, gesamthoehe): Sie werden nur verglichen, wenn beide Fassungen dasselbe System haben (beide IVHB oder beide altes Recht). Sonst erscheint «Höhen nicht vergleichbar … beide prüfen», gerechnet wird nach der geltenden BZO. Eine Umrechnung zwischen Gebäudehöhe und Fassadenhöhe ist nicht belegt und wird nicht gemacht.
+  - **Wohnen:** Schliesst die Revision Wohnen aus, gilt «kein Wohnen».
+  - **Dachform:** Eine Dachform der Revision gilt, wenn die geltende BZO keine vorschreibt.
+  - **Texte:** Texte der Revision (hinweis, ug_wohnen) erscheinen als Hinweis.
+- **Anzeige:**
+  - Ein Hinweis unter den Zonenwerten nennt die Felder, bei denen die Revision strenger ist.
+  - Rechenweg und PDF zeigen je verglichenem Feld «geltend X · Revision Y» und die massgebende Fassung.
+  - Der Text `laufend` (§§ 234 f.) entfällt dort, weil die Revision eingerechnet ist.
+- **Genehmigung:** Ist die Revision genehmigt, wird `L[k]` die Grundlage (in G bzw. in den Zonen-Dateien) und aus `L` gestrichen.
+- **Ergebnis Uster:**
+  - Revision und geltende BZO sind bei AZ, VG, Länge und Abständen gleich.
+  - Die Revision bringt nur Fassadenhöhen (IVHB). Die geltende BZO ist altes Recht ohne erfasste Höhe, deshalb gilt «nicht vergleichbar, beide prüfen».
+  - Die Boni der Revision (Attika, Gewerbe +20 %, Areal-FH) werden nicht angerechnet, solange sie in der geltenden Erfassung fehlen. Gewerbe +1/5 und Areal +2 VG stehen dort nur als Text (Hinweis Zonen-Session).
+- **Ergebnis Wetzikon:**
+  - BMZ, Länge und Abstände sind gleich.
+  - Höhen: geltend Gebäudehöhe, Revision Fassadenhöhe, mit denselben Zahlen laut Synopse. Trotzdem gilt «nicht vergleichbar», weil die Begriffe anders definiert sind.
+  - Arealmindestfläche: In der geltenden BZO steht sie nur als Text (gleich 3000 bzw. 6000 m²), deshalb gilt der Zahlenwert der Revision. Das Resultat ändert sich nicht.
+- **Tests:** siehe TESTS.md, Abschnitt «Strengerer Wert je Regel».

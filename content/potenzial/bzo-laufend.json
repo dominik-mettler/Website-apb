@@ -372,7 +372,9 @@
   "areal_vg_plus": 2,
   "areal_laenge": "frei",
   "hinweis": "Art. 33 lit. c: dauernd gewerblich genutzte eingeschossige Gebäude bis 4.0 m Höhe ohne Längenbeschränkung, Grenzbau oder 3.5 m Grundabstand (Mehrlängenzuschlag 1/5 ab 15 m, max. 7 m). Art. 41: Ausnützungsverschiebung im Areal max. +1/5. Art. 45: Grundabstand je weggelassenem Vollgeschoss -1.0 m (nicht unter kantonales Minimum). L2/30 nach Art. 40/41 nicht arealfähig. Art. 50: Klein- und Anbauten gesondert.",
-  "rechtsstand": "festgesetzt"
+  "rechtsstand": "festgesetzt",
+  "bfs": 198,
+  "verfahren": "Teilrevision Nutzungsplanung, festgesetzt 13.4.2026, Genehmigung ausstehend"
  },
  "wetzikon": {
   "name": "Wetzikon",
@@ -556,6 +558,8 @@
   "areal_bonus_rel": 0.1,
   "areal_laenge": "frei",
   "hinweis": "Art. 8 Abs. 2: Aufteilung auf Dach/Attika/UG/Vollgeschosse frei innerhalb der Fassadenhöhen. Art. 10 Abs. 2: geschlossene Bauweise Gesamtlänge bis +10 m (nicht W1.3 A/B). Art. 8 Abs. 3: dauernd gewerblich genutzte Gebäudeteile mit giebelseitiger FH ≤ 5.0 m: nur kleiner Grenzabstand. Art. 33 Areal: Bonus +10 % nur bei max. 50 % fossiler Energie, Heizwärmebedarf ≤ 90 %, Rad-/Fusswegnetz (+5 % bei ≤ 70 % und ohne fossil); Antrag bezeichnet diese Bedingungen als überholt. Art. 44 Abs. 2 wurde auf Wunsch des Kantons gestrichen; Festsetzungsfassung 24.4.2025 nicht gesehen.",
-  "rechtsstand": "festgesetzt"
+  "rechtsstand": "festgesetzt",
+  "bfs": 121,
+  "verfahren": "Teilrevision BZO zur IVHB, festgesetzt 10.11.2025, Genehmigung ausstehend"
  }
 }

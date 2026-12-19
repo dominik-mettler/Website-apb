@@ -80,3 +80,30 @@ Alle 115 erfassten Wohn-, Misch-, Zentrums- und Kernzonen der 13 Gemeinden wurde
 - Uster Z3/Z5 Grenzabstand 3.5 m: Quelle § 270 Abs. 1 PBG nun im Zonenhinweis.
 
 Uster: Die Werte entsprechen der festgesetzten neuen BZO (IVHB).
+
+## Strengerer Wert je Regel (19.12.2026)
+Testaufbau:
+- Geltende BZO aus der Zonen-Session (`bzo.json`, Stand a3b2a39): Uster docid 9309, Wetzikon docid 8898.
+- Revision aus `assets/data/bzo-laufend.json`.
+- Lokaler Lauf mit dem Harness, `strenger()` in potenzial.js.
+
+| Parzelle | Zone geltend | Revision strenger bei | nicht vergleichbar | GF beste Variante |
+|---|---|---|---|---|
+| Loren-Allee 1, Uster | W4/70G (anteilig 2 Zonen) | – | FH (Revision IVHB, geltend altes Recht) | 1'178 m² (98 %, AZ) |
+| Gschwaderstrasse 3c, Uster | W4/70 | – | FH | 1'555 m² (94 %) |
+| Brunnenstrasse 20, Uster | W4/70 | – | FH | 3'468 m² (89 %) |
+| Parzelle C3591, Uster | W3/70G | – | FH | 3'276 m² (85 %, VG + Länge) |
+| Parzelle B7618, Uster | W3/70G | – | FH | 1'040 m² (47 %, Baufeld) |
+| Hanfroosenweg 7, Wermatswil | L2/30 | – | FH | 862 m² (99 %, AZ) |
+| Kreuzackerstrasse 10, Wetzikon | WG3.3 | Arealfläche min. (geltend nur Text, gleich 6000 m²) | GH ↔ FH | 1'534 m² (99 %, BMZ) |
+| Guyer-Zeller-Strasse 10, Wetzikon | ZA | Arealfläche min. | GH ↔ FH | keine Dichte erfasst |
+
+Befunde:
+- Uster: AZ, VG, DG, Länge, Grenzabstände, Höchstmass und Mehrlängenzuschlag sind in beiden Fassungen gleich.
+  - Ein Rundungsfehler bei 1/3 gegenüber 0.333 hielt den Mehrlängenzuschlag zuerst fälschlich für strenger. Behoben mit einer Toleranz von 0.005.
+  - Die Revision bringt Boni (Attika, AZ-Bonus Gewerbe, Areal-Mehrhöhe), die in der geltenden Erfassung fehlen. Sie werden nicht angerechnet und als «Bonus nur in der Revision – nicht angerechnet» angezeigt.
+- Wetzikon: BMZ, Länge und Abstände sind gleich. Die Höhen sind trotz gleicher Zahlen nicht vergleichbar (Gebäudehöhe nach altem Recht gegenüber Fassadenhöhe nach IVHB). Gerechnet wird nach der geltenden Gebäudehöhe, mit dem Hinweis «beide prüfen».
+- Gegenprobe mit künstlich strengerer Revision (Uster W4/70 mit AZ 0.60 und Grenzabstand 6 m), Brunnenstrasse 20:
+  - Angezeigt wird AZ 60 % und Grundabstand 6.0 m, mit dem Hinweis «Revision strenger bei: AZ, Grenzabstand klein».
+  - Die GF der besten Variante sinkt von 3'468 m² auf 2'751 m². Die Logik greift also.
+- Rechenweg: zeigt je Feld «geltend X · Revision Y» und die massgebende Fassung (geprüft an C3591 und Kreuzackerstrasse).
