@@ -698,7 +698,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
   function kzHTML() {
     return '<p class="cms-hilfe">Vier Zahlen mit kurzem Text; die Zahl zählt beim Erscheinen hoch. Nur geprüfte Angaben.</p><div class="cms-kz">' + kz().map(function (k, i) {
       return '<div class="cms-kz-z" data-i="' + i + '">' + feld("Zahl", '<input class="cms-in" type="number" min="0" max="999999" data-kz="0" value="' + esc(k[0]) + '">') + feld("Zusatz", '<input class="cms-in" data-kz="1" maxlength="12" value="' + esc(k[1]) + '" placeholder="z. B. + oder Mio. Fr.">') +
-        feld("Text", '<textarea class="cms-in" rows="2" data-kz="2" maxlength="140">' + esc(k[2]) + "</textarea>", 2) + "</div>";
+        feld("Text", '<textarea class="cms-in" rows="3" data-kz="2" maxlength="140">' + esc(k[2]) + "</textarea>", 2) + "</div>";
     }).join("") + '</div><div class="cms-en-box">' + enListe(kz().reduce(function (a, k) { return a.concat([k[1], k[2]]); }, [])) + "</div>";
   }
   function kzBinden() {

@@ -51,3 +51,20 @@ details.cms-hilfe summary { cursor: pointer; color: var(--ink); }
 .cms-vs-buehne { flex: 1; overflow: auto; display: flex; justify-content: center; align-items: flex-start; padding: 12px; }
 .cms-vs-rahmen { overflow: hidden; background: #fff; box-shadow: 0 10px 40px rgba(0,0,0,.4); flex: none; }
 .cms-vs-rahmen iframe { border: 0; transform-origin: 0 0; display: block; }
+.cms-buero { padding: 22px clamp(18px, 3vw, 40px) 80px; max-width: 1180px; }
+.cms-team { list-style: none; margin: 0 0 12px; padding: 0; display: grid; gap: 10px; }
+.cms-team li { display: grid; grid-template-columns: auto 120px 1fr auto; gap: 14px; align-items: start; padding: 12px; border: 1px solid var(--line); background: var(--bg-2, rgba(255,255,255,.02)); }
+.cms-team li.aus { opacity: .55; }
+.cms-portrait { display: grid; gap: 6px; } .cms-portrait img { width: 120px; height: 120px; object-fit: cover; display: block; }
+.cms-portrait .cms-btn { font-size: 12px; padding: 5px 8px; }
+.cms-team .cms-mini { display: flex; flex-direction: column; gap: 4px; }
+.cms-feldfehler { color: #e0856a; font-size: 13px; margin: 8px 0 0; }
+.cms-kz { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-bottom: 14px; }
+.cms-kz-z { padding: 12px; border: 1px solid var(--line); } .cms-kz-z .cms-grid { gap: 8px; }
+@media (max-width: 700px) {
+  .cms-team li { grid-template-columns: 72px 1fr; }
+  .cms-team .cms-griff { display: none; }
+  .cms-portrait img { width: 72px; height: 72px; }
+  .cms-team .cms-grid { grid-column: 1 / -1; }
+  .cms-team .cms-mini { grid-column: 1 / -1; flex-direction: row; flex-wrap: wrap; }
+}
