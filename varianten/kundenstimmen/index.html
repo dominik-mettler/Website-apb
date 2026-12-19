@@ -32,6 +32,7 @@ body { background: var(--paper); color: var(--ink); font-family: var(--f); margi
 .a-alt { margin-top: clamp(48px, 6vw, 88px); display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 4vw, 72px); }
 .a-tag { margin: 0 0 18px; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: var(--mute); }
 .a-fig { margin: 0; } .a-quote { margin: 0 0 24px; } .a-quote p { margin: 0; }
+.a-en { margin-top: 32px; }
 .a-klein { font-size: clamp(20px, 1.8vw, 26px); }
 .a-cap { display: flex; gap: 16px; align-items: center; }
 .a-por { flex: 0 0 64px; height: 64px; background: var(--stone-2); color: var(--mute); font-size: 11px; display: grid; place-items: center; border: 1px dashed var(--line); }
@@ -123,6 +124,11 @@ code { font-size: .9em; color: var(--ink); }
       <figure class="a-fig">
         <blockquote class="a-quote a-klein"><p>Beispiel – noch keine echte Stimme. Ohne Foto wirkt das Zitat ruhiger; der Name kann auf Wunsch auch wegfallen.</p></blockquote>
         <figcaption class="ks-name"><b>Funktion, ohne Namen <span class="ph">Beispiel</span></b>Baugesellschaft Lediweg, Uster · MFH Lediweg, 2011</figcaption>
+      </figure>
+      <p class="a-tag a-en">Dasselbe auf der englischen Seite, ohne freigegebene Übersetzung</p>
+      <figure class="a-fig" lang="de">
+        <blockquote class="a-quote a-klein"><p>Beispiel – noch keine echte Stimme.</p></blockquote>
+        <figcaption class="ks-name" lang="en"><b>Position, name withheld <span class="ph">Beispiel</span></b>Baugesellschaft Lediweg, Uster · <i>Original in German</i></figcaption>
       </figure>
     </div>
     <div>

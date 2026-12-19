@@ -1,13 +1,14 @@
-# Übergabe Kundenstimmen (Nebensession, Stand 19.12.2026)
+# Übergabe Kundenstimmen (Nebensession, Stand 19.12.2026, 06:00)
 
 Branch `claude/great-bell-ukqfdm`. Geändert wird **nur** `varianten/kundenstimmen/`. Hauptseite, `tools/`, `content/`, `assets/`, CMS und Build sind unverändert.
 
 ## Fertig
 | Datei | Inhalt |
 |---|---|
-| `index.html` | Vorschau: **A** Stimme auf der Projektseite (A1 Zitat mit Foto, A2 ohne Foto/ohne Namen, A3 öffentliche Bauherrschaft: Sachaussage ohne Empfehlung, A4 nur «Referenzauskunft auf Anfrage») · **B** Auswahl auf Start-/Themenseiten (max. 3, Seite per Knopf simuliert) · **C** wiederkehrende Bauherrschaften (echte Zahlen, keine Zitate nötig). Stil `assets/css/style.css`, Handy + Desktop, Tastatur (Knöpfe mit `aria-pressed`, sichtbarer Fokus, Bild-Links beschriftet). Alle Stimmen als «Beispiel – noch keine echte Stimme» markiert. |
+| `index.html` | Vorschau: **A** Stimme auf der Projektseite (A1 Zitat mit Foto, A2 ohne Foto/ohne Namen, A3 öffentliche Bauherrschaft: Sachaussage ohne Empfehlung, A4 nur «Referenzauskunft auf Anfrage») · **B** Auswahl auf Start-/Themenseiten (max. 3, Seite per Knopf simuliert) · **C** wiederkehrende Bauherrschaften (echte Zahlen, keine Zitate nötig). Stil `assets/css/style.css`, Handy + Desktop, Tastatur (Knöpfe mit `aria-pressed`, sichtbarer Fokus, Bild-Links beschriftet). Alle Stimmen als «Beispiel – noch keine echte Stimme» markiert. A2 zeigt zusätzlich die englische Seite ohne freigegebene Übersetzung (deutsches Original, `lang="de"`, «Original in German»). |
 | `ANFRAGELISTE.md`, `anfrageliste.csv` | 45 realisierte Projekte aus `assets/js/data.js`, neueste zuerst; Teil A je Bauherrschaft (27 Anfragen), Teil B je Projekt. Typ, Kontakt bei apb (Projektleitung laut Daten), Status «offen». Kontaktpersonen leer. CSV = interne Arbeitsliste für Excel. |
 | `anfrageliste_erzeugen.js` | erzeugt beide Listen neu: `node varianten/kundenstimmen/anfrageliste_erzeugen.js` |
+| `stimmen_pruefen.py` | Prüfskript (ändert nichts): Stimmen in `cms.json` gegen die Regeln (Einwilligung, Freigabedatum, Pflichtfelder je Typ, Englisch, Foto vorhanden, Länge) und alle HTML-Seiten auf Sterne-Markup. Vorschlag: nach Einbau in den Build-Ablauf aufnehmen. |
 | `vorlagen/1-anfrage-privat.md` | Anfrage private Bauherrschaften/Investoren |
 | `vorlagen/2-anfrage-oeffentlich.md` | Anfrage öffentliche Bauherrschaften inkl. SBB: Neutralität, Wahl Sachaussage / Referenzauskunft / keine Nennung, Ablehnen ausdrücklich angeboten |
 | `vorlagen/3-leitfragen.md` | 4 Leitfragen für konkrete Aussagen + Regeln für apb (nicht umformulieren, Kürzung erneut freigeben) |
@@ -30,7 +31,7 @@ Das Repo ist **öffentlich** (GitHub Pages). Daraus folgt: keine Kontaktpersonen
 
 ## Hinweise fürs Zusammenführen
 - Konfliktfrei: nur neue Dateien in `varianten/kundenstimmen/`. Mein Branch enthält den Stand von `claude/apb-website-redesign-jmiwyv` (zusammengeführt), ist also direkt übernehmbar.
-- Auf dem Website-Branch liegt eine Kopie desselben Ordners zum Live-Prüfen (nur dieser Ordner). Beim Zusammenführen gewinnt der Stand von hier.
+- Auf dem Website-Branch liegt eine Kopie desselben Ordners zum Live-Prüfen (Stand vor Englisch-Beispiel und Prüfskript; seither nicht mehr gepusht). Beim Zusammenführen gewinnt der Stand von hier.
 - In `content/OFFENE-PUNKTE.md` beim Punkt «Kundenstimmen» ergänzen (bewusst nicht selbst geändert, wegen paralleler Sessions):
   `→ Vorschau, Anfrageliste, Vorlagen, Datenstruktur und CMS-Spec: varianten/kundenstimmen/ (siehe UEBERGABE.md). Entscheide offen: Darstellung, wer fragt an, ab welchem Jahr.`
 - Nicht in den Build einbauen, bevor echte Stimmen mit Einwilligung vorliegen. CMS-Umbau gemäss `CMS-SPEC.md` macht die CMS-Session.
