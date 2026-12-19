@@ -46,6 +46,9 @@ Status: **drin** = in der Zahl schon enthalten · **ja** = zulässig ohne Bewill
 13. Ausnützungsübertragung vom Nachbarn (RB 1997 Nr. 91; VB.2016.00676)
 14. Weniger Pflichtparkplätze mit Mobilitätskonzept (§§ 242–243 PBG)
 15. Pflichten: Mindestausnützung, Grünflächenziffer (§ 257 PBG, § 12 ABV)
+16. Dachaufbauten: ½ (neu) bzw. ⅓ (alt) der Fassadenlänge oder BZO-Wert (§ 292 PBG)
+17. Pflicht hindernisfrei ab 9 Wohnungen (§ 239a Abs. 2 PBG)
+18. Pflicht Spiel- und Ruheflächen bei MFH (§ 248 PBG)
 
 ## 3. Bewusst nicht gerechnet
 - Einordnung/Gestaltung (§ 238 PBG, VB.2022.00508): bleibt ein Ermessensentscheid, nur als Hinweis.
