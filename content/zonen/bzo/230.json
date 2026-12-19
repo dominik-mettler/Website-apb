@@ -1,0 +1,311 @@
+{
+ "bfs": 230,
+ "name": "Winterthur",
+ "modus": "ergaenzen",
+ "docid": 8208,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=8208",
+ "stand": "Bau- und Zonenordnung Stadt Winterthur vom 3.10.2000, Stand 15.10.2026 (in Kraft); neues Recht (IVHB, traufseitige Fassadenhöhe), Teilrevision IVHB seit 1.10.2026 eingearbeitet",
+ "ivhb": true,
+ "artikel": "Art. 46, 54",
+ "grosser_abstand": "",
+ "areal": "",
+ "gewerbe_bonus": "Art. 57 Abs. 1 c: Wohnzonen mit Gewerbeerleichterung (W2G/W3G/W4G): +20 % der Grundziffer für dauernd gewerblich/von Handels- und Dienstleistungsbetrieben genutzte Gebäude(teile)",
+ "laufend": "Festgesetzte/laufende Zonenplanverfahren ohne Änderung der Grundmasse: Umzonung Areal Schweikhof (Festsetzung 19.1.2026), Zonenplanänderung ARA Hard, Teilrevision Zonenplan/QP Gütli (Auflage 2025), Waldabstandslinie Eichwald (Auflage ab 14.11.2025), Kantonale Nutzungszonen/Statische Waldgrenzen (Festsetzung 16.11.2026). Parlament: Umsetzung Motion zu Frei- und Grünflächen in der BZO bis 1.3.2027 verlängert.",
+ "zonen": {
+  "KI": {
+   "dg": 2,
+   "ga_k": 3.5,
+   "artikel": "Art. 12",
+   "seite": 8,
+   "beleg": "Dachgeschosse unter Schrägdächer max 2 2 2 ... Grenzabstand 3,5 m 3,5 m 3,5 m",
+   "hinweis": "Altstadt: Masse nur für Neu-/Umbauten ausserhalb des bisherigen Gebäudeprofils. Vollgeschosse (Bereich A 4 / B 3 / C 4), traufseitige Fassadenhöhe (A 10–13,5 m / B 8–11,5 m / C 8–12,5 m) und giebelseitige Erhöhung (A 4–7 m / B 3–7 m / C 3–7 m) hängen vom Baubereich ab, daher nicht erfasst."
+  },
+  "KII": {
+   "vg": 4,
+   "dg": 2,
+   "fh": 14,
+   "artikel": "Art. 18",
+   "seite": 9,
+   "beleg": "traufseitige Fassadenhöhe 14 m ... giebelseitige Fassadenerhöhung 3–5 m ... Zulässig sind vier Vollgeschosse und zwei Dachgeschosse unter Schrägdächern",
+   "hinweis": "Wartstrasse: Masse nur für Neu-/Umbauten ausserhalb des bisherigen Gebäudeprofils; giebelseitig zusätzlich 3–5 m Fassadenerhöhung. Grenzabstand nicht geregelt.",
+   "beleg_bild": "Seite 9 Art. 18 lit. c: «vier Vollgeschosse» im Text ausgeschrieben (keine Ziffer 4), Textlayer gelesen"
+  },
+  "KIII": {
+   "vg": 2,
+   "dg": 1,
+   "fh": 8.1,
+   "ga_k": 3.5,
+   "artikel": "Art. 23",
+   "seite": [
+    7,
+    11,
+    12
+   ],
+   "beleg": "Vollgeschosse: 2 ... Grundabstand: 3,5 m ... traufseitige Fassadenhöhe 8,1 m ... ein anrechenbares Dachgeschoss unter Schrägdach gestattet",
+   "hinweis": "Übrige Kernzonen: Masse nur für Neu-/Umbauten ausserhalb des bisherigen Gebäudeprofils. In den besonders bezeichneten Gebieten der Kernzone Seen gelten 3 Vollgeschosse und 11,4 m Fassadenhöhe (dort nur 1 Dachgeschoss). Sonst zweites Dachgeschoss nur bei Belichtung von der Giebelfassade (Art. 10)."
+  },
+  "KIV": {
+   "dg": 1,
+   "artikel": "Art. 10, 30",
+   "seite": [
+    7,
+    14
+   ],
+   "unsicher": true,
+   "beleg": "In den Kernzonen KIII und KIV ist ein anrechenbares Dachgeschoss unter Schrägdach gestattet",
+   "hinweis": "Weilerzonen: Umbau/Ersatz nur im bestehenden Gebäudeprofil gemäss Ergänzungsplan; keine Ziffern oder Höhenmasse in der BZO."
+  },
+  "QEZ2": {
+   "vg": 2,
+   "dg": 1,
+   "attika": 1,
+   "ug": 1,
+   "fh": 8.1,
+   "artikel": "Art. 38, 39",
+   "seite": [
+    16,
+    17
+   ],
+   "unsicher": true,
+   "beleg": "Vollgeschosse QEZ2: 2 ... Dachgeschosse unter Schrägdächern: 1 ... Attikageschoss: 1 ... QEZ 2: traufseitige Fassadenhöhe 8,1 m",
+   "hinweis": "Quartiererhaltung: Bauvolumen richtet sich nach dem Bestand der Parzelle (Art. 38 Abs. 2), Erhöhung nur in begründeten Fällen. Abstände: kantonale Mindestabstände. Ausnahmsweise Vollgeschoss statt Dach-/Attikageschoss, Fassadenhöhe dann +3,3 m."
+  },
+  "QEZ3": {
+   "vg": 3,
+   "dg": 1,
+   "attika": 1,
+   "ug": 1,
+   "fh": 11.4,
+   "artikel": "Art. 38, 39",
+   "seite": [
+    16,
+    17
+   ],
+   "unsicher": true,
+   "beleg": "Vollgeschosse QEZ3: 3 ... QEZ 3: traufseitige Fassadenhöhe 11,4 m",
+   "hinweis": "Quartiererhaltung: Bauvolumen richtet sich nach dem Bestand der Parzelle (Art. 38 Abs. 2), Erhöhung nur in begründeten Fällen. Abstände: kantonale Mindestabstände. Ausnahmsweise Vollgeschoss statt Dach-/Attikageschoss, Fassadenhöhe dann +3,3 m."
+  },
+  "W2/1.0": {
+   "bmz": 1.0,
+   "fh": 8.1,
+   "vg": 2,
+   "dg": 1,
+   "attika": 1,
+   "ug": 0,
+   "ga_k": 7,
+   "artikel": "Art. 54",
+   "seite": [
+    22,
+    23
+   ],
+   "beleg": "Zone W2 / 1,0 ... 1.0 ... 8,1 m ... anrechenbare Untergeschosse keine ... Grundabstand 7",
+   "hinweis": "Freistehende Gebäude im Charakter von Einfamilienhäusern, Grenzbau nicht gestattet (Art. 55); keine Gebäudelängenvorgabe. Baumassenausgleich +0,2 bei begehbaren Räumen unter Sattel-/Walmdach über Vollgeschossen (Abs. 2); Grenzabstand −1 m je 3,3 m weniger Fassadenhöhe, nur bis kantonales Mindestmass (Abs. 3). Kein Mehrlängenzuschlag mehr (seit 15.10.2026 aufgehoben)."
+  },
+  "W2/1.2": {
+   "bmz": 1.2,
+   "fh": 8.1,
+   "vg": 2,
+   "dg": 1,
+   "attika": 1,
+   "ug": 1,
+   "ga_k": 5,
+   "laenge": 40,
+   "artikel": "Art. 54",
+   "seite": [
+    22,
+    23
+   ],
+   "beleg": "Baumassenziffer 1.2 ... traufseitige Fassadenhöhe 8.1 m ... Vollgeschosse 2 ... Dachgeschosse unter Schrägdächern 1 ... Grenzabstand Grundabstand 5",
+   "hinweis": "Baumassenausgleich +0,2 bei begehbaren Räumen unter Sattel-/Walmdach über Vollgeschossen (Abs. 2); Grenzabstand −1 m je 3,3 m weniger Fassadenhöhe, nur bis kantonales Mindestmass (Abs. 3). Kein Mehrlängenzuschlag mehr (seit 15.10.2026 aufgehoben)."
+  },
+  "W2/1.6": {
+   "bmz": 1.6,
+   "fh": 8.1,
+   "vg": 2,
+   "dg": 1,
+   "attika": 1,
+   "ug": 1,
+   "ga_k": 5,
+   "laenge": 40,
+   "artikel": "Art. 54",
+   "seite": [
+    22,
+    23
+   ],
+   "beleg": "Baumassenziffer 1.6 ... traufseitige Fassadenhöhe 8.1 m ... Vollgeschosse 2 ... Dachgeschosse unter Schrägdächern 1 ... Grenzabstand Grundabstand 5",
+   "hinweis": "Baumassenausgleich +0,2 bei begehbaren Räumen unter Sattel-/Walmdach über Vollgeschossen (Abs. 2); Grenzabstand −1 m je 3,3 m weniger Fassadenhöhe, nur bis kantonales Mindestmass (Abs. 3). Kein Mehrlängenzuschlag mehr (seit 15.10.2026 aufgehoben)."
+  },
+  "W2/2.0": {
+   "bmz": 2.0,
+   "fh": 8.1,
+   "vg": 2,
+   "dg": 1,
+   "attika": 1,
+   "ug": 1,
+   "ga_k": 4,
+   "laenge": 70,
+   "artikel": "Art. 54",
+   "seite": [
+    22,
+    23
+   ],
+   "beleg": "Baumassenziffer 2.0 ... traufseitige Fassadenhöhe 8.1 m ... Vollgeschosse 2 ... Dachgeschosse unter Schrägdächern 1 ... Grenzabstand Grundabstand 4",
+   "hinweis": "Baumassenausgleich +0,2 bei begehbaren Räumen unter Sattel-/Walmdach über Vollgeschossen (Abs. 2); Grenzabstand −1 m je 3,3 m weniger Fassadenhöhe, nur bis kantonales Mindestmass (Abs. 3). Kein Mehrlängenzuschlag mehr (seit 15.10.2026 aufgehoben)."
+  },
+  "W3/2.6": {
+   "bmz": 2.6,
+   "fh": 11.4,
+   "vg": 3,
+   "dg": 2,
+   "attika": 1,
+   "ug": 1,
+   "ga_k": 5,
+   "laenge": 70,
+   "artikel": "Art. 54",
+   "seite": [
+    22,
+    23
+   ],
+   "beleg": "Baumassenziffer 2.6 ... traufseitige Fassadenhöhe 11.4 m ... Vollgeschosse 3 ... Dachgeschosse unter Schrägdächern 2 ... Grenzabstand Grundabstand 5",
+   "hinweis": "Baumassenausgleich +0,2 bei begehbaren Räumen unter Sattel-/Walmdach über Vollgeschossen (Abs. 2); Grenzabstand −1 m je 3,3 m weniger Fassadenhöhe, nur bis kantonales Mindestmass (Abs. 3). Kein Mehrlängenzuschlag mehr (seit 15.10.2026 aufgehoben)."
+  },
+  "W4/3.4": {
+   "bmz": 3.4,
+   "fh": 14.7,
+   "vg": 4,
+   "dg": 2,
+   "attika": 1,
+   "ug": 1,
+   "ga_k": 5,
+   "laenge": 70,
+   "artikel": "Art. 54",
+   "seite": [
+    22,
+    23
+   ],
+   "beleg": "Baumassenziffer 3.4 ... traufseitige Fassadenhöhe 14.7 m ... Vollgeschosse 4 ... Dachgeschosse unter Schrägdächern 2 ... Grenzabstand Grundabstand 5",
+   "hinweis": "Baumassenausgleich +0,2 bei begehbaren Räumen unter Sattel-/Walmdach über Vollgeschossen (Abs. 2); Grenzabstand −1 m je 3,3 m weniger Fassadenhöhe, nur bis kantonales Mindestmass (Abs. 3). Kein Mehrlängenzuschlag mehr (seit 15.10.2026 aufgehoben)."
+  },
+  "W2G": {
+   "fh": 8.1,
+   "vg": 2,
+   "dg": 1,
+   "attika": 1,
+   "gewerbe": true,
+   "artikel": "Art. 54, 57",
+   "seite": [
+    23,
+    24
+   ],
+   "beleg": "traufseitige Fassadenhöhe 8,1 m ... Gewerbeerleichterung ... zusätzliche Baumasse in der Höhe von 20% der Grundziffer",
+   "hinweis": "Wohnzone 2-geschossig mit Gewerbeerleichterung: Die BZO nennt kein eigenes Mass zu W2G; Baumassenziffer, Gebäudelänge und Grundabstand hängen von der zugrunde liegenden W2-Zone (1,0/1,2/1,6/2,0) ab und sind daher nicht erfasst. Bei dauernd gewerblicher Nutzung +20 % der Baumassenziffer (Art. 57 Abs. 1 c)."
+  },
+  "W3G": {
+   "bmz": 2.6,
+   "fh": 11.4,
+   "vg": 3,
+   "dg": 2,
+   "attika": 1,
+   "ug": 1,
+   "ga_k": 5,
+   "laenge": 70,
+   "gewerbe": true,
+   "artikel": "Art. 54, 57",
+   "seite": [
+    22,
+    23,
+    24
+   ],
+   "beleg": "Baumassenziffer 2.6 ... traufseitige Fassadenhöhe 11.4 m ... Vollgeschosse 3 ... Dachgeschosse unter Schrägdächern 2 ... Grenzabstand Grundabstand 5",
+   "hinweis": "Wohnzone mit Gewerbeerleichterung: Grundmasse der einzigen 3-geschossigen Wohnzone (W3/2.6). Bei dauernd gewerblicher Nutzung +20 % der Baumassenziffer (Art. 57 Abs. 1 c). Baumassenausgleich +0,2 bei begehbaren Räumen unter Sattel-/Walmdach über Vollgeschossen (Abs. 2); Grenzabstand −1 m je 3,3 m weniger Fassadenhöhe, nur bis kantonales Mindestmass (Abs. 3). Kein Mehrlängenzuschlag mehr (seit 15.10.2026 aufgehoben)."
+  },
+  "W4G": {
+   "bmz": 3.4,
+   "fh": 14.7,
+   "vg": 4,
+   "dg": 2,
+   "attika": 1,
+   "ug": 1,
+   "ga_k": 5,
+   "laenge": 70,
+   "gewerbe": true,
+   "artikel": "Art. 54, 57",
+   "seite": [
+    22,
+    23,
+    24
+   ],
+   "beleg": "Baumassenziffer 3.4 ... traufseitige Fassadenhöhe 14.7 m ... Vollgeschosse 4 ... Dachgeschosse unter Schrägdächern 2 ... Grenzabstand Grundabstand 5",
+   "hinweis": "Wohnzone mit Gewerbeerleichterung: Grundmasse der einzigen 4-geschossigen Wohnzone (W4/3.4). Bei dauernd gewerblicher Nutzung +20 % der Baumassenziffer (Art. 57 Abs. 1 c). Baumassenausgleich +0,2 bei begehbaren Räumen unter Sattel-/Walmdach über Vollgeschossen (Abs. 2); Grenzabstand −1 m je 3,3 m weniger Fassadenhöhe, nur bis kantonales Mindestmass (Abs. 3). Kein Mehrlängenzuschlag mehr (seit 15.10.2026 aufgehoben)."
+  },
+  "Z3": {
+   "fh": 13.5,
+   "vg": 3,
+   "dg": 2,
+   "attika": 1,
+   "ug": 1,
+   "artikel": "Art. 46",
+   "seite": 20,
+   "beleg": "Grundmass Zone Z3 Zone Z4 Zone Z5 Zone Z6 Zone Z7 traufseitige Fassadenhöhe 13,5 m 17,5 m 21,5 m 25 m 25 m Vollgeschosse 3 4 5 6 7",
+   "hinweis": "Zentrumszone: Grenzabstand nicht in der BZO geregelt; örtlich Gestaltungsplanpflicht für die Überbauung (Art. 49). Z3 «Oberer Deutweg»: Mindestgewerbeanteil 20 % (Art. 53a)."
+  },
+  "Z4": {
+   "fh": 17.5,
+   "vg": 4,
+   "dg": 2,
+   "attika": 1,
+   "ug": 1,
+   "artikel": "Art. 46",
+   "seite": 20,
+   "beleg": "Grundmass Zone Z3 Zone Z4 Zone Z5 Zone Z6 Zone Z7 traufseitige Fassadenhöhe 13,5 m 17,5 m 21,5 m 25 m 25 m Vollgeschosse 3 4 5 6 7",
+   "hinweis": "Zentrumszone: Grenzabstand nicht in der BZO geregelt; örtlich Gestaltungsplanpflicht für die Überbauung (Art. 49)."
+  },
+  "Z5": {
+   "fh": 21.5,
+   "vg": 5,
+   "dg": 1,
+   "attika": 1,
+   "ug": 1,
+   "artikel": "Art. 46",
+   "seite": 20,
+   "beleg": "Grundmass Zone Z3 Zone Z4 Zone Z5 Zone Z6 Zone Z7 traufseitige Fassadenhöhe 13,5 m 17,5 m 21,5 m 25 m 25 m Vollgeschosse 3 4 5 6 7",
+   "az": 2.0,
+   "hinweis": "Zentrumszone: Grenzabstand nicht in der BZO geregelt; örtlich Gestaltungsplanpflicht für die Überbauung (Art. 49)."
+  },
+  "Z6": {
+   "fh": 25,
+   "vg": 6,
+   "dg": 2,
+   "attika": 1,
+   "ug": 1,
+   "artikel": "Art. 46",
+   "seite": 20,
+   "beleg": "Grundmass Zone Z3 Zone Z4 Zone Z5 Zone Z6 Zone Z7 traufseitige Fassadenhöhe 13,5 m 17,5 m 21,5 m 25 m 25 m Vollgeschosse 3 4 5 6 7",
+   "hinweis": "Zentrumszone: Grenzabstand nicht in der BZO geregelt; örtlich Gestaltungsplanpflicht für die Überbauung (Art. 49). Sulzerareal (Art. 50–53): Wohnanteil nach Bereich geregelt."
+  },
+  "Z7": {
+   "fh": 25,
+   "vg": 7,
+   "dg": 2,
+   "attika": 1,
+   "ug": 1,
+   "artikel": "Art. 46",
+   "seite": 20,
+   "beleg": "Grundmass Zone Z3 Zone Z4 Zone Z5 Zone Z6 Zone Z7 traufseitige Fassadenhöhe 13,5 m 17,5 m 21,5 m 25 m 25 m Vollgeschosse 3 4 5 6 7",
+   "az": 2.5,
+   "hinweis": "Zentrumszone: Grenzabstand nicht in der BZO geregelt; örtlich Gestaltungsplanpflicht für die Überbauung (Art. 49). Sulzerareal (Art. 50–53): Wohnanteil nach Bereich geregelt."
+  }
+ },
+ "abweichungen_kanton": [
+  "Z3: Kanton Freiflächenziffer 0,2 – in der BZO seit der IVHB-Revision aufgehoben (Art. 46)",
+  "Kanton kennt für Kern-, QEZ-, W-Zonen teils nur Geschosse; Fassadenhöhen/Längen/Abstände aus BZO ergänzt",
+  "Mehrlängenzuschlag/Höchstmass Grundabstand (Art. 54 i/j) per 15.10.2026 aufgehoben – nicht erfasst"
+ ],
+ "unsicher": [
+  "Gebäudelänge W2/1.0 in der Tabelle leer – nicht erfasst",
+  "Grundabstand W2/2.0 = 4 m (kleiner als W2/1.6 mit 5 m), so im Text gedruckt (Seite visuell geprüft)",
+  "W2G: zugrundeliegende W2-Zone nicht bestimmbar",
+  "KI/KII/KIII: Masse nur ausserhalb bisherigen Gebäudeprofils; KI je Baubereich A/B/C verschieden",
+  "QEZ: Volumen nach Bestand (Art. 38)"
+ ]
+}

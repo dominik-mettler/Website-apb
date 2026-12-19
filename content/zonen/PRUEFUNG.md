@@ -642,6 +642,14 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - W2B: Belege ok
 - W3: Belege ok
 
+## Benken (ZH) (BFS 22)
+
+- KA: Belege ok
+- KB: Belege ok
+- W/1.3: Belege ok
+- W/1.6: Belege ok
+- WG/2.0: Belege ok
+
 ## Hagenbuch (BFS 220)
 
 - K l: Belege ok
@@ -705,6 +713,58 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - WG1.6: Belege ok
 - WG2.2: Belege ok
 - Z2.8: Belege ok
+
+## Turbenthal (BFS 228)
+
+- K: Belege ok
+- W2A: Belege ok
+- W2B: Belege ok
+- W3: Belege ok
+- WG2: Belege ok
+- WG3: Belege ok
+- WG3 Spezial: Belege ok
+- Z: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: Seite 8 am Bild geprüft: AZ max. 65%
+
+## Berg am Irchel (BFS 23)
+
+- K1: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: ja
+- K2: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: ja
+- W: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: ja
+
+## Winterthur (BFS 230)
+
+- KI: Belege ok
+- KII: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: Seite 9 Art. 18 lit. c: «vier Vollgeschosse» im Text ausgeschrieben (keine Ziffer 4), Textlayer gelesen
+- KIII: Belege ok
+- KIV: Belege ok
+- QEZ2: Belege ok
+- QEZ3: Belege ok
+- W2/1.0: Belege ok
+- W2/1.2: Belege ok
+- W2/1.6: Belege ok
+- W2/2.0: Belege ok
+- W3/2.6: Belege ok
+- W4/3.4: Belege ok
+- W2G: Belege ok
+- W3G: Belege ok
+- W4G: Belege ok
+- Z3: Belege ok
+- Z4: Belege ok
+- Z5: Belege ok
+- Z6: Belege ok
+- Z7: Belege ok
+
+## Zell (ZH) (BFS 231)
+
+- K: Belege ok
+- W2a/30: Belege ok
+- W2/40: Belege ok
+- W3/60: Belege ok
+- WG2/40: Belege ok
+- WG3/60: Belege ok
+- WG5/100: Belege ok
+- Z/70: Belege ok
+- ZK/75: Belege ok
 
 ## Buch am Irchel (ZH) (BFS 24)
 
@@ -899,6 +959,49 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - QIII/5a: Belege ok
 - QIII/5b: Belege ok
 
+## Feuerthalen (BFS 27)
+
+- W 1.2: Belege ok
+- W 1.6: Belege ok
+- W 2.0: Belege ok
+- W 2.5: Belege ok
+- WG 2.0: Belege ok
+- WG 2.5: Belege ok
+- KA: Belege ok
+- KB: Belege ok
+- QEZ 25: Belege ok
+- QEZ 30: Belege ok
+
+## Flaach (BFS 28)
+
+- K: Belege ok
+- W1: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: Seitenbild S. 11 geprüft: Gebäudehöhe 4.80 / 7.50 / 7.50 mit Fussnote 2 (Textlayer liefert 4.802/7.502)
+- W2: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: Seitenbild S. 11 geprüft: Gebäudehöhe 4.80 / 7.50 / 7.50 mit Fussnote 2 (Textlayer liefert 4.802/7.502)
+- WG2: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: Seitenbild S. 11 geprüft: Gebäudehöhe 4.80 / 7.50 / 7.50 mit Fussnote 2 (Textlayer liefert 4.802/7.502)
+
+## Flurlingen (BFS 29)
+
+- W / 1.2: Belege ok
+- W / 1.6: Belege ok
+- W / 2.0: Belege ok
+- KA: Belege ok
+- KB / 1.6: Belege ok
+- KB / 2.0: Belege ok
+
+## Andelfingen (BFS 291)
+
+- KA: Belege ok
+- KB: Belege ok
+- W2A: Belege ok
+- W2B: Belege ok
+- WG2: Belege ok · Abweichung zum Kanton: bmz BZO 1.8 / Kanton 2.2
+- W3: Belege ok
+- WG3: Belege ok · Abweichung zum Kanton: bmz BZO 2.5 / Kanton 2.7
+- W1: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: ja
+- W2: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: ja
+- W1/20: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: ja
+- K: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: ja
+
 ## Wädenswil (BFS 293)
 
 - W2/30%: Belege ok
@@ -988,6 +1091,18 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - WG2: Belege ok
 - WG3: Belege ok
 
+## Wiesendangen (BFS 298)
+
+- KA: Belege ok
+- KB: Belege ok
+- KC: Belege ok
+- W1/1.3: Belege ok
+- W1/1.5: Belege ok
+- W2/1.6: Belege ok
+- W2/1.9: Belege ok
+- W2/2.4: Belege ok
+- W3/2.7: Belege ok
+
 ## Bonstetten (BFS 3)
 
 - W2/25: Belege ok
@@ -1000,6 +1115,26 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - KU: Belege ok
 - KB: Belege ok
 - KH: Belege ok
+
+## Henggart (BFS 31)
+
+- K: Belege ok
+- W1A: Belege ok
+- W1B: Belege ok
+- W2A: Belege ok
+- W2B: Belege ok
+- W2C: Belege ok
+- W3: Belege ok
+- WG2: Belege ok
+- WG3: Belege ok
+
+## Kleinandelfingen (BFS 33)
+
+- KA: Belege ok
+- KB: Belege ok
+- W2/20: Belege ok
+- W2/25: Belege ok
+- WG2/25: Belege ok
 
 ## Hausen am Albis (BFS 4)
 

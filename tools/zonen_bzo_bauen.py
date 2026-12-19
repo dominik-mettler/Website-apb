@@ -126,7 +126,9 @@ def main():
     hand = manuelle()
     hand_nach_name = {norm(g["name"]): (k, g) for k, g in hand.items()}
     ergaenzt = {}
+    ohne = os.environ.get("ZONEN_OHNE", "").split(",")
     for f in glob.glob(os.path.join(Z, "bzo", "*.json")):
+        if os.path.basename(f)[:-5] in ohne: continue
         e = json.load(open(f))
         ergaenzt[str(e["bfs"])] = e
     out, laufend, abgleich, stand = {}, {}, [], []

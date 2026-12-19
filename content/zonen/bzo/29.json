@@ -1,0 +1,126 @@
+{
+ "bfs": 29,
+ "name": "Flurlingen",
+ "modus": "ergaenzen",
+ "docid": 9319,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=9319",
+ "stand": "Bau- und Zonenordnung Flurlingen, in Rechtskraft seit 24.2.2018 (GV 21.6.2017, ARE 12.12.2017); altes Recht (Gebäudehöhe, Baumassenziffer), keine IVHB. Revision docid 7293 (Genehmigung 12.12.2017) ist Teil dieses Stands.",
+ "artikel": "Ziff. 5.1",
+ "ivhb": false,
+ "rechtsstand": "in_kraft",
+ "grosser_abstand": "Wohnzonen: gegenüber der West- oder Südfassade (Ziff. 5.2.1); Kernzonen: rückwärtige, von der Strasse abgewendete Gebäudeseite (Ziff. 2.3.1)",
+ "areal": "Ziff. 9.11: nicht in KA; Mindestarealfläche KB 2000 m², W 4000 m²; BMZ-Zuschlag 1/10; Gebäudelänge nicht beschränkt; Abstände nach PBG, gegenüber Aussen zonengemäss",
+ "gewerbe_bonus": "Ziff. 2.3.2: in KB (ausser im speziell gekennzeichneten Gebiet) BMZ +1/5 für dauernd gewerblich genutzte Gebäudeteile",
+ "laufend": "Teilrevision Nutzungsplanung (docid 17496), öffentliche Auflage 16.1.–18.3.2026 – nicht übernommen",
+ "zonen": {
+  "W / 1.2": {
+   "bmz": 1.2,
+   "gh": 7.5,
+   "laenge": 25,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 3,
+   "artikel": "Ziff. 5.1-5.3",
+   "seite": [
+    19,
+    21
+   ],
+   "beleg": "Zone W/1.2 W/1.6 W/2.0 Baumassenziffer für Hauptgebäude 1.2 1.6 2.0 Gebäudehöhe (max.) 7.5 m Kleiner Grundabstand (min.) 4m Grosser Grundabstand (min.) 8m Gebäudelänge (max.) 25 m 30 m Fassaden von mehr als 15 m Länge ¼ der Mehrlänge höchstens um 3 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Grosser Grundabstand gegenüber West- oder Südfassade, kleiner gegenüber den übrigen Seiten. Mehrlängenzuschlag 1/4 der Mehrlänge ab 15 m Fassadenlänge, max. 3 m. Satteldach: Firsthöhe max. 13 m über tiefstem Punkt des gewachsenen Bodens; Flachdach: Gesamthöhe max. 7.50 m (Ziff. 5.3). Arealüberbauung: min. 4000 m², BMZ-Zuschlag 1/10, Gebäudelänge frei (Ziff. 9.11)."
+  },
+  "W / 1.6": {
+   "bmz": 1.6,
+   "gh": 7.5,
+   "laenge": 25,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 3,
+   "artikel": "Ziff. 5.1-5.3",
+   "seite": [
+    19,
+    21
+   ],
+   "beleg": "Zone W/1.2 W/1.6 W/2.0 Baumassenziffer für Hauptgebäude 1.2 1.6 2.0 Gebäudehöhe (max.) 7.5 m Kleiner Grundabstand (min.) 4m Grosser Grundabstand (min.) 8m Gebäudelänge (max.) 25 m 30 m Fassaden von mehr als 15 m Länge ¼ der Mehrlänge höchstens um 3 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Grosser Grundabstand gegenüber West- oder Südfassade, kleiner gegenüber den übrigen Seiten. Mehrlängenzuschlag 1/4 der Mehrlänge ab 15 m Fassadenlänge, max. 3 m. Satteldach: Firsthöhe max. 13 m über tiefstem Punkt des gewachsenen Bodens; Flachdach: Gesamthöhe max. 7.50 m (Ziff. 5.3). Arealüberbauung: min. 4000 m², BMZ-Zuschlag 1/10, Gebäudelänge frei (Ziff. 9.11)."
+  },
+  "W / 2.0": {
+   "bmz": 2.0,
+   "gh": 7.5,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 3,
+   "artikel": "Ziff. 5.1-5.3",
+   "seite": [
+    19,
+    21
+   ],
+   "beleg": "Zone W/1.2 W/1.6 W/2.0 Baumassenziffer für Hauptgebäude 1.2 1.6 2.0 Gebäudehöhe (max.) 7.5 m Kleiner Grundabstand (min.) 4m Grosser Grundabstand (min.) 8m Gebäudelänge (max.) 25 m 30 m Fassaden von mehr als 15 m Länge ¼ der Mehrlänge höchstens um 3 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Grosser Grundabstand gegenüber West- oder Südfassade, kleiner gegenüber den übrigen Seiten. Mehrlängenzuschlag 1/4 der Mehrlänge ab 15 m Fassadenlänge, max. 3 m. Satteldach: Firsthöhe max. 13 m über tiefstem Punkt des gewachsenen Bodens; Flachdach: Gesamthöhe max. 7.50 m (Ziff. 5.3). Arealüberbauung: min. 4000 m², BMZ-Zuschlag 1/10, Gebäudelänge frei (Ziff. 9.11)."
+  },
+  "KA": {
+   "vg": 2,
+   "dg": 2,
+   "gh": 7.5,
+   "firsthoehe": 7,
+   "ga_k": 3.5,
+   "ga_g": 8,
+   "artikel": "Ziff. 2.3.1",
+   "seite": [
+    9,
+    11
+   ],
+   "beleg": "Zone KA KB Vollgeschosszahl (max.) 2 Dachgeschosszahl 2 Gebäudehöhe (max.) 7.5 m Firsthöhe (max.) 7.0 m Gegenüber der am meisten von der Strasse abgewendeten rückwärtigen Gebäudeseite (min.) 8.0 m Gegenüber allen andern Gebäudeseiten (min.) 3.5 m",
+   "hinweis": "Grenzabstände 8.0 m rückwärtig / 3.5 m übrige Seiten, soweit keine Mantellinien im Kernzonenplan festgelegt sind (dann massgebend). Keine Gebäudelängenbeschränkung. Gebäudehöhe (altes Recht)."
+  },
+  "KB / 1.6": {
+   "bmz": 1.6,
+   "gh": 7.5,
+   "firsthoehe": 7,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "ga_g": 8,
+   "gewerbe": false,
+   "artikel": "Ziff. 2.3.1",
+   "seite": [
+    9,
+    11
+   ],
+   "beleg": "Baumassenziffer für Hauptgebäude (m3/m2) 2.0 Gebäudehöhe (max.) 7.5 m Firsthöhe (max.) 7.0 m 8.0 m 3.5 m Gebäudelänge (max.) 30.0 m Für das im Kernzonenplan KB speziell gekennzeichnete Gebiet gilt eine Baumassenziffer von 1.6",
+   "hinweis": "Im Kernzonenplan KB speziell gekennzeichnetes Gebiet (Rheinufer): BMZ 1.6, kein Gewerbebonus. Grenzabstände 8.0 m rückwärtig / 3.5 m übrige Seiten, soweit keine Mantellinien gelten."
+  },
+  "KB / 2.0": {
+   "bmz": 2.0,
+   "gh": 7.5,
+   "firsthoehe": 7,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "ga_g": 8,
+   "artikel": "Ziff. 2.3.1-2.3.2",
+   "seite": [
+    9,
+    11
+   ],
+   "beleg": "Baumassenziffer für Hauptgebäude (m3/m2) 2.0 Gebäudehöhe (max.) 7.5 m Firsthöhe (max.) 7.0 m 8.0 m 3.5 m Gebäudelänge (max.) 30.0 m",
+   "hinweis": "Für dauernd gewerblich genutzte Gebäudeteile BMZ +1/5 (Ziff. 2.3.2). Grenzabstände 8.0 m rückwärtig / 3.5 m übrige Seiten, soweit keine Mantellinien gelten."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Kernzonen: BZO nennt «Grenzabstände» 8.0/3.5 m (nicht Grund-/Mehrlängenzuschlag); als ga_g/ga_k erfasst, Mehrlängenzuschlag in Kernzone nicht geregelt (kein Wert).",
+  "Gestaltungsplanpflichtgebiete Bregelhueb und Gries (Ziff. 1.2.2-1.2.4): Werte dort nur mit Gestaltungsplan.",
+  "Laufende Teilrevision (Auflage 2026) kann Grundmasse ändern, nicht ausgewertet."
+ ]
+}

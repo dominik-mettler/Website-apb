@@ -4,7 +4,7 @@ Erzeugt von `tools/zonen_stand.py`. Reihenfolge: apb-Orte und Nachbarn, Bezirke 
 
 Status: **geprüft** = Abstände/Längen aus BZO-Text mit Seitenbeleg (`tools/zonen_belege_pruefen.py`) und Stichprobe ok · **erfasst** = Kennwerte aus dem kantonalen Datensatz (Dichte, Geschosse, Höhen; keine Abstände/Längen) · **unsicher** = abweichende Werte im Datensatz oder Stichprobe ohne Treffer · **fehlt** = keine Dichte.
 
-Zählung: erfasst 24, fehlt 4, geprüft 125, unsicher 7
+Zählung: erfasst 18, fehlt 4, geprüft 135, unsicher 3
 
 | Gemeinde | Bezirk | Status | Daten | Wohnzonen mit Dichte | mit Abstand | unsicher | Stichprobe | Quelle | Laufend |
 |---|---|---|---|---|---|---|---|---|---|
@@ -70,15 +70,15 @@ Zählung: erfasst 24, fehlt 4, geprüft 125, unsicher 7
 | Rifferswil | Affoltern | **fehlt** | kt+bzo | 0/2 | 2 | 0 | 2/2 | [Bauordnung Gemeinde Rifferswil (Stand 19.04.2019)](https://oerebdocs.zh.ch/getDoc?docid=11652) | Revision Ortsplanung (Festsetzung vom 18.03.2026) (Festsetzung) |
 | Stallikon | Affoltern | **geprüft** | kt+bzo | 6/10 | 8 | 0 | 2/2 | [Bauordnung Gemeinde Stallikon (Stand 09. Oktober 2026)](https://oerebdocs.zh.ch/getDoc?docid=9946) |  |
 | Wettswil am Albis | Affoltern | **geprüft** | kt+bzo | 4/5 | 5 | 0 | 2/2 | [Bauordnung Gemeinde Wettswil am Albis (Stand 09.01.2026)](https://oerebdocs.zh.ch/getDoc?docid=11651) | Teilrevision BZO IVHB (Festsetzung vom 27.09.2026) (Festsetzung, 27.9.2026) |
-| Andelfingen | Andelfingen | **unsicher** | kt | 8/11 | 0 | 1 | 2/2 | [Bauordnung Gemeinde Adlikon (Stand 16.02.2019)](https://oerebdocs.zh.ch/getDoc?docid=8948) | Gesamtrevision Nutzungsplanung (Festsetzung, 27.5.2026); Kant. Nutzungszonen / Stat. Waldg |
-| Benken (ZH) | Andelfingen | **erfasst** | kt | 3/5 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Benken (Stand 01.09.2026)](https://oerebdocs.zh.ch/getDoc?docid=11884) |  |
-| Berg am Irchel | Andelfingen | **unsicher** | kt | 1/3 | 0 | 1 | 2/2 | [Bauordnung Gemeinde Berg am Irchel (Stand 04.04.1997)](https://oerebdocs.zh.ch/getDoc?docid=5519) | Gesamtrevision Nutzungsplanung (Festsetzung, 7.11.2025) |
+| Andelfingen | Andelfingen | **geprüft** | kt+bzo | 8/11 | 11 | 3 | 2/2 | [Bauordnung Gemeinde Adlikon (Stand 16.02.2019)](https://oerebdocs.zh.ch/getDoc?docid=8931) | Gesamtrevision Nutzungsplanung (Festsetzung, 27.5.2026); Kant. Nutzungszonen / Stat. Waldg |
+| Benken (ZH) | Andelfingen | **geprüft** | kt+bzo | 3/5 | 5 | 0 | 2/2 | [Bauordnung Gemeinde Benken (Stand 01.09.2026)](https://oerebdocs.zh.ch/getDoc?docid=11884) |  |
+| Berg am Irchel | Andelfingen | **geprüft** | kt+bzo | 1/3 | 3 | 0 | 2/2 | [Bauordnung Gemeinde Berg am Irchel (Stand 04.04.1997)](https://oerebdocs.zh.ch/getDoc?docid=5519) | Gesamtrevision Nutzungsplanung (Festsetzung, 7.11.2025) |
 | Buch am Irchel | Andelfingen | **geprüft** | kt+bzo | 2/3 | 3 | 0 | 2/2 | [Bauordnung Gemeinde Buch am Irchel (Stand 01.03.2025)](https://oerebdocs.zh.ch/getDoc?docid=12134) | Kant. Nutzungszonen / Stat. WaG (OeA 22.05. - 21.07.2026) (Vorpruefung / oeffentliche Aufl |
 | Dachsen | Andelfingen | **geprüft** | kt+bzo | 4/4 | 4 | 1 | 2/2 | [Bauordnung Gemeinde Dachsen (Stand 12.09.2014)](https://oerebdocs.zh.ch/getDoc?docid=8935) | Kant. NZ / Stat. WaG (OeA 03.04. - 06.06.2025) (Vorpruefung / oeffentliche Auflage, 27.3.2 |
 | Dorf | Andelfingen | **geprüft** | kt+bzo | 2/4 | 4 | 0 | 2/2 | [Bauordnung Gemeinde Dorf (Stand 2024)](https://oerebdocs.zh.ch/getDoc?docid=12296) |  |
-| Feuerthalen | Andelfingen | **unsicher** | kt | 8/10 | 0 | 1 | 2/2 | [Bauordnung Gemeide Feuerthalen (Stand 03.10.2026)](https://oerebdocs.zh.ch/getDoc?docid=8902) |  |
-| Flaach | Andelfingen | **erfasst** | kt | 3/4 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Flaach (Stand 22.11.2017)](https://oerebdocs.zh.ch/getDoc?docid=12814) |  |
-| Flurlingen | Andelfingen | **erfasst** | kt | 5/6 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Flurlingen (Stand 24.02.2018)](https://oerebdocs.zh.ch/getDoc?docid=9319) | Teilrevision Nutzungsplanung (öffentliche Auflage vom 16.01.2026 bis 18.03.2026) (Vorpruef |
+| Feuerthalen | Andelfingen | **geprüft** | kt+bzo | 8/10 | 10 | 1 | 2/2 | [Bauordnung Gemeide Feuerthalen (Stand 03.10.2026)](https://oerebdocs.zh.ch/getDoc?docid=8902) |  |
+| Flaach | Andelfingen | **geprüft** | kt+bzo | 3/4 | 4 | 0 | 2/2 | [Bauordnung Gemeinde Flaach (Stand 22.11.2017)](https://oerebdocs.zh.ch/getDoc?docid=12814) |  |
+| Flurlingen | Andelfingen | **geprüft** | kt+bzo | 5/6 | 6 | 0 | 2/2 | [Bauordnung Gemeinde Flurlingen (Stand 24.02.2018)](https://oerebdocs.zh.ch/getDoc?docid=9319) | Teilrevision Nutzungsplanung (öffentliche Auflage vom 16.01.2026 bis 18.03.2026) (Vorpruef |
 | Henggart | Andelfingen | **erfasst** | kt | 9/9 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Henggart (Stand 29.03.2010)](https://oerebdocs.zh.ch/getDoc?docid=9310) | Teilrevision Bau- und Zonenordnung IVHB (Festsetzung, 3.6.2026); Kant. Nutzungszonen / Sta |
 | Kleinandelfingen | Andelfingen | **erfasst** | kt | 3/5 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Kleinandelfingen (Stand 29.04.2019)](https://oerebdocs.zh.ch/getDoc?docid=11131) |  |
 | Laufen-Uhwiesen | Andelfingen | **unsicher** | kt | 4/5 | 0 | 1 | 2/2 | [Bauordnung Gemeinde Laufen-Uhwiesen (Stand 10.03.2025)](https://oerebdocs.zh.ch/getDoc?docid=11132) |  |
@@ -164,7 +164,7 @@ Zählung: erfasst 24, fehlt 4, geprüft 125, unsicher 7
 | Rickenbach (ZH) | Winterthur | **geprüft** | kt+bzo | 5/6 | 6 | 0 | 2/2 | [Bauordnung Rickenbach (Stand 09.05.2022)](https://oerebdocs.zh.ch/getDoc?docid=12266) | Gesamtrevision Nutzungsplanung (Festsetzung, 18.9.2025) |
 | Schlatt (ZH) | Winterthur | **geprüft** | kt+bzo | 2/4 | 4 | 0 | 2/2 | [Bauordnung Gemeinde Schlatt (Stand 09.08.2025)](https://oerebdocs.zh.ch/getDoc?docid=12393) |  |
 | Seuzach | Winterthur | **geprüft** | kt+bzo | 7/8 | 8 | 0 | 2/2 | [Bauordnung Gemeinde Seuzach (Stand 01. August 2025)](https://oerebdocs.zh.ch/getDoc?docid=6108) | Gesamtrevision Nutzungsplanung (Festsetzung, 3.11.2025); Kant. Nutzungszonen / Stat. Waldg |
-| Turbenthal | Winterthur | **erfasst** | kt | 5/8 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Turbenthal (Stand 25.01.2020)](https://oerebdocs.zh.ch/getDoc?docid=12822) | Teilrevision Nutzungsplanung (öffentliche Auflage 22.08 bis 21.10.2025) (Vorpruefung / oef |
-| Wiesendangen | Winterthur | **erfasst** | kt | 8/9 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Wiesendangen (Stand 24.05.2025)](https://oerebdocs.zh.ch/getDoc?docid=8239) | Teilrevision Einzonung Arbeitsplatzgebiet (öffentl. Auflage 08.05. - 07.07.2026) (Vorpruef |
-| Winterthur | Winterthur | **unsicher** | kt | 8/20 | 0 | 1 | 2/2 | [Bauordnung Stadt Winterthur (Stand 15. Oktober 2026)](https://oerebdocs.zh.ch/getDoc?docid=8208) | Kantonale Nutzungszonen / Statische Waldgrenzen (Festsetzung, 16.11.2026); Umzonung Areal  |
-| Zell (ZH) | Winterthur | **erfasst** | kt | 8/9 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Zell (Stand 05.12.2026)](https://oerebdocs.zh.ch/getDoc?docid=12823) |  |
+| Turbenthal | Winterthur | **geprüft** | kt+bzo | 7/8 | 8 | 1 | 2/2 | [Bauordnung Gemeinde Turbenthal (Stand 25.01.2020)](https://oerebdocs.zh.ch/getDoc?docid=12822) | Teilrevision Nutzungsplanung (öffentliche Auflage 22.08 bis 21.10.2025) (Vorpruefung / oef |
+| Wiesendangen | Winterthur | **geprüft** | kt+bzo | 8/9 | 8 | 1 | 2/2 | [Bauordnung Gemeinde Wiesendangen (Stand 24.05.2025)](https://oerebdocs.zh.ch/getDoc?docid=8239) | Teilrevision Einzonung Arbeitsplatzgebiet (öffentl. Auflage 08.05. - 07.07.2026) (Vorpruef |
+| Winterthur | Winterthur | **geprüft** | kt+bzo | 10/20 | 10 | 3 | 2/2 | [Bauordnung Stadt Winterthur (Stand 15. Oktober 2026)](https://oerebdocs.zh.ch/getDoc?docid=8208) | Kantonale Nutzungszonen / Statische Waldgrenzen (Festsetzung, 16.11.2026); Umzonung Areal  |
+| Zell (ZH) | Winterthur | **geprüft** | kt+bzo | 8/9 | 8 | 1 | 2/2 | [Bauordnung Gemeinde Zell (Stand 05.12.2026)](https://oerebdocs.zh.ch/getDoc?docid=12823) |  |
