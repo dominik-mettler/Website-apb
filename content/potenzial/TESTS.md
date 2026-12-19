@@ -65,6 +65,6 @@ Lauf: lokales Prüfskript (Playwright) gegen die Live-Dienste ÖREB ZH, AV und G
 - **Kernzonen** jetzt erfasst für Volketswil KI/KII, Greifensee K I/K II, Egg K I/K II, Wetzikon KA/KB/KC und Seegräben K I–IV (Richtwerte, siehe Hinweise je Zone). Volketswil KI 31 %, KII 51 %, Seegräben K III 70 %. Greifensee K II (zwei kleine Altstadtparzellen) und Wetzikon KB bleiben «zu klein/schmal». Kernzonenpläne regeln Lage und Höhe parzellenscharf, die Zahlen sind daher nur Ersteinschätzung. Mönchaltorf: Kernzone weiterhin offen.
 
 ## Noch nicht abgedeckt
-- Parzelle mit Gewässerraum bzw. Waldabstandslinie (Code vorhanden, Testadresse fehlt)
-- Hanglage (das Werkzeug rechnet mit ebenem Terrain)
+- Gewässer: geprüft an Bachstrasse 5 Volketswil (Gewässerabstandslinie + Gewässerraum ohne Vorwirkung → Baufeld 140 m², «zu klein»). Waldabstandslinie: Testadresse fehlt noch (Seeweg Greifensee hat nur eine statische Waldgrenze, keine Linie).
+- Hanglage: Gefälle wird aus swissALTI3D angezeigt (z. B. Wermatswil 15 % nach Süd), gerechnet wird weiterhin eben
 - Abgleich gegen den amtlichen ÖREB-PDF-Auszug: stichprobenweise, nicht automatisiert

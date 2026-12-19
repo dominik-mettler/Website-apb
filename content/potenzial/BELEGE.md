@@ -72,3 +72,9 @@ Das Werkzeug rechnet zusätzliche Varianten mit 1 bzw. 2 Geschossen weniger, nie
 - «Seitlich innerhalb 20 m» ist vereinfacht als «Zelle näher als 20 m an einer Strassenkante».
 - Gebäudeabstände zwischen eigenen Bauten noch ohne diese Erhöhung.
 - Mit Bauamt klären.
+
+## 8. Gewässerraum noch nicht festgelegt (gelesen)
+- **Wortlaut** (GSchV, SR 814.201, Übergangsbestimmungen zur Änderung vom 4. Mai 2011, Abs. 2, Stand 1.1.2025): «Solange sie den Gewässerraum nicht festgelegt haben, gelten die Vorschriften für Anlagen nach Artikel 41c Absätze 1 und 2 entlang von Gewässern auf einem beidseitigen Streifen mit einer Breite von je: a. 8 m plus die Breite der bestehenden Gerinnesohle bei Fliessgewässern mit einer Gerinnesohle bis 12 m Breite; b. 20 m bei Fliessgewässern mit einer bestehenden Gerinnesohle von mehr als 12 m Breite; c. 20 m bei stehenden Gewässern mit einer Wasserfläche von mehr als 0,5 ha.»
+- Art. 41c Abs. 1 GSchV: «Im Gewässerraum dürfen nur standortgebundene, im öffentlichen Interesse liegende Anlagen … erstellt werden.»
+- **Umsetzung:** Gewässerraum-Flächen aus dem ÖREB sind Sperrflächen. Ist der Gewässerraum nur geplant («Änderung ohne Vorwirkung»), nimmt das Werkzeug die geplante Fläche als Näherung und weist auf den Übergangsstreifen hin. Die Gerinnesohle ist nicht erfasst, der Streifen kann breiter sein – **Auslegung, mit Bauamt klären.**
+- **Test:** Bachstrasse 5, Volketswil (W2/35, 581 m²): Gewässerabstandslinie, Gewässerraum ohne Vorwirkung, Verkehrsbaulinie; Baufeld ca. 140 m² → «zu klein».
