@@ -10,7 +10,7 @@ OHNE_EN = {'praesentation.html', '404.html'}
 def header(cur, fn=''):
     links = ''.join(f'<a href="{h}"{" aria-current=page" if h == cur else ""}{" class=nav-lock title=\"Interner Bereich mit Login\"" if h == "potenzial.html" else ""}>{t}</a>' for h, t in NAV)
     mlinks = ''.join(f'<li><a href="{h}">{t}</a></li>' for h, t in NAV + [('kontakt.html', 'Kontakt')])
-    lang = '' if fn in OHNE_EN else f'<a class="lang" href="en/{fn}" hreflang="en" lang="en" aria-label="English version" title="English version">EN</a>'
+    lang = '' if fn in OHNE_EN else f'<a class="lang" href="en/{fn}" hreflang="en" lang="en" aria-label="EN – English version" title="English version">EN</a>'
     return f'''<a class="skip" href="#main">Zum Inhalt springen</a>
 <header class="site-header">
   <div class="wrap">
@@ -745,7 +745,7 @@ kontakt = '''
   </div>
 </section>
 <section class="section tight" style="padding-top:0">
-  <div class="wrap"><div class="map rv" id="contact-map" aria-label="Karte: Seestrasse 110a, Uster"></div></div>
+  <div class="wrap"><div class="map rv" id="contact-map" role="region" aria-label="Karte: Seestrasse 110a, Uster"></div></div>
 </section>
 '''
 page('kontakt.html', 'kontakt.html', 'Kontakt – apb architekten ag, Uster', 'apb architekten ag, Seestrasse 110a, 8610 Uster. Telefon +41 (0)44 944 60 80, info@apb-architekten.ch', kontakt, 'kontakt', leaflet=True)

@@ -78,6 +78,7 @@ SEITEN = {
 'Kontakt': 'Contact',
 'Menü': 'Menu',
 'English version': 'Deutsche Version',
+'EN – English version': 'DE – Deutsche Version',
 'Präzision.': 'Precision.',
 'Flexibilität.': 'Flexibility.',
 'Professionalität.': 'Professionalism.',
