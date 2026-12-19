@@ -211,7 +211,10 @@ def daten():
             return [k, n]
         p['facts'] = [_fk(a, b) for a, b in p['facts']]
         if p.get('team'):
-            p['team'] = [[F.rolle(t[0], fehlend, wo), F.wert(t[1])] + t[2:] for t in p['team']]
+            p['team'] = [[TM[t[0]] if t[0] not in F.ROLLEN and t[0] in TM else F.rolle(t[0], fehlend, wo), F.wert(t[1])] + t[2:] for t in p['team']]
+        if p.get('seo'):
+            p['seo'] = {k: (TM.get(v) if k != 'bild' else v) for k, v in p['seo'].items()}
+            p['seo'] = {k: v for k, v in p['seo'].items() if v}   # ohne Übersetzung: englischer Standardtitel
         if p.get('status'): p['status'] = F.STATUS.get(p['status'], p['status'])
         if p.get('video') and p['video'].get('text'): p['video']['text'] = e.get('video', F.VIDEO.get(p['video']['text'], p['video']['text']))
     D['cats'] = [[c, F.KAT[c]] for c, _ in D['cats']]

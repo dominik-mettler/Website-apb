@@ -625,8 +625,8 @@
     var list = D.projects.slice().sort(function (a, b) { return a.id < b.id ? 1 : -1; });
     var idx = list.indexOf(p);
     var prevP = list[(idx - 1 + list.length) % list.length], nextP = list[(idx + 1) % list.length];
-    document.title = p.name + ", " + p.ort + " – apb architekten ag";
-    var md = document.querySelector('meta[name="description"]'); if (md) md.setAttribute("content", p.name + ", " + p.ort + ": " + p.text);
+    var so = p.seo || {}; document.title = so.titel || p.name + ", " + p.ort + " – apb architekten ag";
+    var md = document.querySelector('meta[name="description"]'); if (md) md.setAttribute("content", so.text || p.name + ", " + p.ort + ": " + p.text);
 
     var related = D.projects.filter(function (q) { return q !== p && q.cats.some(function (c) { return p.cats.indexOf(c) > -1; }); });
     related.sort(function (a, b) {

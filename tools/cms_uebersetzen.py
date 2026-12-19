@@ -87,6 +87,11 @@ def main():
                 sl = 'cap.%d' % k
                 if b.get('cap') and not F.cap(b['cap']) and braucht(sl, b['cap']): auftraege.append((en, sl, None, b['cap']))
                 if (b.get('alt') or '').strip() and braucht('alt.%d' % k, b['alt'].strip()): auftraege.append((en, 'alt.%d' % k, None, b['alt'].strip()))
+            for k, z in enumerate(c.get('team') or []):
+                if z[0] and z[1] and z[0] not in F.ROLLEN and braucht('team.%d.0' % k, z[0]): auftraege.append((en, 'team.%d.0' % k, None, z[0]))
+            for f in ('titel', 'text'):
+                v = ((c.get('seo') or {}).get(f) or '').strip()
+                if v and braucht('seo.' + f, v): auftraege.append((en, 'seo.' + f, None, v))
             for k, b in enumerate(c.get('plaene') or []):
                 if b.get('cap') and not F.plan(b['cap']) and braucht('plan.%d' % k, b['cap']): auftraege.append((en, 'plan.%d' % k, None, b['cap']))
     # Meldungen und Stellen: Texte, die weder im Wörterbuch der Seite noch schon übersetzt sind

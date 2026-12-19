@@ -50,7 +50,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
   // Wurde inzwischen veröffentlicht (z. B. von jemand anderem oder das automatische Englisch)? Unberührtes nachführen, eigene Änderungen behalten.
   // Zusammenführen Feld für Feld: Unberührtes übernimmt den neueren Stand, eigene Änderungen bleiben.
   // Haben beide dasselbe Feld geändert, entscheidet die Person (Konflikt) – nie stillschweigend überschreiben.
-  var FELDNAME = { name: "Name", ort: "Ort", sub: "Untertitel", text: "Kurztext", year: "Jahr", status: "Status", cats: "Kategorien", sel: "Auswahl", versteckt: "Ausblenden", bilder: "Fotos", plaene: "Pläne", facts: "Fakten", desc: "Projektbeschrieb", quellen: "Nachweise", geo: "Standort", seo: "Suchmaschinen", hero: "Startbilder", leiste: "Projektauswahl", lehre: "Lehrstelle" };
+  var FELDNAME = { name: "Name", ort: "Ort", sub: "Untertitel", text: "Kurztext", year: "Jahr", status: "Status", cats: "Kategorien", sel: "Auswahl", versteckt: "Ausblenden", bilder: "Fotos", plaene: "Pläne", facts: "Fakten", desc: "Projektbeschrieb", quellen: "Nachweise", team: "Beteiligte", geo: "Standort", seo: "Suchmaschinen", hero: "Startbilder", leiste: "Projektauswahl", lehre: "Lehrstelle" };
   function nachfuehren(alt, neu, ziel) {
     var konflikt = [], J = JSON.stringify;
     function drei(a, n, z, aufKonflikt) {   // liefert neuen Wert für z
@@ -312,8 +312,10 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
       sek("Fakten", '<p class="cms-hilfe">Erscheinen rechts auf der Projektseite, auf den Themenseiten und für Suchmaschinen. Nur Angaben aus dem Datenblatt bzw. geprüfte Werte.</p><ul class="cms-zeilen" data-liste="facts"></ul><button type="button" class="cms-btn ghost" data-plus="facts">+ Zeile</button>') +
       sek("Projektbeschrieb", '<ul class="cms-zeilen gross" data-liste="desc"></ul><button type="button" class="cms-btn ghost" data-plus="desc">+ Abschnitt</button>') +
       sek("Nachweise (Links auf fremde Quellen)", '<p class="cms-hilfe">Z. B. Projektseite der Gemeinde, Wettbewerbsbericht, Presseartikel. Nur https-Adressen.</p><ul class="cms-zeilen" data-liste="quellen"></ul><button type="button" class="cms-btn ghost" data-plus="quellen">+ Quelle</button>') +
-      sek("Standort", '<div class="cms-grid">' + feld("Adresse suchen", '<div class="cms-reihe"><input class="cms-in" data-geo-q placeholder="Strasse Nr, Ort" value="' + esc((wert(id, "facts") || []).filter(function (f) { return f[0] === "Adresse"; }).map(function (f) { return f[1]; })[0] || "") + '"><button type="button" class="cms-btn ghost" data-geo-such>Suchen</button></div><ul class="cms-geo-tr"></ul>', 2) +
+      sek("Beteiligte", '<p class="cms-hilfe">Erscheinen unten auf der Projektseite. Projektleitung: Rolle «Projektleitung», dazu der Name der Person bei apb. Firmen mit Ort schreiben (z. B. «Muster Ingenieure AG, Uster») – bekannte Firmen werden automatisch verlinkt.</p><ul class="cms-zeilen" data-liste="team"></ul><button type="button" class="cms-btn ghost" data-plus="team">+ Beteiligte</button>') +
+      sek("Standort", '<div class="cms-karte" role="application" aria-label="Karte: Klicken oder Nadel ziehen setzt den Standort"></div><p class="cms-hilfe">In die Karte klicken oder die Nadel ziehen. Oder die Adresse suchen:</p><div class="cms-grid">' + feld("Adresse suchen", '<div class="cms-reihe"><input class="cms-in" data-geo-q placeholder="Strasse Nr, Ort" value="' + esc((wert(id, "facts") || []).filter(function (f) { return f[0] === "Adresse"; }).map(function (f) { return f[1]; })[0] || "") + '"><button type="button" class="cms-btn ghost" data-geo-such>Suchen</button></div><ul class="cms-geo-tr"></ul>', 2) +
         feld("Koordinaten", '<span class="cms-geo">' + (geo ? geo[0].toFixed(5) + ", " + geo[1].toFixed(5) : "noch keine") + "</span>", 2) + "</div>") +
+      sek("Suchmaschinen (Google)", seoHTML(id)) +
       sek("Englisch", '<div class="cms-en-box">' + enHTML(id, en) + "</div>");
     // Grunddaten
     $$("[data-k]", box).forEach(function (inp) {
@@ -338,7 +340,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
       else if (pub) DRAFT.projekte[id] = clone(pub); else delete DRAFT.projekte[id];
       speichern(); projekteTab();
     });
-    bilderListe(id); planListe(id); zeilen(id, "facts"); zeilen(id, "desc"); zeilen(id, "quellen");
+    bilderListe(id); planListe(id); zeilen(id, "facts"); zeilen(id, "desc"); zeilen(id, "quellen"); zeilen(id, "team"); karte(id, box); seoBinden(id, box);
     $$("[data-upload]", box).forEach(function (inp) {
       var drop = inp.closest(".cms-drop");
       inp.addEventListener("change", function () { hochladen(id, inp.dataset.upload, Array.prototype.slice.call(inp.files)); inp.value = ""; });
@@ -369,6 +371,8 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
     (o.facts || []).forEach(function (d, k) { zl("facts." + k + ".0", d[0]); zl("facts." + k + ".1", d[1]); });
     (o.bilder || []).forEach(function (b, k) { zl("cap." + k, b.cap); zl("alt." + k, b.alt, true, true); });
     (o.plaene || []).forEach(function (b, k) { zl("plan." + k, b.cap); });
+    (o.team || []).forEach(function (d, k) { zl("team." + k + ".0", d[0]); });
+    ["titel", "text"].forEach(function (f) { zl("seo." + f, (o.seo || {})[f], f === "text", true); });
     return '<p class="cms-hilfe">Englisch entsteht beim Veröffentlichen automatisch (DeepL mit eurem Glossar) und ist als «Vorschlag» markiert. Sie können jeden Vorschlag überschreiben – dann gilt «von Hand», und die automatische Übersetzung ersetzt ihn nie. Ändern Sie später den deutschen Text, werden Sie hier gebeten, das Englisch zu prüfen. Texte, die nicht im CMS geändert wurden, haben schon ihre geprüfte Übersetzung.</p>' +
       (zeilen.length ? '<div class="cms-en">' + zeilen.join("") + "</div>" : '<p class="cms-hilfe">Noch keine im CMS geänderten Texte.</p>');
   }
@@ -381,7 +385,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
     $$("[data-en-ok]", box).forEach(function (b) { b.addEventListener("click", function () { var e = clone(wert(id, "en")); e._quelle[b.dataset.enOk] = b.dataset.de; setze(id, "en", e); enNeu(id, box); }); });
     $$("[data-en-neu]", box).forEach(function (b) { b.addEventListener("click", function () { var e = clone(wert(id, "en")), k = b.dataset.enNeu; delete e[k]; delete e._quelle[k]; e._hand = e._hand || {}; e._hand[k] = false; setze(id, "en", e); enNeu(id, box); }); });
   }
-  function deVon(id, k) { var t = k.split("."), B = { cap: ["bilder", "cap"], alt: ["bilder", "alt"], plan: ["plaene", "cap"] }[t[0]], v = wert(id, B ? B[0] : t[0]); if (B) return ((v || [])[+t[1]] || {})[B[1]]; if (t.length === 1) return v; return ((v || [])[+t[1]] || [])[+t[2]]; }
+  function deVon(id, k) { var t = k.split("."), B = { cap: ["bilder", "cap"], alt: ["bilder", "alt"], plan: ["plaene", "cap"] }[t[0]], v = wert(id, B ? B[0] : t[0]); if (B) return ((v || [])[+t[1]] || {})[B[1]]; if (t[0] === "seo") return (v || {})[t[1]]; if (t.length === 1) return v; return ((v || [])[+t[1]] || [])[+t[2]]; }
   function enNeu(id, box) { var b = $(".cms-en-box", box); if (!b) return; b.innerHTML = enHTML(id, wert(id, "en") || {}); projektEnBinden(id, box); }
   // Englisch zusammenführen (a = gemeinsame Basis, s = neuerer Stand, t = eigener Entwurf): eigene Änderungen seit der Basis an
   // von Hand Übersetztem gewinnen, sonst gilt der neuere Stand mit den automatischen Übersetzungen.
@@ -444,9 +448,9 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
   }
   function zeilen(id, k) {
     var ul = $('[data-liste="' + k + '"]', body), a = wert(id, k) || [];
-    var ph = { facts: ["Bezeichnung", "Wert"], desc: ["Titel (z. B. Situation)", "Text"], quellen: ["Bezeichnung (z. B. Gemeinde Uster: Projektseite)", "https://…"] }[k];
+    var ph = { team: ["Rolle (z. B. Bauingenieur)", "Firma, Ort bzw. Name"], facts: ["Bezeichnung", "Wert"], desc: ["Titel (z. B. Situation)", "Text"], quellen: ["Bezeichnung (z. B. Gemeinde Uster: Projektseite)", "https://…"] }[k];
     ul.innerHTML = a.map(function (z, i) {
-      return '<li data-i="' + i + '"><span class="cms-griff" title="Ziehen zum Sortieren">⋮⋮</span><input class="cms-in" ' + (k === "facts" ? 'list="cms-fakten" ' : "") + 'placeholder="' + ph[0] + '" value="' + esc(z[0]) + '" data-z="0">' +
+      return '<li data-i="' + i + '"><span class="cms-griff" title="Ziehen zum Sortieren">⋮⋮</span><input class="cms-in" ' + (k === "facts" ? 'list="cms-fakten" ' : k === "team" ? 'list="cms-rollen" ' : "") + 'placeholder="' + ph[0] + '" value="' + esc(z[0]) + '" data-z="0">' +
         (k === "desc" ? '<textarea class="cms-in" rows="4" placeholder="' + ph[1] + '" data-z="1">' + esc(z[1]) + "</textarea>" : '<input class="cms-in" placeholder="' + ph[1] + '" value="' + esc(z[1]) + '" data-z="1"' + (k === "quellen" ? ' type="url"' : "") + ">") +
         '<div class="cms-mini"><button type="button" data-schieb="-1">↑</button><button type="button" data-schieb="1">↓</button><button type="button" data-weg title="Entfernen">✕</button></div></li>';
     }).join("");
@@ -463,13 +467,62 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
     var plus = $('[data-plus="' + k + '"]', body);
     plus.onclick = function () { var n = clone(wert(id, k) || []); n.push(["", ""]); setze(id, k, n); zeilen(id, k); var l = $$("li", ul); if (l.length) $("input,textarea", l[l.length - 1]).focus(); };
   }
+  function geoSetzen(id, box, lat, lon, zentrieren) {
+    var g = [Math.round(lat * 1e6) / 1e6, Math.round(lon * 1e6) / 1e6]; setze(id, "geo", g);
+    $(".cms-geo", box).textContent = g[0].toFixed(5) + ", " + g[1].toFixed(5);
+    if (box._nadel) { box._nadel.setLatLng(g).setOpacity(1); if (zentrieren) box._karte.setView(g, 17); }
+  }
+  var leafletLaden = null;
+  function karte(id, box) {
+    var el = $(".cms-karte", box);
+    if (!leafletLaden) leafletLaden = new Promise(function (ok, nein) {
+      if (window.L) return ok();
+      var c = document.createElement("link"); c.rel = "stylesheet"; c.href = "assets/vendor/leaflet/leaflet.css"; document.head.appendChild(c);
+      var sc = document.createElement("script"); sc.src = "assets/vendor/leaflet/leaflet.js"; sc.onload = ok; sc.onerror = nein; document.head.appendChild(sc);
+    });
+    leafletLaden.then(function () {
+      if (!el.isConnected) return;
+      var g = wert(id, "geo"), m = L.map(el, { scrollWheelZoom: false }).setView(g || [47.35, 8.72], g ? 16 : 11);
+      L.tileLayer("https://wmts.geo.admin.ch/1.0.0/ch.swisstopo.pixelkarte-farbe/default/current/3857/{z}/{x}/{y}.jpeg", { maxZoom: 19, maxNativeZoom: 18, attribution: "© swisstopo" }).addTo(m);
+      var n = L.marker(g || [47.35, 8.72], { draggable: true, keyboard: true, title: "Standort – ziehen zum Verschieben" }).addTo(m);
+      if (!g) n.setOpacity(0.4);
+      box._karte = m; box._nadel = n;
+      n.on("dragend", function () { var p = n.getLatLng(); geoSetzen(id, box, p.lat, p.lng); });
+      m.on("click", function (e) { geoSetzen(id, box, e.latlng.lat, e.latlng.lng); });
+    }, function () { el.innerHTML = '<p class="cms-hilfe">Karte nicht erreichbar – bitte die Adresssuche benutzen.</p>'; });
+  }
+  /* ---------- Suchmaschinen ---------- */
+  function seoStd(id) { var t = wert(id, "text") || wert(id, "sub") || ""; return { titel: (wert(id, "name") || "") + ", " + (wert(id, "ort") || "") + " – apb architekten ag", text: t.length <= 158 ? t : t.slice(0, 155).replace(/\s+\S*$/, "") + " …" }; }
+  function seoHTML(id) {
+    var o = wert(id, "seo") || {}, std = seoStd(id), bi = wert(id, "bilder").filter(function (x) { return !x.aus; });
+    return '<p class="cms-hilfe">So erscheint das Projekt bei Google. Leer lassen = automatisch aus Name, Ort und Kurztext. Titel bis etwa 60 Zeichen, Beschreibung 70–155 Zeichen – Längeres schneidet Google ab.</p>' +
+      '<div class="cms-grid">' + feld('Titel <small class="cms-zahl" data-zahl="titel"></small>', '<input class="cms-in" data-seo="titel" maxlength="90" placeholder="' + esc(std.titel) + '" value="' + esc(o.titel || "") + '">', 2) +
+      feld('Beschreibung <small class="cms-zahl" data-zahl="text"></small>', '<textarea class="cms-in" rows="3" data-seo="text" maxlength="300" placeholder="' + esc(std.text) + '">' + esc(o.text || "") + "</textarea>", 2) + "</div>" +
+      '<div class="cms-g" aria-label="Google-Vorschau"><span class="cms-g-url">dominik-mettler.github.io › Website-apb › projekte</span><b class="cms-g-titel"></b><span class="cms-g-text"></span></div>' +
+      '<fieldset class="cms-seo-bild"><legend>Vorschaubild (beim Teilen, z. B. in WhatsApp oder LinkedIn)</legend>' + bi.map(function (x, i) {
+        return '<label><input type="radio" name="seo-bild" value="' + esc(x.src) + '"' + ((o.bild ? o.bild === x.src : i === 0) ? " checked" : "") + '><img src="' + esc(bildUrl(x.src, true)) + '" alt="Bild ' + (i + 1) + '"></label>';
+      }).join("") + "</fieldset>";
+  }
+  function seoBinden(id, box) {
+    function zahl(k, n) { var z = k === "titel" ? [30, 60] : [70, 155], el = $('[data-zahl="' + k + '"]', box); el.textContent = n + " Zeichen" + (n > z[1] ? " – zu lang" : n < z[0] ? " – eher kurz" : ""); el.className = "cms-zahl" + (n > z[1] || n < z[0] ? " warn" : ""); }
+    function zeigen() {
+      var o = wert(id, "seo") || {}, std = seoStd(id), t = o.titel || std.titel, d = o.text || std.text;
+      $(".cms-g-titel", box).textContent = t.length > 62 ? t.slice(0, 60) + " …" : t;
+      $(".cms-g-text", box).textContent = d.length > 158 ? d.slice(0, 155) + " …" : d;
+      zahl("titel", t.length); zahl("text", d.length);
+    }
+    function seo(k, v) { var o = Object.assign({}, wert(id, "seo")); if (v) o[k] = v; else delete o[k]; if (Object.keys(o).length) setze(id, "seo", o); else { delete ov(id, true).seo; speichern(); } zeigen(); enNeu(id, box); }
+    $$("[data-seo]", box).forEach(function (inp) { inp.addEventListener("input", function () { zahl(inp.dataset.seo, (inp.value || inp.placeholder).length); }); inp.addEventListener("change", function () { seo(inp.dataset.seo, inp.value.trim()); }); });
+    $$('[name="seo-bild"]', box).forEach(function (r, i) { r.addEventListener("change", function () { seo("bild", i === 0 ? "" : r.value); }); });
+    zeigen();
+  }
   function geoSuche(id, box) {
     var q = $("[data-geo-q]", box).value.trim(), out = $(".cms-geo-tr", box); if (q.length < 3) return;
     out.innerHTML = "<li>Suche …</li>";
     fetch("https://api3.geo.admin.ch/rest/services/api/SearchServer?type=locations&origins=address&limit=5&sr=4326&searchText=" + encodeURIComponent(q)).then(function (r) { return r.json(); }).then(function (j) {
       var rs = j.results || [];
       out.innerHTML = rs.map(function (r, i) { return '<li><button type="button" data-g="' + i + '">' + esc(r.attrs.label.replace(/<[^>]+>/g, "")) + "</button></li>"; }).join("") || "<li>Nichts gefunden.</li>";
-      $$("[data-g]", out).forEach(function (b) { b.addEventListener("click", function () { var a = rs[+b.dataset.g].attrs; setze(id, "geo", [Math.round(a.lat * 1e6) / 1e6, Math.round(a.lon * 1e6) / 1e6]); $(".cms-geo", box).textContent = a.lat.toFixed(5) + ", " + a.lon.toFixed(5); out.innerHTML = ""; meldung("Standort gesetzt."); }); });
+      $$("[data-g]", out).forEach(function (b) { b.addEventListener("click", function () { var a = rs[+b.dataset.g].attrs; geoSetzen(id, box, a.lat, a.lon, true); out.innerHTML = ""; }); });
     }).catch(function () { out.innerHTML = "<li>Suche nicht erreichbar.</li>"; });
   }
 
@@ -1054,6 +1107,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
   }
 
   /* ---------- Start ---------- */
+  var dr = document.createElement("datalist"); dr.id = "cms-rollen"; dr.innerHTML = Object.keys(D.projects.reduce(function (a, p) { (p.team || []).forEach(function (t) { a[t[0]] = 1; }); return a; }, {})).sort().map(function (f) { return '<option value="' + esc(f) + '">'; }).join(""); document.body.appendChild(dr);
   var dl = document.createElement("datalist"); dl.id = "cms-fakten"; dl.innerHTML = FAKTEN.map(function (f) { return '<option value="' + f + '">'; }).join(""); document.body.appendChild(dl);
   $("[data-cms-out]", root).addEventListener("click", function () { document.dispatchEvent(new Event("cms-logout")); });
   function los() { laden().then(function () { zeichnen(); laufPruefen(); }); }

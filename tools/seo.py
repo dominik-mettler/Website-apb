@@ -83,10 +83,13 @@ def projektseite(lang, p, vorlage):
     D = DATEN[lang]
     cat = {c[0]: c[1] for c in D['cats']}
     de = lang == 'de'
-    titel = '%s, %s – apb architekten ag' % (p['name'], p['ort'])
-    text = p.get('text') or p.get('sub') or ''
+    so = p.get('seo') or {}   # im CMS gesetzt: Titel, Beschreibung, Vorschaubild
+    titel = so.get('titel') or '%s, %s – apb architekten ag' % (p['name'], p['ort'])
+    text = so.get('text') or p.get('text') or p.get('sub') or ''
     beschr = (text if len(text) <= 158 else text[:155].rsplit(' ', 1)[0] + ' …')
-    doc = kopf_meta(vorlage, lang, fn, titel, beschr, bild(p, 1), 'article')
+    vb = so.get('bild', '').replace('../', '')
+    vb = BASE + vb + '.jpg' if vb and os.path.exists(os.path.join(R, vb + '.jpg')) else bild(p, 1)
+    doc = kopf_meta(vorlage, lang, fn, titel, beschr, vb, 'article')
     doc = re.sub(r'<body([^>]*)data-page="projekt"', lambda m: '<body%sdata-page="projekt" data-pid="%s"' % (m.group(1), p['id']), doc, count=1)
     # Sprachumschalter auf die gleiche Projektseite
     doc = re.sub(r'href="(en/|\.\./)projekt\.html"', lambda m: 'href="%s%s"' % (m.group(1), fn), doc)
