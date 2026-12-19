@@ -44,3 +44,10 @@
 - OmniBridge: Claude arbeitet direkt in Archicad (JSON-API + Tapir-Add-on, getestet mit Archicad 29). Braucht lokale Claude-Code-Session auf dem Archicad-PC, nicht Cloud. Community-Projekt: nur an Kopien testen.
 - Photoshop-Steuerung analog nur lokal; einfache Bildbearbeitung geht auch über Adobe-Konnektor.
 - Projektbeschriebe fehlen (nur Kurztext, Datenblatt nur Platzhalter): 016, 245, 275, 299, 312, 318, 320, 321, 326, 334, 344 – Texte von apb nötig
+
+## Potenzial-Tool (19.12.2026, Branch claude/sharp-mayer-esgtdu)
+- 2–3 apb-Machbarkeitsstudien (PDF) zur Kalibrierung liefern (Dominik)
+- Kantonale Genehmigung offen: BZO Uster (Teilrevision 13.4.2026), Wetzikon (10.11.2025), Teile Pfäffikon – bei Genehmigung `bzo_daten.py` nachführen
+- Kernzonen Volketswil, Greifensee, Egg, Wetzikon noch ohne Werte; Kernzonenpläne parzellenscharf nicht abbildbar
+- Arealüberbauung als eigene Variante rechnen (heute nur Hebel mit Zahlen)
+- Details und Rechtsgrundlagen: `content/potenzial/BAURECHT-RECHENKERN.md`

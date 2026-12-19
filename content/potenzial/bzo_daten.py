@@ -10,6 +10,7 @@ Neue Felder (Gemeinde-Ebene; in einer Zone unter gleichem Namen überschreibbar;
   abstand_red_vg       m, um die der Grundabstand je weggelassenes Vollgeschoss sinkt (nie unter kantonales Minimum)
   abstand_red_3m       m, um die der Grundabstand je weggelassene 3.0 m Fassadenhöhe sinkt (nie unter kantonales Minimum)
   grosser_abstand_frei True = die BZO schreibt nur «auf einer Seite grosser Abstand» vor, Seite frei wählbar
+                       'strasse' = zusätzlich: liegt die Seite an einer Strasse, gilt nur Baulinie bzw. Strassenabstand (Gossau Art. 26)
   areal_zonen          Zonen, in denen eine Arealüberbauung (§ 69 ff. PBG) nach BZO möglich ist (fehlt = nicht belegt; [] = nach BZO nicht vorgesehen)
   areal_min            Mindestarealfläche m2 (zonenweise)
   areal_bonus_rel      Ausnützungs-/BMZ-Bonus relativ (0.1 = +10 %), areal_bonus_abs absolut (BMZ + m3/m2)
@@ -176,7 +177,7 @@ _U['D2']['dachaufbauten'] = 1/4
 
 # Gossau (BZO 17.11.2025): Art. 10 Grundmasse, 12 WG, 20–22 Areal, 24/26/27a, 30, 32
 _GO = G['gossau']['zonen']
-_g('gossau', ivhb=True, grosser_abstand_frei=True, dachaufbauten=1/2, kleinbauten_bmz=0.3,
+_g('gossau', ivhb=True, grosser_abstand_frei='strasse', dachaufbauten=1/2, kleinbauten_bmz=0.3,
    grosser_abstand='Art. 26: ein grosser Grundabstand, Gebäudeseite frei wählbar',
    pp_regel='Art. 32: Wohnungen bis 2½ Zi 1.0 PP/Wohnung, ab 3 Zi 1.5 PP/Wohnung, EFH 1.5; Besucher 1 PP je 5 Wohnungen, min. 1 PP je Gebäude',
    areal_zonen=['W 1.7', 'WG 1.7', 'W 2.4', 'WG 2.4'], areal_bonus_abs=0.7, areal_fh_plus=3.3, areal_vg_plus=1, areal_laenge='x2',

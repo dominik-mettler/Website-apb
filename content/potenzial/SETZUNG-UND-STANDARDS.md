@@ -7,7 +7,7 @@ Kennzeichnung: **[Q]** = mit Quelle belegt (Liste unten) · **[F]** = gängige E
 ---
 
 ## 1. Baurecht: was das Tool rechnet
-Datentabelle: `content/potenzial/bzo.json` (erzeugt aus `bzo_daten.py`): 13 Gemeinden, 60 Wohnzonen, mit Quelle, Artikel und Stand.
+Datentabelle: `content/potenzial/bzo.json` (erzeugt aus `bzo_daten.py`): 13 Gemeinden, 110 Zonen, mit Quelle, Artikel und Stand.
 
 - **Dichte**: Je nach Gemeinde gilt die Ausnützungsziffer (AZ, Uster, Volketswil, Greifensee, Maur, Egg, Grüningen, Mönchaltorf) oder die Baumassenziffer (BMZ m³/m², Gossau, Schwerzenbach, Fällanden, Wetzikon, Pfäffikon). Das Tool rechnet beide:
   - AZ: anrechenbare Geschossfläche (Vollgeschosse + anrechenbare Dach-/Untergeschosse) ≤ AZ × Grundstücksfläche **[Q]**
@@ -77,8 +77,9 @@ Steht auf der Parzelle schon ein Gebäude (amtliche Vermessung, Grundfläche ≥
 - Annahmen **[A]**: Grundfläche als umschliessendes Rechteck; Geschosszahl aus GWR (zählt teils Dach-/Untergeschosse mit); Statik, Erdbeben, Erschliessung (Lift) und Brandschutz nicht geprüft.
 
 ## 4. Offene Punkte
-- Seegräben: BZO-PDF nicht abrufbar → nachtragen.
-- Wetzikon: nur der Entwurf 2025 ist erfasst → geltende BZO prüfen.
+- Seegräben: erledigt – BZO 1997 (nachgeführt 2017) erfasst.
+- Wetzikon: Fassung Parlament 10.11.2025 erfasst; kantonale Genehmigung offen.
+- Rechenkern und Hebel mit Rechtsgrundlagen: siehe `BAURECHT-RECHENKERN.md`.
 - Uster: erledigt – Teilrevision 13.4.2026 (IVHB, Vorwirkung) erfasst, inkl. G-Zonen (+1/5 Ausnützung).
 - ÖREB-JSON (maps.zh.ch) und WFS-Geometrien (Zonen, Abstandslinien) testen.
 - Flächenwerte «mittel/gehoben» mit Marktdaten (Wüest Partner) bzw. apb-Studien belegen.

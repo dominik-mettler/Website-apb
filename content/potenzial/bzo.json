@@ -474,7 +474,7 @@
    }
   },
   "ivhb": true,
-  "grosser_abstand_frei": true,
+  "grosser_abstand_frei": "strasse",
   "dachaufbauten": 0.5,
   "kleinbauten_bmz": 0.3,
   "grosser_abstand": "Art. 26: ein grosser Grundabstand, Gebäudeseite frei wählbar",
