@@ -141,7 +141,7 @@
     // mehrere Zonen auf der Parzelle: Anteile merken
     var teilzonen = gn.map(function (r) {
       var lt = txt(r.LegendText), mm = lt.match(/\(([^)]{1,14})\)\s*$/), code = mm ? mm[1] : "", zz = null, kk = "";
-      if (gem && code) Object.keys(gem.zonen).forEach(function (k2) { if (!zz && zonePasst(k2, code)) { zz = gem.zonen[k2]; kk = k2; } });
+      if (gem && code) [function (k2) { return norm(k2) === norm(code); }, function (k2) { return zonePasst(k2, code); }].forEach(function (f) { Object.keys(gem.zonen).forEach(function (k2) { if (!zz && f(k2)) { zz = gem.zonen[k2]; kk = k2; } }); });
       var ringe = []; (r.Geometry || []).forEach(function (g2) { var sf = g2.Surface || g2.surface; if (!sf || !sf.coordinates) return; if (sf.type === "MultiPolygon") sf.coordinates.forEach(function (pl) { ringe.push(pl[0]); }); else ringe.push(sf.coordinates[0]); });
       return { text: lt, code: code || lt.slice(0, 30), anteil: r.AreaShare || 0, zone: zz, key: kk, ringe: ringe };
     }).filter(function (x, i, arr) { return arr.findIndex(function (y) { return y.code === x.code; }) === i; });
