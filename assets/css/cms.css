@@ -16,3 +16,12 @@
 .cms-testband { background: repeating-linear-gradient(135deg, #f1c40f 0 14px, #e0b400 14px 28px); color: #111; font-weight: 600; font-size: 14px; padding: 8px clamp(18px, 3vw, 40px); }
 .cms-test-ein { margin-top: 16px; } .cms-test-ein summary { cursor: pointer; color: var(--ink-2); font-size: 14px; }
 .cms-reihe .cms-feld.breit { flex: 1; margin: 0; }
+.cms-lauf { padding: 9px clamp(18px, 3vw, 40px); font-size: 14px; border-bottom: 1px solid var(--line-2); }
+.cms-lauf.laeuft { background: rgba(241, 196, 15, .14); } .cms-lauf.ok { background: rgba(79, 154, 90, .2); } .cms-lauf.fehler { background: rgba(241, 93, 48, .2); }
+.cms-lauf a { color: inherit; font-weight: 600; } .cms-lauf .cms-link { margin-left: 10px; font-weight: 400; }
+.cms-lauf.laeuft::before { content: ""; display: inline-block; width: 10px; height: 10px; margin-right: 8px; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; animation: cms-dreh 1s linear infinite; vertical-align: -1px; }
+@keyframes cms-dreh { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .cms-lauf.laeuft::before { animation: none; } }
+.cms-vers { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 6px; }
+.cms-vers li { display: flex; gap: 12px; align-items: center; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--line-2); }
+.cms-vers b { display: block; font-weight: 500; } .cms-vers small { color: var(--mute); }

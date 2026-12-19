@@ -39,9 +39,9 @@ const ok = (n, c) => { console.log((c ? 'OK  ' : 'FAIL') + ' ' + n); if (!c) pro
   git(['update-ref', 'refs/heads/' + B, fremd]);
   // Veröffentlichen
   await p.click('[data-tab="veroeffentlichen"]'); await p.click('[data-pub]');
-  await p.waitForFunction(() => /Veröffentlicht \(Commit|Fehler:/.test(document.querySelector('.cms-pub-log').textContent), null, {timeout: 20000});
+  await p.waitForFunction(() => /Gespeichert\.|Nicht veröffentlicht/.test(document.querySelector('.cms-pub-log').textContent), null, {timeout: 20000});
   const logt = await p.textContent('.cms-pub-log'); console.log('   Log:', logt.replace(/\s+/g, ' ').slice(0, 300));
-  ok("Veröffentlicht", /Veröffentlicht \(Commit/.test(logt));
+  ok("Veröffentlicht", /Gespeichert\./.test(logt));
   const neu = JSON.parse(git(['show', B + ':assets/data/cms.json']));
   ok('Fremde Änderung erhalten', neu.projekte['319-sag'] && neu.projekte['319-sag'].sel === false);
   ok('Eigene Änderungen drin', !!neu.projekte['333-kff'] && neu.aktuell[0].titel === 'Testmeldung nur Test-Branch');

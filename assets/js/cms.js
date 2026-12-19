@@ -139,7 +139,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
     '<div class="cms-bar"><nav class="cms-tabs" role="tablist">' +
     [["projekte", "Projekte"], ["medien", "Medien"], ["startseite", "Startseite"], ["aktuell", "Aktuell"], ["stellen", "Stellen"], ["veroeffentlichen", "Veröffentlichen"]].map(function (t) { return '<button type="button" role="tab" data-tab="' + t[0] + '">' + t[1] + "</button>"; }).join("") +
     '</nav><span class="cms-status" aria-live="polite"></span><button type="button" class="cms-btn ghost" data-cms-out>Abmelden</button></div>' +
-    '<div class="cms-testband" role="note" hidden></div><div class="cms-meldung" role="status" hidden></div><div class="cms-body"></div>';
+    '<div class="cms-testband" role="note" hidden></div><div class="cms-lauf" role="status" aria-live="polite" hidden></div><div class="cms-meldung" role="status" hidden></div><div class="cms-body"></div>';
   var body = $(".cms-body", root);
   $$(".cms-tabs button", root).forEach(function (b) { b.addEventListener("click", function () { tab = b.dataset.tab; zeichnen(); }); });
   function status() {
@@ -807,8 +807,9 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
         '<div class="cms-reihe"><label class="cms-feld breit"><span>Zugangsschlüssel</span><input class="cms-in" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…" data-tok value="' + esc(token()) + '"></label><button type="button" class="cms-btn ghost" data-tok-ok>Schlüssel übernehmen</button></div>' +
         '<details class="cms-test-ein"' + (testmodus() ? " open" : "") + '><summary>Für Tests: Ziel-Branch</summary><p class="cms-hilfe">Nur zum Ausprobieren. Steht hier etwas anderes als <b>' + esc(LIVE) + '</b>, landet das Veröffentlichen dort und nicht auf der Website. Gilt nur in diesem Tab.</p>' +
         '<div class="cms-reihe"><label class="cms-feld breit"><span>Ziel-Branch</span><input class="cms-in" data-ziel spellcheck="false" value="' + esc(ziel()) + '"></label><button type="button" class="cms-btn ghost" data-ziel-ok>Ziel übernehmen</button><button type="button" class="cms-btn ghost" data-ziel-live>Zurück zur Website</button></div></details>') +
-      sek("Aktion", '<div class="cms-reihe"><button type="button" class="cms-btn" data-pub' + (offen && !fehler ? "" : " disabled") + '>Jetzt veröffentlichen</button><button type="button" class="cms-btn ghost" data-exp>Entwurf als Datei sichern</button>' +
-        '<label class="cms-btn ghost">Entwurf laden<input type="file" accept="application/json" hidden data-imp></label><button type="button" class="cms-btn ghost" data-weg-alle>Ganzen Entwurf verwerfen</button></div><div class="cms-pub-log" aria-live="polite"></div>') + "</div>";
+      sek("Veröffentlichen", '<div class="cms-reihe"><button type="button" class="cms-btn" data-pub' + (offen && !fehler ? "" : " disabled") + '>Veröffentlichen</button><button type="button" class="cms-btn ghost" data-exp>Entwurf als Datei sichern</button>' +
+        '<label class="cms-btn ghost">Entwurf laden<input type="file" accept="application/json" hidden data-imp></label><button type="button" class="cms-btn ghost" data-weg-alle>Ganzen Entwurf verwerfen</button></div><div class="cms-pub-log" aria-live="polite"></div>') +
+      sek("Frühere Veröffentlichungen", '<p class="cms-hilfe">Eine frühere Fassung zurückholen: Sie wird als Entwurf geladen und erst online, wenn Sie danach «Veröffentlichen» drücken.</p><button type="button" class="cms-btn ghost" data-vers>Liste laden</button><ul class="cms-vers"></ul>') + "</div>";
     $("[data-tok-ok]", body).addEventListener("click", function () {
       var v = $("[data-tok]", body).value.trim();
       if (v && !/^(github_pat_|ghp_)[A-Za-z0-9_]{20,}$/.test(v)) { meldung("Das sieht nicht wie ein GitHub-Zugangsschlüssel aus (beginnt mit «github_pat_»). Bitte ganz kopieren, ohne Leerzeichen.", true); return; }
@@ -829,11 +830,72 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
     $("[data-imp]", body).addEventListener("change", function (e) { var f = e.target.files[0]; if (!f) return; f.text().then(function (t) { try { var j = JSON.parse(t); if (!j.projekte) throw 0; DRAFT = j; speichern(); meldung("Entwurf geladen."); pubTab(); } catch (x) { meldung("Datei ist kein CMS-Entwurf.", true); } }); });
     $("[data-weg-alle]", body).addEventListener("click", function () { if (!confirm("Den ganzen Entwurf verwerfen? Veröffentlichte Inhalte bleiben unverändert.")) return; DRAFT = clone(PUB); UPL = {}; dateienLeeren(); speichern(); pubTab(); });
     $("[data-pub]", body).addEventListener("click", veroeffentlichen);
+    $("[data-vers]", body).addEventListener("click", versionen);
   }
   function gh(pfad, opt) {
     opt = opt || {};
     return fetch("https://api.github.com/repos/" + REPO.owner + "/" + REPO.name + pfad, { method: opt.method || "GET", headers: { Authorization: "Bearer " + token(), Accept: "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28" }, body: opt.body ? JSON.stringify(opt.body) : undefined })
       .then(function (r) { return r.json().then(function (j) { if (!r.ok) throw new Error((j && j.message) || ("HTTP " + r.status)); return j; }); });
+  }
+  /* ---------- Frühere Versionen ---------- */
+  function datumZeit(d) { try { return new Date(d).toLocaleString("de-CH", { day: "numeric", month: "long", year: "numeric", hour: "2-digit", minute: "2-digit" }); } catch (e) { return d; } }
+  function versionen() {
+    var ul = $(".cms-vers", body);
+    if (!token()) { meldung("Für die Liste braucht es den Zugangsschlüssel (oben eintragen).", true); return; }
+    ul.innerHTML = '<li class="cms-hilfe">Lade …</li>';
+    gh("/commits?sha=" + encodeURIComponent(ziel()) + "&path=assets/data/cms.json&per_page=15").then(function (liste) {
+      ul.innerHTML = liste.map(function (c, i) {
+        return '<li><span><b>' + esc(datumZeit(c.commit.author.date)) + "</b><small>" + esc(c.commit.message.split("\n")[0]) + " · " + esc(c.commit.author.name) + "</small></span>" +
+          (i === 0 ? '<i class="tag">aktuell online</i>' : '<button type="button" class="cms-btn ghost" data-zurueck="' + esc(c.sha) + '" data-wann="' + esc(datumZeit(c.commit.author.date)) + '">Diese Version wiederherstellen</button>') + "</li>";
+      }).join("") || '<li class="cms-hilfe">Noch keine Veröffentlichungen.</li>';
+      $$("[data-zurueck]", ul).forEach(function (b) { b.addEventListener("click", function () {
+        if (!confirm("Die Fassung vom " + b.dataset.wann + " als Entwurf laden?\n\nIhr jetziger Entwurf wird dabei ersetzt. Online geht sie erst, wenn Sie danach «Veröffentlichen» drücken.")) return;
+        gh("/contents/assets/data/cms.json?ref=" + encodeURIComponent(b.dataset.zurueck)).then(function (j) {
+          var alt = JSON.parse(decodeURIComponent(escape(atob(String(j.content || "").replace(/\s/g, "")))));
+          ["projekte", "neu", "startseite", "seiten"].forEach(function (k) { if (!alt[k]) alt[k] = {}; });
+          DRAFT = alt; speichern(); pubTab(); meldung("Fassung vom " + b.dataset.wann + " ist jetzt der Entwurf. Prüfen und dann «Veröffentlichen».");
+        }).catch(function (e) { meldung("Diese Fassung konnte nicht geladen werden: " + fehlerText(e), true); });
+      }); });
+    }).catch(function (e) { ul.innerHTML = ""; meldung("Liste konnte nicht geladen werden: " + fehlerText(e), true); });
+  }
+  function fehlerText(e) {
+    var t = String((e && e.message) || e);
+    if (/Bad credentials|401/.test(t)) return "der Zugangsschlüssel ist ungültig oder abgelaufen – einen neuen erstellen (Anleitung) und oben eintragen.";
+    if (/Not Found|404|Resource not accessible|403/.test(t)) return "der Zugangsschlüssel hat keinen Zugriff darauf – Rechte prüfen (Anleitung, Abschnitt «Einmalig einrichten»).";
+    if (/not a fast forward|422/.test(t)) return "inzwischen wurde etwas anderes veröffentlicht – einfach nochmals «Veröffentlichen» drücken.";
+    if (/Failed to fetch|NetworkError|Load failed/.test(t)) return "keine Verbindung zum Internet oder zu GitHub – Verbindung prüfen und nochmals versuchen.";
+    return t;
+  }
+  /* ---------- Rückmeldung nach dem Veröffentlichen: Bau auf GitHub, dann online ---------- */
+  var LAUF_KEY = "apb-cms-lauf", laufT = null;
+  function laufStarten(l) { try { sessionStorage.setItem(LAUF_KEY, JSON.stringify(l)); } catch (e) {} laufPruefen(); }
+  function laufZeigen(art, html) { var b = $(".cms-lauf", root); b.hidden = !art; b.className = "cms-lauf " + (art || ""); b.innerHTML = html || ""; var x = $("[data-lauf-zu]", b); if (x) x.addEventListener("click", function () { try { sessionStorage.removeItem(LAUF_KEY); } catch (e) {} laufZeigen(""); }); }
+  function laufPruefen() {
+    clearTimeout(laufT);
+    var l = null; try { l = JSON.parse(sessionStorage.getItem(LAUF_KEY) || "null"); } catch (e) {}
+    if (!l) return laufZeigen("");
+    var zu = ' <button type="button" class="cms-link" data-lauf-zu>Ausblenden</button>', min = Math.round((Date.now() - l.zeit) / 60000);
+    var weiter = function (ms) { laufT = setTimeout(laufPruefen, ms || 10000); };
+    var online = function () {
+      if (l.ziel !== LIVE) return laufZeigen("ok", "✓ Im Test-Branch «" + esc(l.ziel) + "» gespeichert (Testmodus – die Website ändert sich nicht)." + zu);
+      fetch("assets/data/cms.json?t=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (j) {
+        if (j.stand === l.stand) laufZeigen("ok", '✓ Ihre Änderungen sind online. <a href="index.html" target="_blank" rel="noopener">Live ansehen ↗</a>' + zu);
+        else { laufZeigen("laeuft", "Fast fertig – die Website wird gerade ausgeliefert …"); weiter(8000); }
+      }).catch(function () { weiter(); });
+    };
+    if (min > 30) return laufZeigen("fehler", "Die Aktualisierung dauert ungewöhnlich lange (über 30 Minuten). Bitte Dominik Bescheid geben." + zu);
+    gh("/actions/runs?branch=" + encodeURIComponent(l.ziel) + "&per_page=10").then(function (j) {
+      var runs = (j.workflow_runs || []).filter(function (x) { return new Date(x.created_at).getTime() >= l.zeit - 60000; });
+      var neu = runs[0];
+      if (!neu) { if (l.ziel !== LIVE) return online(); laufZeigen("laeuft", "Website wird aktualisiert … (wartet auf GitHub)"); return weiter(); }
+      if (neu.status !== "completed") { laufZeigen("laeuft", "Website wird aktualisiert … (" + (neu.status === "queued" ? "in der Warteschlange" : "wird gebaut") + ", seit " + min + " Min.)"); return weiter(); }
+      if (neu.conclusion === "success") return online();
+      if (neu.conclusion === "cancelled") { laufZeigen("laeuft", "Website wird aktualisiert … (neuer Durchgang)"); return weiter(); }
+      laufZeigen("fehler", "Die Website konnte nicht neu gebaut werden. Ihre Änderungen sind gespeichert, aber noch nicht online. Bitte Dominik Bescheid geben – " +
+        '<a href="' + esc(/^https:\/\/github\.com\//.test(neu.html_url || "") ? neu.html_url : "https://github.com/" + REPO.owner + "/" + REPO.name + "/actions") + '" target="_blank" rel="noopener">Protokoll ↗</a>.' + zu);
+    }).catch(function () {   // Schlüssel ohne Leserecht für «Actions»: nur noch prüfen, ob es online ist
+      laufZeigen("laeuft", "Website wird aktualisiert … (seit " + min + " Min.)"); online();
+    });
   }
   function b64(blob) { return new Promise(function (res) { var fr = new FileReader(); fr.onload = function () { res(String(fr.result).split(",")[1]); }; fr.readAsDataURL(blob); }); }
   function utf8b64(t) { return btoa(unescape(encodeURIComponent(t))); }
@@ -865,20 +927,19 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
       .then(function (c) { return gh("/git/refs/heads/" + encodeURIComponent(ziel()), { method: "PATCH", body: { sha: c.sha } }).then(function () { return c; }); })
       .then(function (c) {
         PUB = clone(aus); DRAFT = clone(aus); UPL = {}; dateienLeeren(); speichern(); basisMerken();
-        l("Veröffentlicht (Commit " + c.sha.slice(0, 7) + "). GitHub baut die Seite jetzt neu und übersetzt neue Texte ins Englische – in rund 3 Minuten ist alles online. Das Englisch erscheint danach im CMS (Seite neu laden) und kann dort korrigiert werden.");
-        log.insertAdjacentHTML("beforeend", '<p><a href="https://github.com/' + REPO.owner + "/" + REPO.name + '/actions" target="_blank" rel="noopener">Fortschritt auf GitHub ansehen ↗</a></p>');
-        meldung("Veröffentlicht. Die Seite ist in rund 3 Minuten aktualisiert.");
+        l("Gespeichert. Die Website wird jetzt neu gebaut – den Stand sehen Sie oben im gelben bzw. grünen Balken.");
+        meldung("Veröffentlicht. Die Website wird jetzt aktualisiert (rund 3 Minuten).");
+        laufStarten({ sha: c.sha, stand: aus.stand, zeit: Date.now(), ziel: ziel() });
       })
       .catch(function (e) {
-        var t = String(e.message || e);
-        l("Fehler: " + t + (/Bad credentials|401/.test(t) ? " – der Schlüssel ist ungültig oder abgelaufen." : /Not Found|404/.test(t) ? " – kein Zugriff auf das Repository (Berechtigung «Contents: Read and write» nötig)." : /Update is not a fast forward|422/.test(t) ? " – inzwischen wurde etwas anderes veröffentlicht. Bitte nochmals versuchen." : ""));
-        knopf.disabled = false; meldung("Veröffentlichen hat nicht geklappt – Details unten. Der Entwurf bleibt erhalten.", true);
+        l("Nicht veröffentlicht: " + fehlerText(e));
+        knopf.disabled = false; meldung("Veröffentlichen hat nicht geklappt – Grund steht unten. Ihr Entwurf bleibt erhalten.", true);
       });
   }
 
   /* ---------- Start ---------- */
   var dl = document.createElement("datalist"); dl.id = "cms-fakten"; dl.innerHTML = FAKTEN.map(function (f) { return '<option value="' + f + '">'; }).join(""); document.body.appendChild(dl);
   $("[data-cms-out]", root).addEventListener("click", function () { document.dispatchEvent(new Event("cms-logout")); });
-  function los() { laden().then(zeichnen); }
+  function los() { laden().then(function () { zeichnen(); laufPruefen(); }); }
   if (document.documentElement.classList.contains("cms-on")) los(); else document.addEventListener("cms-login", los, { once: true });
 });
