@@ -68,3 +68,5 @@ details.cms-hilfe summary { cursor: pointer; color: var(--ink); }
   .cms-team .cms-grid { grid-column: 1 / -1; }
   .cms-team .cms-mini { grid-column: 1 / -1; flex-direction: row; flex-wrap: wrap; }
 }
+.cms-in:focus-visible { box-shadow: 0 0 0 2px var(--accent); }
+.cms-tabs button:focus-visible, .cms-btn:focus-visible, .cms-mini button:focus-visible, .cms-chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }

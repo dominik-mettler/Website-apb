@@ -195,9 +195,31 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
     '<div class="cms-bar"><nav class="cms-tabs" role="tablist">' +
     [["projekte", "Projekte"], ["medien", "Medien"], ["startseite", "Startseite"], ["aktuell", "Aktuell"], ["stellen", "Stellen"], ["buero", "Büro"], ["veroeffentlichen", "Veröffentlichen"]].map(function (t) { return '<button type="button" role="tab" data-tab="' + t[0] + '">' + t[1] + "</button>"; }).join("") +
     '</nav><span class="cms-status" aria-live="polite"></span><button type="button" class="cms-btn ghost" data-cms-out>Abmelden</button></div>' +
-    '<div class="cms-testband" role="note" hidden></div><div class="cms-lauf" role="status" aria-live="polite" hidden></div><div class="cms-meldung" role="status" hidden></div><div class="cms-body"></div>';
+    '<div class="cms-testband" role="note" hidden></div><div class="cms-lauf" role="status" aria-live="polite" hidden></div><div class="cms-meldung" role="status" hidden></div><div class="cms-body" role="tabpanel"></div>';
   var body = $(".cms-body", root);
+  // Bedienelemente ohne sichtbare Beschriftung bekommen einen Namen für Bildschirmleser (nach jedem Neuzeichnen)
+  var SYM = { "←": "nach vorne", "→": "nach hinten", "↑": "nach oben", "↓": "nach unten", "✕": "Entfernen" };
+  function beschriften() {
+    $$("input, textarea, select, button", root).forEach(function (e) {
+      if (e.getAttribute("aria-label") || e.title || (e.labels && e.labels.length)) return;
+      var t = e.tagName === "BUTTON" ? e.textContent.trim() : "", n = SYM[t] || (e.dataset.abs != null ? "Absatz " + (+e.dataset.abs + 1) : "") || (!t && (e.placeholder || (e.tagName === "SELECT" && e.options[0] ? e.options[0].textContent.replace(/^\+\s*/, "") : "")));
+      if (n) e.setAttribute("aria-label", n);
+    });
+  }
+  // Prüfung beim Verlassen eines Pflichtfelds: Hinweis direkt am Feld
+  root.addEventListener("focusout", function (e) {
+    var f = e.target; if (!f.dataset || !f.dataset.pflicht) return;
+    var leer = !f.value.trim(), m = f.parentNode.querySelector(".cms-feldfehler.pf");
+    f.classList.toggle("fehlt", leer); f.setAttribute("aria-invalid", leer);
+    if (leer && !m) { m = document.createElement("p"); m.className = "cms-feldfehler pf"; m.id = "pf-" + Date.now(); m.textContent = f.dataset.pflicht + " darf nicht leer sein – bitte ausfüllen."; f.insertAdjacentElement("afterend", m); f.setAttribute("aria-describedby", m.id); }
+    else if (!leer && m) { m.remove(); f.removeAttribute("aria-describedby"); }
+  });
+  new MutationObserver(function () { clearTimeout(beschriften.t); beschriften.t = setTimeout(beschriften, 0); }).observe(root, { childList: true, subtree: true });
   $$(".cms-tabs button", root).forEach(function (b) { b.addEventListener("click", function () { tab = b.dataset.tab; zeichnen(); }); });
+  $(".cms-tabs", root).addEventListener("keydown", function (e) {
+    var bs = $$(".cms-tabs button", root), i = bs.indexOf(document.activeElement), n = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: bs.length - 1 }[e.key];
+    if (i < 0 || n === undefined) return; e.preventDefault(); n = (n + bs.length) % bs.length; bs[n].focus(); bs[n].click();
+  });
   function status() {
     var n = anzahlAenderungen(), u = Object.keys(UPL).length;
     $(".cms-status", root).innerHTML = n ? "<b>" + n + "</b> " + (n === 1 ? "Änderung" : "Änderungen") + (u ? " · " + u + " neue Datei" + (u > 1 ? "en" : "") : "") + " im Entwurf" : "Alles veröffentlicht";
@@ -206,7 +228,8 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
   }
   var mt = null;
   function meldung(t, fehler) { var m = $(".cms-meldung", root); m.textContent = t; m.hidden = false; m.classList.toggle("fehler", !!fehler); clearTimeout(mt); mt = setTimeout(function () { m.hidden = true; }, fehler ? 9000 : 4000); }
-  window.addEventListener("beforeunload", function (e) { tippenSichern(); if (Object.keys(UPL).length && !window.indexedDB) { e.preventDefault(); e.returnValue = ""; } });
+  var pubLaeuft = false;
+  window.addEventListener("beforeunload", function (e) { tippenSichern(); if (pubLaeuft || Object.keys(UPL).length && !window.indexedDB) { e.preventDefault(); e.returnValue = ""; } });
   // Texte schon beim Tippen sichern (nicht erst beim Verlassen des Feldes)
   var tippT = null, tippEl = null;
   function tippenSichern() { if (tippEl) { clearTimeout(tippT); var t = tippEl; tippEl = null; if (t.isConnected) t.dispatchEvent(new Event("change")); } }
@@ -217,7 +240,16 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
   });
   document.addEventListener("visibilitychange", function () { if (document.hidden) tippenSichern(); });
   document.addEventListener("keydown", function (e) {
-    if (e.key !== "Escape") return; var d = $$(".cms-dlg").pop(); if (!d) return;
+    var d = $$(".cms-dlg").pop(); if (!d) return;
+    if (e.key === "Tab") {
+      var f = $$('button:not([disabled]):not([hidden]), [href], input:not([disabled]):not([type="hidden"]), select, textarea, iframe, [tabindex]:not([tabindex="-1"])', d).filter(function (x) { return x.offsetParent !== null || x.tagName === "IFRAME"; });
+      if (!f.length) return; var a = f[0], z = f[f.length - 1];
+      if (!d.contains(document.activeElement)) { e.preventDefault(); a.focus(); }
+      else if (e.shiftKey && document.activeElement === a) { e.preventDefault(); z.focus(); }
+      else if (!e.shiftKey && document.activeElement === z) { e.preventDefault(); a.focus(); }
+      return;
+    }
+    if (e.key !== "Escape") return;
     var x = $("[data-abbr], .cms-dlg-x", d); if (x) { e.preventDefault(); x.click(); }
   });
   // Vorschau Desktop/Handy: die echte Seite mit dem Entwurf (?cms=1) in einem verkleinerten Rahmen
@@ -235,7 +267,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
     window.addEventListener("resize", passen); passen(); $(".cms-dlg-x", d).focus();
   }
   function zeichnen() {
-    $$(".cms-tabs button", root).forEach(function (b) { b.setAttribute("aria-selected", b.dataset.tab === tab); });
+    $$(".cms-tabs button", root).forEach(function (b) { b.setAttribute("aria-selected", b.dataset.tab === tab); b.tabIndex = b.dataset.tab === tab ? 0 : -1; });
     ({ projekte: projekteTab, medien: medienTab, startseite: startTab, aktuell: aktuellTab, stellen: stellenTab, buero: bueroTab, veroeffentlichen: pubTab })[tab]();
     status();
   }
@@ -312,7 +344,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
       '<div class="cms-ed-aktion"><button type="button" class="cms-btn ghost" data-vorschau="projekt.html?p=' + esc(encodeURIComponent(id)) + '&amp;cms=1">Vorschau</button>' +
       (geaendert(id) ? '<button type="button" class="cms-btn ghost" data-verwerfen>Änderungen verwerfen</button>' : "") + (istNeu(id) ? '<button type="button" class="cms-btn ghost gefahr" data-loeschen>Projekt löschen</button>' : "") + "</div></div>" +
       sek("Grunddaten", '<div class="cms-grid">' +
-        feld("Name", '<input class="cms-in" data-k="name" value="' + esc(wert(id, "name")) + '">') + feld("Ort", '<input class="cms-in" data-k="ort" value="' + esc(wert(id, "ort") || "") + '">') +
+        feld("Name", '<input class="cms-in" data-pflicht="Der Name" data-k="name" value="' + esc(wert(id, "name")) + '">') + feld("Ort", '<input class="cms-in" data-k="ort" value="' + esc(wert(id, "ort") || "") + '">') +
         feld("Untertitel (eine Zeile)", '<input class="cms-in" data-k="sub" value="' + esc(wert(id, "sub") || "") + '">', 2) +
         feld("Kurztext (Einleitung, 1–3 Sätze)", '<textarea class="cms-in" rows="3" data-k="text">' + esc(wert(id, "text") || "") + "</textarea>", 2) +
         feld("Jahr (Fertigstellung)", '<input class="cms-in" type="number" min="1980" max="2040" data-k="year" value="' + esc(wert(id, "year") || "") + '">') +
@@ -465,7 +497,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
     var ul = $('[data-liste="' + k + '"]', body), a = wert(id, k) || [];
     var ph = { team: ["Rolle (z. B. Bauingenieur)", "Firma, Ort bzw. Name"], facts: ["Bezeichnung", "Wert"], desc: ["Titel (z. B. Situation)", "Text"], quellen: ["Bezeichnung (z. B. Gemeinde Uster: Projektseite)", "https://…"] }[k];
     ul.innerHTML = a.map(function (z, i) {
-      return '<li data-i="' + i + '"><span class="cms-griff" title="Ziehen zum Sortieren">⋮⋮</span><input class="cms-in" ' + (k === "facts" ? 'list="cms-fakten" ' : k === "team" ? 'list="cms-rollen" ' : "") + 'placeholder="' + ph[0] + '" value="' + esc(z[0]) + '" data-z="0">' +
+      return '<li data-i="' + i + '"><span class="cms-griff" title="Ziehen zum Sortieren">⋮⋮</span><input class="cms-in" ' + (k === "facts" ? 'list="cms-fakten" ' : k === "team" ? 'list="cms-rollen" ' : "") + 'placeholder="' + ph[0] + '" aria-label="' + ph[0].replace(/ \(.*/, "") + " " + (i + 1) + '" value="' + esc(z[0]) + '" data-z="0">' +
         (k === "desc" ? '<textarea class="cms-in" rows="4" placeholder="' + ph[1] + '" data-z="1">' + esc(z[1]) + "</textarea>" : '<input class="cms-in" placeholder="' + ph[1] + '" value="' + esc(z[1]) + '" data-z="1"' + (k === "quellen" ? ' type="url"' : "") + ">") +
         '<div class="cms-mini"><button type="button" data-schieb="-1">↑</button><button type="button" data-schieb="1">↓</button><button type="button" data-weg title="Entfernen">✕</button></div></li>';
     }).join("");
@@ -795,7 +827,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
       sek("Inhalt", '<div class="cms-grid">' +
         feld("Datum (Monat)", '<input class="cms-in" type="month" data-n="datum" value="' + esc(n.datum || "") + '">') +
         feld("Art", '<select class="cms-in" data-n="art">' + ARTEN.map(function (x) { return "<option" + (x === n.art ? " selected" : "") + ">" + x + "</option>"; }).join("") + "</select>") +
-        feld("Titel", '<input class="cms-in" data-n="titel" value="' + esc(n.titel || "") + '" placeholder="z. B. Schulhaus Pünt, Uster: Hort umgebaut">', 2) +
+        feld("Titel", '<input class="cms-in" data-pflicht="Der Titel" data-n="titel" value="' + esc(n.titel || "") + '" placeholder="z. B. Schulhaus Pünt, Uster: Hort umgebaut">', 2) +
         feld('Text <small class="cms-zahl"></small>', '<textarea class="cms-in" rows="4" data-n="text" placeholder="2–3 Sätze: was, wo, wann.">' + esc(n.text || "") + "</textarea>", 2) +
         feld("Sichtbarkeit", '<label class="cms-chk"><input type="checkbox" data-n="aus"' + (n.aus ? " checked" : "") + "> Auf der Website ausblenden</label>", 2) + "</div>") +
       sek("Verknüpfung", '<div class="cms-grid">' +
@@ -879,7 +911,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
       sek("Team", '<p class="cms-hilfe">Reihenfolge wie auf der Seite «Büro» – ziehen oder mit den Pfeilen. Porträts werden quadratisch zugeschnitten. Wer das Büro verlässt: ausblenden oder entfernen.</p><ul class="cms-team">' +
         b.team.map(function (m, i) {
           return '<li data-i="' + i + '" class="' + (m.aus ? "aus" : "") + '"><span class="cms-griff" title="Ziehen zum Sortieren">⋮⋮</span><div class="cms-portrait"><img src="' + esc(bildUrl(m.bild, false)) + '" alt="" onerror="this.src=\'assets/img/team/platzhalter.jpg\'"><button type="button" class="cms-btn ghost" data-bild="' + i + '">Porträt ändern</button></div>' +
-            '<div class="cms-grid">' + feld("Name", '<input class="cms-in" data-t="name" value="' + esc(m.name || "") + '">') + feld("Ausbildung", '<input class="cms-in" data-t="ausbildung" value="' + esc(m.ausbildung || "") + '" placeholder="z. B. Dipl. Architektin FH">') +
+            '<div class="cms-grid">' + feld("Name", '<input class="cms-in" data-pflicht="Der Name" data-t="name" value="' + esc(m.name || "") + '">') + feld("Ausbildung", '<input class="cms-in" data-t="ausbildung" value="' + esc(m.ausbildung || "") + '" placeholder="z. B. Dipl. Architektin FH">') +
             feld("Funktion", '<input class="cms-in" data-t="funktion" value="' + esc(m.funktion || "") + '" placeholder="z. B. Planung, Bauleitung">', 2) + "</div>" +
             '<div class="cms-mini"><button type="button" data-schieb="-1" aria-label="nach oben">↑</button><button type="button" data-schieb="1" aria-label="nach unten">↓</button><button type="button" data-aus>' + (m.aus ? "Einblenden" : "Ausblenden") + '</button><button type="button" data-weg>Entfernen</button></div></li>';
         }).join("") + '</ul><button type="button" class="cms-btn ghost" data-plus-team>+ Person</button>') +
@@ -946,7 +978,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
         '<p class="cms-hilfe">' + (j.offen ? "Erscheint mit «Offene Stelle». Tipp: zusätzlich eine Meldung unter «Aktuell» schreiben." : "Erscheint mit dem Hinweis, dass die Stelle zurzeit nicht aktiv besetzt wird.") + "</p>" +
         '<label class="cms-chk"><input type="checkbox" data-s="aus"' + (j.aus ? " checked" : "") + "> Auf der Website ausblenden</label>") +
       sek("Angaben", '<div class="cms-grid">' +
-        feld("Bezeichnung (Liste und Betreff der Bewerbung)", '<input class="cms-in" data-s="label" value="' + esc(j.label || "") + '" placeholder="z. B. Projektleiter/-in">') +
+        feld("Bezeichnung (Liste und Betreff der Bewerbung)", '<input class="cms-in" data-pflicht="Die Bezeichnung" data-s="label" value="' + esc(j.label || "") + '" placeholder="z. B. Projektleiter/-in">') +
         feld("Titel im Text", '<input class="cms-in" data-s="titel" value="' + esc(j.titel || "") + '" placeholder="z. B. Projektleiter / Projektleiterin">') +
         feld("Pensum", '<input class="cms-in" data-s="pensum" value="' + esc(j.pensum || "") + '" placeholder="z. B. 80–100%">') +
         feld("Referenz", '<input class="cms-in" data-s="ref" value="' + esc(j.ref || "") + '" placeholder="z. B. HP-PJL-2701">') +
@@ -1157,7 +1189,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
     function ausMachen() { aus = clone(DRAFT); aus._hinweis = PUB._hinweis || "Änderungen aus dem CMS (cms.html)."; aus.version = 1; aus.stand = new Date().toISOString(); }
     ausMachen();
     if (pruefen().some(function (x) { return x.stufe === "fehler"; })) { meldung("Zuerst die Fehler unter «Prüfung» beheben.", true); return; }
-    knopf.disabled = true; log.innerHTML = ""; l("Verbinde mit GitHub …");
+    knopf.disabled = true; pubLaeuft = true; log.innerHTML = ""; l("Verbinde mit GitHub …");
     var basis, baum;
     // zuerst den aktuellen Stand holen: inzwischen Veröffentlichtes (anderer Browser, automatisches Englisch) nicht überschreiben
     gh("/contents/assets/data/cms.json?ref=" + encodeURIComponent(ziel())).then(function (j) {
@@ -1176,12 +1208,13 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
       .then(function (t) { return gh("/git/commits", { method: "POST", body: { message: "CMS: Inhalte aktualisiert (" + anzahlAenderungen() + " Änderungen" + (dateien.length ? ", " + dateien.length + " Bilder" : "") + ")", tree: t.sha, parents: [basis] } }); })
       .then(function (c) { return gh("/git/refs/heads/" + encodeURIComponent(ziel()), { method: "PATCH", body: { sha: c.sha } }).then(function () { return c; }); })
       .then(function (c) {
-        PUB = clone(aus); DRAFT = clone(aus); UPL = {}; dateienLeeren(); speichern(); basisMerken();
+        pubLaeuft = false; PUB = clone(aus); DRAFT = clone(aus); UPL = {}; dateienLeeren(); speichern(); basisMerken();
         l("Gespeichert. Die Website wird jetzt neu gebaut – den Stand sehen Sie oben im gelben bzw. grünen Balken.");
         meldung("Veröffentlicht. Die Website wird jetzt aktualisiert (rund 3 Minuten).");
         laufStarten({ sha: c.sha, stand: aus.stand, zeit: Date.now(), ziel: ziel() });
       })
       .catch(function (e) {
+        pubLaeuft = false;
         if (e === KF) { pubTab(); meldung("Nicht veröffentlicht: Jemand anderes hat inzwischen dieselben Dinge geändert. Bitte unter «Prüfung» entscheiden, welche Fassung gilt.", true); return; }
         l("Nicht veröffentlicht: " + fehlerText(e));
         knopf.disabled = false; meldung("Veröffentlichen hat nicht geklappt – Grund steht unten. Ihr Entwurf bleibt erhalten.", true);
