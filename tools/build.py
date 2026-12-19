@@ -103,7 +103,7 @@ def page(fn, cur, title, desc, body, pg, dark=False, leaflet=False, extra_head='
 </html>
 '''
     doc = doc.replace('Alle 39 Projekte', 'Alle %d Projekte' % len(_dat['projects']))
-    open(os.path.join(OUT, fn), 'w').write(doc)
+    open(os.path.join(OUT, fn), 'w').write(CI.kontakt_ersetzen(doc, KONTAKT))
 
 def cta(title, label='Kontakt aufnehmen', stone=False):
     return f'''<section class="section{' stone' if stone else ''}">
@@ -175,26 +175,35 @@ _pl = '<link rel="preload" as="image" href="%s" media="%s" fetchpriority="high">
 HERO_PRELOAD = (_pl % (_hm, '(max-aspect-ratio: 3/4)') + _pl % (_hs, '(max-width: 899px) and (min-aspect-ratio: 3/4)') + _pl % (_hg, '(min-width: 900px) and (min-aspect-ratio: 3/4)')) if _hm else (_pl % (_hg, '(min-width: 900px)') + _pl % (_hs, '(max-width: 899px)'))
 
 # ---------------------------------------------------------------- AKTUELL (Daten)
-_aj = {}; exec(open(os.path.join(OUT, 'content/aktuell.py')).read(), _aj); AKTUELL = _aj['AKTUELL']
+import sys; sys.path.insert(0, S); import cms_inhalte as CI   # Meldungen und Stellen: CMS oder bisherige Quellen
+AKTUELL = CI.aktuell()
+KONTAKT = CI.kontakt_paare()
+STATS = '\n'.join('      <div class="stat rv"%s><div class="num"%s</div><p>%s</p></div>' % (
+    ' style="--d:.%02ds"' % (i * 8) if i else '',
+    ' data-count="%d">%d' % (n, n) if not z else '><span data-count="%d">%d</span><small>%s</small>' % (n, n, html.escape(z)), html.escape(t))
+    for i, (n, z, t) in enumerate(CI.kennzahlen()))
 _dat = json.loads(open(os.path.join(OUT, 'assets/js/data.js')).read().split('window.APB = ', 1)[1].rstrip().rstrip(';'))
 _P = {p['id']: p for p in _dat['projects']}
 MONATE = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember']
 def _mon(d): y, m = d.split('-'); return f'{MONATE[int(m) - 1]} {y}'
 def _news_img(n, big=False):
     if n.get('bild'):
-        k = re.sub(r'\.(jpg|webp)$', '-s.webp', n['bild'])
-        return k if not big and k != n['bild'] and os.path.exists(os.path.join(OUT, k)) else n['bild']
+        b = n['bild']
+        if not re.search(r'\.\w{3,4}$', b): return b + ('.webp' if big else '-s.webp')
+        k = re.sub(r'\.(jpg|webp)$', '-s.webp', b)
+        return k if not big and k != b and os.path.exists(os.path.join(OUT, k)) else b
     p = _P.get(n.get('projekt'))
     if not p: return ''
     base = p.get('base') or f"assets/img/projects/{p['id']}/"
     return base + '01' + ('.webp' if big else '-s.webp') + ('?v=' + p['fv'] if p.get('fv') else '')
 def news_card(n, big=False):
     p = _P.get(n.get('projekt'))
-    href = n.get('link') or (p.get('url') or f"projekt.html?p={p['id']}" if p else '')
-    im = _news_img(n, big)
+    link = n.get('link') if re.match(r'^(https://[^\s"<>]+|[a-z0-9-]+\.html(#[\w-]+)?)$', n.get('link') or '') else ''   # nur eigene Seiten oder https (Daten aus dem CMS)
+    href = html.escape(link or (p.get('url') or f"projekt.html?p={p['id']}" if p else ''))
+    im = html.escape(_news_img(n, big))
     media = f'<div class="media"><img src="{im}" alt="" loading="lazy" width="800" height="533"></div>' if im else '<div class="media news-blank"><span>apb</span></div>'
-    lt = n.get('linktext') or ('Zum Projekt' if p else '')
-    return (f'<article class="news rv"><a href="{href}" class="news-a" data-cursor="Lesen">{media}<div class="news-t"><span class="news-meta"><b>{n.get("art", "")}</b> · {_mon(n["datum"])}</span>'
+    lt = html.escape(n.get('linktext') or ('Zum Projekt' if p else ''))
+    return (f'<article class="news rv"><a href="{href}" class="news-a" data-cursor="Lesen">{media}<div class="news-t"><span class="news-meta"><b>{html.escape(n.get("art", ""))}</b> · {_mon(n["datum"])}</span>'
             f'<h3>{html.escape(n["titel"])}</h3><p>{html.escape(n["text"])}</p>' + (f'<span class="link">{lt}<span class="arr"></span></span>' if lt else '') + '</div></a></article>')
 
 # ---------------------------------------------------------------- HOME
@@ -206,10 +215,7 @@ home = f'''
     <span class="eyebrow rv">apb architekten ag · Uster · seit 1996</span>
     <p class="statement" style="margin-top:32px">Wir sind ein Dienstleistungs&shy;unternehmen für Architektur und Bau&shy;management – und verstehen unsere Tätigkeit als integralen, interdisziplinären Prozess auf der Suche nach der architektonisch anspruchsvollen und funktional sinnvollen Lösung.</p>
     <div class="stats">
-      <div class="stat rv"><div class="num" data-count="1996">1996</div><p>gegründet von Peter Brader, seit 2011 im Besitz von Pia Kiebel und Thomas Schinkhof</p></div>
-      <div class="stat rv" style="--d:.08s"><div class="num"><span data-count="100">100</span><small>+</small></div><p>realisierte Projekte aus dem öffentlichen und privaten Sektor</p></div>
-      <div class="stat rv" style="--d:.16s"><div class="num"><span data-count="200">200</span><small>Mio. Fr.</small></div><p>geplante und beaufsichtigte Handwerkerleistungen</p></div>
-      <div class="stat rv" style="--d:.24s"><div class="num"><span data-count="10">10</span><small>+</small></div><p>Schulhaus- und Kindergartenprojekte</p></div>
+{STATS}
     </div>
   </div>
 </section>
@@ -500,15 +506,8 @@ leist = f'''
 page('leistungen.html', 'leistungen.html', 'Leistungen: Planung & Beratung – apb architekten ag', 'Planung nach SIA 112, Bauleitung, Bauherrenberatung, Käuferbetreuung und Liegenschaftsanalyse – apb architekten ag, Uster.', leist, 'leistungen')
 
 # ---------------------------------------------------------------- BÜRO
-team = [('pia-kiebel','Pia Kiebel','Dipl. Architektin TH SIA REG. A','Inhaberin – Planung, Bauleitung'),
-('thomas-schinkhof','Thomas Schinkhof','Dipl. Architekt TH SIA REG. A','Inhaber – Planung, Bauleitung'),
-('andrea-abegg','Andrea Abegg','Dipl. Architektin FH','Planung'),
-('maike-brasse','Maike Brasse','Dipl. Architektin TH','Planung, Bauleitung'),
-('daniel-dammann','Daniel Dammann','Hochbauzeichner','Planung, Bauleitung'),
-('laura-keller','Laura Keller','Lernende Zeichnerin Architektur','Planung'),
-('dominik-mettler','Dominik Mettler','Bachelor of Arts in Architektur','Planung'),
-('claudia-wintsch','Claudia Wintsch','Dipl. Architektin FH','Planung')]
-tm = ''.join(f'<article class="member rv" style="--d:{(i%4)*.06:.2f}s"><div class="media"><img src="assets/img/team/{s}.jpg" alt="Portrait {n}" loading="lazy" width="640" height="640"></div><h3>{n}</h3><p>{a}<br>{b}</p></article>' for i,(s,n,a,b) in enumerate(team))
+team = CI.team()
+tm = ''.join(f'<article class="member rv" style="--d:{(i%4)*.06:.2f}s"><div class="media"><img src="{html.escape(s)}.jpg" alt="Portrait {html.escape(n)}" loading="lazy" width="640" height="640"></div><h3>{html.escape(n)}</h3><p>{html.escape(a)}<br>{html.escape(b)}</p></article>' for i,(s,n,a,b) in enumerate(team))
 tm += '<a class="member join rv" href="karriere.html" data-cursor="Bewerben"><div class="media"><span>Hier könnte<br>Ihr Name<br>stehen …</span></div><h3>Sie?</h3><p>Initiativbewerbungen sind jederzeit willkommen</p></a>'
 buero = f'''
 <section class="page-hero">
@@ -622,44 +621,25 @@ aktuell = f"""
 page('aktuell.html', 'aktuell.html', 'Aktuell – apb architekten ag', 'Neuigkeiten der apb architekten ag: Fertigstellungen, Projekte, Lehrstelle und 30 Jahre Jubiläum.', aktuell, 'aktuell')
 
 # ---------------------------------------------------------------- KARRIERE
-def para(lines):
-    t = ' '.join(lines); t = re.sub(r'\s+', ' ', t)
-    t = re.sub(r'\s*Idealalter \d+-\d+ Jahre,\s*', ' ', t)   # Altersangaben bewusst entfernt
-    return t
-def job_parts(slug):
-    L = jobs[slug]
-    title = L[0].replace(' /// ', ' / ')
-    pensum = re.sub(r'(?i)arbeitspensum\s*', '', L[1]).strip()
-    rest = L[2:]
-    sub = None
-    if not rest[0].lower().startswith('mit '):
-        sub = rest[0]; rest = rest[1:]
-    txt = ' '.join(rest)
-    txt = re.sub(r'\s+', ' ', txt).replace('- und', '-und').replace('kosten-und', 'kosten- und')
-    txt = re.sub(r'\s*Idealalter \d+-\d+ Jahre,\s*', ' ', txt)   # Altersangaben bewusst entfernt
-    ref = re.search(r'(HP-[A-Z]+-\d+)', txt).group(1)
-    s = re.split(r'(?=Wir sind keine Planfabrik)|(?=Wir bieten Ihnen)|(?=Fühlen Sie sich angesprochen\?)|(?=Gerne erwarten wir)', txt)
-    s = [x.strip() for x in s if x.strip()]
-    return title, pensum, sub, s, ref
-order = [('projektleiter-in','Projektleiter/-in'),('junior-projektleiter-in','Junior Projektleiter/-in'),('architekt-in','Architekt/-in'),('bauleiter-in','Bauleiter/-in'),('techniker-in','Techniker/-in'),('zeichner-in','Zeichner/-in'),('administration','Administration')]
+STELLEN, LEHRE = CI.stellen()
+_offen = any(j.get('offen') for j in STELLEN)
 jitems = ''
-for slug, label in order:
-    title, pensum, sub, s, ref = job_parts(slug)
-    first = s[0]
-    profile = (sub + ' ' if sub else '') + first
-    body = ''.join(f'<p>{x}</p>' for x in s[1:])
-    mail = f'mailto:info@apb-architekten.ch?subject={html.escape("Bewerbung " + label + " – Ref. " + ref)}'
-    jitems += f'''<div class="acc-item" id="{slug}">
-  <button type="button" class="acc-btn" aria-expanded="false"><span class="t">{label}<span class="badge">Initiativbewerbung</span></span><span class="pm" aria-hidden="true"></span></button>
+for j in STELLEN:
+    label = j['label']
+    badge = '<span class="badge offen">Offene Stelle</span>' if j.get('offen') else '<span class="badge">Initiativbewerbung</span>'
+    notiz = '' if j.get('offen') else '<p class="notice">Leider sind wir zur Zeit nicht aktiv auf der Suche nach einer Besetzung für diese Stellenposition. Auf Ihre interessante Initiativ-Bewerbung melden wir uns jedoch gerne, sobald wir wieder diese Stelle zu besetzen haben.</p>'
+    body = ''.join(f'<p>{html.escape(x, quote=False)}</p>' for x in j['abschnitte'])
+    mail = f'mailto:info@apb-architekten.ch?subject={html.escape("Bewerbung " + label + (" – Ref. " + j["ref"] if j.get("ref") else ""))}'
+    jitems += f'''<div class="acc-item" id="{j['id']}">
+  <button type="button" class="acc-btn" aria-expanded="false"><span class="t">{html.escape(label)}{badge}</span><span class="pm" aria-hidden="true"></span></button>
   <div class="acc-panel"><div><div class="acc-inner">
-    <div class="a prose"><p class="notice">Leider sind wir zur Zeit nicht aktiv auf der Suche nach einer Besetzung für diese Stellenposition. Auf Ihre interessante Initiativ-Bewerbung melden wir uns jedoch gerne, sobald wir wieder diese Stelle zu besetzen haben.</p>
-      <h3 class="h3" style="margin:8px 0 14px">{title}</h3><p>{html.escape(profile[0].upper() + profile[1:]) if not profile.lower().startswith('mit ') else 'Wir suchen eine Persönlichkeit ' + html.escape(profile)}</p>{body}</div>
-    <div class="b"><dl class="job-meta"><div><dt>Pensum</dt><dd>{pensum}</dd></div><div><dt>Referenz</dt><dd>{ref}</dd></div><div><dt>Kontakt</dt><dd>Pia Kiebel</dd></div><div><dt>Bewerbung</dt><dd>Post oder PDF per Mail</dd></div></dl>
+    <div class="a prose">{notiz}
+      <h3 class="h3" style="margin:8px 0 14px">{html.escape(j['titel'])}</h3>{body}</div>
+    <div class="b"><dl class="job-meta"><div><dt>Pensum</dt><dd>{html.escape(j.get("pensum", ""))}</dd></div><div><dt>Referenz</dt><dd>{html.escape(j.get("ref", ""))}</dd></div><div><dt>Kontakt</dt><dd>{html.escape(j.get("kontakt", ""))}</dd></div><div><dt>Bewerbung</dt><dd>Post oder PDF per Mail</dd></div></dl>
       <a class="btn" href="{mail}">Jetzt bewerben<span class="arr"></span></a></div>
   </div></div></div>
 </div>
 '''
-lehre = jobs['lehrlinge']
 karr = f'''
 <section class="page-hero">
   <div class="wrap">
@@ -685,7 +665,7 @@ karr = f'''
 
 <section class="section" id="stellen">
   <div class="wrap">
-    <div class="section-head"><div><span class="eyebrow rv">Stellenprofile</span><h2 class="h1" data-split style="margin-top:18px">Stellen</h2></div><p class="muted rv" style="max-width:24em">Aktuell besetzen wir keine Stelle aktiv – Initiativbewerbungen nehmen wir jederzeit gerne entgegen.</p></div>
+    <div class="section-head"><div><span class="eyebrow rv">Stellenprofile</span><h2 class="h1" data-split style="margin-top:18px">Stellen</h2></div><p class="muted rv" style="max-width:24em">{"Wir besetzen zurzeit die offenen Stellen unten – Initiativbewerbungen nehmen wir jederzeit gerne entgegen." if _offen else "Aktuell besetzen wir keine Stelle aktiv – Initiativbewerbungen nehmen wir jederzeit gerne entgegen."}</p></div>
     <div class="acc jobs" data-single>{jitems}</div>
   </div>
 </section>
@@ -710,6 +690,7 @@ karr = f'''
   </div>
 </section>
 ''' + cta('Fühlen Sie sich<br>angesprochen?', 'Kontakt aufnehmen', stone=True)
+for _de_alt, _de_neu, _en_alt, _en_neu in CI.lehre_ersatz(LEHRE): karr = karr.replace(_de_alt, _de_neu)
 page('karriere.html', 'karriere.html', 'Karriere & Lehrstelle – apb architekten ag', 'Offene Stellen, Initiativbewerbungen und Lehrstelle Zeichner/-in EFZ Architektur bei apb architekten ag in Uster.', karr, 'karriere')
 
 # ---------------------------------------------------------------- KONTAKT
@@ -850,8 +831,8 @@ cms_body = """
   document.addEventListener("cms-logout",function(){try{sessionStorage.removeItem(K);sessionStorage.removeItem("apb-cms-token")}catch(x){}zeig(false);location.reload()});
 })();
 </script>
-""".replace('__HERO__', _hero_std) + '<script src="' + V('assets/js/cms.js') + '" defer></script>\n'
-page('cms.html', 'cms.html', 'CMS · apb architekten', 'Interner Bereich: Inhalte der Website bearbeiten.', cms_body, 'cms', extra_head='<meta name="robots" content="noindex, nofollow">')
+""".replace('__HERO__', _hero_std) + '<script type="application/json" id="cms-std">' + json.dumps({'aktuell': CI.aktuell_std(), 'stellen': CI.stellen_std(), 'lehre': CI.LEHRE_STD, 'arten': list(CI.ARTEN), 'team': CI.team_std(), 'kennzahlen': CI.KENNZAHLEN_STD, 'kontakt': CI.KONTAKT_STD}, ensure_ascii=False).replace('</', '<\\/') + '</script>\n<script src="' + V('assets/js/cms.js') + '" defer></script>\n'
+page('cms.html', 'cms.html', 'CMS · apb architekten', 'Interner Bereich: Inhalte der Website bearbeiten.', cms_body, 'cms', extra_head='<meta name="robots" content="noindex, nofollow"><link rel="stylesheet" href="' + V('assets/css/cms.css') + '">')
 
 page('potenzial.html', 'potenzial.html', 'Potenzial – Machbarkeit & Areal-Check · apb architekten', 'Interner Bereich der apb architekten ag: Machbarkeitsstudien und Potenzialanalysen für Grundstücke.', potenzial, 'potenzial', extra_head='' if PREVIEW else '<meta name="robots" content="noindex, nofollow">')
 

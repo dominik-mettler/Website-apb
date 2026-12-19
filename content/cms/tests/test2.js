@@ -1,0 +1,51 @@
+const {chromium}=require('playwright');
+const S=require('os').tmpdir() + '/', U=process.argv[2]||'http://localhost:8765/';
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1440,height:900}});
+const errs=[];p.on('pageerror',e=>errs.push(e.message));p.on('dialog',d=>d.accept());
+const ok=(n,c)=>console.log((c?'OK  ':'FAIL')+' '+n);
+await p.goto(U+'cms.html');
+await p.evaluate(()=>{sessionStorage.setItem('apb-cms','76ca705cf50bdf7e8fadd4c47ebe6ee61c84d5c7ef99a57abb565d18ad04ef8d');localStorage.clear();});
+await p.reload();await p.waitForSelector('.cms-liste button');
+await p.click('[data-tab="aktuell"]');await p.waitForTimeout(300);
+ok('Meldungen gelistet ('+await p.$$eval('[data-a]',l=>l.length)+')',(await p.$$eval('[data-a]',l=>l.length))===8);
+ok('Unverändert: 0 Änderungen',/Alles veröffentlicht/.test(await p.textContent('.cms-status')));
+await p.click('[data-neu]');await p.waitForTimeout(300);
+await p.fill('[data-n="titel"]','Schulhaus Test, Uster: Baubeginn');await p.press('[data-n="titel"]','Tab');
+await p.fill('[data-n="text"]','Die Bauarbeiten haben begonnen.');await p.waitForTimeout(900);
+await p.selectOption('[data-n="projekt"]','341-spu');await p.waitForTimeout(400);
+await p.selectOption('[data-n="art"]','Baubeginn');await p.waitForTimeout(400);
+const pv=await p.textContent('.cms-vk');ok('Vorschau zeigt Titel/Art',/Baubeginn/.test(pv)&&/Schulhaus Test/.test(pv));
+ok('Vorschau mit Projektbild',await p.$eval('.cms-vk img',i=>i.naturalWidth>0).catch(()=>false));
+ok('Neue Meldung zuoberst + Startseite',/Schulhaus Test[\s\S]*Startseite/.test(await p.textContent('.cms-liste ul li:first-child')));
+await p.screenshot({path:S+'akt.png'});
+// Eigenes Bild
+const [fc]=await Promise.all([p.waitForEvent('filechooser'),p.click('[data-bildart] [data-v="eigen"]')]);
+await fc.setFiles(require('path').join(__dirname, '../../../assets/img/atelier.jpg'));await p.waitForSelector('.cms-dlg');await p.click('[data-ok]');await p.waitForTimeout(800);
+ok('Eigenes Bild gesetzt',await p.$eval('.cms-vk img',i=>i.src.startsWith('blob:')));
+// Stellen
+await p.click('[data-tab="stellen"]');await p.waitForTimeout(300);
+ok('7 Stellen',(await p.$$eval('.cms-stl li',l=>l.length))===7);
+await p.click('[data-j="architekt-in"]');await p.waitForTimeout(300);
+await p.click('[data-offen] [data-v="1"]');await p.waitForTimeout(300);
+ok('Status offen in Liste',/offen/.test(await p.textContent('[data-j="architekt-in"]')));
+await p.click('.cms-stl li:nth-child(3) [data-schieb="-1"]');await p.waitForTimeout(300);
+ok('Umsortiert',(await p.$eval('.cms-stl li:first-child + li [data-j]',x=>x.dataset.j))==='architekt-in');
+await p.click("[data-j=\"architekt-in\"]");await p.waitForTimeout(300);await p.evaluate(()=>document.querySelector(".cms-abs").scrollIntoView());await p.screenshot({path:S+"stl.png"});
+await p.click('[data-j="__lehre"]');await p.waitForTimeout(300);
+await p.fill('[data-l="beginn"]','2030-08');await p.dispatchEvent('[data-l="beginn"]','change');await p.waitForTimeout(300);
+ok('Lehrbeginn geändert',/August 2030/.test(await p.textContent('[data-j="__lehre"]')));
+// Veröffentlichen
+await p.click('[data-tab="veroeffentlichen"]');await p.waitForTimeout(300);
+const t=await p.textContent('.cms-aend');ok('Änderungsliste',/Aktuell/.test(t)&&/Stellen/.test(t));
+ok('Knopf aktiv',!(await p.$eval('[data-pub]',x=>x.disabled)));
+ok('Neue Datei gezählt',/1 neue Datei/.test(await p.textContent('.cms-status')));
+const d=await p.evaluate(()=>JSON.parse(localStorage.getItem('apb-cms-entwurf')));
+ok('Entwurf: Meldung + Bild',d.aktuell[0].titel.startsWith('Schulhaus Test')&&/^assets\/img\/cms\/aktuell\//.test(d.aktuell[0].bild));
+ok('Entwurf: offen + Lehre',d.stellen.liste[1].offen===true&&d.stellen.lehre.beginn==='2030-08');
+require('fs').writeFileSync(S+'entwurf.json',JSON.stringify(d));
+// Prüfung: leerer Titel
+await p.click('[data-tab="aktuell"]');await p.click('[data-a="'+d.aktuell[0].id+'"]');await p.fill('[data-n="titel"]','');await p.press('[data-n="titel"]','Tab');await p.waitForTimeout(300);
+await p.click('[data-tab="veroeffentlichen"]');await p.waitForTimeout(300);
+ok('Prüfung: Titel fehlt sperrt',/Titel fehlt/.test(await p.textContent('.cms-pruef'))&&await p.$eval('[data-pub]',x=>x.disabled));
+await p.click('[data-zu-tab="aktuell"]');await p.waitForTimeout(300);ok('Sprung zur Meldung',!!(await p.$('[data-n="titel"]')));
+console.log('ERR',errs.join(' | '));await b.close();})();

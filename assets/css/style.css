@@ -702,6 +702,7 @@ body.head-hidden .toolbar { top: 0; }
 .badge { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 500; letter-spacing: .02em; padding: 5px 10px; border-radius: 999px; background: var(--stone); color: var(--ink-2); white-space: nowrap; }
 .badge::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: #b9b4ac; }
 .badge.open::before { background: #4f9a5a; }
+.badge.offen { background: rgba(79,154,90,.16); color: var(--ink); } .badge.offen::before { background: #4f9a5a; }
 .badge.lehre { background: rgba(241,93,48,.18); }
 .badge.lehre::before { background: var(--accent); }
 .job-meta { display: grid; gap: 0; border-top: 1px solid var(--ink); }

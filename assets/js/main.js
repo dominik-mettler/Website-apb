@@ -16,7 +16,9 @@
       if ("facts" in c) p.facts = c.facts.filter(function (x) { return x[0] && x[1]; });
       if ("desc" in c) p.desc = c.desc.filter(function (x) { return x[1]; });
       if (c.geo) { p.geo = c.geo; p.geoExakt = true; }
-      if ("quellen" in c) p.quellen = c.quellen;
+      if ("quellen" in c) p.quellen = c.quellen.filter(function (q) { return /^https:\/\//.test(q[1]); });
+      if ("team" in c) p.team = c.team.filter(function (x) { return x[0] && x[1]; }).map(function (x) { return [x[0], x[1], x[2] || []]; }); if ("seo" in c) p.seo = c.seo;
+      if (c.bilder) { p.alt = {}; c.bilder.filter(function (x) { return x.src && !x.aus; }).forEach(function (x, i) { if (x.alt) p.alt[i + 1] = x.alt; }); }
       if (c.bilder) { var b = c.bilder.filter(function (x) { return x.src && !x.aus; }); p.files = b.map(function (x) { return x.src; }); p.img = b.map(function (x) { return x.dim || [1600, 1067]; }); p.cap = {}; b.forEach(function (x, i) { if (x.cap) p.cap[i + 1] = x.cap; }); p.fv = ""; }
       if (c.plaene) { var q = c.plaene.filter(function (x) { return x.src && !x.aus; }); p.planfiles = q.map(function (x) { return x.src; }); p.plans = q.map(function (x) { return x.cap || ""; }); p.pv = ""; }
     };
@@ -655,8 +657,8 @@
     var list = D.projects.slice().sort(function (a, b) { return a.id < b.id ? 1 : -1; });
     var idx = list.indexOf(p);
     var prevP = list[(idx - 1 + list.length) % list.length], nextP = list[(idx + 1) % list.length];
-    document.title = p.name + ", " + p.ort + " – apb architekten ag";
-    var md = document.querySelector('meta[name="description"]'); if (md) md.setAttribute("content", p.name + ", " + p.ort + ": " + p.text);
+    var so = p.seo || {}; document.title = so.titel || p.name + ", " + p.ort + " – apb architekten ag";
+    var md = document.querySelector('meta[name="description"]'); if (md) md.setAttribute("content", so.text || p.name + ", " + p.ort + ": " + p.text);
 
     var related = D.projects.filter(function (q) { return q !== p && q.cats.some(function (c) { return p.cats.indexOf(c) > -1; }); });
     related.sort(function (a, b) {
@@ -670,11 +672,11 @@
     var gal = "";
     for (var i = 2; i <= n; i++) {
       var cap = p.cap[String(i)];
-      gal += '<figure class="rv" data-i="' + i + '" data-cursor="Vergrössern"><img src="' + img(p, i, true) + '" width="' + p.img[i - 1][0] + '" height="' + p.img[i - 1][1] + '" alt="' + esc(p.name + " – Bild " + i + (cap ? ": " + cap : "")) + '" loading="lazy" decoding="async">' + (cap ? "<figcaption>" + esc(cap) + "</figcaption>" : "") + "</figure>";
+      gal += '<figure class="rv" data-i="' + i + '" data-cursor="Vergrössern"><img src="' + img(p, i, true) + '" width="' + p.img[i - 1][0] + '" height="' + p.img[i - 1][1] + '" alt="' + esc((p.alt && p.alt[String(i)]) || p.name + " – Bild " + i + (cap ? ": " + cap : "")) + '" loading="lazy" decoding="async">' + (cap ? "<figcaption>" + esc(cap) + "</figcaption>" : "") + "</figure>";
     }
 
     root.innerHTML =
-      '<section class="p-hero" data-cursor="Vergrössern"><img src="' + himg(p) + '" alt="' + esc(p.name + ", " + p.ort) + '" fetchpriority="high">' +
+      '<section class="p-hero" data-cursor="Vergrössern"><img src="' + himg(p) + '" alt="' + esc((p.alt && p.alt["1"]) || p.name + ", " + p.ort) + '" fetchpriority="high">' +
       '<div class="wrap"><span class="eyebrow">Projekt ' + p.nr + " · " + p.cats.map(function (c) { return catLabel[c]; }).join(" · ") + "</span>" +
       '<h1><span class="split-line in"><span>' + esc(p.name) + '</span></span><span class="split-line in ort"><span style="--d:.1s">' + esc(p.ort) + "</span></span></h1></div></section>" +
       '<div class="wrap"><div class="p-crumbs"><nav aria-label="Brotkrumen"><a href="index.html">Start</a><span>/</span><a href="projekte.html">Projekte</a><span>/</span><span aria-current="page">' + esc(p.name) + "</span></nav>" +

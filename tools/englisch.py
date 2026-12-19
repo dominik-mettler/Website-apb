@@ -22,8 +22,19 @@ norm = lambda s: re.sub(r'\s+', ' ', s.replace('<br/>', '<br>')).strip()
 T = {norm(k): v for k, v in S.SEITEN.items()}
 UI = {norm(k): v for k, v in getattr(S, 'UI', {}).items()}
 ALLE = dict(T); ALLE.update(UI)
+# Meldungen und Stellen aus dem CMS: Übersetzungen (DeepL/von Hand) und neue Daten der Lehrstelle
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import cms_inhalte as CI
+for _k, _v in CI.en_woerterbuch().items(): ALLE.setdefault(norm(_k), _v)
+for _da, _dn, _ea, _en in CI.lehre_ersatz(CI.stellen()[1]):
+    if _da != _dn:
+        for _k, _v in list(ALLE.items()):
+            if _da in _k: ALLE.setdefault(_k.replace(_da, _dn), _v.replace(_ea, _en))
 MUSTER = [(re.compile(a), b) for a, b in getattr(S, 'MUSTER', [])]
 IGNOR = set(getattr(S, 'IGNOR', []))
+_KP = CI.kontakt_paare()   # geänderte Telefonnummer/E-Mail aus dem CMS auch im Wörterbuch nachführen
+if _KP:
+    ALLE = {CI.kontakt_ersetzen(k, _KP): CI.kontakt_ersetzen(v, _KP) for k, v in ALLE.items()}
+    IGNOR = {CI.kontakt_ersetzen(k, _KP) for k in IGNOR}
 fehlend = {}
 
 def tr(txt, wo):
@@ -193,7 +204,9 @@ def daten():
                 if n: p['cap'][k] = n
                 else: fehlend.setdefault(v, set()).add(wo + ' cap')
         if p.get('plans'):
-            p['plans'] = [F.plan(x) or fehlend.setdefault(x, set()).add(wo + ' plan') or x for x in p['plans']]
+            p['plans'] = [F.plan(x) or TM.get(x) or fehlend.setdefault(x, set()).add(wo + ' plan') or x for x in p['plans']]
+        if p.get('alt'):
+            p['alt'] = {k: TM[v] for k, v in p['alt'].items() if v in TM}   # ohne Übersetzung: Standard-Alt-Text auf Englisch
         def _fk(a, b):   # geprüfte Übersetzung (content/en/fakten.py) zuerst, sonst die aus dem CMS
             f = {}; k, n = F.fakt(a, b, f, wo)
             if a not in F.SCHLUESSEL and a in TM: k = TM[a]
@@ -202,7 +215,10 @@ def daten():
             return [k, n]
         p['facts'] = [_fk(a, b) for a, b in p['facts']]
         if p.get('team'):
-            p['team'] = [[F.rolle(t[0], fehlend, wo), F.wert(t[1])] + t[2:] for t in p['team']]
+            p['team'] = [[TM[t[0]] if t[0] not in F.ROLLEN and t[0] in TM else F.rolle(t[0], fehlend, wo), F.wert(t[1])] + t[2:] for t in p['team']]
+        if p.get('seo'):
+            p['seo'] = {k: (TM.get(v) if k != 'bild' else v) for k, v in p['seo'].items()}
+            p['seo'] = {k: v for k, v in p['seo'].items() if v}   # ohne Übersetzung: englischer Standardtitel
         if p.get('status'): p['status'] = F.STATUS.get(p['status'], p['status'])
         if p.get('video') and p['video'].get('text'): p['video']['text'] = e.get('video', F.VIDEO.get(p['video']['text'], p['video']['text']))
     D['cats'] = [[c, F.KAT[c]] for c, _ in D['cats']]

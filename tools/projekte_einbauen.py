@@ -151,8 +151,10 @@ def _dims(stem):
         f = os.path.join(R, stem + ext)
         if os.path.exists(f): return list(Image.open(f).size)
     return [1600, 1067]
+def _stem_ok(stem): return bool(re.fullmatch(r'assets/img/[A-Za-z0-9_-]+(/[A-Za-z0-9_-]+)*', stem or ''))   # nur Bildordner, kein «..»
 def _varianten(stem, plan=False):
     """Hochgeladenes Original aus dem CMS (<stem>-orig.jpg/png) -> Web-Grössen wie bei allen anderen Bildern."""
+    if not _stem_ok(stem): return
     orig = next((os.path.join(R, stem + '-orig' + e) for e in ('.jpg', '.png', '.webp') if os.path.exists(os.path.join(R, stem + '-orig' + e))), None)
     if not orig: return
     if plan:
@@ -175,19 +177,30 @@ def _cms_anwenden(p, c):
     if 'geo' in c and c['geo']: p['geo'] = c['geo']; p['geoExakt'] = True
     if 'quellen' in c: p['quellen'] = [list(x) for x in c['quellen'] if str(x[1]).startswith('https://')]
     if 'en' in c: p['cms_en'] = c['en']
+    if 'team' in c: p['team'] = [[str(x[0]).strip(), str(x[1]).strip()] for x in c['team'] if str(x[0]).strip() and str(x[1]).strip()]
+    if 'seo' in c:
+        s = {k: str(c['seo'][k]).strip() for k in ('titel', 'text', 'bild') if str(c['seo'].get(k) or '').strip()}
+        if s: p['seo'] = s
+        else: p.pop('seo', None)
     if 'desc' in c and c.get('_desc_orig') is not None: p['cms_desc_orig'] = c['_desc_orig']
     if 'bilder' in c:                     # Reihenfolge, Bildunterschriften, ausgeblendete und neue Bilder
-        b = [x for x in c['bilder'] if x.get('src') and not x.get('aus')]
+        b = [x for x in c['bilder'] if _stem_ok(x.get('src')) and not x.get('aus')]
         for x in b: _varianten(x['src'])
         p['files'] = [x['src'] for x in b]; p['img'] = [_dims(x['src']) for x in b]
         p['cap'] = {str(i + 1): x['cap'] for i, x in enumerate(b) if x.get('cap')}
+        p['alt'] = {str(i + 1): x['alt'].strip() for i, x in enumerate(b) if (x.get('alt') or '').strip()}
+        if not p['alt']: del p['alt']
         p.pop('base', None) if not b else None
     if 'plaene' in c:
-        b = [x for x in c['plaene'] if x.get('src') and not x.get('aus')]
+        b = [x for x in c['plaene'] if _stem_ok(x.get('src')) and not x.get('aus')]
         for x in b: _varianten(x['src'], True)
         p['planfiles'] = [x['src'] for x in b]; p['plans'] = [x.get('cap', '') for x in b]
+for _m in (CMS.get('buero') or {}).get('team') or []:   # Porträts aus dem CMS
+    if re.fullmatch(r'assets/img/cms/team/[a-z0-9-]+', _m.get('bild') or ''): _varianten(_m['bild'])
+for _n in CMS.get('aktuell') or []:   # Bilder zu Meldungen, im CMS hochgeladen (ohne Dateiendung)
+    if _n.get('bild') and not re.search(r'\.\w{3,4}$', _n['bild']): _varianten(_n['bild'])
 for pid, c in (CMS.get('neu') or {}).items():
-    if pid in byid: continue
+    if pid in byid or not re.match(r'^\d{3}(-\d+)?-[a-z0-9]{2,6}$', pid): continue   # ID wird Dateiname und Adresse: nur gültige
     p = {'id': pid, 'nr': c.get('nr') or pid.split('-')[0], 'name': c.get('name', pid), 'ort': c.get('ort', ''), 'sub': c.get('sub', ''), 'text': c.get('text', ''),
          'facts': [], 'year': None, 'status': 'Realisiert', 'cats': [], 'neu': True}
     D['projects'].append(p); byid[pid] = p

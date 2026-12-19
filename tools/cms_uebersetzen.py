@@ -68,9 +68,9 @@ def main():
     auftraege = []   # (eintrag, feld, index, deutsch)
     for gruppe in ('projekte', 'neu'):
         for pid, c in (cms.get(gruppe) or {}).items():
-            en = c.setdefault('en', {}); q = en.setdefault('_quelle', {})
-            def braucht(schluessel, de):
-                return bool(de) and (not en.get(schluessel) or q.get(schluessel) != de)
+            en = c.setdefault('en', {}); q = en.setdefault('_quelle', {}); hand = en.get('_hand') or {}
+            def braucht(schluessel, de, en=en, q=q, hand=hand):   # von Hand Übersetztes nie ersetzen
+                return bool(de) and hand.get(schluessel) is not True and (hand.get(schluessel) is False or not en.get(schluessel) or q.get(schluessel) != de)
             for f in FELDER:
                 if f in c and braucht(f, c[f]): auftraege.append((en, f, None, c[f]))
             orig = {t for z in (c.get('_desc_orig') or []) for t in z if t}   # unveränderte Abschnitte haben schon geprüftes Englisch
@@ -86,19 +86,54 @@ def main():
             for k, b in enumerate(c.get('bilder') or []):
                 sl = 'cap.%d' % k
                 if b.get('cap') and not F.cap(b['cap']) and braucht(sl, b['cap']): auftraege.append((en, sl, None, b['cap']))
+                if (b.get('alt') or '').strip() and braucht('alt.%d' % k, b['alt'].strip()): auftraege.append((en, 'alt.%d' % k, None, b['alt'].strip()))
+            for k, z in enumerate(c.get('team') or []):
+                if z[0] and z[1] and z[0] not in F.ROLLEN and braucht('team.%d.0' % k, z[0]): auftraege.append((en, 'team.%d.0' % k, None, z[0]))
+            for f in ('titel', 'text'):
+                v = ((c.get('seo') or {}).get(f) or '').strip()
+                if v and braucht('seo.' + f, v): auftraege.append((en, 'seo.' + f, None, v))
+            for k, b in enumerate(c.get('plaene') or []):
+                if b.get('cap') and not F.plan(b['cap']) and braucht('plan.%d' % k, b['cap']): auftraege.append((en, 'plan.%d' % k, None, b['cap']))
+    # Meldungen und Stellen: Texte, die weder im Wörterbuch der Seite noch schon übersetzt sind
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import cms_inhalte as CI
+    S = _modul('seiten'); norm = lambda t: re.sub(r'\s+', ' ', t).strip()
+    bekannt = {norm(k) for k in list(S.SEITEN) + list(getattr(S, 'UI', {})) + list(getattr(S, 'IGNOR', []))}
+    et = cms.get('en_texte') or {}
+    noetig = [t for t in dict.fromkeys(CI.texte_de(cms)) if t not in bekannt]
+    alt = set(et) - set(noetig)
+    for t in alt: et.pop(t)
+    eh = {t: v for t, v in (cms.get('en_hand') or {}).items() if v is True and et.get(t)}
+    if eh != (cms.get('en_hand') or {}):
+        alt = alt or {True}
+        if eh: cms['en_hand'] = eh
+        else: cms.pop('en_hand', None)
+    for t in noetig:
+        if not et.get(t): auftraege.append((et, t, None, t))
+    if et or alt: cms['en_texte'] = et
     if not auftraege:
-        print('Englisch: nichts zu übersetzen'); return
+        if alt: json.dump(cms, open(PFAD, 'w', encoding='utf-8'), ensure_ascii=False, indent=1); print('geändert')
+        else: print('Englisch: nichts zu übersetzen')
+        return
     if not KEY:
         print('Englisch: %d Texte ohne Übersetzung – kein DEEPL_KEY hinterlegt (englische Seite zeigt Deutsch)' % len(auftraege)); return
     gid = glossar()
     try:
         ergebnis = uebersetzen([a[3] for a in auftraege], gid)
+    except Exception as e:   # DeepL nicht erreichbar: Website trotzdem bauen (englische Seite zeigt vorerst Deutsch)
+        print('Englisch: DeepL nicht erreichbar (%s) – %d Texte bleiben vorerst deutsch' % (type(e).__name__, len(auftraege)))
+        if alt: json.dump(cms, open(PFAD, 'w', encoding='utf-8'), ensure_ascii=False, indent=1); print('geändert')
+        return
     finally:
         if gid:
             try: anfrage('glossaries/' + gid, None, 'DELETE')
             except Exception: pass
     for (en, s, _, de), t in zip(auftraege, ergebnis):
-        en[s] = t; en['_quelle'][s] = de
+        en[s] = t
+        if en is not et:
+            en['_quelle'][s] = de
+            if '_hand' in en:
+                en['_hand'].pop(s, None)
+                if not en['_hand']: del en['_hand']
     json.dump(cms, open(PFAD, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('Englisch: %d Texte übersetzt' % len(auftraege)); print('geändert')
 

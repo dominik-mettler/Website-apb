@@ -71,7 +71,8 @@ def kopf_meta(doc, lang, fn, titel=None, beschr=None, bildurl=None, typ='website
     link('alternate', abs_url('de', fn), 'de-CH'); link('alternate', abs_url('en', fn), 'en'); link('alternate', abs_url('de', fn), 'x-default')
     return str(soup)
 
-def jsonld(obj): return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False, separators=(',', ':')) + '</script>'
+def ldjson(obj): return json.dumps(obj, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')   # Texte aus dem CMS dürfen das Script nicht beenden
+def jsonld(obj): return '<script type="application/ld+json">' + ldjson(obj) + '</script>'
 
 def brotkrumen(lang, kette):
     return {'@type': 'BreadcrumbList', 'itemListElement': [
@@ -82,10 +83,13 @@ def projektseite(lang, p, vorlage):
     D = DATEN[lang]
     cat = {c[0]: c[1] for c in D['cats']}
     de = lang == 'de'
-    titel = '%s, %s – apb architekten ag' % (p['name'], p['ort'])
-    text = p.get('text') or p.get('sub') or ''
+    so = p.get('seo') or {}   # im CMS gesetzt: Titel, Beschreibung, Vorschaubild
+    titel = so.get('titel') or '%s, %s – apb architekten ag' % (p['name'], p['ort'])
+    text = so.get('text') or p.get('text') or p.get('sub') or ''
     beschr = (text if len(text) <= 158 else text[:155].rsplit(' ', 1)[0] + ' …')
-    doc = kopf_meta(vorlage, lang, fn, titel, beschr, bild(p, 1), 'article')
+    vb = so.get('bild', '').replace('../', '')
+    vb = BASE + vb + '.jpg' if vb and os.path.exists(os.path.join(R, vb + '.jpg')) else bild(p, 1)
+    doc = kopf_meta(vorlage, lang, fn, titel, beschr, vb, 'article')
     doc = re.sub(r'<body([^>]*)data-page="projekt"', lambda m: '<body%sdata-page="projekt" data-pid="%s"' % (m.group(1), p['id']), doc, count=1)
     # Sprachumschalter auf die gleiche Projektseite
     doc = re.sub(r'href="(en/|\.\./)projekt\.html"', lambda m: 'href="%s%s"' % (m.group(1), fn), doc)
@@ -144,7 +148,7 @@ def seiten_meta():
             if fn != 'index.html':
                 b = BROT[lang]
                 ld = {'@context': 'https://schema.org', **brotkrumen(lang, [(b['index.html'], abs_url(lang, 'index.html')), (b[fn], abs_url(lang, fn))])}
-                doc = doc.replace('</head>', '<script type="application/ld+json" data-seo>' + json.dumps(ld, ensure_ascii=False, separators=(',', ':')) + '</script>\n</head>', 1)
+                doc = doc.replace('</head>', '<script type="application/ld+json" data-seo>' + ldjson(ld) + '</script>\n</head>', 1)
             open(pfad, 'w', encoding='utf-8').write(doc)
 
 def sitemap(alle):
@@ -276,7 +280,8 @@ def llms_txt(themen):
           '- [Leistungen](%s): Planung, SIA-Phasen, Bauherrenberatung, Käuferbetreuung, Liegenschaftsanalyse' % abs_url('de', 'leistungen.html'),
           '- [Büro & Team](%s)' % abs_url('de', 'buero.html'), '- [30 Jahre apb](%s)' % abs_url('de', 'chronik.html'),
           '- [Kontakt](%s)' % abs_url('de', 'kontakt.html'), '- [English version](%s)' % abs_url('en', 'index.html'), '']
-    open(os.path.join(R, 'llms.txt'), 'w', encoding='utf-8').write('\n'.join(z))
+    import cms_inhalte as CI
+    open(os.path.join(R, 'llms.txt'), 'w', encoding='utf-8').write(CI.kontakt_ersetzen('\n'.join(z)))
 
 # alte generierte Projektseiten entfernen (falls Projekte umbenannt wurden)
 for d in (R, os.path.join(R, 'en')):
