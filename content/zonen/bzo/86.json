@@ -1,0 +1,182 @@
+{
+ "bfs": 86,
+ "name": "Dielsdorf",
+ "modus": "ergaenzen",
+ "docid": 6832,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=6832",
+ "stand": "Bau- und Zonenordnung Dielsdorf, Genehmigung 2. Mai 2018 (Gesamtrevision, in Kraft); altes Recht (Gebäudehöhe), keine IVHB.",
+ "artikel": "Art. 24",
+ "grosser_abstand": "gilt vor der Hauptwohnseite, in der Regel der längeren, am meisten nach Süden gerichteten Gebäudeseite (Art. 44)",
+ "areal": "Art. 35/36: Arealüberbauung in W2/3, W3/4, WG2/3, WG3/4, Z3, Z4; Arealfläche mind. 3000 m² (W2/3, WG2/3, Z3) bzw. 5000 m² (W3/4, WG3/4, Z4); AZ +1/10, Gebäudelänge frei, 1 Vollgeschoss mehr (+3.30 m Gebäudehöhe)",
+ "gewerbe_bonus": "WG2/3, WG3/4: bei mind. 30 % Nichtwohnnutzung der BGF AZ +5 % (Art. 25 Abs. 4)",
+ "laufend": "",
+ "zonen": {
+  "K": {
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 7.5,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "ga_g": 7,
+   "artikel": "Art. 5",
+   "seite": 5,
+   "beleg": "Vollgeschosse max. 2 ... Dachgeschosse bei erreichter Vollgeschosszahl max. 2 ... Untergeschoss max. 1 ... Gebäudelänge max. 30 m ... Gebäudehöhe max. 7.5 m ... kleiner Grundabstand min. 3.5 m ... grosser Grundabstand min. 7 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Dachgeschosse nur bei erreichter Vollgeschosszahl. Für Ersatz-/Umbauten charakteristischer Bauten gilt das bisherige Gebäudeprofil (Art. 7). Mehrlängenzuschlag (Art. 26) ist nur bei den Wohnzonen geregelt."
+  },
+  "W2": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 1,
+   "ug": 0,
+   "gh": 7.5,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 8,
+   "artikel": "Art. 24; Art. 26",
+   "seite": [
+    9,
+    10
+   ],
+   "beleg": "Ausnützung max. 40 % ... Vollgeschosse 2 ... Dachgeschosse 1 ... Untergeschosse 0 ... kleiner Grundabstand 5 m ... grosser Grundabstand 10 m ... Gebäudelänge 25 m ... Gebäudehöhe 7.5 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Kein anrechenbares Untergeschoss; stattdessen darf auf das Dachgeschoss verzichtet und ein anrechenbares Untergeschoss erstellt werden (Art. 25 Abs. 1). Mehrlängenzuschlag: bei Fassaden über 16 m Länge 1/4 der Mehrlänge, höchstens 8 m (Art. 26). Grosser Grundabstand vor der Hauptwohnseite, in der Regel der längeren, am meisten nach Süden gerichteten Seite (Art. 44). "
+  },
+  "W2/3": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 8.1,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 8,
+   "artikel": "Art. 24; Art. 26",
+   "seite": [
+    9,
+    10
+   ],
+   "beleg": "Ausnützung max. 40 % ... Vollgeschosse 2 ... Dachgeschosse 1 ... Untergeschosse 1 ... kleiner Grundabstand 5 m ... grosser Grundabstand 10 m ... Gebäudelänge 30 m ... Gebäudehöhe 8.1 m ... Firsthöhe 5.0 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Mit drittem Vollgeschoss (ohne Dach- und Untergeschoss, nur Flachdach): AZ 60 %, Gebäudehöhe 11.4 m (Art. 25 Abs. 2). Mehrlängenzuschlag: bei Fassaden über 16 m Länge 1/4 der Mehrlänge, höchstens 8 m (Art. 26). Grosser Grundabstand vor der Hauptwohnseite, in der Regel der längeren, am meisten nach Süden gerichteten Seite (Art. 44). ",
+   "firsthoehe": 5.0
+  },
+  "W3/4": {
+   "az": 0.6,
+   "vg": 3,
+   "dg": 1,
+   "ug": 1,
+   "gh": 11.4,
+   "laenge": 40,
+   "ga_k": 6,
+   "ga_g": 12,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 8,
+   "artikel": "Art. 24; Art. 26",
+   "seite": [
+    9,
+    10
+   ],
+   "beleg": "Ausnützung max. 60 % ... Vollgeschosse 3 ... Dachgeschosse 1 ... Untergeschosse 1 ... kleiner Grundabstand 6 m ... grosser Grundabstand 12 m ... Gebäudelänge 40 m ... Gebäudehöhe 11.4 m ... Firsthöhe 6.0 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Mit viertem Vollgeschoss (ohne Dach- und Untergeschoss, nur Flachdach): AZ 80 %, Gebäudehöhe 14.7 m (Art. 25 Abs. 3). Mehrlängenzuschlag: bei Fassaden über 16 m Länge 1/4 der Mehrlänge, höchstens 8 m (Art. 26). Grosser Grundabstand vor der Hauptwohnseite, in der Regel der längeren, am meisten nach Süden gerichteten Seite (Art. 44). ",
+   "firsthoehe": 6.0
+  },
+  "WG2/3": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 8.1,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 8,
+   "artikel": "Art. 24; Art. 26",
+   "seite": [
+    9,
+    10
+   ],
+   "beleg": "Ausnützung max. 40 % ... Vollgeschosse 2 ... Dachgeschosse 1 ... Untergeschosse 1 ... kleiner Grundabstand 4 m ... grosser Grundabstand 8 m ... Gebäudelänge 30 m ... Gebäudehöhe 8.1 m ... Firsthöhe 5.0 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Mit drittem Vollgeschoss (nur Flachdach): AZ 60 %, Gebäudehöhe 11.4 m (Art. 25 Abs. 2); bei mind. 30 % Nichtwohnnutzung AZ +5 % (Art. 25 Abs. 4). Mehrlängenzuschlag: bei Fassaden über 16 m Länge 1/4 der Mehrlänge, höchstens 8 m (Art. 26). Grosser Grundabstand vor der Hauptwohnseite, in der Regel der längeren, am meisten nach Süden gerichteten Seite (Art. 44). ",
+   "firsthoehe": 5.0,
+   "gewerbe": true
+  },
+  "WG3/4": {
+   "az": 0.6,
+   "vg": 3,
+   "dg": 1,
+   "ug": 1,
+   "gh": 11.4,
+   "laenge": 40,
+   "ga_k": 6,
+   "ga_g": 12,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 8,
+   "artikel": "Art. 24; Art. 26",
+   "seite": [
+    9,
+    10
+   ],
+   "beleg": "Ausnützung max. 60 % ... Vollgeschosse 3 ... Dachgeschosse 1 ... Untergeschosse 1 ... kleiner Grundabstand 6 m ... grosser Grundabstand 12 m ... Gebäudelänge 40 m ... Gebäudehöhe 11.4 m ... Firsthöhe 6.0 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Mit viertem Vollgeschoss (nur Flachdach): AZ 80 %, Gebäudehöhe 14.7 m (Art. 25 Abs. 3); bei mind. 30 % Nichtwohnnutzung AZ +5 % (Art. 25 Abs. 4). Mehrlängenzuschlag: bei Fassaden über 16 m Länge 1/4 der Mehrlänge, höchstens 8 m (Art. 26). Grosser Grundabstand vor der Hauptwohnseite, in der Regel der längeren, am meisten nach Süden gerichteten Seite (Art. 44). ",
+   "firsthoehe": 6.0,
+   "gewerbe": true
+  },
+  "Z3": {
+   "az": 0.6,
+   "vg": 3,
+   "dg": 1,
+   "ug": 1,
+   "gh": 11.4,
+   "firsthoehe": 6.0,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 7,
+   "artikel": "Art. 19; Art. 22",
+   "seite": [
+    8,
+    9
+   ],
+   "beleg": "Ausnützungsziffer max. 60 % ... Vollgeschosse max. 3 ... Dachgeschosse max. 1 ... Untergeschoss max. 1 ... Gebäudelänge max. 30 m ... kleiner Grundabstand min. 5 m ... grosser Grundabstand min. 7 m ... Gebäudehöhe 11.4 m ... Firsthöhe 6.0 m ... 12,10 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Strassenseitig darf die Gebäudehöhe für ein höheres Erdgeschoss auf 12.10 m angehoben werden (Art. 22 Abs. 3). Gestaltungsplanpflicht in bezeichneten Bereichen (Art. 37). Mehrlängenzuschlag (Art. 26) ist nur bei den Wohnzonen geregelt."
+  },
+  "Z4": {
+   "az": 0.8,
+   "vg": 4,
+   "dg": 1,
+   "ug": 1,
+   "gh": 14.7,
+   "firsthoehe": 6.0,
+   "laenge": 50,
+   "ga_k": 5,
+   "ga_g": 7,
+   "artikel": "Art. 19; Art. 22",
+   "seite": [
+    8,
+    9
+   ],
+   "beleg": "Ausnützungsziffer max. 80 % ... Vollgeschosse max. 4 ... Dachgeschosse max. 1 ... Untergeschoss max. 1 ... Gebäudelänge max. 50 m ... kleiner Grundabstand min. 5 m ... grosser Grundabstand min. 7 m ... Gebäudehöhe 14.7 m ... Firsthöhe 6.0 m ... 15,40 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Strassenseitig darf die Gebäudehöhe für ein höheres Erdgeschoss auf 15.40 m angehoben werden (Art. 22 Abs. 3). Gestaltungsplanpflicht in bezeichneten Bereichen (Art. 37). Mehrlängenzuschlag (Art. 26) ist nur bei den Wohnzonen geregelt."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": []
+}

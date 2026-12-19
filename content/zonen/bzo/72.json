@@ -1,0 +1,176 @@
+{
+ "bfs": 72,
+ "name": "Winkel",
+ "modus": "ergaenzen",
+ "docid": 9111,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=9111",
+ "stand": "Bau- und Zonenordnung Gemeinde Winkel vom 9. September 2024 (docid 9111, konsolidiert, in Kraft); altes Recht (Gebäudehöhe). Teilrevisionen 2024 (Dorfzentrum, Mehrwertausgleich) sind darin enthalten.",
+ "artikel": "Ziff. 7.1",
+ "grosser_abstand": "gilt vor der Hauptwohnseite, in der Regel vor der längeren, am meisten nach Süden gerichteten Gebäudeseite (Ziff. 11.1.1)",
+ "areal": "Ziff. 13.1: Arealüberbauung in W II ab 2000 m², in W III, WG, Z I, Z II ab 4000 m²; Zuschlag auf Überbauungs- bzw. Baumassenziffer max. ein Zehntel; in K, W I, Q und WG Büelhof nicht zulässig",
+ "gewerbe_bonus": "",
+ "laufend": "",
+ "zonen": {
+  "K": {
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 7.5,
+   "firsthoehe": 7,
+   "laenge": 27,
+   "ga_k": 4,
+   "ga_g": 8,
+   "artikel": "Ziff. 4.2",
+   "seite": 15,
+   "beleg": "Es gelten die folgenden Grundmasse: Anrechenbares Untergeschoss max. 1 Vollgeschosse max. 2 Dachgeschosse max. 2 Gebäudehöhe max. m 7.5 Firsthöhe / Dachneigung 7.0 / 45° Gebäudelänge/Gesamtlänge max. m 27.0 Gebäudebreite max. m 14.0 Grosser Grenzabstand min. m 8.0 Kleiner Grenzabstand min. m 4.0",
+   "hinweis": "Hauptgebäude nur innerhalb der in den Kernzonenplänen schraffierten Bereiche; Gebäudebreite max. 14 m. Firsthöhe 7.0 m und Dachneigung 45° gelten beide als Höchstwerte."
+  },
+  "Q": {
+   "artikel": "Ziff. 5",
+   "seite": 21,
+   "unsicher": true,
+   "beleg": "Abbrüche sind nur gestattet, sofern durch die entstehende Baulücke das Quartierbild nicht gestört wird Ersatzbauten dürfen nur unter Beibehaltung des bisherigen Erscheinungsbildes, der Geschossigkeit und der Gebäudehöhe wieder erstellt werden",
+   "hinweis": "Keine Grundmasse in der BZO: Erhaltung des Bestandes (Ersatzbauten nur mit gleichem Erscheinungsbild, gleicher Geschossigkeit und Gebäudehöhe). Angelrain: Anbau max. ein Fünftel des ursprünglichen Volumens (Ziff. 5.6). Tüfwis/Spichergasse: andere Masse nur mit Gestaltungsplan nach Sonderbauvorschriften (Ziff. 5.7)."
+  },
+  "W I": {
+   "uez": 0.2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 4.8,
+   "laenge": 20,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 6,
+   "gfz_gruen": 0.35,
+   "artikel": "Ziff. 7.1",
+   "seite": [
+    29,
+    36
+   ],
+   "beleg": "Grundmasse Zone WI W II W III Anrechenbares Untergeschoss max. 1 1 1 Gebäudehöhe max. m 4.8 4.8 8.1 Dachgeschoss max. 2 2 2 Baumassenziffer für Hauptgebäude mit Flachdächern 2.1 Überbauungsziffer für Hauptgebäude max. % 20 25 Freiflächenziffer min. % 35 35 30 Grosser Grundabstand, bei min. m 10.0 10.0 8.0 Kleiner Grundabstand, bei 5.0 5.0 4.0 Gebäudelänge / Gesamtlänge max. m 20.0 25.0 30.0 Mehrlängenzuschlag Der Grundabstand erhöht sich in den Wohnzonen W I, W II, W III und den Zentrumszonen Z I und Z II um einen Viertel der Fassadenmehrlänge über 16.0 m, jedoch höchstens um 6.0 m",
+   "hinweis": "Mehrlängenzuschlag: ein Viertel der Fassadenmehrlänge über 16 m, max. 6 m (Ziff. 11.1.2). Grosser Grundabstand vor der Hauptwohnseite (meist Süden)."
+  },
+  "W II": {
+   "uez": 0.25,
+   "dg": 2,
+   "ug": 1,
+   "gh": 4.8,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 6,
+   "gfz_gruen": 0.35,
+   "artikel": "Ziff. 7.1",
+   "seite": [
+    29,
+    36
+   ],
+   "beleg": "Grundmasse Zone WI W II W III Anrechenbares Untergeschoss max. 1 1 1 Gebäudehöhe max. m 4.8 4.8 8.1 Dachgeschoss max. 2 2 2 Baumassenziffer für Hauptgebäude mit Flachdächern 2.1 Überbauungsziffer für Hauptgebäude max. % 20 25 Freiflächenziffer min. % 35 35 30 Grosser Grundabstand, bei min. m 10.0 10.0 8.0 Kleiner Grundabstand, bei 5.0 5.0 4.0 Gebäudelänge / Gesamtlänge max. m 20.0 25.0 30.0 Mehrlängenzuschlag Der Grundabstand erhöht sich in den Wohnzonen W I, W II, W III und den Zentrumszonen Z I und Z II um einen Viertel der Fassadenmehrlänge über 16.0 m, jedoch höchstens um 6.0 m",
+   "hinweis": "Mehrlängenzuschlag: ein Viertel der Fassadenmehrlänge über 16 m, max. 6 m (Ziff. 11.1.2). Grosser Grundabstand vor der Hauptwohnseite (meist Süden)."
+  },
+  "W III": {
+   "bmz": 2.1,
+   "dg": 2,
+   "ug": 1,
+   "gh": 8.1,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 6,
+   "gfz_gruen": 0.3,
+   "artikel": "Ziff. 7.1",
+   "seite": [
+    29,
+    34,
+    36
+   ],
+   "beleg": "Grundmasse Zone WI W II W III Anrechenbares Untergeschoss max. 1 1 1 Gebäudehöhe max. m 4.8 4.8 8.12) Dachgeschoss max. 2 2 2 Baumassenziffer für Hauptgebäude mit Flachdächern 2.1 Überbauungsziffer für Hauptgebäude max. % 20 25 Freiflächenziffer min. % 35 35 30 Grosser Grundabstand, bei min. m 10.0 10.0 8.0 Kleiner Grundabstand, bei 5.0 5.0 4.0 Gebäudelänge / Gesamtlänge max. m 20.0 25.0 30.0 Mehrlängenzuschlag Der Grundabstand erhöht sich in den Wohnzonen W I, W II, W III und den Zentrumszonen Z I und Z II um einen Viertel der Fassadenmehrlänge über 16.0 m, jedoch höchstens um 6.0 m",
+   "hinweis": "BMZ 2.1 bei Flachdach, 2.5 bei Satteldach von mind. 35° Neigung. Ausser im Gebiet «Maas» darf die Gebäudehöhe über einem Drittel der Gebäudegrundfläche auf 11.0 m erhöht werden; dann Grundabstände 10 m (gross) / 5 m (klein)."
+  },
+  "WG": {
+   "bmz": 2.1,
+   "dg": 2,
+   "ug": 1,
+   "gh": 8.1,
+   "laenge": 40,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    25
+   ],
+   "mlz_max": 6,
+   "gewerbe": true,
+   "artikel": "Ziff. 8.1",
+   "seite": [
+    34,
+    36,
+    37
+   ],
+   "beleg": "Grundmasse Anrechenbares Untergeschoss max. 1 Gebäudehöhe 8.1 Dachgeschosse max. 2 Baumassenziffer für Wohnhauptgebäude mit Flachdächern 2.1 Baumassenziffer für Wohnhauptgebäude mit Satteldächern von mind. 35° Neigung 2.5 Baumassenziffer für dauernd gewerblich genutzte Hauptgebäude 2.75 Grosser Grundabstand, bei min. m 8.0 Kleiner Grundabstand 4.0 Gebäudelänge / Gesamtlänge max. m 40.0 WG erhöht sich der Grundabstand um einen Viertel der Fassadenmehrlänge über 25.0 m, jedoch höchstens um 6.0 m",
+   "hinweis": "BMZ 2.1 für Wohnhauptgebäude mit Flachdach, 2.5 mit Satteldach (mind. 35°), 2.75 für dauernd gewerblich genutzte Gebäude(teile). Gebäudehöhe über einem Drittel der Grundfläche bis 11.0 m (Grundabstände dann 10/5 m). Abweichend in der WG Büelhof: BMZ 3.25, Länge 30 m, keine Höhenerhöhung, keine Arealüberbauung. Mehrlängenzuschlag ab 25 m Fassadenlänge."
+  },
+  "Z I": {
+   "bmz": 2.65,
+   "gh": 11,
+   "gesamthoehe": 11,
+   "laenge": 70,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 6,
+   "gfz_gruen": 0.3,
+   "unsicher": true,
+   "artikel": "Ziff. 6.1",
+   "seite": [
+    26,
+    36
+   ],
+   "beleg": "Zone ZI Z II Gebäude- und Gesamthöhe max. m 11.0 Gebäude- bzw. Gesamtlänge max. m 70.0 70.0 Baumassenziffer für Hauptgebäude max. m3/m2 2.65 Freiflächenziffer min. % 30 30 Grosser Grundabstand min. m 10.0 10.0 Kleiner Grundabstand min. m 5.0 5.0 Mehrlängenzuschlag Der Grundabstand erhöht sich in den Wohnzonen W I, W II, W III und den Zentrumszonen Z I und Z II um einen Viertel der Fassadenmehrlänge über 16.0 m, jedoch höchstens um 6.0 m",
+   "hinweis": "Gebäude- und Gesamthöhe 11.0 m (eine Höhe). Für das im Zonenplan gekennzeichnete Gebiet im Dorfzentrum gilt Gestaltungsplanpflicht (Ziff. 11.5). Geschosszahl nicht vorgeschrieben (Aufteilung frei, Ziff. 6.2.2)."
+  },
+  "Z II": {
+   "bmz": 3.3,
+   "gh": 11.4,
+   "gesamthoehe": 15,
+   "laenge": 70,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 6,
+   "gfz_gruen": 0.3,
+   "unsicher": true,
+   "artikel": "Ziff. 6.1",
+   "seite": [
+    26,
+    36
+   ],
+   "beleg": "Zone ZI Z II Gebäudehöhe max. m 11.4 Gesamthöhe max. m 15.0 Gebäude- bzw. Gesamtlänge max. m 70.0 70.0 Baumassenziffer 3.3 Freiflächenziffer min. % 30 30 Grosser Grundabstand min. m 10.0 10.0 Kleiner Grundabstand min. m 5.0 5.0 Mehrlängenzuschlag Der Grundabstand erhöht sich in den Wohnzonen W I, W II, W III und den Zentrumszonen Z I und Z II um einen Viertel der Fassadenmehrlänge über 16.0 m, jedoch höchstens um 6.0 m",
+   "hinweis": "Für das im Zonenplan gekennzeichnete Gebiet im Dorfzentrum gilt Gestaltungsplanpflicht (Ziff. 11.5). Geschosszahl nicht vorgeschrieben (Aufteilung frei, Ziff. 6.2.2)."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Z I/Z II: Gestaltungsplanpflicht im Dorfzentrum (Ziff. 11.5); Lage gegenüber den Zonenflächen nicht geprüft.",
+  "W III/WG: Grundabstände bei erhöhter Gebäudehöhe (11 m) 10/5 m, im Basiswert 8/4 m erfasst.",
+  "Q Tüfwis/Spichergasse: Sonderbauvorschriften (Ziff. 5.7) nur mit Gestaltungsplan, nicht erfasst."
+ ]
+}

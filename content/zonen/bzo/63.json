@@ -1,0 +1,125 @@
+{
+ "bfs": 63,
+ "name": "Lufingen (ZH)",
+ "modus": "ergaenzen",
+ "docid": 11616,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=11616",
+ "stand": "Bau- und Zonenordnung Lufingen, Stand 15.10.2024 (docid 11616; Genehmigung Baudirektion 15.10.2024, Teilrevision Mehrwertausgleich & IVHB); neues Recht (Fassadenhöhe)",
+ "artikel": "Ziff. 2.2.2",
+ "grosser_abstand": "",
+ "areal": "Ziff. 3.1: Arealfläche W1 30 %/W2 35 % ab 4000 m², W2 45 %/WG2 45 % ab 6000 m²; AZ-Bonus max. 1/10; Gebäudelänge darf überschritten werden; +1 Vollgeschoss ausser W1 30 %/W2 35 %",
+ "gewerbe_bonus": "WG2 45 %: AZ +1/5 bei mind. 1/4 gewerblicher Nutzfläche (Ziff. 2.2.6)",
+ "laufend": "",
+ "zonen": {
+  "W1 30%": {
+   "az": 0.3,
+   "vg": 1,
+   "dg": 1,
+   "fh": 4.8,
+   "gesamthoehe": 11.8,
+   "laenge": 25,
+   "ga_k": 5,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "artikel": "Ziff. 2.2.2/4.1.1",
+   "seite": [
+    9,
+    12
+   ],
+   "ug": 1,
+   "attika": 1,
+   "beleg": "W1 30 % ... Ausnützungsziffer 30 ... 4.8 m ... 11.8 m ... 25.00 m ... Grundabstand 5.00 m; Fassaden von mehr als 12 m Länge ... ein Drittel der Mehrlänge",
+   "hinweis": "Augwil: Flachdach zulässig, Gesamthöhe max. 8.80 m (Ziff. 2.2.3). Mehrlängenzuschlag gilt nur gegenüber Bauzonen. Grenzabstand nach BZO ein einziges Mass (Grundabstand 5 m, kein grosser Abstand)."
+  },
+  "W2 35%": {
+   "az": 0.35,
+   "vg": 2,
+   "dg": 1,
+   "fh": 8.1,
+   "gesamthoehe": 15.1,
+   "laenge": 25,
+   "ga_k": 5,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "artikel": "Ziff. 2.2.2/4.1.1",
+   "seite": [
+    9,
+    12
+   ],
+   "attika": 1,
+   "beleg": "W2 35 % ... 35 ... 8.10 m ... 15.10 m ... 25.00 m ... Grundabstand 5.00 m; Fassaden von mehr als 12 m Länge ... ein Drittel der Mehrlänge",
+   "hinweis": "Mehrlängenzuschlag gilt nur gegenüber Bauzonen. Einziges Grundabstandsmass 5 m."
+  },
+  "W2 45%": {
+   "az": 0.45,
+   "vg": 2,
+   "dg": 2,
+   "fh": 8.1,
+   "gesamthoehe": 15.1,
+   "laenge": 40,
+   "ga_k": 5,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "artikel": "Ziff. 2.2.2/4.1.1",
+   "seite": [
+    9,
+    12
+   ],
+   "ug": 1,
+   "attika": 1,
+   "beleg": "W2 45 % ... 45 ... 8.10 m ... 15.10 m ... 40.00 m ... Grundabstand 5.00 m; Fassaden von mehr als 12 m Länge ... ein Drittel der Mehrlänge",
+   "hinweis": "Mehrlängenzuschlag gilt nur gegenüber Bauzonen. Einziges Grundabstandsmass 5 m."
+  },
+  "WG2 45%": {
+   "az": 0.45,
+   "vg": 2,
+   "dg": 2,
+   "fh": 8.1,
+   "gesamthoehe": 15.1,
+   "laenge": 40,
+   "ga_k": 5,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "artikel": "Ziff. 2.2.2/4.1.1",
+   "seite": [
+    9,
+    12
+   ],
+   "ug": 1,
+   "attika": 1,
+   "gewerbe": true,
+   "beleg": "WG2 45 % ... 45 ... 1/5 ... 8.10 m ... 15.10 m ... 40.00 m ... Grundabstand 5.00 m; Fassaden von mehr als 12 m Länge ... ein Drittel der Mehrlänge",
+   "hinweis": "Mässig störendes Gewerbe bis drei Viertel der Nutzfläche; Gewerbebonus 1/5 der AZ bei mind. 1/4 Gewerbefläche (Ziff. 2.2.6). Anrechenbares UG nur gewerblich."
+  },
+  "K2": {
+   "vg": 2,
+   "dg": 2,
+   "fh": 7.5,
+   "fh_giebel": 14.5,
+   "gesamthoehe": 14.5,
+   "laenge": 25,
+   "ga_k": 3.5,
+   "artikel": "Ziff. 2.1.6",
+   "seite": [
+    6,
+    7
+   ],
+   "beleg": "Vollgeschosse min/max 2 ... anrechenbare Dachgeschosse max 2 ... Gebäudelänge ... max 25.00 m ... Grenzabstand ... min 3.50 m ... Fassadenhöhe giebelseitig max 14.50 m traufseitig max 7.50 m ... Gesamthöhe max 14.50 m",
+   "hinweis": "Nur innerhalb der Mantellinien (Kernzonenplan); Gebäudelänge min 17 m, Gebäudebreite max 15 m. Mantellinie bestimmt Abstände. Mehrlängenzuschlag nur in Wohnzonen."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Das Dokument docid 11616 trägt noch den Vermerk «von der Baudirektion genehmigt am: …» (leer); Genehmigung 15.10.2024 laut ÖREB-Revisionsdokument 16874 (dies ist nur Synopse/Entwurf), Zahlen der Zonentabelle identisch.",
+  "Kernzone: Abstände richten sich nach Mantellinien; Wert 3.5 m nur wenn Mantellinie nichts bestimmt.",
+  "Zone W1 30 % in Augwil: Gesamthöhe 8.8 m (Kantonsdatensatz hat zwei Flächen 8.8/11.8)."
+ ]
+}

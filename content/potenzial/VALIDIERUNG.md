@@ -30,3 +30,18 @@ Verglichen wird mit der gebauten Geschossfläche. Quelle ist das Datenblatt (SIA
 ## Nächste Schritte
 - Kern- und Zentrumszonen sowie Zonen für öffentliche Bauten in die Tabelle aufnehmen. Dann werden rund 28 weitere apb-Projekte vergleichbar.
 - Mit den Machbarkeitsstudien von apb (pendent) die anrechenbaren Flächen statt GWR-Werte vergleichen.
+
+## Vergleichsformat für die apb-Machbarkeitsstudien (vorbereitet 19.12.2026)
+Je Studie eine Zeile. Werte aus der Studie (S) und dem Werkzeug (W):
+
+| Feld | Quelle | Bemerkung |
+|---|---|---|
+| Studie, Jahr, Gemeinde, Parzelle (Kat.-Nr.), Fläche m² | S | Parzelle im Werkzeug direkt wählen |
+| Zone, BZO-Fassung | S / W | gleiche BZO? sonst Rechtsstand beachten |
+| anrechenbare GF bzw. Baumasse | S / W | Hauptvergleich |
+| GF Dach/Attika (anrechenbar / frei) | S / W | prüft § 255 PBG |
+| Geschosse VG + DG/Attika | S / W | |
+| Baufeld bzw. Footprint m² | S / W | prüft Abstände |
+| limitierende Regel | S / W | gleich? |
+| genutzte Hebel (Areal, Näherbau, Gewerbe …) | S / W | im Werkzeug als Hebel vorhanden? |
+| Abweichung % und Grund | – | Korrektur im Werkzeug oder Annahme |

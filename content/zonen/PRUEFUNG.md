@@ -940,6 +940,108 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - KB: Belege ok
 - W2: Belege ok
 
+## Höri (BFS 60)
+
+- E 1: Belege ok
+- E 2: Belege ok
+- W 2: Belege ok
+- W 3: Belege ok
+- WG 2: Belege ok
+- WG 3: Belege ok
+- K: Belege ok
+
+## Hüntwangen (BFS 61)
+
+- W1e: Belege ok
+- W1: Belege ok
+- W2: Belege ok
+- WG2: Belege ok
+- K: Belege ok
+
+## Kloten (BFS 62)
+
+- L2: Belege ok
+- W2a: Belege ok
+- W2b: Belege ok
+- W2c: Belege ok
+- W3: Belege ok
+- W4: Belege ok
+- W5: Belege ok
+- WG2a: Belege ok
+- WG2b: Belege ok
+- WG3: Belege ok
+- WG4: Belege ok
+- WG5: Belege ok
+- K2: Belege ok
+- Z4: Belege ok
+- Q: Belege ok
+
+## Lufingen (ZH) (BFS 63)
+
+- W1 30%: Belege ok
+- W2 35%: Belege ok
+- W2 45%: Belege ok
+- WG2 45%: Belege ok
+- K2: Belege ok
+
+## Nürensdorf (ZH) (BFS 64)
+
+- W1: Belege ok
+- W2: Belege ok
+- W3: Belege ok
+- W4: Belege ok
+- WG2: Belege ok
+- K: Belege ok
+
+## Oberembrach (ZH) (BFS 65)
+
+- KA: Belege ok
+- KB: Belege ok
+- KC: Belege ok
+- W 1.2: Belege ok
+- W 1.7: Belege ok
+- W 2.4: Belege ok
+
+## Opfikon (BFS 66)
+
+- K1: Belege ok
+- K2: Belege ok
+- W2L: Belege ok
+- W2D: Belege ok
+- W3: Belege ok
+- W4: Belege ok
+- WG3: Belege ok
+- WG4L: Belege ok
+- WG4D: Belege ok
+- W Glp: Belege ok
+- WG4 GlP: Belege ok
+- WG5 GlP: Belege ok
+- Z4: Belege ok
+- Z5: Belege ok
+- Z6: Belege ok
+- ZBG: Belege ok
+- ZA: Belege ok
+
+## Rafz (BFS 67)
+
+- K: Belege ok
+- W1: Belege ok
+- W2A: Belege ok
+- W2B: Belege ok
+- W3: Belege ok
+- WG2A: Belege ok
+- WG2B: Belege ok
+- WG3: Belege ok
+
+## Rorbas (BFS 68)
+
+- K: Belege ok
+- W1.8: Belege ok
+- W2.0: Belege ok
+- W2.7: Belege ok
+- WG2.0: Belege ok
+- WG2.7: Belege ok
+
 ## Wallisellen (BFS 69)
 
 - W1.4: Belege ok
@@ -963,9 +1065,71 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - W2/40: Belege ok
 - WG3/60: Belege ok
 
+## Wasterkingen (BFS 70)
+
+- K/A: Belege ok
+- K/B: Belege ok
+- W1: Belege ok
+- W2: Belege ok
+
+## Wil (ZH) (BFS 71)
+
+- Ka: Belege ok
+- Kb: Belege ok
+- W1: Belege ok
+- W2: Belege ok
+
+## Winkel (BFS 72)
+
+- K: Belege ok
+- Q: Belege ok
+- W I: Belege ok
+- W II: Belege ok
+- W III: Belege ok
+- WG: Belege ok
+- Z I: Belege ok
+- Z II: Belege ok
+
 ## Maschwanden (ZH) (BFS 8)
 
 - K: Belege ok
+
+## Bachs (BFS 81)
+
+- W2: Belege ok
+- WG2: Belege ok
+- K: Belege ok
+
+## Dällikon (BFS 84)
+
+- K: Belege ok
+- W2/35: Belege ok
+- W2/50: Belege ok
+- W3/60: Belege ok
+- W3/65: Belege ok
+- Z: Belege ok
+
+## Dänikon (BFS 85)
+
+- K: Belege ok
+- Qe: Belege ok
+- W 1.2: Belege ok
+- W 1.7: Belege ok
+- W 2.0: Belege ok
+- W 2.2: Belege ok
+- WG 2.0: Belege ok
+- WG2: Belege ok
+
+## Dielsdorf (BFS 86)
+
+- K: Belege ok
+- W2: Belege ok
+- W2/3: Belege ok
+- W3/4: Belege ok
+- WG2/3: Belege ok
+- WG3/4: Belege ok
+- Z3: Belege ok
+- Z4: Belege ok
 
 ## Mettmenstetten (ZH) (BFS 9)
 

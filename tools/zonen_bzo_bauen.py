@@ -130,6 +130,8 @@ def main():
                    "quelle": bo["url"] if bo else "https://maps.zh.ch/oereb", "daten": "kt", "zonen": zonen}
         key, hg = hand_nach_name.get(norm(name), (None, None))
         e = ergaenzt.get(bfs)
+        if hg and hg.get("zonen"):
+            e = None
         if hg and not (e and e.get("modus") == "ersetzen"):
             # Handerfassung behalten, Abweichungen zum Kanton protokollieren, fehlende Zonen aus dem Kanton ergänzen
             neu = dict(hg, bfs=int(bfs), daten="hand+kt", zonen=dict(hg["zonen"]))
@@ -172,6 +174,11 @@ def main():
                     del nz[k]
             eintrag["geprueft"] = e.get("geprueft", "")
         eintrag["recht"] = recht(eintrag["zonen"])
+        if not (hg and hg.get("zonen")):
+            if eintrag["recht"].startswith("IVHB"): eintrag["ivhb"] = True
+            elif eintrag["recht"].startswith("altes"): eintrag["ivhb"] = False
+            s = (e or {}).get("stand", "").lower()
+            eintrag["rechtsstand"] = ("teilweise" if "teilweise" in s else "in_kraft" if ("in kraft" in s or "genehmigt" in s) else "pruefen") if e else "in_kraft"
         out[key or norm(name)] = eintrag
         if bfs in proj:
             lz = {c: zone_aus_wfs(c, zw) for c, zw in proj[bfs]["zonen"].items()}
