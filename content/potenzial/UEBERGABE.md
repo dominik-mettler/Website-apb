@@ -70,3 +70,11 @@ Rechtslage: Bis zur Genehmigung gilt die bisherige BZO. Die festgesetzte Revisio
 **Empfehlung:**
 1. Kurzfristig weiter mit der festgesetzten Revision rechnen, mit sichtbarem Hinweis (so umgesetzt). apb-Studien zielen meist auf Eingaben nach der Genehmigung.
 2. Mittelfristig beide Fassungen erfassen: Die Zonen-Session liefert die geltende, die Handerfassung die festgesetzte. Das Werkzeug zeigt «nach geltender BZO» und «nach Revision» und rechnet für «heute» den strengeren Wert.
+
+## Entscheid Dominik (19.12.2026) und Umsetzung
+- Uster und Wetzikon rechnen mit der **geltenden BZO**. Die festgesetzte Revision erscheint als Hinweis (Feld `laufend`, Text nach §§ 234 f. PBG).
+- Arbeitsteilung mit der Zonen-Session (Variante b):
+  - Uster (198.json), Wetzikon (121.json) und Schwerzenbach (197.json) kommen aus den belegten Zonen-Dateien.
+  - `bzo_daten.py` exportiert nur noch 10 Gemeinden. Die Revisionswerte von Uster und Wetzikon stehen in `content/potenzial/bzo-laufend.json`, für eine spätere Variante «nach Revision».
+- Folge für Tests: Die Uster-Testparzellen (Loren, Seestrasse, Gschwader, Brunnen, Wilstrasse …) ändern sich mit der geltenden BZO. `TESTS.md` wird neu gerechnet, sobald 198.json fertig ist.
+- `ivhb` wird zuerst auf der Zone gelesen, dann auf der Gemeinde, sonst aus fh/gh abgeleitet.
