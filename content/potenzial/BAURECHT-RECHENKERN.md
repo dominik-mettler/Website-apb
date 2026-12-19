@@ -52,6 +52,7 @@ Status: **drin** = in der Zahl schon enthalten · **ja** = zulässig ohne Bewill
 17. Pflicht hindernisfrei ab 9 Wohnungen (§ 239a Abs. 2 PBG)
 18. Pflicht Spiel- und Ruheflächen bei MFH (§ 248 PBG)
 19. Niedriger bauen, enger stellen: bis 12 m Fassadenhöhe kein Zuschlag zum Mindestabstand; als Variante «Höhe bis 12 m» gerechnet, Geschosse = ⌊(12 m − 0.6 m Sockel) ÷ 3 m⌋ (§ 270 Abs. 2, § 271 PBG)
+20. Grenzbau / geschlossene Überbauung: nur wo die Zone es erlaubt (Zonenhinweis), Voraussetzungen Bautiefe 14/20 m, Anbaumöglichkeit, Öffnungen nur mit Zustimmung; nicht gerechnet (§§ 286, 287, 289 PBG, Wortlaut gelesen)
 
 ## 3. Bewusst nicht gerechnet
 - Greifensee Art. 27 Abs. 2 (Fassadenlängen zusammenrechnen bei Gebäudeabstand < 7 m): innerhalb der Parzelle nie erreicht (eigene Bauten ≥ 2 × kleiner Grenzabstand = 8 m); gegenüber Nachbarbauten nicht modelliert.

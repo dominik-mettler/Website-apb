@@ -21,7 +21,7 @@
 | Grosser Grundabstand frei wählbar | Gossau Art. 26, Fällanden Art. 25 | Gossau: Baufeld +16 % (Testparzelle) |
 | Kleinerer Abstand je weggelassenes Geschoss als Variante | Uster Art. 45 Abs. 2 u. a. | z. T. grösste Fläche |
 | Rechtsstand je BZO mit Warnung | §§ 234 f. PBG | Uster/Wetzikon: festgesetzt, nicht in Kraft |
-| Hebel-Panel (19 Hebel mit Status und Paragraph) | PBG/ABV/BZO, siehe `BAURECHT-RECHENKERN.md` | Nachvollziehbarkeit |
+| Hebel-Panel (20 Hebel mit Status und Paragraph) | PBG/ABV/BZO, siehe `BAURECHT-RECHENKERN.md` | Nachvollziehbarkeit |
 | Limitierende Regel je Variante | – | Nachvollziehbarkeit |
 | PDF mit Hebel-Seite, Rechtsstand, PBG/ABV-Quellen | – | Bericht |
 | BZO-Daten 13 Gemeinden korrigiert/erweitert (123 Zonen, inkl. Kernzonen Volketswil, Greifensee, Egg, Wetzikon, Seegräben) | BZO je Gemeinde | siehe `bzo_daten.py` |
