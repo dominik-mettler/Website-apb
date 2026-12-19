@@ -54,6 +54,7 @@ Status: **drin** = in der Zahl schon enthalten · **ja** = zulässig ohne Bewill
 19. Niedriger bauen, enger stellen: bis 12 m Fassadenhöhe kein Zuschlag zum Mindestabstand; als Variante «Höhe bis 12 m» gerechnet, Geschosse = ⌊(12 m − 0.6 m Sockel) ÷ 3 m⌋ (§ 270 Abs. 2, § 271 PBG)
 
 ## 3. Bewusst nicht gerechnet
+- Greifensee Art. 27 Abs. 2 (Fassadenlängen zusammenrechnen bei Gebäudeabstand < 7 m): innerhalb der Parzelle nie erreicht (eigene Bauten ≥ 2 × kleiner Grenzabstand = 8 m); gegenüber Nachbarbauten nicht modelliert.
 - Einordnung/Gestaltung (§ 238 PBG, VB.2022.00508): bleibt ein Ermessensentscheid, nur als Hinweis.
 - Kernzonen: Kernzonenpläne regeln Lage und Höhe parzellenscharf; das Tool zeigt Richtwerte.
 - Lärm, Störfall, Denkmalschutz: nur als Hinweis aus ÖREB/Katastern.

@@ -14,6 +14,8 @@
 | Abstand zwischen eigenen Bauten: grosser + kleiner Abstand statt 2 × kleiner | § 271 PBG («beidseitig nötige Grenzabstände») | Zeilen/Siedlungen nicht mehr zu dicht |
 | Variante «Höhe bis 12 m»: ohne Zuschlag nach § 270 Abs. 2 enger stellen (Seestrasse Z5: 52 % → 62 %) | § 270 Abs. 2, § 271 PBG | Hebel 19 |
 | Gelände aus swissALTI3D: Höhen, mittleres Gefälle, Hanglage-Hinweis (auch im PDF) | § 5 ABV, § 275 Abs. 3 PBG | Hanglage nicht mehr stillschweigend eben |
+| Geplanter Gewässerraum (ohne Vorwirkung) als Näherung, Hinweis Übergangsstreifen 8 m + Sohle | GSchV Übergangsbest. 4.5.2011 Abs. 2, Art. 41c | Beleg in BELEGE.md Abschnitt 8 |
+| Mehrlängenzuschlag zwischen eigenen Bauten nach der zugewandten Fassade, grosse Seite mit eigener Schwelle (z. B. Greifensee 18 m) | § 271 PBG, BZO (Greifensee Art. 27 Abs. 1) | genauer statt pauschal |
 | Strassenabstand 6 m nur ohne Baulinie | § 265 PBG | Baufeld grösser an Strassen mit Baulinie |
 | Wald-/Gewässerabstandslinien, Gewässerraum | §§ 67, 262 PBG; Art. 41c GSchV | Baufeld korrekt beschnitten |
 | Grosser Grundabstand frei wählbar | Gossau Art. 26, Fällanden Art. 25 | Gossau: Baufeld +16 % (Testparzelle) |
