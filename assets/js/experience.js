@@ -92,7 +92,8 @@
     var row = $(".bars-row", wrap), tip = $(".bars-tip", wrap), html = "";
     for (var y = Y0; y <= Y1; y++) {
       var ps = byYear[y] || [], ms = MS[y];
-      html += '<a class="bar' + (ps.length ? "" : " nil") + (ms ? " ms" : "") + '" style="--n:' + ps.length + '" href="chronik.html#j' + y + '" data-y="' + y + '" aria-label="' + y + ": " + (ps.length ? ps.length + " Projekte" : "Chronik") + '"></a>';
+      var en = D.lang === "en", lab = y + ": " + (ps.length ? ps.length + (en ? (ps.length === 1 ? " project" : " projects") : (ps.length === 1 ? " Projekt" : " Projekte")) : (en ? "milestone" : "Meilenstein"));
+      html += ps.length || ms ? '<a class="bar' + (ps.length ? "" : " nil") + (ms ? " ms" : "") + '" style="--n:' + ps.length + '" href="chronik.html#j' + y + '" data-y="' + y + '" aria-label="' + lab + '"></a>' : '<span class="bar nil" data-y="' + y + '"></span>';
     }
     row.innerHTML = html;
     $$(".bar", row).forEach(function (b) {
@@ -179,10 +180,11 @@
     }).join("");
     var digits = $$(".dg > span", yearBox);
     var cntP = $("#c-projects"), cntA = $("#c-age"), mob = $(".mob-year b"), mobBar = $(".mob-year .track i");
+    var TOTAL = 0; for (var t0 = Y0; t0 <= Y1; t0++) TOTAL += (byYear[t0] || []).length;
     function setYear(y) {
       String(y).split("").forEach(function (d, i) { digits[i].style.transform = "translateY(" + (-d * 10) + "%)"; });
       var c = 0; for (var k = Y0; k <= y; k++) c += (byYear[k] || []).length;
-      cntP.textContent = c; cntA.textContent = y - Y0;
+      cntP.innerHTML = c + '<small style="font-size:.5em;opacity:.6">/' + TOTAL + "</small>"; cntA.textContent = y - Y0;
       if (mob) mob.textContent = y;
       if (mobBar) mobBar.style.width = ((y - Y0) / (Y1 - Y0)) * 100 + "%";
       $$("button", scrub).forEach(function (b) { var by = +b.dataset.y; b.classList.toggle("on", by === y); b.classList.toggle("past", by < y && !b.classList.contains("nil")); });
@@ -217,7 +219,17 @@
     SYN.forEach(function (s) { if (s[0].test(st)) out = out.concat(s[1]); });
     return out.map(function (x) { return x.replace(/ä/g, "a").replace(/ö/g, "o").replace(/ü/g, "u"); });
   }
-  function suchTreffer(hay, w) { hay = hay.replace(/ä/g, "a").replace(/ö/g, "o").replace(/ü/g, "u").replace(/é|è/g, "e").replace(/ß/g, "ss"); return suchFormen(w).some(function (f) { return f && hay.indexOf(f) > -1; }); }
+  function dl1(a, b) {
+    if (Math.abs(a.length - b.length) > 1) return false;
+    var i = 0; while (i < a.length && a[i] === b[i]) i++;
+    if (i >= Math.min(a.length, b.length)) return true;
+    return a.slice(i + 1) === b.slice(i + 1) || a.slice(i + 1) === b.slice(i) || a.slice(i) === b.slice(i + 1) || (a[i] === b[i + 1] && a[i + 1] === b[i] && a.slice(i + 2) === b.slice(i + 2));
+  }
+  function unscharf(hay, w) {
+    if (w.length < 5) return false;
+    return hay.split(/[^a-z0-9]+/).some(function (t) { return t.length >= w.length - 1 && (dl1(w, t.slice(0, w.length)) || dl1(w, t.slice(0, w.length + 1)) || dl1(w, t.slice(0, w.length - 1))); });
+  }
+  function suchTreffer(hay, w) { hay = hay.replace(/ä/g, "a").replace(/ö/g, "o").replace(/ü/g, "u").replace(/é|è/g, "e").replace(/ß/g, "ss"); return suchFormen(w).some(function (f) { return f && hay.indexOf(f) > -1; }) || unscharf(hay, suchFormen(w)[0]); }
   var PAGES = [
     ["Schulbau", "Schwerpunkt – alle Schulhäuser und Kindergärten mit Fakten", "schulbau.html", "schule schulhaus schulanlage kindergarten hort bildung lernen school kindergarten education"],
     ["Wohnungsbau", "Schwerpunkt – Mehrfamilienhäuser und Siedlungen", "wohnungsbau.html", "wohnen wohnung mfh mehrfamilienhaus siedlung efh housing apartment residential"],
@@ -293,7 +305,7 @@
       res.innerHTML = html; items = $$(".sx-item", res); sel = 0; mark();
     }
     function mark() { items.forEach(function (it, i) { it.classList.toggle("sel", i === sel); }); if (items[sel]) items[sel].scrollIntoView({ block: "nearest" }); }
-    function open() { last = document.activeElement; box.classList.add("on"); document.body.style.overflow = "hidden"; run(); setTimeout(function () { q.focus(); q.select(); }, 30); }
+    function open() { last = document.activeElement; box.classList.add("on"); document.body.style.overflow = "hidden"; run(); q.focus(); q.select(); requestAnimationFrame(function () { if (document.activeElement !== q) { q.focus(); q.select(); } }); }
     function close() { box.classList.remove("on"); document.body.style.overflow = ""; if (last && last.focus) last.focus(); }
     btns.forEach(function (b) { b.addEventListener("click", open); });
     $(".sx-close", box).addEventListener("click", close);

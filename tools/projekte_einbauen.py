@@ -132,6 +132,7 @@ for pid, d in DATEN.items():
     if 'team' in d: p['team'] = [list(x) for x in d['team']]
     if 'status' in d: p['status'] = d['status']
     if 'sub' in d: p['sub'] = d['sub']
+    if 'name' in d: p['name'] = d['name']
     if 'areal' in d: p['areal'] = d['areal']   # gleiche Arealentwicklung -> gegenseitig verlinkt
     if 'zeitachse' in d: p['tlYear'] = d['zeitachse']   # nur Einordnung in der Zeitachse, nicht auf der Projektseite
     if 'kurz' in d: p['text'] = d['kurz']
@@ -205,6 +206,16 @@ for p in D['projects']:                   # Versionskennung, wenn die Bildliste 
                 fp = os.path.join(R, st + suf)
                 if os.path.exists(fp): _x.update(str(os.path.getsize(fp)).encode() + open(fp, 'rb').read(4096))
         p['fv'] = _x.hexdigest()[:8]
+for p in D['projects']:                   # Titelbild im Hochformat-Ausschnitt fürs Handy (01-m.webp, Mitte, 3:4)
+    if p.get('files'): continue
+    b = os.path.join(R, (p.get('base') or 'assets/img/projects/%s/' % p['id']).replace('../', ''))
+    q, z = os.path.join(b, '01.jpg'), os.path.join(b, '01-m.webp')
+    if not os.path.exists(q): q = os.path.join(b, '01.webp')
+    if not os.path.exists(q): continue
+    if not os.path.exists(z) or os.path.getmtime(z) < os.path.getmtime(q):
+        im = Image.open(q).convert('RGB'); w, h = im.size; cw = min(w, round(h * .75)); x = (w - cw) // 2
+        im = im.crop((x, 0, x + cw, h)); im.thumbnail((800, 1067), Image.LANCZOS); im.save(z, 'WEBP', quality=76, method=6)
+    p['mv'] = 1
 
 # 6: Merkmale
 def mio(p):
@@ -279,9 +290,15 @@ TRENN = ['drin-genden', 'Aussen-hülle', 'über-hohen', 'wel-ches', 'unter-strei
          'hochrecht-eckigen', 'grundle-gend', 'be-stückt', 'Strassen-fassade', 'Photovoltaikan-lage', 'Naturschutzge-biet',
          'Morä-nenwalls', 'Massiv-bau', 'Lochble-che', 'Lehrer-zimmers', 'Fassa-denkonstruktion', 'Far-bimpulse',
          'Beleuchtungsstär-ke', 'Bau-körper', 'Bastel-raum', 'Aluminiumpa-neel']
+FIX = [('Pfäiffikon', 'Pfäffikon'), ('Planerwahl. 1. Rang', 'Planerwahl 1. Rang'), ('St.Katharina', 'St. Katharina'),
+       ('Pirmin Jung Ing. für', 'Pirmin Jung Ingenieure für'), ('PIRMIN JUNG Ingenieure', 'Pirmin Jung Ingenieure')]
 def _ent(o):
     if isinstance(o, str):
         for w in TRENN: o = o.replace(w, w.replace('-', ''))
+        for a, b in FIX: o = o.replace(a, b)
+        o = re.sub(r'Mio\. Fr(?![.\w])', 'Mio. Fr.', o)
+        o = re.sub(r'BKP (\d)-(\d)', r'BKP \1–\2', o)
+        o = re.sub(r'(?<![A-Za-z])m([23])(?![\w])', lambda m: 'm²' if m.group(1) == '2' else 'm³', o)
         return o
     if isinstance(o, list): return [_ent(x) for x in o]
     if isinstance(o, dict): return {k: _ent(v) for k, v in o.items()}

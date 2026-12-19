@@ -108,13 +108,19 @@ def projektseite(lang, p, vorlage):
         brotkrumen(lang, [(b['index.html'], abs_url(lang, 'index.html')), (b['projekte.html'], abs_url(lang, 'projekte.html')), (p['name'], abs_url(lang, fn))]),
         werk, {'@type': 'Organization', '@id': ORG, 'name': 'apb architekten ag', 'url': BASE}]}
     doc = doc.replace('</head>', jsonld(ld) + '\n</head>', 1)
+    pre, v = ('' if de else '../'), ('?v=' + p['fv'] if p.get('fv') else '')
+    if p.get('files'): hb = '<link rel="preload" as="image" href="%s" fetchpriority="high">' % E(pre + p['files'][0].replace('../', '') + '.jpg' + v)
+    else:
+        hb = pre + (p.get('base') or 'assets/img/projects/%s/' % p['id']).replace('../', '')
+        hb = ('<link rel="preload" as="image" href="%s01-m.webp%s" media="(max-aspect-ratio: 3/4)" fetchpriority="high"><link rel="preload" as="image" href="%s01.webp%s" media="(min-aspect-ratio: 3/4)" fetchpriority="high">' % (hb, v, hb, v)) if p.get('mv') else '<link rel="preload" as="image" href="%s01.webp%s" fetchpriority="high">' % (hb, v)
+    doc = doc.replace('</head>', hb + '</head>', 1)
     # Vorab gerenderter Inhalt (wird von JavaScript durch die volle Ansicht ersetzt; Inhalt identisch)
     L = (lambda d, e: d if de else e)
     teile = ['<article class="seo-pre"><div class="wrap page-hero">',
              '<nav aria-label="%s"><a href="index.html">%s</a> / <a href="projekte.html">%s</a></nav>' % (L('Brotkrumen', 'Breadcrumb'), E(b['index.html']), E(b['projekte.html'])),
              '<p class="eyebrow">%s %s · %s</p>' % (L('Projekt', 'Project'), E(p['nr']), E(' · '.join(cat.get(c, c) for c in p['cats']))),
              '<h1>%s <span>%s</span></h1>' % (E(p['name']), E(p['ort'])), '<p class="lead">%s</p>' % E(p.get('sub', '')), '<p>%s</p>' % E(text),
-             '<img src="%s" alt="%s" width="800" height="533" loading="lazy">' % (E(bild(p, 1, False).replace(BASE, ('../' if not de else ''))), E(p['name'] + ', ' + p['ort'])),
+             '<img src="%s" alt="%s" width="800" height="533" loading="lazy">' % (E(bild(p, 1, False).replace(BASE, ('../' if not de else '')) + ('?v=' + p['fv'] if p.get('fv') else '')), E(p['name'] + ', ' + p['ort'])),
              '<dl>' + ''.join('<dt>%s</dt><dd>%s</dd>' % (E(a), re.sub(r'(\d )m([23])\b', lambda m: m.group(1) + 'm' + ('²' if m.group(2) == '2' else '³'), E(v))) for a, v in p['facts']) + '</dl>',
              ('<ul>' + ''.join('<li><a href="%s">%s</a></li>' % (E(u), E(t)) for t, u in p['quellen']) + '</ul>') if p.get('quellen') else '']
     for t, x in p.get('desc') or []:
@@ -291,5 +297,11 @@ for lang in ('de', 'en'):
         if r and lang == 'de': themen.append(r)
     schwerpunkte_einfuegen(lang)
 llms_txt(themen)
+ALT = {'261-swn': 'projekt-261-schulanlage-wueeri-uster.html', '261-10-swn': 'projekt-261-10-schulanlage-wueeri-uster.html'}
+for _lang, _d in (('de', R), ('en', os.path.join(R, 'en'))):
+    _u = {p['id']: p['url'] for p in DATEN[_lang]['projects']}
+    for _id, _alt in ALT.items():
+        if _u.get(_id) and _u[_id] != _alt:
+            open(os.path.join(_d, _alt), 'w').write(f'<!doctype html><html><head><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="{_u[_id]}"><meta http-equiv="refresh" content="0; url={_u[_id]}"><title>Weiterleitung</title></head><body><a href="{_u[_id]}">{_u[_id]}</a></body></html>\n')
 sitemap([(f, prio[f]) for f in SEITEN] + [(t['fn'], '0.8') for t in themen] + [(p['url'], '0.7' if p.get('sel') else '0.6') for p in DATEN['de']['projects']])
 print('SEO:', len(DATEN['de']['projects']), 'Projektseiten je Sprache, sitemap.xml mit', 2 * (len(SEITEN) + len(DATEN['de']['projects'])), 'Adressen, Basis', BASE)

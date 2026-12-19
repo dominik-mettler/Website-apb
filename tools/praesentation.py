@@ -87,7 +87,7 @@ PRAES = f'''
     <div class="section-head"><div><span class="eyebrow rv">Gemessen</span><h2 class="h1" data-split style="margin-top:18px">Die Fakten.</h2></div>
       <p class="muted rv" style="max-width:26em">Messung am 17.11.2026 mit Chromium, Startseite nach vollständigem Laden.</p></div>
     <div class="pr-table rv" role="table" aria-label="Vergleich bisher und neu">
-      <div class="pr-row pr-h" role="row"><span role="columnheader"></span><span role="columnheader">Bisher</span><span role="columnheader">Neu</span></div>
+      <div class="pr-row pr-h" role="row"><span role="columnheader"><span class="sr-only">Kennzahl</span></span><span role="columnheader">Bisher</span><span role="columnheader">Neu</span></div>
       <div class="pr-row" role="row"><span role="rowheader">Anfragen an Server · Desktop</span><span role="cell">32</span><span role="cell" class="good">17</span></div>
       <div class="pr-row" role="row"><span role="rowheader">Datenmenge · Desktop</span><span role="cell">1’022 kB</span><span role="cell" class="good">861 kB</span></div>
       <div class="pr-row" role="row"><span role="rowheader">Datenmenge · Handy</span><span role="cell">892 kB</span><span role="cell" class="good">620 kB</span></div>
