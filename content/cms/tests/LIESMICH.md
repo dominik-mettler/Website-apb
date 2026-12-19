@@ -4,8 +4,11 @@ Vorher bauen (Befehl aus CLAUDE.md) und `python3 -m http.server 8765` im Reposit
 
 - `node content/cms/tests/test.js` – Entwurf, Bilder überleben Neuladen, Prüfung, Nachführen
 - `node content/cms/tests/test2.js` – Aktuell, Stellen, Lehrstelle
+- `node content/cms/tests/entest.js` – Englisch Feld für Feld (Vorschlag / von Hand / Deutsch geändert), Zusammenführen
 - `node content/cms/tests/pubtest.js <klon>` – Veröffentlichen gegen eine Nachbildung der GitHub-API (`ghmock.js`)
   auf einem lokalen Klon mit Branch `claude/cms-test`; prüft u. a., dass fremde Änderungen erhalten bleiben.
   Klon anlegen: `git clone --shared --no-checkout . /tmp/klon && git -C /tmp/klon branch claude/cms-test origin/claude/apb-website-redesign-jmiwyv`
 
 Es wird nie auf den Live-Branch geschrieben.
+
+Vor jedem Lauf der Veröffentlichen-Tests den Test-Branch im Klon zurücksetzen: `git -C /tmp/klon branch -f claude/cms-test origin/claude/apb-website-redesign-jmiwyv`.

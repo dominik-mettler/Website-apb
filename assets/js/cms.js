@@ -72,9 +72,9 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
         if (J(z[id]) === J(a[id])) { if (n[id] === undefined) delete z[id]; else z[id] = clone(n[id]); return; }
         if (J(n[id]) === J(a[id])) return;
         if (z[id] === undefined || n[id] === undefined) { konflikt.push({ pfad: [g, id], fremd: n[id] === undefined ? null : clone(n[id]) }); return; }
-        var en = objekt((a[id] || {}).en, n[id].en, z[id].en, [], Object.keys(Object.assign({}, n[id].en, z[id].en)));   // Englisch: eigene Korrekturen gehen vor, neue Übersetzungen dazu
+        var en = enMischen((a[id] || {}).en, n[id].en, z[id].en);
         z[id] = objekt(a[id], n[id], z[id], [g, id], ["en", "_desc_orig"]);
-        if (Object.keys(en).length) z[id].en = en;
+        if (en) z[id].en = en; else delete z[id].en;
       });
     });
     function liste(a, n, z, g) {   // Listen mit id (Meldungen, Stellen)
@@ -97,7 +97,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
         lehre: drei(sa.lehre, sn.lehre, sz.lehre, function () { konflikt.push({ pfad: ["lehre"], fremd: clone(sn.lehre || null) }); }) };
       if (!ziel.stellen.lehre) delete ziel.stellen.lehre;
     }
-    ["startseite", "seiten", "en_texte"].forEach(function (g) { ziel[g] = objekt(alt[g], neu[g], ziel[g], [g], g === "en_texte" ? Object.keys(Object.assign({}, neu[g], ziel[g])) : null); });
+    ["startseite", "seiten", "en_texte", "en_hand"].forEach(function (g) { ziel[g] = objekt(alt[g], neu[g], ziel[g], [g], /^en_/.test(g) ? Object.keys(Object.assign({}, neu[g], ziel[g])) : null); if (/^en_/.test(g) && !Object.keys(ziel[g]).length && !neu[g]) delete ziel[g]; });
     return konflikt;
   }
   var KONF = (function () { try { return JSON.parse(localStorage.getItem("apb-cms-konflikte") || "[]"); } catch (e) { return []; } })();
@@ -314,7 +314,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
       sek("Nachweise (Links auf fremde Quellen)", '<p class="cms-hilfe">Z. B. Projektseite der Gemeinde, Wettbewerbsbericht, Presseartikel. Nur https-Adressen.</p><ul class="cms-zeilen" data-liste="quellen"></ul><button type="button" class="cms-btn ghost" data-plus="quellen">+ Quelle</button>') +
       sek("Standort", '<div class="cms-grid">' + feld("Adresse suchen", '<div class="cms-reihe"><input class="cms-in" data-geo-q placeholder="Strasse Nr, Ort" value="' + esc((wert(id, "facts") || []).filter(function (f) { return f[0] === "Adresse"; }).map(function (f) { return f[1]; })[0] || "") + '"><button type="button" class="cms-btn ghost" data-geo-such>Suchen</button></div><ul class="cms-geo-tr"></ul>', 2) +
         feld("Koordinaten", '<span class="cms-geo">' + (geo ? geo[0].toFixed(5) + ", " + geo[1].toFixed(5) : "noch keine") + "</span>", 2) + "</div>") +
-      sek("Englisch", enHTML(id, en));
+      sek("Englisch", '<div class="cms-en-box">' + enHTML(id, en) + "</div>");
     // Grunddaten
     $$("[data-k]", box).forEach(function (inp) {
       inp.addEventListener("change", function () {
@@ -326,7 +326,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
       });
     });
     $$(".cms-chip", box).forEach(function (b) { b.addEventListener("click", function () { var c = (wert(id, "cats") || []).slice(), i = c.indexOf(b.dataset.cat); if (i > -1) c.splice(i, 1); else c.push(b.dataset.cat); setze(id, "cats", c); b.setAttribute("aria-pressed", i < 0); }); });
-    $$("[data-en]", box).forEach(function (inp) { inp.addEventListener("change", function () { var e = clone(wert(id, "en") || {}); e[inp.dataset.en] = inp.value; e._bearbeitet = true; setze(id, "en", e); }); });
+    projektEnBinden(id, box);
     var vw = $("[data-verwerfen]", box); if (vw) vw.addEventListener("click", function () {
       if (!confirm("Alle nicht veröffentlichten Änderungen an diesem Projekt verwerfen?")) return;
       var pub = (PUB.projekte || {})[id], pubN = (PUB.neu || {})[id];
@@ -346,29 +346,60 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
   }
   // Englisch: wird beim Veröffentlichen automatisch übersetzt (tools/cms_uebersetzen.py) und hier zur Kontrolle gezeigt
   function enHTML(id, en) {
-    var q = en._quelle || {}, zeilen = [];
+    var q = en._quelle || {}, hand = en._hand || {}, zeilen = [];
     function z(schl, de, gross) {
-      var neu = !en[schl] || q[schl] !== de;
-      zeilen.push('<div class="cms-en-z"><small>' + esc(de) + '</small>' + (neu ? '<span class="cms-en-offen">' + (en[schl] ? "Deutsch geändert – wird beim Veröffentlichen neu übersetzt" : "wird beim Veröffentlichen übersetzt") + "</span>" :
-        (gross ? '<textarea class="cms-in" rows="3" data-en="' + schl + '">' + esc(en[schl]) + "</textarea>" : '<input class="cms-in" data-en="' + schl + '" value="' + esc(en[schl]) + '">')) + "</div>");
+      var h = hand[schl] === true, v = en[schl] || "", alt = v && q[schl] !== de, st;
+      if (h && alt) st = '<span class="cms-en-st warn">Deutsch geändert – Englisch prüfen</span><span class="cms-mini"><button type="button" data-en-ok="' + esc(schl) + '" data-de="' + esc(de) + '">Englisch ist so richtig</button><button type="button" data-en-neu="' + esc(schl) + '">Neu übersetzen lassen</button></span>';
+      else if (h) st = '<span class="cms-en-st hand">von Hand</span><span class="cms-mini"><button type="button" data-en-neu="' + esc(schl) + '">Neu übersetzen lassen</button></span>';
+      else if (!v || alt) st = '<span class="cms-en-st offen">' + (v ? "Deutsch geändert – wird beim Veröffentlichen neu übersetzt" : "wird beim Veröffentlichen übersetzt") + "</span>";
+      else st = '<span class="cms-en-st auto">Vorschlag (automatisch)</span>';
+      var attr = ' class="cms-in" data-en="' + esc(schl) + '" data-de="' + esc(de) + '" aria-label="Englisch für: ' + esc(de.slice(0, 60)) + '" placeholder="' + (v ? "" : "leer lassen = automatisch übersetzen") + '"';
+      zeilen.push('<div class="cms-en-z"><small>' + esc(de) + "</small>" + (gross ? "<textarea" + attr + ' rows="3">' + esc(v) + "</textarea>" : "<input" + attr + ' value="' + esc(v) + '">') + '<div class="cms-en-info">' + st + "</div></div>");
     }
-    var o = ov(id), bez = { name: "Name", sub: "Untertitel", text: "Kurztext" };
+    var o = ov(id);
     ["name", "sub", "text"].forEach(function (f) { if (f in o && o[f]) z(f, o[f], f === "text"); });
-    // Listen: nur Einträge mit maschineller Übersetzung zeigen – alles andere hat schon geprüftes Englisch
-    function zl(schl, de, gross) { if (de && en[schl]) z(schl, de, gross); }
-    (o.desc || []).forEach(function (d, k) { zl("desc." + k + ".0", d[0]); zl("desc." + k + ".1", d[1], true); });
+    // Listen: nur Einträge, die übersetzt werden oder schon eine CMS-Übersetzung haben – alles andere hat geprüftes Englisch
+    var orig = {}; (o._desc_orig || []).forEach(function (d) { d.forEach(function (t) { if (t) orig[t] = 1; }); });
+    function zl(schl, de, gross, neu) { if (de && (en[schl] || hand[schl] != null || neu)) z(schl, de, gross); }
+    (o.desc || []).forEach(function (d, k) { zl("desc." + k + ".0", d[0], false, !orig[d[0]]); zl("desc." + k + ".1", d[1], true, !orig[d[1]]); });
     (o.facts || []).forEach(function (d, k) { zl("facts." + k + ".0", d[0]); zl("facts." + k + ".1", d[1]); });
     (o.bilder || []).forEach(function (b, k) { zl("cap." + k, b.cap); });
-    void bez;
-    return '<p class="cms-hilfe">Englisch entsteht automatisch beim Veröffentlichen (DeepL mit eurem Glossar) und erscheint danach hier. Wenn etwas komisch klingt: hier korrigieren und nochmals veröffentlichen – die Korrektur bleibt, bis sich der deutsche Text ändert. Texte, die nicht im CMS geändert wurden, haben schon ihre geprüfte Übersetzung.</p>' +
+    return '<p class="cms-hilfe">Englisch entsteht beim Veröffentlichen automatisch (DeepL mit eurem Glossar) und ist als «Vorschlag» markiert. Sie können jeden Vorschlag überschreiben – dann gilt «von Hand», und die automatische Übersetzung ersetzt ihn nie. Ändern Sie später den deutschen Text, werden Sie hier gebeten, das Englisch zu prüfen. Texte, die nicht im CMS geändert wurden, haben schon ihre geprüfte Übersetzung.</p>' +
       (zeilen.length ? '<div class="cms-en">' + zeilen.join("") + "</div>" : '<p class="cms-hilfe">Noch keine im CMS geänderten Texte.</p>');
   }
-  // Englisch, das der Server inzwischen erzeugt hat, in den Entwurf übernehmen (ausser es wurde hier von Hand bearbeitet)
+  function projektEnBinden(id, box) {
+    $$("[data-en]", box).forEach(function (inp) { inp.addEventListener("change", function () {
+      var e = clone(wert(id, "en") || {}), k = inp.dataset.en, v = inp.value.trim(); e._hand = e._hand || {}; e._quelle = e._quelle || {};
+      if (v) { e[k] = v; e._hand[k] = true; e._quelle[k] = inp.dataset.de; } else { delete e[k]; delete e._quelle[k]; e._hand[k] = false; }
+      setze(id, "en", e); enNeu(id, box);
+    }); });
+    $$("[data-en-ok]", box).forEach(function (b) { b.addEventListener("click", function () { var e = clone(wert(id, "en")); e._quelle[b.dataset.enOk] = b.dataset.de; setze(id, "en", e); enNeu(id, box); }); });
+    $$("[data-en-neu]", box).forEach(function (b) { b.addEventListener("click", function () { var e = clone(wert(id, "en")), k = b.dataset.enNeu; delete e[k]; delete e._quelle[k]; e._hand = e._hand || {}; e._hand[k] = false; setze(id, "en", e); enNeu(id, box); }); });
+  }
+  function deVon(id, k) { var t = k.split("."), v = wert(id, t[0] === "cap" ? "bilder" : t[0]); if (t[0] === "cap") return ((v || [])[+t[1]] || {}).cap; if (t.length === 1) return v; return ((v || [])[+t[1]] || [])[+t[2]]; }
+  function enNeu(id, box) { var b = $(".cms-en-box", box); if (!b) return; b.innerHTML = enHTML(id, wert(id, "en") || {}); projektEnBinden(id, box); }
+  // Englisch zusammenführen (a = gemeinsame Basis, s = neuerer Stand, t = eigener Entwurf): eigene Änderungen seit der Basis an
+  // von Hand Übersetztem gewinnen, sonst gilt der neuere Stand mit den automatischen Übersetzungen.
+  function enMischen(a, s, t) {
+    if (!t) return s ? clone(s) : null;
+    a = a || {}; var r = clone(s || {}), th = t._hand || {};
+    if (t._bearbeitet && !t._hand) Object.keys(t).forEach(function (k) { if (k[0] !== "_" && t[k] !== r[k]) th[k] = true; });
+    function zst(x, k) { return JSON.stringify([x[k], (x._quelle || {})[k], (x._hand || {})[k]]); }
+    r._quelle = r._quelle || {}; r._hand = Object.assign({}, r._hand);
+    Object.keys(th).forEach(function (k) {
+      if (zst(t, k) === zst(a, k)) return;
+      r._hand[k] = th[k];
+      if (th[k]) { r[k] = t[k]; r._quelle[k] = (t._quelle || {})[k]; } else { delete r[k]; delete r._quelle[k]; }
+    });
+    if (!Object.keys(r._hand).length) delete r._hand;
+    delete r._bearbeitet;
+    return r;
+  }
   function enUebernehmen(quelle, ziel) {
     ["projekte", "neu"].forEach(function (g) {
       Object.keys((quelle || {})[g] || {}).forEach(function (id) {
         var s = quelle[g][id].en, t = (ziel[g] || {})[id]; if (!s || !t) return;
-        if (!t.en || !t.en._bearbeitet) t.en = clone(s);
+        t.en = enMischen(s, s, t.en);
       });
     });
   }
@@ -712,18 +743,25 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
   /* ---------- Englisch für Meldungen und Stellen ---------- */
   var STD_TEXTE = (function () { var t = {}; (STD.aktuell || []).forEach(function (n) { t[n.titel] = t[n.text] = t[n.linktext] = 1; }); (STD.stellen || []).forEach(function (j) { [j.label, j.titel, j.pensum].concat(j.abschnitte).forEach(function (x) { t[x] = 1; }); }); return t; })();
   function enListe(texte) {
-    var et = DRAFT.en_texte || {}, z = [];
+    var et = DRAFT.en_texte || {}, eh = DRAFT.en_hand || {}, z = [];
     texte.filter(function (t) { return t && /[A-Za-zÄÖÜäöü]{3,}/.test(t); }).forEach(function (t) {
       t = t.replace(/\s+/g, " ").trim(); if (ARTEN.indexOf(t) > -1) return;
-      if (et[t] != null) z.push('<div class="cms-en-z"><small>' + esc(t) + "</small>" + (t.length > 90 ? '<textarea class="cms-in" rows="3" data-ent="' + esc(t) + '">' + esc(et[t]) + "</textarea>" : '<input class="cms-in" data-ent="' + esc(t) + '" value="' + esc(et[t]) + '">') + "</div>");
-      else if (!STD_TEXTE[t]) z.push('<div class="cms-en-z"><small>' + esc(t) + '</small><span class="cms-en-offen">wird beim Veröffentlichen übersetzt</span></div>');
+      if (et[t] == null && STD_TEXTE[t]) return;
+      var attr = ' class="cms-in" data-ent="' + esc(t) + '" aria-label="Englisch für: ' + esc(t.slice(0, 60)) + '" placeholder="leer lassen = automatisch übersetzen"',
+        st = et[t] == null ? '<span class="cms-en-st offen">wird beim Veröffentlichen übersetzt</span>' : eh[t] ? '<span class="cms-en-st hand">von Hand</span>' : '<span class="cms-en-st auto">Vorschlag (automatisch)</span>';
+      z.push('<div class="cms-en-z"><small>' + esc(t) + "</small>" + (t.length > 90 ? "<textarea" + attr + ' rows="3">' + esc(et[t] || "") + "</textarea>" : "<input" + attr + ' value="' + esc(et[t] || "") + '">') + '<div class="cms-en-info">' + st + "</div></div>");
     });
-    return '<p class="cms-hilfe">Englisch entsteht beim Veröffentlichen automatisch und erscheint danach hier zum Korrigieren. Unveränderte Texte haben schon ihre geprüfte Übersetzung.</p>' +
+    return '<p class="cms-hilfe">Englisch entsteht beim Veröffentlichen automatisch und ist als «Vorschlag» markiert. Überschreiben Sie einen Vorschlag, gilt «von Hand» – die automatische Übersetzung ersetzt ihn nie. Feld leeren = wieder automatisch übersetzen. Unveränderte Texte haben schon ihre geprüfte Übersetzung.</p>' +
       (z.length ? '<div class="cms-en">' + z.join("") + "</div>" : '<p class="cms-hilfe">Keine neuen Texte.</p>');
   }
   function aktEn(n) { return enListe([n.titel, n.text, n.linktext]); }
   function enFelder(box) {
-    $$("[data-ent]", box).forEach(function (inp) { inp.addEventListener("change", function () { DRAFT.en_texte = Object.assign({}, DRAFT.en_texte); DRAFT.en_texte[inp.dataset.ent] = inp.value; speichern(); }); });
+    $$("[data-ent]", box).forEach(function (inp) { inp.addEventListener("change", function () {
+      var t = inp.dataset.ent, v = inp.value.trim(), et = DRAFT.en_texte = Object.assign({}, DRAFT.en_texte), eh = DRAFT.en_hand = Object.assign({}, DRAFT.en_hand);
+      if (v) { et[t] = v; eh[t] = true; } else { delete et[t]; delete eh[t]; }
+      if (!Object.keys(eh).length) delete DRAFT.en_hand;
+      speichern(); var info = inp.parentNode.querySelector(".cms-en-info"); if (info) info.innerHTML = v ? '<span class="cms-en-st hand">von Hand</span>' : '<span class="cms-en-st offen">wird beim Veröffentlichen übersetzt</span>';
+    }); });
   }
 
   /* ================= Stellen ================= */
@@ -819,6 +857,8 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
       if (fa.some(function (z) { return !!z[0] !== !!z[1]; })) f("hinweis", id, "Fakten-Zeile ohne Bezeichnung oder Wert – wird weggelassen.");
       if (de.some(function (z) { return z[0] && !z[1]; })) f("hinweis", id, "Beschrieb-Abschnitt ohne Text – wird weggelassen.");
       if ((wert(id, "quellen") || []).some(function (z) { return z[1] && !/^https:\/\//.test(z[1]); })) f("hinweis", id, "Nachweis ohne https-Adresse – wird weggelassen.");
+      var en = wert(id, "en") || {}, eq = en._quelle || {};
+      if (Object.keys(en._hand || {}).some(function (k) { var d = deVon(id, k); return en._hand[k] === true && d && eq[k] !== d; })) f("hinweis", id, "Englisch prüfen: Der deutsche Text wurde geändert, die englische Übersetzung von Hand noch nicht (unter «Englisch»).");
     });
     var st = DRAFT.startseite || {};
     [["hero", "Startbilder", HERO_STD], ["leiste", "Projektauswahl-Leiste", LEISTE_STD]].forEach(function (x) {

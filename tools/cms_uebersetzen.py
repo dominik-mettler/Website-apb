@@ -68,9 +68,9 @@ def main():
     auftraege = []   # (eintrag, feld, index, deutsch)
     for gruppe in ('projekte', 'neu'):
         for pid, c in (cms.get(gruppe) or {}).items():
-            en = c.setdefault('en', {}); q = en.setdefault('_quelle', {})
-            def braucht(schluessel, de):
-                return bool(de) and (not en.get(schluessel) or q.get(schluessel) != de)
+            en = c.setdefault('en', {}); q = en.setdefault('_quelle', {}); hand = en.get('_hand') or {}
+            def braucht(schluessel, de, en=en, q=q, hand=hand):   # von Hand Übersetztes nie ersetzen
+                return bool(de) and hand.get(schluessel) is not True and (hand.get(schluessel) is False or not en.get(schluessel) or q.get(schluessel) != de)
             for f in FELDER:
                 if f in c and braucht(f, c[f]): auftraege.append((en, f, None, c[f]))
             orig = {t for z in (c.get('_desc_orig') or []) for t in z if t}   # unveränderte Abschnitte haben schon geprüftes Englisch
@@ -94,6 +94,11 @@ def main():
     noetig = [t for t in dict.fromkeys(CI.texte_de(cms)) if t not in bekannt]
     alt = set(et) - set(noetig)
     for t in alt: et.pop(t)
+    eh = {t: v for t, v in (cms.get('en_hand') or {}).items() if v is True and et.get(t)}
+    if eh != (cms.get('en_hand') or {}):
+        alt = alt or {True}
+        if eh: cms['en_hand'] = eh
+        else: cms.pop('en_hand', None)
     for t in noetig:
         if not et.get(t): auftraege.append((et, t, None, t))
     if et or alt: cms['en_texte'] = et
@@ -112,7 +117,11 @@ def main():
             except Exception: pass
     for (en, s, _, de), t in zip(auftraege, ergebnis):
         en[s] = t
-        if en is not et: en['_quelle'][s] = de
+        if en is not et:
+            en['_quelle'][s] = de
+            if '_hand' in en:
+                en['_hand'].pop(s, None)
+                if not en['_hand']: del en['_hand']
     json.dump(cms, open(PFAD, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('Englisch: %d Texte übersetzt' % len(auftraege)); print('geändert')
 
