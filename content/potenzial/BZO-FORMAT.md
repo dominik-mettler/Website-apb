@@ -48,6 +48,7 @@ Für alle, die Gemeinden erfassen (z. B. `assets/data/bzo-zh-neu.json`). Gleiche
 |---|---|---|
 | `artikel` | Text | **Pflicht** |
 | `az` · `bmz` · `uez` | Anteil · m³/m² · Anteil | genau eine Dichteziffer, sonst `gf_modus: "baufeld"` |
+| `az_plz` | Objekt PLZ → Anteil | optional: abweichende AZ je Ortsteil, gewählt nach der PLZ der gesuchten Adresse (z. B. Volketswil KII `{"8604": 0.60}`); `az` ist dann der vorsichtige Wert ohne PLZ |
 | `gfz_gruen` | Anteil | Grünflächenziffer min. |
 | `vg`, `dg`, `attika`, `ug` | Anzahl | max. Voll-, Dach-, Attika-, anrechenbare Untergeschosse |
 | `fh`, `fh_giebel`, `fh_attika`, `fh_flach` | m | Fassadenhöhe trauf-/giebelseitig, mit Attika, bei Flachdach |

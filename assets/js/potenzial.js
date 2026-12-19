@@ -1803,6 +1803,9 @@
       return Promise.all([oereb(p.egris_egrid), bzo()]);
     }).then(function (r) {
       var a = auswerten(r[0], r[1]); aktuell = a; meldung("");
+      var plz = (String(treffer.label || "").match(/\b(8\d{3})\b/) || [])[1];   // Ortsteil-Werte der BZO (z. B. Volketswil KII: AZ nach Ortsteil)
+      function nachPlz(zz) { return plz && zz && zz.az_plz && zz.az_plz[plz] != null ? Object.assign({}, zz, { az: zz.az_plz[plz] }) : zz; }
+      a.zone = nachPlz(a.zone); (a.teilzonen || []).forEach(function (tz) { tz.zone = nachPlz(tz.zone); }); a.plz = plz;
       a.k = kennwerte(a); render(a, a.k);
     }).catch(function (e) {
       meldung(t("Für diesen Ort konnte kein ÖREB-Auszug geladen werden (nur Kanton Zürich). ", "No PLR extract for this location (Canton of Zurich only). ") + "(" + e.message + ")", true);

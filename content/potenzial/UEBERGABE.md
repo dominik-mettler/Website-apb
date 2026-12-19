@@ -16,6 +16,8 @@
 | Gelände aus swissALTI3D: Höhen, mittleres Gefälle, Hanglage-Hinweis (auch im PDF) | § 5 ABV, § 275 Abs. 3 PBG | Hanglage nicht mehr stillschweigend eben |
 | Geplanter Gewässerraum (ohne Vorwirkung) als Näherung, Hinweis Übergangsstreifen 8 m + Sohle | GSchV Übergangsbest. 4.5.2011 Abs. 2, Art. 41c | Beleg in BELEGE.md Abschnitt 8 |
 | Mehrlängenzuschlag zwischen eigenen Bauten nach der zugewandten Fassade, grosse Seite mit eigener Schwelle (z. B. Greifensee 18 m) | § 271 PBG, BZO (Greifensee Art. 27 Abs. 1) | genauer statt pauschal |
+| Volketswil KII: AZ nach Ortsteil über die PLZ (neues Feld `az_plz`) | BZO Volketswil Art. 12 Abs. 1 | 60 % statt pauschal 50 % in Volketswil/Hegnau |
+| Hebel Grenzbau / geschlossene Überbauung; Ampel für Leitungen, Naturgefahren, Denkmal | §§ 286, 287, 289 PBG | Hinweise |
 | Strassenabstand 6 m nur ohne Baulinie | § 265 PBG | Baufeld grösser an Strassen mit Baulinie |
 | Wald-/Gewässerabstandslinien, Gewässerraum | §§ 67, 262 PBG; Art. 41c GSchV | Baufeld korrekt beschnitten |
 | Grosser Grundabstand frei wählbar | Gossau Art. 26, Fällanden Art. 25 | Gossau: Baufeld +16 % (Testparzelle) |
@@ -33,7 +35,7 @@
 4. **Gossau Art. 26:** Darf der grosse Abstand zur Strasse gelegt werden, sodass dort nur der Strassenabstand gilt – bestätigt das Bauamt diese Lesart?
 5. **Waldabstands-/Gewässerabstandslinien:** Das Werkzeug nimmt den kleineren Parzellenteil als verbotene Seite. Gibt es Fälle, in denen das falsch ist?
 6. **§ 270 Abs. 2 PBG bei hohen Bauten:** Wächst der Mindestabstand ab 12 m Höhe auch dort, wo die BZO einen eigenen Grundabstand festlegt (z. B. W4 Uster, 5 m), und zählt die Attika mit?
-7. **Volketswil Kernzone II:** AZ 60 % (Volketswil/Hegnau) oder 50 % (Gutenswil). Das Werkzeug rechnet 50 %.
+7. **Volketswil Kernzone II:** erledigt – Art. 12 Abs. 1 gelesen (Volketswil/Hegnau 60 %, Gutenswil 50 %). Das Werkzeug wählt nach PLZ (8604 → 60 %, 8605 → 50 %, ohne PLZ 50 %). Offen nur: Gibt es Adressen mit PLZ 8604 auf Gutenswiler Gebiet?
 8. **Untergeschoss am Hang:** Wann gilt ein Hanggeschoss als UG (§ 275 Abs. 3 PBG) – Erfahrungswerte aus Projekten?
 9. **Gebäudeabstand zwischen eigenen Bauten (§ 271 PBG):** Das Werkzeug rechnet grossen + kleinen Abstand (Hauptseite gegen Rückseite) und ab 12 m Höhe hinter der 20-m-Zone mindestens den Abstand nach § 270 Abs. 2 je Seite. Entspricht das der Praxis bei Arealüberbauungen und Siedlungen?
 

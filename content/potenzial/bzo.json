@@ -686,6 +686,9 @@
    },
    "KII": {
     "az": 0.5,
+    "az_plz": {
+     "8604": 0.6
+    },
     "vg": 2,
     "dg": 2,
     "ug": 1,
@@ -704,7 +707,7 @@
     ],
     "mlz_max": 5,
     "ug_wohnen": "Art. 5 Abs. 2: anrechenbares Untergeschoss nur gewerblich",
-    "hinweis": "Kernzone II (Art. 4–5, 11–14; Neubau-Grundmasse Art. 12): AZ 60 % in Volketswil und Hegnau, 50 % in Gutenswil – hier vorsichtig 50 % erfasst, Ortsteil prüfen. Grosser Grundabstand (7 m) nur für die am meisten nach Südost–Südwest gerichtete Hauptwohnseite, sonst 3.5 m. Strassenabstand §§ 265/272 PBG, Näherbauen nur wenn Orts-/Strassenbild verbessert (Art. 5 Abs. 4). Terrain max. 1.2 m verändert. Länge 32 m, bei geschlossener Bauweise gliedern (Art. 5 Abs. 3). Q (Quartiererhaltungszone) nicht erfasst: Art. 14bis verweist auf W2/35, W2/45, W3/55.",
+    "hinweis": "Kernzone II (Art. 4–5, 11–14; Neubau-Grundmasse Art. 12): AZ 60 % in Volketswil und Hegnau (PLZ 8604), 50 % in Gutenswil (PLZ 8605); das Tool wählt nach der PLZ der gesuchten Adresse, ohne PLZ vorsichtig 50 %. Grosser Grundabstand (7 m) nur für die am meisten nach Südost–Südwest gerichtete Hauptwohnseite, sonst 3.5 m. Strassenabstand §§ 265/272 PBG, Näherbauen nur wenn Orts-/Strassenbild verbessert (Art. 5 Abs. 4). Terrain max. 1.2 m verändert. Länge 32 m, bei geschlossener Bauweise gliedern (Art. 5 Abs. 3). Q (Quartiererhaltungszone) nicht erfasst: Art. 14bis verweist auf W2/35, W2/45, W3/55.",
     "artikel": "Art. 4–5, 11–14"
    }
   },
