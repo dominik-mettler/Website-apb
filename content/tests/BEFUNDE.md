@@ -1,6 +1,6 @@
 # Testbefunde Website apb architekten ag
 
-Stand 19.12.2026 · Commit `4cb197b` (gleicher Stand wie `claude/apb-website-redesign-jmiwyv`)
+Stand 19.12.2026 (Nachtrag Uster-BZO 06:10) · Commit `4cb197b` (gleicher Stand wie `claude/apb-website-redesign-jmiwyv`)
 Lokal: frisch gebaut nach `CLAUDE.md`, Abweichung zum Repo nur `sitemap.xml` (lastmod). Live: https://dominik-mettler.github.io/Website-apb/
 Werkzeuge: Playwright/Chromium (375, 768, 900, 1280 px, iPhone 13, iPad Mini/Pro emuliert), axe-core 4 (WCAG 2.0/2.1/2.2 A/AA), ÖREB-Kataster ZH (JSON), BZO-PDFs von oerebdocs.zh.ch.
 Punkte aus `content/OFFENE-PUNKTE.md` (z. B. fehlende Projektbeschriebe, Referenzblätter, englisches Gegenlesen) sind hier nicht wiederholt.
@@ -211,7 +211,7 @@ Alle Punkte lokal und live (`data.js`):
 - **Grüningen W2/50 (Art. 33):** AZ 50 %, 2 VG + 2 DG, Fassadenhöhe 8,10 m, Länge 30 m, Grenzabstand 5/10 m, Grünflächenziffer 40 % – korrekt.
 - **Maur W2/35:** AZ 35 %, Länge 25 m, Fassadenhöhe 7,5 m, Grenzabstand 6/10 m – korrekt.
 - **Wetzikon WG2.9:** BMZ 2.9, Fassadenhöhe 11,4 m (giebelseitig 18,4 m) – korrekt (nur der Status ist veraltet, siehe k1).
-- Uster W4/70 nicht gegen das PDF der Teilrevision geprüft, nur die Zone.
+- **Uster W4/70 und W3/70G (Teilrevision 13.4.2026, Art. 29/33):** W4/70: AZ 70 %, 4 VG + 2 DG oder Attika, Länge 60 m, Grundabstand 5 m + ⅓ Mehrlänge bis 12 m, FH 14,7 m (Flachdach 15,7 m). W3/70G: AZ 70 %, 3 VG + 1 DG, Grundabstand 4 m bis 10 m, FH 11,4 m. Gewerbebonus ein Fünftel – korrekt. Arbeitsplatzzonen (G3, I4) sind in der BZO mit Werten geregelt (Art. 34), im Werkzeug aber ohne Werte (siehe M7/M9).
 
 | Adresse | Parzelle · Fläche | Zone (ÖREB = Werkzeug) | Kennwerte im Werkzeug |
 |---|---|---|---|
@@ -288,7 +288,6 @@ Alle Punkte lokal und live (`data.js`):
 - **Echte Geräte** (iOS Safari, Android Chrome): nur emuliert in Chromium. Safari-eigene Eigenheiten (Fokus, 100vh, Tastatur) sind ungeprüft.
 - **3D mit echter GPU:** nur SwiftShader. Im Luftbild fehlten nach 4 s Kacheln am Rand; ob das am Software-Renderer liegt, war nicht zu klären. Darum kein Befund.
 - **LCP im Feld:** gemessen mit simulierter Drosselung, keine echten Nutzerdaten.
-- **Uster-Zonenwerte (Teilrevision 2026):** nicht gegen das BZO-PDF geprüft (nur Zone und Parzelle).
 - **Screenreader:** nur axe und DOM-Prüfung, kein NVDA- oder VoiceOver-Durchgang.
 - **CMS «Veröffentlichen» und GitHub-Token:** laut Auftrag nicht ausgeführt.
 - **Englische Sprachqualität im Detail:** Stichproben ohne holprige Stellen. Das muttersprachliche Gegenlesen steht bereits in `OFFENE-PUNKTE.md`.
