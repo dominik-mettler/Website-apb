@@ -1,0 +1,163 @@
+{
+ "bfs": 296,
+ "name": "Illnau-Effretikon (ZH)",
+ "modus": "ergaenzen",
+ "docid": 5990,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=5990",
+ "stand": "Bau- und Zonenordnung Illnau-Effretikon, Stand 14.11.2024 (festgesetzt 7.4.2022, genehmigt 12.7.2023, in Kraft 20.10.2023); neues Recht (Fassadenhöhen/IVHB)",
+ "artikel": "Ziff. 5.1.1",
+ "grosser_abstand": "gilt für die Hauptwohnseite, der kleine für die übrigen Gebäudeseiten (Ziff. 9.1.1); in K III einheitlicher Grenzabstand 3.5 m",
+ "areal": "Ziff. 11.1: in allen Wohn- und Zentrumszonen, Arealfläche mind. 4000 m²; BMZ max. Z 3.3 3.5, Z 4.0 4.2, W 1.3 1.4, W 1.7 1.8, W 2.2 2.5, W 2.6 3.0, W 3.0 3.4, WG 2.8 3.0, WG 3.2 3.4; Fassadenhöhe und Gebäudelänge erhöht nach 11.1.5/11.1.6; Erdgeschossbonus nicht anwendbar",
+ "gewerbe_bonus": "Ziff. 5.2.2: WG 2.8 BMZ Gewerbe max. 3.3, WG 3.2 max. 3.7; Ziff. 5.4/4.4: Erdgeschossbonus +0.2",
+ "laufend": "Umzonung Grendelbachstrasse (Festsetzung 1.10.2026, noch nicht genehmigt/in Kraft)",
+ "zonen": {
+  "W 1.3": {
+   "bmz": 1.3,
+   "laenge": 25,
+   "fh": 7.5,
+   "fh_giebel": 12.5,
+   "ga_k": 5,
+   "ga_g": 10,
+   "artikel": "Ziff. 5.1.1",
+   "seite": 15,
+   "beleg": "W 1.3 ... Baumassenziffer 1.3 ... Kleiner Grenzabstand 5 ... Grosser Grenzabstand 10 ... Gebäudelänge 25 ... Traufseitige Fassadenhöhe 7.5 ... Giebelseitige Fassadenhöhe 12.5",
+   "hinweis": "Neues Recht (Fassadenhöhen). Geschossaufteilung innerhalb des Volumens frei (5.1.2). Kein Erdgeschossbonus."
+  },
+  "W 1.7": {
+   "bmz": 1.7,
+   "laenge": 25,
+   "fh": 7.5,
+   "fh_giebel": 12.5,
+   "ga_k": 5,
+   "ga_g": 10,
+   "artikel": "Ziff. 5.1.1",
+   "seite": 15,
+   "beleg": "W 1.7 ... Baumassenziffer 1.7 ... Kleiner Grenzabstand 5 ... Grosser Grenzabstand 10 ... Gebäudelänge 25 ... Traufseitige Fassadenhöhe 7.5 ... Giebelseitige Fassadenhöhe 12.5",
+   "hinweis": "Neues Recht (Fassadenhöhen). Geschossaufteilung innerhalb des Volumens frei (5.1.2). Kein Erdgeschossbonus."
+  },
+  "W 2.2": {
+   "bmz": 2.2,
+   "laenge": 45,
+   "fh": 10.5,
+   "fh_giebel": 15.5,
+   "ga_k": 5,
+   "ga_g": 10,
+   "artikel": "Ziff. 5.1.1",
+   "seite": 15,
+   "beleg": "W 2.2 ... Baumassenziffer 2.2 ... Kleiner Grenzabstand 5 ... Grosser Grenzabstand 10 ... Gebäudelänge 45 ... Traufseitige Fassadenhöhe 10.5 ... Giebelseitige Fassadenhöhe 15.5",
+   "hinweis": "Neues Recht (Fassadenhöhen). Geschossaufteilung innerhalb des Volumens frei (5.1.2). Erdgeschossbonus (5.4): +0.2 Hochparterre oder +0.2 Nebenräume, nicht kumulierbar, nicht bei Arealüberbauung."
+  },
+  "W 2.6": {
+   "bmz": 2.6,
+   "laenge": 45,
+   "fh": 10.5,
+   "fh_giebel": 17.5,
+   "ga_k": 5,
+   "ga_g": 10,
+   "artikel": "Ziff. 5.1.1",
+   "seite": 15,
+   "beleg": "W 2.6 ... Baumassenziffer 2.6 ... Kleiner Grenzabstand 5 ... Grosser Grenzabstand 10 ... Gebäudelänge 45 ... Traufseitige Fassadenhöhe 10.5 ... Giebelseitige Fassadenhöhe 17.5",
+   "hinweis": "Neues Recht (Fassadenhöhen). Geschossaufteilung innerhalb des Volumens frei (5.1.2). Erdgeschossbonus (5.4): +0.2 Hochparterre oder +0.2 Nebenräume, nicht kumulierbar, nicht bei Arealüberbauung."
+  },
+  "W 3.0": {
+   "bmz": 3.0,
+   "laenge": 45,
+   "fh": 13.5,
+   "fh_giebel": 20.5,
+   "ga_k": 5,
+   "ga_g": 10,
+   "artikel": "Ziff. 5.1.1",
+   "seite": 15,
+   "beleg": "W 3.0 ... Baumassenziffer 3.0 ... Kleiner Grenzabstand 5 ... Grosser Grenzabstand 10 ... Gebäudelänge 45 ... Traufseitige Fassadenhöhe 13.5 ... Giebelseitige Fassadenhöhe 20.5",
+   "hinweis": "Neues Recht (Fassadenhöhen). Geschossaufteilung innerhalb des Volumens frei (5.1.2). Erdgeschossbonus (5.4): +0.2 Hochparterre oder +0.2 Nebenräume, nicht kumulierbar, nicht bei Arealüberbauung."
+  },
+  "WG 2.8": {
+   "bmz": 2.8,
+   "laenge": 45,
+   "fh": 11.4,
+   "fh_giebel": 18.4,
+   "ga_k": 5,
+   "ga_g": 10,
+   "artikel": "Ziff. 5.1.1",
+   "seite": [
+    15
+   ],
+   "beleg": "WG 2.8 ... Baumassenziffer 2.8 ... Kleiner Grenzabstand 5 ... Grosser Grenzabstand 10 ... Gebäudelänge 45 ... Traufseitige Fassadenhöhe 11.4 ... Giebelseitige Fassadenhöhe 18.4",
+   "hinweis": "Neues Recht (Fassadenhöhen). Geschossaufteilung innerhalb des Volumens frei (5.1.2). Erdgeschossbonus (5.4): +0.2 überhohes EG (lichte Höhe mind. 3.4 m), Hochparterre oder Nebenräume, nicht kumulierbar, nicht bei Arealüberbauung. Gewerbeerleichterung (5.2): Gewerbenutzung BMZ max. 3.3; für gewerbliche Gebäudeteile mit giebelseitiger Fassadenhöhe bis 4.0 m nur kleiner Grenzabstand, bis 7.0 m Gebäudelänge unbeschränkt.",
+   "gewerbe": true
+  },
+  "WG 3.2": {
+   "bmz": 3.2,
+   "laenge": 45,
+   "fh": 14.7,
+   "fh_giebel": 21.7,
+   "ga_k": 5,
+   "ga_g": 10,
+   "artikel": "Ziff. 5.1.1",
+   "seite": [
+    15
+   ],
+   "beleg": "WG 3.2 ... Baumassenziffer 3.2 ... Kleiner Grenzabstand 5 ... Grosser Grenzabstand 10 ... Gebäudelänge 45 ... Traufseitige Fassadenhöhe 14.7 ... Giebelseitige Fassadenhöhe 21.7",
+   "hinweis": "Neues Recht (Fassadenhöhen). Geschossaufteilung innerhalb des Volumens frei (5.1.2). Erdgeschossbonus (5.4): +0.2 überhohes EG (lichte Höhe mind. 3.4 m), Hochparterre oder Nebenräume, nicht kumulierbar, nicht bei Arealüberbauung. Gewerbeerleichterung (5.2): Gewerbenutzung BMZ max. 3.7; für gewerbliche Gebäudeteile mit giebelseitiger Fassadenhöhe bis 4.0 m nur kleiner Grenzabstand, bis 7.0 m Gebäudelänge unbeschränkt.",
+   "gewerbe": true
+  },
+  "Z 3.3": {
+   "bmz": 3.3,
+   "fh": 14,
+   "ga_k": 5,
+   "ga_g": 10,
+   "artikel": "Ziff. 4.2.1",
+   "seite": 13,
+   "beleg": "Z 3.3 ... Baumassenziffer 3.3 ... kleiner Grenzabstand 5 m ... grosser Grenzabstand 10 m ... Traufseitige Fassadenhöhe 14 m",
+   "hinweis": "Wohnanteil höchstens 80 % der zulässigen Nutzung (4.3.1); im EG an Passantenlage und im UG keine Wohnnutzung. Erdgeschossbonus (4.4): +0.2 überhohes EG (lichte Höhe mind. 3.4 m), Hochparterre oder Nebenräume, nicht kumulierbar, nicht bei Arealüberbauung. Geschossaufteilung frei (4.2.2)."
+  },
+  "Z 4.0": {
+   "bmz": 4.0,
+   "fh": 18,
+   "ga_k": 5,
+   "ga_g": 10,
+   "artikel": "Ziff. 4.2.1",
+   "seite": 13,
+   "beleg": "Z 4.0 ... Baumassenziffer 4.0 ... kleiner Grenzabstand 5 m ... grosser Grenzabstand 10 m ... Traufseitige Fassadenhöhe 18 m",
+   "hinweis": "Wohnanteil höchstens 80 % der zulässigen Nutzung (4.3.1); im EG an Passantenlage und im UG keine Wohnnutzung. Erdgeschossbonus (4.4): +0.2 überhohes EG (lichte Höhe mind. 3.4 m), Hochparterre oder Nebenräume, nicht kumulierbar, nicht bei Arealüberbauung. Geschossaufteilung frei (4.2.2)."
+  },
+  "K I": {
+   "artikel": "Ziff. 3.2.2",
+   "seite": 9,
+   "beleg": "KERNZONE I ... Neue Hauptgebäude sind nicht zulässig",
+   "hinweis": "Kernzone I: Um- und Ersatzbauten bestehender Gebäude sowie Kleinbauten/Anbauten; neue Hauptgebäude nicht zulässig, Umbau ist die Regel."
+  },
+  "K II": {
+   "fh": 7.5,
+   "fh_giebel": 14.5,
+   "laenge": 25,
+   "ga_k": 3.5,
+   "ga_g": 6,
+   "artikel": "Ziff. 3.3.2",
+   "seite": 10,
+   "beleg": "Kleiner Grenzabstand min. 3.5 m Grosser Grenzabstand min. 6 m Vollgeschosse min. 2 Gebäudelänge max. 25 m Traufseitige Fassadenhöhe max. 7.5 m Giebelseitige Fassadenhöhe max. 14.5 m",
+   "hinweis": "Grundmasse für neue Hauptgebäude. Strassenabstand zu kommunalen Strassen/Wegen mind. 3.5 m."
+  },
+  "K III": {
+   "vg": 2,
+   "dg": 1,
+   "fh": 6.0,
+   "fh_giebel": 10.5,
+   "ga_k": 3.5,
+   "artikel": "Ziff. 3.4.2",
+   "seite": [
+    10,
+    11
+   ],
+   "beleg": "Grenzabstand min. 3.5 m Vollgeschosse max. 2 Dachgeschoss max. 1 Giebelseitige Fassadenhöhe max. 10.5 m Traufseitige Fassadenhöhe max. 6 m",
+   "hinweis": "Kernzone III (Vorburg Kyburg): neue Hauptgebäude nur in den im Kernzonenplan bezeichneten Baubereichen; maximale Länge/Breite pro Baubereich im Kernzonenplan festgelegt (nicht erfasst)."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Areal-BMZ in Ziff. 11.1.3 nennt Werte ohne Zuschlagsmechanismus; Fassadenhöhen/Längen bei Areal (11.1.5/11.1.6) nur im Text erfasst, nicht pro Zone strukturiert (Ortsteil Effretikon/Illnau unterschiedlich).",
+  "K II: Vollgeschosse «min. 2» im Text (vermutlich Schreibfehler für max.), deshalb nicht übernommen.",
+  "Kein Mehrlängenzuschlag in der BZO; Verweis in 11.1.4 auf «Mehrlängen- und/oder Mehrhöhenzuschläge» ohne Zahlen; kantonale Regeln nicht geprüft.",
+  "Kernzone I ohne Masse (keine neuen Hauptgebäude); Kernzone III Baubereiche im Kernzonenplan nicht ausgewertet."
+ ]
+}

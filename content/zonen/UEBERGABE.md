@@ -1,0 +1,87 @@
+# Übergabe Zonen-Session (Stand 19.12.2026)
+
+Branch: `claude/busy-hypatia-n8acj7`. `assets/js/potenzial.js` ist **nicht** geändert.
+
+## Ergebnis in Kürze
+- **Alle 160 Zürcher Gemeinden** sind in `assets/data/bzo.json` (vorher 13). Grundlage ist der amtliche kantonale Datensatz
+  «Nutzungsplanung – Grundnutzung» (OGD-WFS `ogd-0156_arv_basis_np_gn_zonenflaeche_f`). Er liefert je Zone: AZ/BMZ/ÜZ, Voll-, Dach-,
+  Untergeschosse, Attika, Fassaden-, Gebäude-, Gesamthöhe, Grünflächenziffer, Wohnanteil, Rechtsstatus und Daten.
+- **Nicht im Datensatz:** Grenzabstände, Mehrlängenzuschlag, Gebäudelänge, Arealbonus. Diese Werte stehen nur im BZO-Text. Für die
+  apb-Orte und die Bezirke Uster, Hinwil, Pfäffikon und Meilen wurden sie aus den rechtsgültigen BZO geholt, je Zone mit Artikel, PDF-Seite
+  und wörtlichem Beleg (`content/zonen/bzo/<BFS>.json`).
+- **Stichproben:** Je Gemeinde 2 echte Parzellen (318 insgesamt) über WFS → amtliche Vermessung → ÖREB-Auszug geholt. Der Zonencode
+  aus dem ÖREB findet in **318 von 318** Fällen den Eintrag in `bzo.json`, mit derselben Logik wie `auswerten()` (`tools/zonen_stichprobe.py`).
+  Im Werkzeug selbst (lokal, Login apb/apb110) geöffnet: 6 Parzellen in Zürich, Schwerzenbach, Wetzikon, Dietikon, Bauma und Uster.
+  Gemeinde und Zone wurden erkannt, die Werte erscheinen im Rechenweg.
+- Stand je Gemeinde: `content/zonen/STAND.md`. Zählung: **38 geprüft, 92 erfasst, 26 unsicher, 4 fehlt** (160).
+
+## Was geprüft ist und was nicht
+- **geprüft** (Status in STAND.md): BZO-Ergänzung mit Seitenbeleg. `tools/zonen_belege_pruefen.py` sucht jede Zahl auf der angegebenen
+  PDF-Seite und vergleicht sie mit dem Kantonsdatensatz. Dazu kommt die Stichprobe. Erfasst haben Subagenten. Von Hand gegengelesen habe ich
+  die Tabellen von Zürich (Art. 13) und Hombrechtikon (S. 21/29/31/33 als Bild, weil das PDF keinen lesbaren Textlayer hat).
+- **erfasst:** nur Kantonsdaten. Dichte, Geschosse und Höhen sind amtlich. Ohne Grenzabstand zeichnet das Werkzeug kein Baufeld,
+  bei Kernzonen ohne Ziffer gibt es dann keine Geschossfläche.
+- **Gegenseitige Kontrolle:** Kantonsdaten und Handerfassung stimmten bei rund 60 Zonen überein. Abweichungen gab es nur dort, wo die
+  Handerfassung veraltet war: **Schwerzenbach** (neue BZO in Kraft seit 2026, jetzt ersetzt) und **Wetzikon** (Handerfassung stammte aus dem
+  IVHB-Entwurf, jetzt geltende BZO mit Gebäudehöhe). Umgekehrt hat der Kantonsdatensatz Fehler, die über den BZO-Text gefunden wurden,
+  z. B. Lindau W3/2.0 (Kanton BMZ 1.5/2 VG, BZO 2.0/3 VG), Küsnacht QEZ, Dübendorf Z4; bei Uster Z3/Z5 führt der Kanton den Wohnanteil 20 % als Höchstwert, die Handerfassung als Mindestwert (nicht am Text geprüft, `wohnanteil_max` wird nicht übernommen).
+  In solchen Fällen gilt der BZO-Text, und die Zone ist `unsicher` mit Hinweis markiert.
+
+## Unsicher / offen
+- **Zonen mit mehreren Werten unter einem Code** (z. B. Kernzonen Wangen/Brüttisellen, Bauma Dorf/Aussenwachten, Volketswil KII): Der Wert,
+  der für die meisten Flächen gilt, ist eingetragen, die Zone ist `unsicher`, der Hinweis nennt die Alternativen. Massgebend ist der ÖREB-Auszug der Parzelle.
+- **Rechtsstand:** Laufende Revisionen (Auflage, Festsetzung, Genehmigung) sind nicht übernommen. Sie stehen in `stand`/`laufend` und
+  in `assets/data/bzo-laufend.json`. Festgesetzte Revisionen mit möglicher Vorwirkung gibt es z. B. in Uster (13.4.2026), Dübendorf, Rüti, Thalwil,
+  Meilen, Winterthur und Erlenbach.
+  Ausnahme ist **Uster**: Die Handerfassung bildet die festgesetzte Revision 2026 ab (so von der Potenzial-Session angelegt), nicht die geltende BZO.
+  Bitte entscheiden, welche Fassung gelten soll.
+- **Bubikon:** Das BZO-PDF hat keinen lesbaren Textlayer, die IVHB-Revision ist am 10.9.2026 genehmigt, die Inkraftsetzung ist ungeklärt.
+  Es gibt nur Kantonsdaten.
+- **Einzelfälle aus der BZO-Erfassung:**
+  - Stäfa: Es gibt keinen konsolidierten Text, nur das Sammeldokument docid 6111 mit BZO 2010 und Fussnoten. Die Revisionen 2019, 2021 und 2024 berühren die Wohnzonen nach Stichprobe nicht. Die Gesamthöhe weicht vom Kanton ab (W2 7.5 statt 8.5, WG3 10.5 statt 11.5). «W3/2.4*» fällt durch `norm()` mit W3/2.4 zusammen und ist nicht getrennt erfasst. `ga_max` 10 ist gelesen als «bis auf maximal 10 m».
+  - Männedorf K1/K2: Gebäudelänge und BMZ (K2 2.0 oder 2.2) sind je Kernzone verschieden, der Code ist derselbe; diese Werte sind weggelassen.
+  - Männedorf und Oetwil a. S.: Grenzabstände stehen teils als «max.» im Text und sind als Mindestwerte gelesen.
+  - Zollikon W 2.20: `fh_giebel` ist null.
+  - Russikon W3: Die Kantons-AZ «5» ist nicht übernommen.
+  - Wädenswil: Die Codes W2A–C kommen doppelt vor und sind nicht erfasst.
+- **Stadt Zürich:** Erfasst ist nur die BZO 2016. In Rekursgebieten gilt noch die BZO 91/99. Kern- und Quartiererhaltungszonen sind nur mit Geschosszahl erfasst.
+- **4 Gemeinden ohne Dichte** im Kantonsdatensatz (Niederhasli, Regensberg, Rifferswil, Schleinikon) brauchen die BZO-Erfassung.
+- Übrige Gemeinden (Bezirke Affoltern, Andelfingen, Bülach, Dielsdorf, Dietikon, Horgen, Winterthur): nur Kantonsdaten. Die Erfassung geht nach
+  `content/zonen/ANLEITUNG-ERFASSUNG.md` weiter, etwa 3 Gemeinden pro Subagent-Lauf.
+
+## Für die Potenzial-Session (Wissen / Änderungsvorschläge)
+1. **Neue Felder in `bzo.json`**, von `potenzial.js` bisher ignoriert:
+   - Gemeinde: `bfs`, `recht` (IVHB / altes Recht), `daten` (`kt`, `hand+kt`, `kt+bzo`), `laufend`, `geprueft`.
+   - Zone: `q` (`kt` = kantonaler Datensatz, `bzo` = BZO-Text, `kt+bzo`), `unsicher` (true), `stand`, `fh_flach`, `gesamthoehe`, `firsthoehe`, `ffz`,
+     `wohnanteil_min`, `gewerbeanteil_min`, `mlz_g`, `ga_max`.
+   Vorschlag: Quellmarke «Kanton» statt «BZO-Tabelle», wenn `q == "kt"`, und eine Warnung, wenn `unsicher`.
+2. **Nichtwohnzonen** haben jetzt `{"wohnen": false, "q": "kt", "hinweis": …}` (Gewerbe, Industrie, öffentliche Bauten, Erholung, Reserve,
+   Landwirtschaft usw.). `kennwerte()` behandelt sie bereits richtig (`keinWohnen`).
+3. **Ohne `ga_k`/`ga_g`** (Gemeinden mit Status «erfasst»): kein Baufeld. Vorschlag: Hinweis «Grenzabstand nicht erfasst – BZO Art. … prüfen» statt leerer Zeile.
+4. **Höhen:** Bei altem Recht ist nur `gh` gesetzt. Die Zeile «Fassadenhöhe» zeigt dann «Gebäudehöhe …», das passt. `fh_flach` (Flachdach/Attika) wird nicht angezeigt.
+5. Für Gemeinden mit **Kernzonen ohne Ziffer**: `gf_modus: "baufeld"` ist nur bei Uster gesetzt. Wenn erwünscht, kann die Zonen-Session ihn für alle
+   K-/Q-Zonen mit Geschossen und Grenzabstand setzen. Das ist eine fachliche Entscheidung (Baufeld × Geschosse überschätzt in Kernzonen oft).
+6. Gemeinde-Abgleich läuft über den Namen (`norm()`), das klappt für alle 160 Gemeinden. Robuster wäre `RealEstate.MunicipalityCode` ↔ `bfs`.
+7. Dateigrösse `bzo.json`: ca. 480 KB roh, ca. 50 KB gzip. Für die Schweiz eine Datei pro Kanton (siehe `KONZEPT-SCHWEIZ.md`).
+8. **Wichtig:** `content/potenzial/bzo_daten.py` schreibt beim Aufruf `assets/data/bzo.json` über und würde alles auf 13 Gemeinden zurücksetzen.
+   Neu bauen nur mit:
+   `python3 tools/zonen_wfs.py && python3 tools/zonen_dokumente.py && python3 tools/zonen_bzo_bauen.py && python3 tools/zonen_stand.py`.
+   Handwerte in `bzo_daten.py` bleiben Quelle und haben Vorrang vor den Kantonsdaten. Eine BZO-Ergänzung mit `"modus": "ersetzen"` schlägt sie.
+
+## Werkzeuge (neu, `tools/`)
+| Skript | Zweck |
+|---|---|
+| `zonen_wfs.py` | Kantonsdatensatz (in Kraft + laufende Änderungen) → `content/zonen/wfs_zonen*.json` |
+| `zonen_dokumente.py` | BZO-Dokumente je Gemeinde aus `oerebdocs.zh.ch/api/v1/documents.json` → `dokumente.json` |
+| `zonen_bzo_bauen.py` | baut `assets/data/bzo.json`, `bzo-laufend.json`, `ABGLEICH.md`, `stand.json` |
+| `zonen_auftrag.py` | Arbeitsblatt je Gemeinde (Zonen + Dokumente) |
+| `zonen_pdf.py` | BZO-PDF holen, Seiten suchen/anzeigen |
+| `zonen_belege_pruefen.py` | Belegprüfung der BZO-Ergänzungen → `PRUEFUNG.md` |
+| `zonen_stichprobe.py` | echte Parzellen je Zone gegen ÖREB und `bzo.json` → `stichproben.json` |
+| `zonen_stand.py` | `STAND.md` mit Status, Bezirk, Quelle |
+
+## Geänderte Dateien
+- `assets/data/bzo.json` (neu gebaut), `assets/data/bzo-laufend.json` (neu)
+- `tools/zonen_*.py` (8 neue Skripte)
+- `content/zonen/` (alles neu): `STAND.md`, `KONZEPT-SCHWEIZ.md`, `UEBERGABE.md`, `ANLEITUNG-ERFASSUNG.md`, `ABGLEICH.md`, `PRUEFUNG.md`,
+  `bzo/<BFS>.json` (Ergänzungen), Zwischendaten `wfs_zonen.json`, `wfs_zonen_proj.json`, `dokumente.json`, `stand.json`, `stichproben.json`, `bezirke.json`

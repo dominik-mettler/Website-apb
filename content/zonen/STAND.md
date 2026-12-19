@@ -4,7 +4,7 @@ Erzeugt von `tools/zonen_stand.py`. Reihenfolge: apb-Orte und Nachbarn, Bezirke 
 
 Status: **geprüft** = Abstände/Längen aus BZO-Text mit Seitenbeleg (`tools/zonen_belege_pruefen.py`) und Stichprobe ok · **erfasst** = Kennwerte aus dem kantonalen Datensatz (Dichte, Geschosse, Höhen; keine Abstände/Längen) · **unsicher** = abweichende Werte im Datensatz oder Stichprobe ohne Treffer · **fehlt** = keine Dichte.
 
-Zählung: erfasst 99, fehlt 4, geprüft 29, unsicher 28
+Zählung: erfasst 92, fehlt 4, geprüft 38, unsicher 26
 
 | Gemeinde | Bezirk | Status | Daten | Wohnzonen mit Dichte | mit Abstand | unsicher | Stichprobe | Quelle | Laufend |
 |---|---|---|---|---|---|---|---|---|---|
@@ -41,16 +41,16 @@ Zählung: erfasst 99, fehlt 4, geprüft 29, unsicher 28
 | Rüti (ZH) | Hinwil | **geprüft** | kt+bzo | 9/13 | 13 | 0 | 2/2 | [Bauordnung Gemeinde Rüti (Stand 01.09.2024)](https://oerebdocs.zh.ch/getDoc?docid=6381) | Teilrevision Nutzungsplanung (Festsetzung, 16.3.2026) |
 | Seegräben | Hinwil | **erfasst** | hand+kt | 3/8 | 6 | 0 | 2/2 | [–](https://oerebdocs.zh.ch/getDoc?docid=6110) | Teilrevision Nutzungsplanung (Öffentliche Auflage vom 03.11.2026 bis 04.01.2027) (Vorpruef |
 | Erlenbach (ZH) | Meilen | **geprüft** | kt+bzo | 10/10 | 10 | 0 | 2/2 | [Bauordnung Gemeinde Erlenbach (Stan 15.04.2015)](https://oerebdocs.zh.ch/getDoc?docid=7864) | Teilrevision BZO IVHB (Festsetzung, 16.6.2025); Teilrev. NP / Aufhebung öff. GP Bahnhofstr |
-| Männedorf | Meilen | **unsicher** | kt | 9/11 | 0 | 1 | 2/2 | [Bauordnung Gemeinde Männedorf (Stand 01.01.2023)](https://oerebdocs.zh.ch/getDoc?docid=5391) | Umzonung Areal Bolderen (Festsetzung vom 15.06.2026) (Festsetzung, 15.6.2026) |
-| Oetwil am See | Meilen | **erfasst** | kt | 6/9 | 0 | 0 | 2/2 | [Bau- und Zonenordnung der Gemeinde Oetwil am See (Stand 24.04.2023)](https://oerebdocs.zh.ch/getDoc?docid=7861) | Teilrevision BZO Windenergie (Öffentliche Auflage vom 17.05.-16.07.2024) (Vorpruefung / oe |
-| Stäfa | Meilen | **erfasst** | kt | 11/12 | 0 | 0 | 2/2 | [–](https://maps.zh.ch/oereb) | Teilrevision Nutzungsplanung (Genehmigung, 5.10.2026) |
-| Uetikon am See | Meilen | **erfasst** | kt | 7/11 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Uetikon am See (Stand 21.03.2022)](https://oerebdocs.zh.ch/getDoc?docid=5991) | Teilrevision Nutzungsplanung (Festsetzung, 29.1.2026) |
-| Zollikon | Meilen | **unsicher** | kt | 12/13 | 0 | 2 | 2/2 | [Bauordnung Gemeinde Zollikon (mit Anhang Antennenverordnung)](https://oerebdocs.zh.ch/getDoc?docid=1611) | Genehmigung vom 19. August 2024 (Teilrevision Erholungszone Tennis) (Genehmigung, 19.8.202 |
-| Zumikon | Meilen | **erfasst** | kt | 9/10 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Zumikon (17.09.2019)](https://oerebdocs.zh.ch/getDoc?docid=4798) | Genehmigung vom 5. Dezember 2016 (Teilrevision Farlifang) (Genehmigung, 5.12.2016) |
+| Männedorf | Meilen | **geprüft** | kt+bzo | 9/11 | 11 | 0 | 2/2 | [Bauordnung Gemeinde Männedorf (Stand 01.01.2023)](https://oerebdocs.zh.ch/getDoc?docid=5391) | Umzonung Areal Bolderen (Festsetzung vom 15.06.2026) (Festsetzung, 15.6.2026) |
+| Oetwil am See | Meilen | **geprüft** | kt+bzo | 6/9 | 8 | 0 | 2/2 | [Bau- und Zonenordnung der Gemeinde Oetwil am See (Stand 24.04.2023)](https://oerebdocs.zh.ch/getDoc?docid=7861) | Teilrevision BZO Windenergie (Öffentliche Auflage vom 17.05.-16.07.2024) (Vorpruefung / oe |
+| Stäfa | Meilen | **geprüft** | kt+bzo | 11/12 | 10 | 6 | 2/2 | [–](https://oerebdocs.zh.ch/getDoc?docid=6111) | Teilrevision Nutzungsplanung (Genehmigung, 5.10.2026) |
+| Uetikon am See | Meilen | **geprüft** | kt+bzo | 7/11 | 8 | 0 | 2/2 | [Bauordnung Gemeinde Uetikon am See (Stand 21.03.2022)](https://oerebdocs.zh.ch/getDoc?docid=5991) | Teilrevision Nutzungsplanung (Festsetzung, 29.1.2026) |
+| Zollikon | Meilen | **geprüft** | kt+bzo | 12/13 | 13 | 0 | 2/2 | [Bauordnung Gemeinde Zollikon (mit Anhang Antennenverordnung)](https://oerebdocs.zh.ch/getDoc?docid=1611) | Genehmigung vom 19. August 2024 (Teilrevision Erholungszone Tennis) (Genehmigung, 19.8.202 |
+| Zumikon | Meilen | **geprüft** | kt+bzo | 9/10 | 10 | 0 | 2/2 | [Bauordnung Gemeinde Zumikon (17.09.2019)](https://oerebdocs.zh.ch/getDoc?docid=4798) | Genehmigung vom 5. Dezember 2016 (Teilrevision Farlifang) (Genehmigung, 5.12.2016) |
 | Bauma | Pfäffikon | **geprüft** | kt+bzo | 8/9 | 9 | 0 | 2/2 | [Bauordnung Gemeinde Bauma (Stand 11.12.2018)](https://oerebdocs.zh.ch/getDoc?docid=12826) | Teilrevision Bau- und Zonenordnung IVHB/ MAG (Festsetzung, 21.9.2026) |
-| Fehraltorf | Pfäffikon | **erfasst** | kt | 5/7 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Fehraltorf (Stand 28.11.2026)](https://oerebdocs.zh.ch/getDoc?docid=6886) |  |
-| Hittnau | Pfäffikon | **erfasst** | kt | 5/6 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Hittnau (Stand 01.05.2026)](https://oerebdocs.zh.ch/getDoc?docid=12817) | Teilrevision Gewerbegebiet Hüsler (öffentliche Auflage 12.12.25 - 11.02.26) (Vorpruefung / |
-| Illnau-Effretikon | Pfäffikon | **erfasst** | kt | 9/12 | 0 | 0 | 2/2 | [Bauordnung Illnau-Effretikon und Kyburg (Stand 14. November 2024)](https://oerebdocs.zh.ch/getDoc?docid=5990) | Umzonung Grendelbachstr (Festsetzung vom 01. Oktober 2026) (Festsetzung, 1.10.2026) |
+| Fehraltorf | Pfäffikon | **geprüft** | kt+bzo | 5/7 | 5 | 0 | 2/2 | [Bauordnung Gemeinde Fehraltorf (Stand 28.11.2026)](https://oerebdocs.zh.ch/getDoc?docid=6886) |  |
+| Hittnau | Pfäffikon | **geprüft** | kt+bzo | 5/6 | 6 | 0 | 2/2 | [Bauordnung Gemeinde Hittnau (Stand 01.05.2026)](https://oerebdocs.zh.ch/getDoc?docid=12817) | Teilrevision Gewerbegebiet Hüsler (öffentliche Auflage 12.12.25 - 11.02.26) (Vorpruefung / |
+| Illnau-Effretikon | Pfäffikon | **geprüft** | kt+bzo | 9/12 | 11 | 0 | 2/2 | [Bauordnung Illnau-Effretikon und Kyburg (Stand 14. November 2024)](https://oerebdocs.zh.ch/getDoc?docid=5990) | Umzonung Grendelbachstr (Festsetzung vom 01. Oktober 2026) (Festsetzung, 1.10.2026) |
 | Lindau | Pfäffikon | **geprüft** | kt+bzo | 12/13 | 11 | 1 | 2/2 | [Bauordnung Lindau (Stand 30.10.2023)](https://oerebdocs.zh.ch/getDoc?docid=5384) | Teilrev. Kant. Nutzungszonen/statische WG (öffentl. Auflage vom 18.7.-16.9.25) (Vorpruefun |
 | Russikon | Pfäffikon | **geprüft** | kt+bzo | 6/8 | 5 | 0 | 2/2 | [Bauordnung Gemeinde Russikon (Stand 24.08.2024)](https://oerebdocs.zh.ch/getDoc?docid=12135) |  |
 | Weisslingen | Pfäffikon | **geprüft** | kt+bzo | 6/9 | 8 | 0 | 2/2 | [Bauordnung Gemeinde Weisslingen (Stand 04.12.2023)](https://oerebdocs.zh.ch/getDoc?docid=5510) | Rodung Tössbrücke (Festsetzung vom 28.08.2023) (Festsetzung, 28.8.2023) |

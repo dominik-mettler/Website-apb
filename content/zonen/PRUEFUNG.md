@@ -163,6 +163,20 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - K3: Belege ok
 - QEZ: Belege ok · Abweichung zum Kanton: vg BZO 3 / Kanton 2
 
+## Männedorf (BFS 155)
+
+- W 1.0: Belege ok
+- W 1.4: Belege ok
+- W 1.7: Belege ok
+- W 2.2: Belege ok
+- W 2.5: Belege ok
+- WG a: Belege ok
+- WG b: Belege ok
+- Z 4.0: Belege ok
+- K1: Belege ok
+- K2: Belege ok
+- Q: Belege ok
+
 ## Meilen (BFS 156)
 
 - K 2: Belege ok
@@ -180,6 +194,89 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - WG 2.4: Belege ok
 - WG 2.8: Belege ok
 - QEZ: Belege ok
+
+## Oetwil am See (BFS 157)
+
+- W2a: Belege ok
+- W2b: Belege ok
+- W2c: Belege ok
+- W3: Belege ok
+- WG: Belege ok
+- Z: Belege ok
+- K1: Belege ok
+- K2: Belege ok
+
+## Stäfa (BFS 158)
+
+- KA: Belege ok
+- KB: Belege ok
+- KS: Belege ok
+- Z: Belege ok
+- W2/1.0: Belege ok · Abweichung zum Kanton: gh BZO 7.5 / Kanton 8.5
+- W2/1.4: Belege ok · Abweichung zum Kanton: gh BZO 7.5 / Kanton 8.5
+- W2/1.6: Belege ok · Abweichung zum Kanton: gh BZO 7.5 / Kanton 8.5
+- W2/1.9: Belege ok · Abweichung zum Kanton: gh BZO 7.5 / Kanton 8.5
+- W3/2.4: Belege ok · Abweichung zum Kanton: bmz BZO 2.4 / Kanton 2.5; gh BZO 10.5 / Kanton 7.5
+- WG3/2.4: Belege ok · Abweichung zum Kanton: gh BZO 10.5 / Kanton 11.5
+
+## Uetikon am See (BFS 159)
+
+- W/1.1: Belege ok
+- W/1.3: Belege ok
+- W/1.7: Belege ok
+- W/2.3: Belege ok
+- W/2.7: Belege ok
+- WG/2.3: Belege ok
+- WG/2.7: Belege ok
+- Z: Belege ok
+
+## Zumikon (BFS 160)
+
+- Q35a: Belege ok
+- Q35b: Belege ok
+- Q40: Belege ok
+- Q60: Belege ok
+- W2/25: Belege ok
+- W2/35: Belege ok
+- W2/40: Belege ok
+- W2/60: Belege ok
+- K: Belege ok
+- Z: Belege ok
+
+## Zollikon (BFS 161)
+
+- W 1.25: Belege ok
+- W 1.35: Belege ok
+- W 1.60: Belege ok
+- W 1.75: Belege ok
+- W 2.10: Belege ok
+- W 2.20: Belege ok
+- W 2.40: Belege ok
+- W 2.60: Belege ok
+- WG 2.60: Belege ok
+- WG 2.70: Belege ok
+- WG 2.90: Belege ok
+- Z: Belege ok
+- K: Belege ok
+
+## Fehraltorf (ZH) (BFS 172)
+
+- W1.5: Belege ok
+- W2.1: Belege ok
+- W2.7: Belege ok
+- WG2.7: Belege ok
+- WG4.5: Belege ok
+- KA: Belege ok
+- KB: Belege ok
+
+## Hittnau (ZH) (BFS 173)
+
+- W1.6: Belege ok
+- W2.0: Belege ok
+- W2.5: Belege ok
+- WG2.3: Belege ok
+- WG2.9: Belege ok
+- K: Belege ok
 
 ## Lindau (BFS 176)
 
@@ -390,6 +487,21 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - WG3B: Belege ok
 - K I: Belege ok
 - K II: Belege ok
+
+## Illnau-Effretikon (ZH) (BFS 296)
+
+- W 1.3: Belege ok
+- W 1.7: Belege ok
+- W 2.2: Belege ok
+- W 2.6: Belege ok
+- W 3.0: Belege ok
+- WG 2.8: Belege ok
+- WG 3.2: Belege ok
+- Z 3.3: Belege ok
+- Z 4.0: Belege ok
+- K I: Belege ok
+- K II: Belege ok
+- K III: Belege ok
 
 ## Bauma (ZH) (BFS 297)
 

@@ -1,0 +1,179 @@
+{
+ "bfs": 159,
+ "name": "Uetikon am See",
+ "modus": "ergaenzen",
+ "docid": 5991,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=5991",
+ "stand": "Bau- und Zonenordnung Gemeinde Uetikon am See, Stand 21.03.2022 (in Kraft); altes Recht (Baumassenziffer, Gebäudehöhe)",
+ "artikel": "Art. 14, 16 (Wohnzonen), Art. 13a (Zentrum)",
+ "grosser_abstand": "gilt für die am meisten gegen Süden gerichtete Gebäudeseite (Art. 16 Abs. 1)",
+ "areal": "Art. 26: neue Arealüberbauungen nicht zulässig; nur bestehende (Anhang) gelten",
+ "gewerbe_bonus": "",
+ "laufend": "Teilrevision Nutzungsplanung, Festsetzung 29.1.2026 (docid 17133) – noch nicht in Kraft bzw. nicht übernommen.",
+ "zonen": {
+  "W/1.1": {
+   "bmz": 1.1,
+   "gh": 7.5,
+   "firsthoehe": 5.0,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 10,
+   "ga_max": 10,
+   "mlz": [
+    0.3333,
+    14
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 14, 16",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "Baumassenziffer Hauptgebäude Regelfall; Gebäudehöhe (max.) m; Firsthöhe (max.) m; Kleiner Grundabstand (min.) m; Grosser Grundabstand (min.) m; Gebäudelänge (max.) m; Art. 16 Abs. 3: Fassaden von mehr als 14.0 m Länge ... um ⅓ der Mehrlänge bis auf den grossen Grundabstand",
+   "hinweis": "Vollgeschosse/Dachgeschosse nicht beschränkt: Nutzung frei auf Dach-, Unter- und Vollgeschosse im Rahmen von Gebäude- und Firsthöhe (Art. 14 Abs. 3). Mehrlängenzuschlag nur beim kleinen Grundabstand, max. bis zum grossen Grundabstand; Fassadenlängen von Gebäuden mit weniger als 7 m Abstand werden addiert. Grosser Grundabstand gilt für die am meisten gegen Süden gerichtete Gebäudeseite."
+  },
+  "W/1.3": {
+   "bmz": 1.3,
+   "gh": 7.5,
+   "firsthoehe": 7.0,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 8,
+   "ga_max": 8,
+   "mlz": [
+    0.3333,
+    14
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 14, 16",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "Baumassenziffer Hauptgebäude Regelfall; Gebäudehöhe (max.) m; Firsthöhe (max.) m; Kleiner Grundabstand (min.) m; Grosser Grundabstand (min.) m; Gebäudelänge (max.) m; Art. 16 Abs. 3: Fassaden von mehr als 14.0 m Länge ... um ⅓ der Mehrlänge bis auf den grossen Grundabstand",
+   "hinweis": "Vollgeschosse/Dachgeschosse nicht beschränkt: Nutzung frei auf Dach-, Unter- und Vollgeschosse im Rahmen von Gebäude- und Firsthöhe (Art. 14 Abs. 3). Mehrlängenzuschlag nur beim kleinen Grundabstand, max. bis zum grossen Grundabstand; Fassadenlängen von Gebäuden mit weniger als 7 m Abstand werden addiert. Grosser Grundabstand gilt für die am meisten gegen Süden gerichtete Gebäudeseite."
+  },
+  "W/1.7": {
+   "bmz": 1.7,
+   "gh": 7.5,
+   "firsthoehe": 7.0,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 8,
+   "ga_max": 8,
+   "mlz": [
+    0.3333,
+    14
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 14, 16",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "Baumassenziffer Hauptgebäude Regelfall; Gebäudehöhe (max.) m; Firsthöhe (max.) m; Kleiner Grundabstand (min.) m; Grosser Grundabstand (min.) m; Gebäudelänge (max.) m; Art. 16 Abs. 3: Fassaden von mehr als 14.0 m Länge ... um ⅓ der Mehrlänge bis auf den grossen Grundabstand",
+   "hinweis": "Vollgeschosse/Dachgeschosse nicht beschränkt: Nutzung frei auf Dach-, Unter- und Vollgeschosse im Rahmen von Gebäude- und Firsthöhe (Art. 14 Abs. 3). Mehrlängenzuschlag nur beim kleinen Grundabstand, max. bis zum grossen Grundabstand; Fassadenlängen von Gebäuden mit weniger als 7 m Abstand werden addiert. Grosser Grundabstand gilt für die am meisten gegen Süden gerichtete Gebäudeseite. Mit Parkierung unterirdisch/im Hauptgebäude: BMZ +0.2 (Art. 14 Abs. 2)."
+  },
+  "W/2.3": {
+   "bmz": 2.3,
+   "gh": 10.5,
+   "firsthoehe": 7.0,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 9,
+   "ga_max": 9,
+   "mlz": [
+    0.3333,
+    14
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 14, 16",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "Baumassenziffer Hauptgebäude Regelfall; Gebäudehöhe (max.) m; Firsthöhe (max.) m; Kleiner Grundabstand (min.) m; Grosser Grundabstand (min.) m; Gebäudelänge (max.) m; Art. 16 Abs. 3: Fassaden von mehr als 14.0 m Länge ... um ⅓ der Mehrlänge bis auf den grossen Grundabstand",
+   "hinweis": "Vollgeschosse/Dachgeschosse nicht beschränkt: Nutzung frei auf Dach-, Unter- und Vollgeschosse im Rahmen von Gebäude- und Firsthöhe (Art. 14 Abs. 3). Mehrlängenzuschlag nur beim kleinen Grundabstand, max. bis zum grossen Grundabstand; Fassadenlängen von Gebäuden mit weniger als 7 m Abstand werden addiert. Grosser Grundabstand gilt für die am meisten gegen Süden gerichtete Gebäudeseite. Mit Parkierung unterirdisch/im Hauptgebäude: BMZ +0.2 (Art. 14 Abs. 2)."
+  },
+  "W/2.7": {
+   "bmz": 2.7,
+   "gh": 10.5,
+   "firsthoehe": 7.0,
+   "laenge": 50,
+   "ga_k": 5,
+   "ga_g": 9,
+   "ga_max": 9,
+   "mlz": [
+    0.3333,
+    14
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 14, 16",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "Baumassenziffer Hauptgebäude Regelfall; Gebäudehöhe (max.) m; Firsthöhe (max.) m; Kleiner Grundabstand (min.) m; Grosser Grundabstand (min.) m; Gebäudelänge (max.) m; Art. 16 Abs. 3: Fassaden von mehr als 14.0 m Länge ... um ⅓ der Mehrlänge bis auf den grossen Grundabstand",
+   "hinweis": "Vollgeschosse/Dachgeschosse nicht beschränkt: Nutzung frei auf Dach-, Unter- und Vollgeschosse im Rahmen von Gebäude- und Firsthöhe (Art. 14 Abs. 3). Mehrlängenzuschlag nur beim kleinen Grundabstand, max. bis zum grossen Grundabstand; Fassadenlängen von Gebäuden mit weniger als 7 m Abstand werden addiert. Grosser Grundabstand gilt für die am meisten gegen Süden gerichtete Gebäudeseite. Mit Parkierung unterirdisch/im Hauptgebäude: BMZ +0.2 (Art. 14 Abs. 2)."
+  },
+  "WG/2.3": {
+   "bmz": 2.3,
+   "gh": 10.5,
+   "firsthoehe": 7.0,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 9,
+   "ga_max": 9,
+   "mlz": [
+    0.3333,
+    14
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 14, 16",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "Baumassenziffer Hauptgebäude Regelfall; Gebäudehöhe (max.) m; Firsthöhe (max.) m; Kleiner Grundabstand (min.) m; Grosser Grundabstand (min.) m; Gebäudelänge (max.) m; Art. 16 Abs. 3: Fassaden von mehr als 14.0 m Länge ... um ⅓ der Mehrlänge bis auf den grossen Grundabstand",
+   "hinweis": "Vollgeschosse/Dachgeschosse nicht beschränkt: Nutzung frei auf Dach-, Unter- und Vollgeschosse im Rahmen von Gebäude- und Firsthöhe (Art. 14 Abs. 3). Mehrlängenzuschlag nur beim kleinen Grundabstand, max. bis zum grossen Grundabstand; Fassadenlängen von Gebäuden mit weniger als 7 m Abstand werden addiert. Grosser Grundabstand gilt für die am meisten gegen Süden gerichtete Gebäudeseite. Mit Parkierung unterirdisch/im Hauptgebäude: BMZ +0.2 (Art. 14 Abs. 2).",
+   "gewerbe": true
+  },
+  "WG/2.7": {
+   "bmz": 2.7,
+   "gh": 10.5,
+   "firsthoehe": 7.0,
+   "laenge": 50,
+   "ga_k": 5,
+   "ga_g": 9,
+   "ga_max": 9,
+   "mlz": [
+    0.3333,
+    14
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 14, 16",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "Baumassenziffer Hauptgebäude Regelfall; Gebäudehöhe (max.) m; Firsthöhe (max.) m; Kleiner Grundabstand (min.) m; Grosser Grundabstand (min.) m; Gebäudelänge (max.) m; Art. 16 Abs. 3: Fassaden von mehr als 14.0 m Länge ... um ⅓ der Mehrlänge bis auf den grossen Grundabstand",
+   "hinweis": "Vollgeschosse/Dachgeschosse nicht beschränkt: Nutzung frei auf Dach-, Unter- und Vollgeschosse im Rahmen von Gebäude- und Firsthöhe (Art. 14 Abs. 3). Mehrlängenzuschlag nur beim kleinen Grundabstand, max. bis zum grossen Grundabstand; Fassadenlängen von Gebäuden mit weniger als 7 m Abstand werden addiert. Grosser Grundabstand gilt für die am meisten gegen Süden gerichtete Gebäudeseite. Mit Parkierung unterirdisch/im Hauptgebäude: BMZ +0.2 (Art. 14 Abs. 2).",
+   "gewerbe": true
+  },
+  "Z": {
+   "gh": 25.0,
+   "ga_k": 3.5,
+   "artikel": "Art. 13a",
+   "seite": 10,
+   "beleg": "Gebäudehöhe max. 25.0 m; Gebäudelänge max. unbegrenzt; Grenzabstand min. 3.5 m",
+   "hinweis": "Gebäudelänge unbegrenzt, geschlossene Bauweise gestattet; Wohnanteil max. 80 %. Zentrumszone Chance Uetikon: zusätzlich Gestaltungsplanpflicht prüfen (Art. 30)."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "K1, K2: keine Ziffern im BZO-Text; Mass der Nutzung und Gebäudehöhe stehen im Kernzonenplan (Art. 5 Abs. 4); BZO nennt nur Gebäudebreite max. 14 m (EG 20 m). Nicht erfasst.",
+  "Q (Quartiererhaltungszone Forbüel): Art. 13 verweist für Übriges auf W/1.1, Bestandshöhen dürfen aber nur um 0.5 m angehoben werden; nicht erfasst.",
+  "Teilrevisionen Birchweid (2019, docid 7857) und Rundi/Hafenareal (2016, docid 5482) nicht im Detail geprüft; betreffen Gestaltungs-/Sonderareale, nicht die Regelzonen.",
+  "Zentrumszone Chance Uetikon: Gebäudelänge unbegrenzt (nicht als Zahl erfassbar)."
+ ]
+}

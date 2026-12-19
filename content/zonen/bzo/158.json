@@ -1,0 +1,217 @@
+{
+ "bfs": 158,
+ "name": "Stäfa",
+ "modus": "ergaenzen",
+ "docid": 6111,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=6111",
+ "stand": "BZO Stäfa (Ortsplanungsrevision, GV 30.3./6.4.2009, BDV-Verfügung Nr. 19/2010, in Kraft seit 5.3.2010) mit Nachführungen; Ablage im ÖREB 'NP Bauordnung Gemeinde Stäfa (Stand 28.10.2024, Teilrevision Moritzberg)' = Sammeldokument (Synopse Moritzberg, MWA-Änderung 2021, BZO-Volltext mit Fussnoten). Altes Recht (Baumassenziffer, Gebäudehöhe).",
+ "artikel": "Art. 3, 10, 13, 14a",
+ "grosser_abstand": "W: gilt für die am meisten gegen Süden gerichtete Hauptfassade (Art. 14); K: rückwärtige, strassenabgekehrte Seite (Art. 5); Z: nur Obergeschosse (Art. 11)",
+ "areal": "",
+ "gewerbe_bonus": "WG3/2.4: Gewerbeerleichterung gemäss BZO (Artikel nicht gelesen)",
+ "laufend": "Teilrevision Nutzungsplanung (docid 15434, Genehmigung ausstehend/2026) – nicht gelesen, nicht übernommen. Teilrevision Moritzberg 2024 (Art. 18, Industrie/Gewerbe) und Mehrwertausgleich 2021 (Art. 41b) ändern die Wohn-/Kern-/Zentrumszonen nicht.",
+ "zonen": {
+  "KA": {
+   "bmz": 3.5,
+   "vg": 2,
+   "dg": 1,
+   "gh": 7.5,
+   "firsthoehe": 7,
+   "ga_k": 3.5,
+   "ga_g": 5,
+   "artikel": "Art. 3 Abs. 3",
+   "seite": 12,
+   "beleg": "Grundmasse KA KB KS; BZ(G) max. m3/m2 3,5 2,5 1,5; Vollgeschosszahl max. 2 2 2; Dachgeschoss max. 1 1 1; Grosser Grundabstand mind. m 5 7 7; Kleiner Grundabstand mind. m 3,5 4 4; Gebäudehöhe max. m 7,5 7,5 7,5; Firsthöhe max. m 7 7 7",
+   "hinweis": "Baumassenziffer BZ(G) gilt für Bauten mit Flachdach; mit Schrägdach ab 22,5° (BZ(S)) 3,6 statt 3,5 (Art. 1). Abweichende Geschosszahlen/Höhen können im Kernzonenplan festgelegt sein (Art. 4 Abs. 4); grosser Grundabstand gilt für die abgekehrte, rückwärtige Gebäudeseite (Art. 5)."
+  },
+  "KB": {
+   "bmz": 2.5,
+   "vg": 2,
+   "dg": 1,
+   "gh": 7.5,
+   "firsthoehe": 7,
+   "ga_k": 4,
+   "ga_g": 7,
+   "artikel": "Art. 3 Abs. 3",
+   "seite": 12,
+   "beleg": "Grundmasse KA KB KS; BZ(G) max. m3/m2 3,5 2,5 1,5; Vollgeschosszahl max. 2 2 2; Dachgeschoss max. 1 1 1; Grosser Grundabstand mind. m 5 7 7; Kleiner Grundabstand mind. m 3,5 4 4; Gebäudehöhe max. m 7,5 7,5 7,5; Firsthöhe max. m 7 7 7",
+   "hinweis": "Baumassenziffer BZ(G) gilt für Bauten mit Flachdach; mit Schrägdach ab 22,5° (BZ(S)) 2,6 statt 2,5 (Art. 1). Abweichende Geschosszahlen/Höhen können im Kernzonenplan festgelegt sein (Art. 4 Abs. 4); grosser Grundabstand gilt für die abgekehrte, rückwärtige Gebäudeseite (Art. 5)."
+  },
+  "KS": {
+   "bmz": 1.5,
+   "vg": 2,
+   "dg": 1,
+   "gh": 7.5,
+   "firsthoehe": 7,
+   "ga_k": 4,
+   "ga_g": 7,
+   "artikel": "Art. 3 Abs. 3",
+   "seite": 12,
+   "beleg": "Grundmasse KA KB KS; BZ(G) max. m3/m2 3,5 2,5 1,5; Vollgeschosszahl max. 2 2 2; Dachgeschoss max. 1 1 1; Grosser Grundabstand mind. m 5 7 7; Kleiner Grundabstand mind. m 3,5 4 4; Gebäudehöhe max. m 7,5 7,5 7,5; Firsthöhe max. m 7 7 7",
+   "hinweis": "Baumassenziffer BZ(G) gilt für Bauten mit Flachdach; mit Schrägdach ab 22,5° (BZ(S)) 1,6 statt 1,5 (Art. 1). Abweichende Geschosszahlen/Höhen können im Kernzonenplan festgelegt sein (Art. 4 Abs. 4); grosser Grundabstand gilt für die abgekehrte, rückwärtige Gebäudeseite (Art. 5)."
+  },
+  "Z": {
+   "bmz": 4,
+   "gh": 13.5,
+   "firsthoehe": 7,
+   "ga_k": 5,
+   "ga_g": 10,
+   "artikel": "Art. 10",
+   "seite": 15,
+   "beleg": "BZ(G) max. m3/m2 4; BZ(S) 4,1; Grosser Grundabstand für Obergeschosse mind. m 10; Kleiner Grundabstand mind. m 5; Gebäudehöhe max. m 13,5; Firsthöhe max. m 7",
+   "hinweis": "Grosser Grundabstand 10 m gilt nur für Obergeschosse, Erdgeschoss 5 m (Art. 11). Mit Schrägdach ab 22,5° BZ(S) 4,1."
+  },
+  "W2/1.0": {
+   "bmz": 1.0,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 7.5,
+   "firsthoehe": 5,
+   "laenge": 20,
+   "ga_k": 5,
+   "ga_g": 8,
+   "ga_max": 10,
+   "mlz": [
+    0.5,
+    25
+   ],
+   "artikel": "Art. 13 Abs. 1–2, Art. 14a",
+   "seite": [
+    16,
+    17
+   ],
+   "beleg": "W2/1,0 W2/1,4 W2/1,6 W2/1,9; BZ(G) 1 1,4 1,6 1,9; Vollgeschosszahl 2; Gesamtlänge max. m 20 25 30 35; Grosser Grundabstand 8 8 8 8; Kleiner Grundabstand 5 5 5 4; Firsthöhe 5; zwei Vollgeschossen höchstens ein anrechenbares Untergeschoss oder ein anrechenbares Dachgeschoss; 2 Vollgeschossen und einem anrechenbaren Dachgeschoss max. 7,5 m; Untergeschoss max. 8,5 m; Gesamthöhe von max. 11 m; Art. 14a: Fassadenlänge mehr als 25 m Grenzabstand um die Hälfte der Mehrlänge bis auf maximal 10 m",
+   "hinweis": "Gebäudehöhe 7,5 m mit anrechenbarem Dachgeschoss; 8,5 m mit anrechenbarem Untergeschoss (dann Gesamthöhe max. 11 m); Dach- oder Untergeschoss, nicht beides. Baumassenziffer BZ(G) gilt für Flachdach; mit Schrägdach ab 22,5° BZ(S) 1,1. Mehrlängenzuschlag: halbe Mehrlänge ab 25 m Fassadenlänge, Grenzabstand höchstens bis 10 m (Art. 14a). Grosser Grundabstand für die am meisten gegen Süden gerichtete Hauptfassade (Art. 14)."
+  },
+  "W2/1.4": {
+   "bmz": 1.4,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 7.5,
+   "firsthoehe": 5,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 8,
+   "ga_max": 10,
+   "mlz": [
+    0.5,
+    25
+   ],
+   "artikel": "Art. 13 Abs. 1–2, Art. 14a",
+   "seite": [
+    16,
+    17
+   ],
+   "beleg": "W2/1,0 W2/1,4 W2/1,6 W2/1,9; BZ(G) 1 1,4 1,6 1,9; Vollgeschosszahl 2; Gesamtlänge max. m 20 25 30 35; Grosser Grundabstand 8 8 8 8; Kleiner Grundabstand 5 5 5 4; Firsthöhe 5; zwei Vollgeschossen höchstens ein anrechenbares Untergeschoss oder ein anrechenbares Dachgeschoss; 2 Vollgeschossen und einem anrechenbaren Dachgeschoss max. 7,5 m; Untergeschoss max. 8,5 m; Gesamthöhe von max. 11 m; Art. 14a: Fassadenlänge mehr als 25 m Grenzabstand um die Hälfte der Mehrlänge bis auf maximal 10 m",
+   "hinweis": "Gebäudehöhe 7,5 m mit anrechenbarem Dachgeschoss; 8,5 m mit anrechenbarem Untergeschoss (dann Gesamthöhe max. 11 m); Dach- oder Untergeschoss, nicht beides. Baumassenziffer BZ(G) gilt für Flachdach; mit Schrägdach ab 22,5° BZ(S) 1,5. Mehrlängenzuschlag: halbe Mehrlänge ab 25 m Fassadenlänge, Grenzabstand höchstens bis 10 m (Art. 14a). Grosser Grundabstand für die am meisten gegen Süden gerichtete Hauptfassade (Art. 14)."
+  },
+  "W2/1.6": {
+   "bmz": 1.6,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 7.5,
+   "firsthoehe": 5,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 8,
+   "ga_max": 10,
+   "mlz": [
+    0.5,
+    25
+   ],
+   "artikel": "Art. 13 Abs. 1–2, Art. 14a",
+   "seite": [
+    16,
+    17
+   ],
+   "beleg": "W2/1,0 W2/1,4 W2/1,6 W2/1,9; BZ(G) 1 1,4 1,6 1,9; Vollgeschosszahl 2; Gesamtlänge max. m 20 25 30 35; Grosser Grundabstand 8 8 8 8; Kleiner Grundabstand 5 5 5 4; Firsthöhe 5; zwei Vollgeschossen höchstens ein anrechenbares Untergeschoss oder ein anrechenbares Dachgeschoss; 2 Vollgeschossen und einem anrechenbaren Dachgeschoss max. 7,5 m; Untergeschoss max. 8,5 m; Gesamthöhe von max. 11 m; Art. 14a: Fassadenlänge mehr als 25 m Grenzabstand um die Hälfte der Mehrlänge bis auf maximal 10 m",
+   "hinweis": "Gebäudehöhe 7,5 m mit anrechenbarem Dachgeschoss; 8,5 m mit anrechenbarem Untergeschoss (dann Gesamthöhe max. 11 m); Dach- oder Untergeschoss, nicht beides. Baumassenziffer BZ(G) gilt für Flachdach; mit Schrägdach ab 22,5° BZ(S) 1,7. Mehrlängenzuschlag: halbe Mehrlänge ab 25 m Fassadenlänge, Grenzabstand höchstens bis 10 m (Art. 14a). Grosser Grundabstand für die am meisten gegen Süden gerichtete Hauptfassade (Art. 14)."
+  },
+  "W2/1.9": {
+   "bmz": 1.9,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 7.5,
+   "firsthoehe": 5,
+   "laenge": 35,
+   "ga_k": 4,
+   "ga_g": 8,
+   "ga_max": 10,
+   "mlz": [
+    0.5,
+    25
+   ],
+   "artikel": "Art. 13 Abs. 1–2, Art. 14a",
+   "seite": [
+    16,
+    17
+   ],
+   "beleg": "W2/1,0 W2/1,4 W2/1,6 W2/1,9; BZ(G) 1 1,4 1,6 1,9; Vollgeschosszahl 2; Gesamtlänge max. m 20 25 30 35; Grosser Grundabstand 8 8 8 8; Kleiner Grundabstand 5 5 5 4; Firsthöhe 5; zwei Vollgeschossen höchstens ein anrechenbares Untergeschoss oder ein anrechenbares Dachgeschoss; 2 Vollgeschossen und einem anrechenbaren Dachgeschoss max. 7,5 m; Untergeschoss max. 8,5 m; Gesamthöhe von max. 11 m; Art. 14a: Fassadenlänge mehr als 25 m Grenzabstand um die Hälfte der Mehrlänge bis auf maximal 10 m",
+   "hinweis": "Gebäudehöhe 7,5 m mit anrechenbarem Dachgeschoss; 8,5 m mit anrechenbarem Untergeschoss (dann Gesamthöhe max. 11 m); Dach- oder Untergeschoss, nicht beides. Baumassenziffer BZ(G) gilt für Flachdach; mit Schrägdach ab 22,5° BZ(S) 2. Mehrlängenzuschlag: halbe Mehrlänge ab 25 m Fassadenlänge, Grenzabstand höchstens bis 10 m (Art. 14a). Grosser Grundabstand für die am meisten gegen Süden gerichtete Hauptfassade (Art. 14)."
+  },
+  "W3/2.4": {
+   "bmz": 2.4,
+   "vg": 3,
+   "dg": 1,
+   "ug": 1,
+   "gh": 10.5,
+   "firsthoehe": 7,
+   "laenge": 45,
+   "ga_k": 5,
+   "ga_g": 10,
+   "ga_max": 10,
+   "mlz": [
+    0.5,
+    35
+   ],
+   "artikel": "Art. 13 Abs. 1, 3, Art. 14a",
+   "seite": [
+    16,
+    17
+   ],
+   "beleg": "W3/2,4 WG3/2,4; BZ(G) 2,4 2,4; Vollgeschosszahl 3; Gesamtlänge max. m 45 45; Grosser Grundabstand 10; Kleiner Grundabstand 5; Firsthöhe 7; neben drei Vollgeschossen höchstens ein anrechenbares Untergeschoss oder ein anrechenbares Dachgeschoss; Dachgeschoss max. 10,5 m; Untergeschoss max. 11,5 m; Gesamthöhe von max. 14 m; Art. 14a: in den Zonen W3/2,4 und WG3/2,4 mehr als 35 m Grenzabstand um die Hälfte der Mehrlänge bis auf maximal 10 m",
+   "hinweis": "Gebäudehöhe 10,5 m mit anrechenbarem Dachgeschoss; 11,5 m mit anrechenbarem Untergeschoss (dann Gesamthöhe max. 14 m). BZ(S) 2,5 bei Schrägdach ab 22,5°. Mehrlängenzuschlag: halbe Mehrlänge ab 35 m Fassadenlänge, Grenzabstand höchstens bis 10 m (Art. 14a). Im Zonenplan mit * bezeichnete W3/2,4: BZ(G) 2,5 / BZ(S) 2,6 und Gebäudehöhe nur 7,5 m (Art. 13 Abs. 4)."
+  },
+  "WG3/2.4": {
+   "bmz": 2.4,
+   "vg": 3,
+   "dg": 1,
+   "ug": 1,
+   "gh": 10.5,
+   "firsthoehe": 7,
+   "laenge": 45,
+   "ga_k": 5,
+   "ga_g": 10,
+   "ga_max": 10,
+   "mlz": [
+    0.5,
+    35
+   ],
+   "artikel": "Art. 13 Abs. 1, 3, Art. 14a",
+   "seite": [
+    16,
+    17
+   ],
+   "beleg": "W3/2,4 WG3/2,4; BZ(G) 2,4 2,4; Vollgeschosszahl 3; Gesamtlänge max. m 45 45; Grosser Grundabstand 10; Kleiner Grundabstand 5; Firsthöhe 7; neben drei Vollgeschossen höchstens ein anrechenbares Untergeschoss oder ein anrechenbares Dachgeschoss; Dachgeschoss max. 10,5 m; Untergeschoss max. 11,5 m; Gesamthöhe von max. 14 m; Art. 14a: in den Zonen W3/2,4 und WG3/2,4 mehr als 35 m Grenzabstand um die Hälfte der Mehrlänge bis auf maximal 10 m",
+   "hinweis": "Gebäudehöhe 10,5 m mit anrechenbarem Dachgeschoss; 11,5 m mit anrechenbarem Untergeschoss (dann Gesamthöhe max. 14 m). BZ(S) 2,5 bei Schrägdach ab 22,5°. Mehrlängenzuschlag: halbe Mehrlänge ab 35 m Fassadenlänge, Grenzabstand höchstens bis 10 m (Art. 14a).",
+   "gewerbe": true
+  }
+ },
+ "abweichungen_kanton": [
+  "W2/x: Kanton gh 8.5 (Variante mit Untergeschoss), BZO 7.5 m mit Dachgeschoss (8.5 m mit UG, im hinweis).",
+  "W3/2.4: Kanton gh 7.5 (Stern-Variante, vermischt), BZO 10.5 m mit Dachgeschoss (11.5 m mit UG); WG3/2.4: Kanton gh 11.5 (UG-Variante)."
+ ],
+ "unsicher": [
+  "Kein konsolidiertes BZO-Dokument in der ÖREB-Ablage; Text stammt aus dem Sammeldokument docid 6111 (BZO-Volltext mit Fussnoten bis 2010; spätere Änderungen 2019 Kernzonenplan Ötikon/Oberhausen, 2021 MWA, 2024 Moritzberg berühren die erfassten Grundmasse nicht – Revisionsdokumente 12808, 16456 stichprobenartig gelesen). Rechtsstand von der Gemeinde bestätigen lassen.",
+  "Laufende Teilrevision Nutzungsplanung (docid 15434, Genehmigung 2026) nicht gelesen; könnte Grundmasse ändern.",
+  "Mehrlängenzuschlag Art. 14a: 'bis auf maximal 10 m' als Höchstmass des Grenzabstands (ga_max 10) gelesen; Auslegung als Höchstzuschlag nicht ausgeschlossen.",
+  "QEZ (Art. 9a–9e): Masse nur über Quartiererhaltungszonenplan, nicht erfasst.",
+  "Kernzonen: Kernzonenpläne können Geschosszahl/Höhe abweichend festlegen; Gebäudelänge in K nicht begrenzt (nicht im Text).",
+  "Gewerbeerleichterung WG3/2.4 und Arealüberbauung nicht gelesen.",
+  "W3/2.4*: nicht als eigene Zone erfasst, weil der Zonencode nach norm() mit W3/2.4 zusammenfällt (BZO Art. 13 Abs. 4: BZ(G) 2,5, Gebäudehöhe 7,5 m); Kantonsdatensatz vermischt beide Varianten (W3/2.4 gh 7.5 im Kanton, BZO 10.5). Potenzial-Session/Zonenzusammenführung muss '*' unterscheiden."
+ ]
+}

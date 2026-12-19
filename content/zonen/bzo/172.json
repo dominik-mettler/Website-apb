@@ -1,0 +1,62 @@
+{
+ "bfs": 172,
+ "name": "Fehraltorf (ZH)",
+ "modus": "ergaenzen",
+ "docid": 6886,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=6886",
+ "stand": "Bauordnung Gemeinde Fehraltorf (docid 6886; Grundlage BZO-Teilrevision 2022, Genehmigung 29.12.2022, in Kraft) mit Teilrevision Luppmen (docid 16982, Genehmigung Baudirektion 18.5.2026, in Kraft; führt WG 4.5 ein); neues Recht (Fassadenhöhe/IVHB)",
+ "artikel": "Ziff. 15",
+ "grosser_abstand": "gilt für die am meisten gegen Süden oder Südwesten gerichtete Hauptwohnseite (Ziff. 16)",
+ "areal": "Ziff. 28 (Fassung Luppmen 2026): BMZ +10 % der Grundziffer; Gebäudelänge nicht beschränkt; in W2.1, W2.7, WG2.7 traufseitige Fassadenhöhe +2.5 m, wenn giebelseitige Fassadenhöhe in W2.1 um mind. 0.5 m, in W2.7/WG2.7 um mind. 2 m unterschritten wird",
+ "gewerbe_bonus": "WG 2.7 (Ziff. 18): BMZ +1/5 der Grundziffer bei dauernd gewerblicher Nutzung der Mehrmasse; WG 4.5 (Ziff. 18a): Gewerbeanteil mind. 1/3 der realisierten Baumasse",
+ "laufend": "",
+ "zonen": {
+  "W1.5": {
+   "bmz": 1.5, "fh": 8.5, "fh_giebel": 13.5, "laenge": 30, "ga_k": 4, "ga_g": 7, "mlz": [0.25, 20], "mlz_max": 3,
+   "artikel": "Ziff. 15/17", "seite": 12,
+   "beleg": "W1.5 ... Baumassenziffer 1.5 ... Gebäudelänge 30 m ... Fassadenhöhe Traufseite 8.5 m ... Giebelseite 13.5 m ... kleiner Grundabstand 4 m ... grosser 7 m; Ziff. 17: Fassadenlänge mehr als 20 m ... 1/4 der Mehrlänge, höchstens 3 m",
+   "hinweis": "Geschosszahl frei. Kein Mehrlängenzuschlag beim grossen Grundabstand. Einfamilienhaus-Charakter nach Ziff. 20."
+  },
+  "W2.1": {
+   "bmz": 2.1, "fh": 8.5, "fh_giebel": 13.5, "laenge": 40, "ga_k": 4, "ga_g": 7, "mlz": [0.25, 20], "mlz_max": 3,
+   "artikel": "Ziff. 15/17", "seite": 12,
+   "beleg": "W2.1 ... Baumassenziffer 2.1 ... Gebäudelänge 40 m ... Fassadenhöhe Traufseite 8.5 m ... Giebelseite 13.5 m ... kleiner Grundabstand 4 m ... grosser 7 m; Ziff. 17: Fassadenlänge mehr als 20 m ... 1/4 der Mehrlänge, höchstens 3 m",
+   "hinweis": "Geschosszahl frei. Kein Mehrlängenzuschlag beim grossen Grundabstand."
+  },
+  "W2.7": {
+   "bmz": 2.7, "fh": 11.8, "fh_giebel": 18.5, "laenge": 40, "ga_k": 5, "mlz": [0.25, 20], "mlz_max": 3,
+   "artikel": "Ziff. 15/17", "seite": 12,
+   "beleg": "W2.7 ... Baumassenziffer 2.7 ... Gebäudelänge 40 m ... Fassadenhöhe Traufseite 11.8 m ... Giebelseite 18.5 m ... kleiner Grundabstand 5 m; Ziff. 17: Fassadenlänge mehr als 20 m ... 1/4 der Mehrlänge, höchstens 3 m",
+   "hinweis": "Geschosszahl frei. Grosser Grundabstand (7 oder 8 m) bewusst nicht erfasst, siehe unsicher."
+  },
+  "WG2.7": {
+   "bmz": 2.7, "fh": 11.8, "fh_giebel": 18.5, "laenge": 40, "ga_k": 5, "mlz": [0.25, 20], "mlz_max": 3,
+   "artikel": "Ziff. 15/17/18", "seite": 12,
+   "beleg": "WG2.7 ... Baumassenziffer 2.7 ... Gebäudelänge 40 m ... Fassadenhöhe Traufseite 11.8 m ... Giebelseite 18.5 m ... kleiner Grundabstand 5 m; Ziff. 17: Fassadenlänge mehr als 20 m ... 1/4 der Mehrlänge, höchstens 3 m",
+   "hinweis": "Geschosszahl frei; mässig störende Betriebe zulässig. Grosser Grundabstand bewusst nicht erfasst, siehe unsicher."
+  },
+  "WG4.5": {
+   "docid": 16982, "quelle": "https://oerebdocs.zh.ch/getDoc?docid=16982",
+   "bmz": 4.5, "fh": 15.0, "fh_giebel": 18.5, "laenge": 40, "ga_k": 5, "ga_g": 7,
+   "artikel": "Ziff. 15/18a (Teilrevision Luppmen)", "seite": 7,
+   "beleg": "WG4.5 ... Baumassenziffer 4.5 ... Gebäudelänge 40 m ... Fassadenhöhe Traufseite 15.0 m ... Giebelseite 18.5 m ... kleiner Grundabstand 5 m ... grosser Grundabstand 7 m",
+   "hinweis": "Zone mit Gestaltungsplanpflicht überlagert (Luppmen). Gewerbeanteil mind. 1/3 der Baumasse (Ziff. 18a). Mehrlängenzuschlag nach Ziff. 17 nicht erfasst."
+  },
+  "KA": {
+   "gesamthoehe": 13, "artikel": "Ziff. 8 Abs. 2", "seite": 10, "docid": 6886,
+   "beleg": "Alle Bauten ... in ihrer Kubatur und hinsichtlich ihrer Gesamthöhe in die bauliche Umgebung einzufügen ... Die Gesamthöhe darf jedoch nicht höher sein als 13 m",
+   "hinweis": "Neu- und Ersatzbauten nur in den im Kernzonenplan eingetragenen Baubereichen oder auf bestehenden Gebäudegrundrissen; Kubatur nach baulicher Umgebung, max. Gesamthöhe 13 m (Abweichung bei architektonischem Akzent möglich). Bauen bis an die Strassengrenze nach Ziff. 8 Abs. 2 zulässig."
+  },
+  "KB": {
+   "gesamthoehe": 13, "artikel": "Ziff. 8 Abs. 2", "seite": 10, "docid": 6886,
+   "beleg": "Alle Bauten ... in ihrer Kubatur und hinsichtlich ihrer Gesamthöhe in die bauliche Umgebung einzufügen ... Die Gesamthöhe darf jedoch nicht höher sein als 13 m",
+   "hinweis": "Neu- und Ersatzbauten nur in den im Kernzonenplan eingetragenen Baubereichen oder auf bestehenden Gebäudegrundrissen; Kubatur nach baulicher Umgebung, max. Gesamthöhe 13 m (Abweichung bei architektonischem Akzent möglich)."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Grosser Grundabstand W2.7/WG2.7: Bauordnung (docid 6886, S. 12) nennt 8 m, Teilrevision Luppmen (docid 16982, S. 7, in Kraft 18.5.2026) nennt 7 m; der Erläuterungsbericht (S. 23) nennt für WG4.5 8 m, die Vorschrift selbst 7 m. Nicht eindeutig, deshalb weggelassen; WG4.5 mit 7 m aus dem Vorschriftentext erfasst.",
+  "Mehrlängenzuschlag für WG4.5 nicht erfasst (Ziff. 17 nur im Dokument 6886 belegbar; WG4.5 steht erst in der Revision Luppmen).",
+  "Kernzonen KA/KB: nur Gesamthöhe 13 m (Ziff. 8); Geschosse, Abstände und Länge ergeben sich aus Kernzonenplan (Baubereiche) und Umgebung, nicht als Zahl erfassbar."
+ ]
+}
