@@ -353,6 +353,8 @@
       if (z.az_bonus && g.gewerbe_bonus) werte += '<p class="pz-hint">' + esc(g.gewerbe_bonus) + "</p>";
       if (g.areal && (re.LandRegistryArea >= 2500 || a.eintraege.some(function (e) { return /Arealüberbauung zulässig/i.test(e.legende); }))) werte += '<p class="pz-hint">' + t("Arealüberbauung: ", "Special development: ") + esc(g.areal) + iKnopf(INFO.areal) + "</p>";
       if (rsText(g)) werte += '<p class="pz-hint warn">' + rsText(g) + "</p>";
+      var txE = a.eintraege.map(function (e) { return e.code + " " + e.legende + " " + e.thema; }).join(" | ");
+      if (/Waldgrenze/i.test(txE) && !/Waldabstandslinie/i.test(txE)) werte += '<p class="pz-hint warn">' + t("Wald in der Nähe (ÖREB: Waldgrenze), aber keine Waldabstandslinie auf der Parzelle: In der Bauzone gilt die im Zonenplan festgesetzte Waldabstandslinie, in der Regel 30 m ab Waldgrenze (§ 262 Abs. 1, § 66 Abs. 2 PBG); ausserhalb der Bauzone 30 m. Lage der Linie im Zonenplan prüfen – das Tool rechnet ohne.", "Forest nearby but no forest distance line on the plot: in the building zone the line set in the zoning plan applies, usually 30 m (§§ 262, 66 PBG). Check the zoning plan.") + "</p>";
       werte += '<p class="pz-hint pz-gel" hidden></p>';
       werte += '<p class="muted small">' + t("Quelle: ", "Source: ") + '<a href="' + esc(g.quelle) + '" target="_blank" rel="noopener">BZO ' + esc(g.name) + "</a> · " + esc(g.stand) + "</p>";
     } else {
