@@ -743,7 +743,8 @@
     var red0 = (opt && opt.red && opt.red < 99) ? opt.red : 0, gs2 = feld(a, "grosser_abstand_seiten") === 2;
     function gaSeite(x, w) {
       var gross = !!z.ga_g && (R.gDir ? w[0] * R.gDir[0] + w[1] * R.gDir[1] > Math.SQRT1_2 : gs2 ? w[1] < -0.2 : w[1] < -Math.SQRT1_2);
-      var g = (gross ? Math.max(3.5, z.ga_g - red0) : gaB) + (R.zuschlag ? R.zuschlag(Math.max(x.L, x.T)) : 0);
+      var u = [Math.cos(x.ang || 0), Math.sin(x.ang || 0)], F = Math.abs(w[0] * u[0] + w[1] * u[1]) > Math.SQRT1_2 ? x.T : x.L;   // Länge der zugewandten Fassade
+      var g = (gross ? Math.max(3.5, z.ga_g - red0) : gaB) + (R.zuschlag ? R.zuschlag(F, gross) : 0);
       if (z.ga_max) g = Math.min(g, Math.max(z.ga_max, gaB));
       return R.hoch && R.vorn && !R.vorn(x.c) ? Math.max(g, R.hoch) : g;
     }
