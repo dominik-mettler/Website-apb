@@ -86,8 +86,21 @@ def main():
             for k, b in enumerate(c.get('bilder') or []):
                 sl = 'cap.%d' % k
                 if b.get('cap') and not F.cap(b['cap']) and braucht(sl, b['cap']): auftraege.append((en, sl, None, b['cap']))
+    # Meldungen und Stellen: Texte, die weder im Wörterbuch der Seite noch schon übersetzt sind
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import cms_inhalte as CI
+    S = _modul('seiten'); norm = lambda t: re.sub(r'\s+', ' ', t).strip()
+    bekannt = {norm(k) for k in list(S.SEITEN) + list(getattr(S, 'UI', {})) + list(getattr(S, 'IGNOR', []))}
+    et = cms.get('en_texte') or {}
+    noetig = [t for t in dict.fromkeys(CI.texte_de(cms)) if t not in bekannt]
+    alt = set(et) - set(noetig)
+    for t in alt: et.pop(t)
+    for t in noetig:
+        if not et.get(t): auftraege.append((et, t, None, t))
+    if et or alt: cms['en_texte'] = et
     if not auftraege:
-        print('Englisch: nichts zu übersetzen'); return
+        if alt: json.dump(cms, open(PFAD, 'w', encoding='utf-8'), ensure_ascii=False, indent=1); print('geändert')
+        else: print('Englisch: nichts zu übersetzen')
+        return
     if not KEY:
         print('Englisch: %d Texte ohne Übersetzung – kein DEEPL_KEY hinterlegt (englische Seite zeigt Deutsch)' % len(auftraege)); return
     gid = glossar()
@@ -98,7 +111,8 @@ def main():
             try: anfrage('glossaries/' + gid, None, 'DELETE')
             except Exception: pass
     for (en, s, _, de), t in zip(auftraege, ergebnis):
-        en[s] = t; en['_quelle'][s] = de
+        en[s] = t
+        if en is not et: en['_quelle'][s] = de
     json.dump(cms, open(PFAD, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('Englisch: %d Texte übersetzt' % len(auftraege)); print('geändert')
 

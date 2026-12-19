@@ -22,6 +22,13 @@ norm = lambda s: re.sub(r'\s+', ' ', s.replace('<br/>', '<br>')).strip()
 T = {norm(k): v for k, v in S.SEITEN.items()}
 UI = {norm(k): v for k, v in getattr(S, 'UI', {}).items()}
 ALLE = dict(T); ALLE.update(UI)
+# Meldungen und Stellen aus dem CMS: Übersetzungen (DeepL/von Hand) und neue Daten der Lehrstelle
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import cms_inhalte as CI
+for _k, _v in CI.en_woerterbuch().items(): ALLE.setdefault(norm(_k), _v)
+for _da, _dn, _ea, _en in CI.lehre_ersatz(CI.stellen()[1]):
+    if _da != _dn:
+        for _k, _v in list(ALLE.items()):
+            if _da in _k: ALLE.setdefault(_k.replace(_da, _dn), _v.replace(_ea, _en))
 MUSTER = [(re.compile(a), b) for a, b in getattr(S, 'MUSTER', [])]
 IGNOR = set(getattr(S, 'IGNOR', []))
 fehlend = {}

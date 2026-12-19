@@ -53,11 +53,15 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
         else if (J(n[id]) !== J(a[id])) konflikt.push(id);
       });
     });
-    ["startseite", "seiten"].forEach(function (g) {
+    ["aktuell", "stellen"].forEach(function (g) {
+      if (J(ziel[g]) === J(alt[g])) { if (neu[g] === undefined) delete ziel[g]; else ziel[g] = clone(neu[g]); }
+      else if (J(neu[g]) !== J(alt[g])) konflikt.push(g === "aktuell" ? "Aktuell" : "Stellen");
+    });
+    ["startseite", "seiten", "en_texte"].forEach(function (g) {
       var a = alt[g] || {}, n = neu[g] || {}, z = ziel[g] = ziel[g] || {};
       Object.keys(Object.assign({}, a, n, z)).forEach(function (k) {
         if (J(z[k]) === J(a[k])) { if (n[k] === undefined) delete z[k]; else z[k] = clone(n[k]); }
-        else if (J(n[k]) !== J(a[k])) konflikt.push(g === "startseite" ? "Startseite" : "Startseiten-Blöcke");
+        else if (J(n[k]) !== J(a[k])) konflikt.push(g === "startseite" ? "Startseite" : g === "seiten" ? "Startseiten-Blöcke" : "Englisch");
       });
     });
     return konflikt;
@@ -113,7 +117,12 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
     var n = alleIds().filter(geaendert).length;
     if (JSON.stringify(DRAFT.startseite || {}) !== JSON.stringify(PUB.startseite || {})) n++;
     if (JSON.stringify(DRAFT.seiten || {}) !== JSON.stringify(PUB.seiten || {})) n++;
-    return n;
+    return n + bereicheGeaendert().length;
+  }
+  // Meldungen, Stellen, Englisch dazu: je eine Änderung
+  function bereicheGeaendert() {
+    var J = JSON.stringify;
+    return [["aktuell", "Aktuell", "Meldungen"], ["stellen", "Stellen", "Stellen und Lehrstelle"], ["en_texte", "Englisch", "Korrekturen bei Meldungen/Stellen"]].filter(function (b) { return J(DRAFT[b[0]] || null) !== J(PUB[b[0]] || null); });
   }
   function bildUrl(src, klein, plan) {
     if (window.APB_BLOB[src]) return window.APB_BLOB[src];
@@ -124,7 +133,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
   /* ---------- Gerüst ---------- */
   root.innerHTML =
     '<div class="cms-bar"><nav class="cms-tabs" role="tablist">' +
-    [["projekte", "Projekte"], ["medien", "Medien"], ["startseite", "Startseite"], ["veroeffentlichen", "Veröffentlichen"]].map(function (t) { return '<button type="button" role="tab" data-tab="' + t[0] + '">' + t[1] + "</button>"; }).join("") +
+    [["projekte", "Projekte"], ["medien", "Medien"], ["startseite", "Startseite"], ["aktuell", "Aktuell"], ["stellen", "Stellen"], ["veroeffentlichen", "Veröffentlichen"]].map(function (t) { return '<button type="button" role="tab" data-tab="' + t[0] + '">' + t[1] + "</button>"; }).join("") +
     '</nav><span class="cms-status" aria-live="polite"></span><button type="button" class="cms-btn ghost" data-cms-out>Abmelden</button></div>' +
     '<div class="cms-meldung" role="status" hidden></div><div class="cms-body"></div>';
   var body = $(".cms-body", root);
@@ -139,7 +148,8 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
   window.addEventListener("beforeunload", function (e) { tippenSichern(); if (Object.keys(UPL).length && !window.indexedDB) { e.preventDefault(); e.returnValue = ""; } });
   // Texte schon beim Tippen sichern (nicht erst beim Verlassen des Feldes)
   var tippT = null, tippEl = null;
-  function tippenSichern() { if (tippEl) { clearTimeout(tippT); var t = tippEl; tippEl = null; t.dispatchEvent(new Event("change")); } }
+  function tippenSichern() { if (tippEl) { clearTimeout(tippT); var t = tippEl; tippEl = null; if (t.isConnected) t.dispatchEvent(new Event("change")); } }
+  document.addEventListener("change", function (e) { if (e.isTrusted && e.target === tippEl) { clearTimeout(tippT); tippEl = null; } }, true);
   document.addEventListener("input", function (e) {
     var t = e.target; if (!t.closest(".cms, .cms-dlg") || !t.matches("textarea, input:not([type]), input[type=text], input[type=number]") || t.matches("[data-tok], [data-geo-q]")) return;
     if (tippEl && tippEl !== t) tippenSichern(); tippEl = t; clearTimeout(tippT); tippT = setTimeout(tippenSichern, 700);
@@ -151,7 +161,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
   });
   function zeichnen() {
     $$(".cms-tabs button", root).forEach(function (b) { b.setAttribute("aria-selected", b.dataset.tab === tab); });
-    ({ projekte: projekteTab, medien: medienTab, startseite: startTab, veroeffentlichen: pubTab })[tab]();
+    ({ projekte: projekteTab, medien: medienTab, startseite: startTab, aktuell: aktuellTab, stellen: stellenTab, veroeffentlichen: pubTab })[tab]();
     status();
   }
 
@@ -547,13 +557,196 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
     $('[data-add="' + l + '"]', body).addEventListener("change", function (e) { var v = e.target.value; if (!v) return; if (ids.indexOf(v) > -1) { meldung("Ist schon drin."); return; } if (ids.length >= max) { meldung("Höchstens " + max + " Projekte.", true); return; } set(ids.concat([v])); });
   }
 
+  /* ================= Aktuell (Meldungen) ================= */
+  var STD = (function () { try { return JSON.parse($("#cms-std").textContent); } catch (e) { return {}; } })();
+  var ARTEN = STD.arten || ["Projekt", "Fertigstellung", "Büro", "Karriere"];
+  var MON = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"];
+  function monat(d) { var m = /^(\d{4})-(\d{2})$/.exec(d || ""); return m ? MON[+m[2] - 1] + " " + m[1] : "ohne Datum"; }
+  function neueId(p) { return p + Date.now().toString(36) + Math.random().toString(36).slice(2, 5); }
+  function aktStd() { return (STD.aktuell || []).map(function (n, i) { return Object.assign({ id: "std" + i }, n); }); }
+  function akt(quelle) { var q = quelle || DRAFT; return q.aktuell ? q.aktuell : aktStd(); }
+  function aktSort(a) { return a.slice().sort(function (x, y) { return (y.datum || "") < (x.datum || "") ? -1 : (y.datum || "") > (x.datum || "") ? 1 : 0; }); }
+  function aktSetzen(a) { DRAFT.aktuell = aktSort(a); speichern(); }
+  function aktBild(n, gross) {
+    if (n.bild) return /\.\w{3,4}$/.test(n.bild) ? n.bild : bildUrl(n.bild, !gross);
+    if (n.projekt && (byId[n.projekt] || istNeu(n.projekt))) { var b = wert(n.projekt, "bilder").filter(function (x) { return !x.aus; })[0]; if (b) return bildUrl(b.src, !gross); }
+    return "";
+  }
+  function aktStatus(n) {
+    var alt = akt(PUB).filter(function (x) { return x.id === n.id; })[0];
+    return !alt ? "neu" : JSON.stringify(alt) !== JSON.stringify(n) ? "geändert" : "";
+  }
+  var aktSel = null;
+  function aktuellTab() {
+    var a = akt(), sichtbar = a.filter(function (n) { return !n.aus; });
+    body.innerHTML = '<div class="cms-split"><aside class="cms-liste mehr"><div class="cms-liste-kopf"><button type="button" class="cms-btn" data-neu>+ Neue Meldung</button>' +
+      '<p class="cms-hilfe">Neueste zuerst. Die ersten drei sichtbaren erscheinen auf der Startseite.</p></div><ul>' +
+      a.map(function (n) {
+        var im = aktBild(n), st = aktStatus(n), start = sichtbar.indexOf(n) > -1 && sichtbar.indexOf(n) < 3;
+        return '<li><button type="button" data-a="' + esc(n.id) + '" aria-current="' + (n.id === aktSel) + '">' + (im ? '<img src="' + esc(im) + '" alt="" loading="lazy">' : '<span class="cms-noimg"></span>') +
+          "<span><b>" + esc(n.titel || "Ohne Titel") + "</b><small>" + esc((n.art || "") + " · " + monat(n.datum)) + '</small><span class="cms-tags">' +
+          (start ? '<i class="tag">Startseite</i>' : "") + (st ? '<i class="tag' + (st === "neu" ? " neu" : "") + '">' + st + "</i>" : "") + (n.aus ? '<i class="tag aus">aus</i>' : "") + "</span></span></button></li>";
+      }).join("") + '</ul></aside><section class="cms-edit"></section></div>';
+    $("[data-neu]", body).addEventListener("click", function () {
+      var d = new Date(), n = { id: neueId("m"), datum: d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0"), art: "Projekt", titel: "", text: "" };
+      aktSetzen([n].concat(akt())); aktSel = n.id; aktuellTab(); var t = $('[data-n="titel"]', body); if (t) t.focus();
+    });
+    $$("[data-a]", body).forEach(function (b) { b.addEventListener("click", function () { aktSel = b.dataset.a; aktuellTab(); }); });
+    var n = a.filter(function (x) { return x.id === aktSel; })[0];
+    if (n) aktEditor(n); else $(".cms-edit", body).innerHTML = '<p class="cms-leer">Meldung links auswählen oder eine neue schreiben.</p>';
+  }
+  function aktEditor(n) {
+    var box = $(".cms-edit", body), bildArt = n.bild ? "eigen" : n.keinbild ? "kein" : "projekt";
+    function aendern(k, v) { var a = clone(akt()), x = a.filter(function (y) { return y.id === n.id; })[0]; if (v === "" || v == null || v === false) delete x[k]; else x[k] = v; aktSetzen(a); n = x; }
+    box.innerHTML = '<div class="cms-ed-kopf"><div><span class="eyebrow">Meldung · ' + esc(monat(n.datum)) + "</span><h2>" + esc(n.titel || "Neue Meldung") + "</h2></div>" +
+      '<div class="cms-ed-aktion"><a class="cms-btn ghost" href="aktuell.html" target="_blank" rel="noopener">Seite «Aktuell» ↗</a><button type="button" class="cms-btn ghost" data-loeschen>Löschen</button></div></div>' +
+      '<div class="cms-akt"><div>' +
+      sek("Inhalt", '<div class="cms-grid">' +
+        feld("Datum (Monat)", '<input class="cms-in" type="month" data-n="datum" value="' + esc(n.datum || "") + '">') +
+        feld("Art", '<select class="cms-in" data-n="art">' + ARTEN.map(function (x) { return "<option" + (x === n.art ? " selected" : "") + ">" + x + "</option>"; }).join("") + "</select>") +
+        feld("Titel", '<input class="cms-in" data-n="titel" value="' + esc(n.titel || "") + '" placeholder="z. B. Schulhaus Pünt, Uster: Hort umgebaut">', 2) +
+        feld('Text <small class="cms-zahl"></small>', '<textarea class="cms-in" rows="4" data-n="text" placeholder="2–3 Sätze: was, wo, wann.">' + esc(n.text || "") + "</textarea>", 2) +
+        feld("Sichtbarkeit", '<label class="cms-chk"><input type="checkbox" data-n="aus"' + (n.aus ? " checked" : "") + "> Auf der Website ausblenden</label>", 2) + "</div>") +
+      sek("Verknüpfung", '<div class="cms-grid">' +
+        feld("Projekt", '<select class="cms-in" data-n="projekt"><option value="">– kein Projekt –</option>' + alleIds().map(function (id) { return '<option value="' + id + '"' + (id === n.projekt ? " selected" : "") + ">" + esc(id + " · " + wert(id, "name") + ", " + (wert(id, "ort") || "")) + "</option>"; }).join("") + "</select>", 2) +
+        feld("Eigener Link (optional)", '<input class="cms-in" data-n="link" value="' + esc(n.link || "") + '" placeholder="leer = zum Projekt · z. B. karriere.html oder https://…">') +
+        feld("Linktext", '<input class="cms-in" data-n="linktext" value="' + esc(n.linktext || "") + '" placeholder="' + (n.projekt ? "Zum Projekt" : "z. B. Zur Chronik") + '">') + "</div>") +
+      sek("Bild", '<div class="cms-seg" data-bildart>' + [["projekt", "Titelbild des Projekts"], ["eigen", "Eigenes Bild"], ["kein", "Kein Bild"]].map(function (x) { return '<button type="button" data-v="' + x[0] + '" aria-pressed="' + (x[0] === bildArt) + '">' + x[1] + "</button>"; }).join("") + "</div>" +
+        (bildArt === "eigen" ? '<label class="cms-drop klein"><input type="file" accept="image/jpeg,image/png,image/webp" hidden data-aktbild><b>' + (n.bild ? "Anderes Bild wählen" : "Bild hochladen") + "</b><span>wird 3:2 zugeschnitten</span></label>" : "") +
+        (bildArt === "projekt" && !n.projekt ? '<p class="cms-hilfe">Zuerst oben ein Projekt wählen – oder ein eigenes Bild hochladen.</p>' : "")) +
+      sek("Englisch", aktEn(n)) +
+      '</div><aside class="cms-vorschau"><span class="eyebrow">Vorschau</span><div class="cms-vk"></div></aside></div>';
+    function vorschau() {
+      var im = n.keinbild ? "" : aktBild(n, true), lt = n.linktext || (n.projekt ? "Zum Projekt" : "");
+      $(".cms-vk", box).innerHTML = '<article class="news"><div class="news-a">' + (im ? '<div class="media"><img src="' + esc(im) + '" alt=""></div>' : '<div class="media news-blank"><span>apb</span></div>') +
+        '<div class="news-t"><span class="news-meta"><b>' + esc(n.art || "") + "</b> · " + esc(monat(n.datum)) + "</span><h3>" + esc(n.titel || "Titel") + "</h3><p>" + esc(n.text || "") + "</p>" + (lt ? '<span class="link">' + esc(lt) + '<span class="arr"></span></span>' : "") + "</div></div></article>";
+      var z = (n.text || "").length; $(".cms-zahl", box).textContent = z ? "· " + z + " Zeichen" + (z > 300 ? " – eher lang, ideal bis 300" : "") : "";
+    }
+    vorschau();
+    $$("[data-n]", box).forEach(function (inp) {
+      inp.addEventListener("change", function () {
+        var k = inp.dataset.n, v = inp.type === "checkbox" ? inp.checked : inp.value.trim();
+        if (k === "link" && v && !/^(https:\/\/|[a-z0-9-]+\.html)/.test(v)) meldung("Link: entweder eine Seite dieser Website (z. B. karriere.html) oder eine https-Adresse.", true);
+        aendern(k, v); vorschau();
+        if (k === "titel") $("h2", box).textContent = v || "Neue Meldung";
+        if (k === "datum" || k === "aus" || k === "titel" || k === "projekt" || k === "art") { var y = window.scrollY; aktuellTab(); window.scrollTo(0, y); }
+      });
+    });
+    $$("[data-bildart] button", box).forEach(function (b) { b.addEventListener("click", function () {
+      var v = b.dataset.v;
+      if (v === "eigen") { var i = document.createElement("input"); i.type = "file"; i.accept = "image/jpeg,image/png,image/webp"; i.addEventListener("change", function () { bildWahl(i.files[0]); }); i.click(); return; }
+      aendern("bild", ""); aendern("keinbild", v === "kein"); var y = window.scrollY; aktuellTab(); window.scrollTo(0, y);
+    }); });
+    function bildWahl(f) {
+      if (!f) return;
+      zuschneiden(URL.createObjectURL(f), function (blob) { var s = "assets/img/cms/aktuell/" + neueId(""); ablegen(s, blob, "-orig.jpg"); aendern("keinbild", false); aendern("bild", s); var y = window.scrollY; aktuellTab(); window.scrollTo(0, y); }, f.name);
+    }
+    var up = $("[data-aktbild]", box); if (up) up.addEventListener("change", function () { bildWahl(up.files[0]); up.value = ""; });
+    $("[data-loeschen]", box).addEventListener("click", function () {
+      if (!confirm("Meldung «" + (n.titel || "ohne Titel") + "» löschen? (Ausblenden geht auch.)")) return;
+      aktSetzen(akt().filter(function (x) { return x.id !== n.id; })); aktSel = null; aktuellTab();
+    });
+    enFelder(box);
+  }
+
+  /* ---------- Englisch für Meldungen und Stellen ---------- */
+  var STD_TEXTE = (function () { var t = {}; (STD.aktuell || []).forEach(function (n) { t[n.titel] = t[n.text] = t[n.linktext] = 1; }); (STD.stellen || []).forEach(function (j) { [j.label, j.titel, j.pensum].concat(j.abschnitte).forEach(function (x) { t[x] = 1; }); }); return t; })();
+  function enListe(texte) {
+    var et = DRAFT.en_texte || {}, z = [];
+    texte.filter(function (t) { return t && /[A-Za-zÄÖÜäöü]{3,}/.test(t); }).forEach(function (t) {
+      t = t.replace(/\s+/g, " ").trim(); if (ARTEN.indexOf(t) > -1) return;
+      if (et[t] != null) z.push('<div class="cms-en-z"><small>' + esc(t) + "</small>" + (t.length > 90 ? '<textarea class="cms-in" rows="3" data-ent="' + esc(t) + '">' + esc(et[t]) + "</textarea>" : '<input class="cms-in" data-ent="' + esc(t) + '" value="' + esc(et[t]) + '">') + "</div>");
+      else if (!STD_TEXTE[t]) z.push('<div class="cms-en-z"><small>' + esc(t) + '</small><span class="cms-en-offen">wird beim Veröffentlichen übersetzt</span></div>');
+    });
+    return '<p class="cms-hilfe">Englisch entsteht beim Veröffentlichen automatisch und erscheint danach hier zum Korrigieren. Unveränderte Texte haben schon ihre geprüfte Übersetzung.</p>' +
+      (z.length ? '<div class="cms-en">' + z.join("") + "</div>" : '<p class="cms-hilfe">Keine neuen Texte.</p>');
+  }
+  function aktEn(n) { return enListe([n.titel, n.text, n.linktext]); }
+  function enFelder(box) {
+    $$("[data-ent]", box).forEach(function (inp) { inp.addEventListener("change", function () { DRAFT.en_texte = Object.assign({}, DRAFT.en_texte); DRAFT.en_texte[inp.dataset.ent] = inp.value; speichern(); }); });
+  }
+
+  /* ================= Stellen ================= */
+  function stl(quelle) { var q = (quelle || DRAFT).stellen || {}; return { liste: q.liste || clone(STD.stellen || []), lehre: Object.assign({}, STD.lehre, q.lehre) }; }
+  function stlSetzen(s) { DRAFT.stellen = s; speichern(); }
+  var stlSel = null;
+  function stellenTab() {
+    var s = stl(), pub = stl(PUB);
+    body.innerHTML = '<div class="cms-split"><aside class="cms-liste mehr"><div class="cms-liste-kopf"><button type="button" class="cms-btn" data-neu>+ Neue Stelle</button>' +
+      '<p class="cms-hilfe">Reihenfolge wie auf der Seite «Karriere» – ziehen oder mit den Pfeilen.</p></div><ul class="cms-stl">' +
+      s.liste.map(function (j, i) {
+        var alt = pub.liste.filter(function (x) { return x.id === j.id; })[0], st = !alt ? "neu" : JSON.stringify(alt) !== JSON.stringify(j) ? "geändert" : "";
+        return '<li data-i="' + i + '"><button type="button" data-j="' + esc(j.id) + '" aria-current="' + (j.id === stlSel) + '"><span><b>' + esc(j.label || "Ohne Bezeichnung") + "</b><small>" + esc(j.pensum || "") + '</small><span class="cms-tags">' +
+          '<i class="tag' + (j.offen ? " offen" : "") + '">' + (j.offen ? "offen" : "initiativ") + "</i>" + (st ? '<i class="tag' + (st === "neu" ? " neu" : "") + '">' + st + "</i>" : "") + (j.aus ? '<i class="tag aus">aus</i>' : "") + "</span></span></button>" +
+          '<div class="cms-mini"><button type="button" data-schieb="-1" aria-label="nach oben">↑</button><button type="button" data-schieb="1" aria-label="nach unten">↓</button></div></li>';
+      }).join("") + '</ul><ul><li><button type="button" data-j="__lehre" aria-current="' + (stlSel === "__lehre") + '"><span><b>Lehrstelle</b><small>Beginn ' + esc(monat(s.lehre.beginn)) + '</small><span class="cms-tags">' +
+      (JSON.stringify(s.lehre) !== JSON.stringify(pub.lehre) ? '<i class="tag">geändert</i>' : "") + "</span></span></button></li></ul></aside><section class=\"cms-edit\"></section></div>";
+    $("[data-neu]", body).addEventListener("click", function () {
+      var s2 = stl(), j = { id: neueId("stelle-"), label: "", titel: "", pensum: "80–100%", ref: "", kontakt: "Pia Kiebel", offen: true, abschnitte: [""] };
+      s2.liste.unshift(j); stlSetzen(s2); stlSel = j.id; stellenTab(); var t = $('[data-s="label"]', body); if (t) t.focus();
+    });
+    $$("[data-j]", body).forEach(function (b) { b.addEventListener("click", function () { stlSel = b.dataset.j; stellenTab(); }); });
+    sortierbar($(".cms-stl", body), function (ord) { var s2 = stl(); s2.liste = umordnen(s2.liste, ord); stlSetzen(s2); stellenTab(); });
+    if (stlSel === "__lehre") return lehreEditor();
+    var j = s.liste.filter(function (x) { return x.id === stlSel; })[0];
+    if (j) stlEditor(j); else $(".cms-edit", body).innerHTML = '<p class="cms-leer">Stelle links auswählen oder eine neue erfassen.</p>';
+  }
+  function stlEditor(j) {
+    var box = $(".cms-edit", body);
+    function aendern(k, v) { var s = stl(), x = s.liste.filter(function (y) { return y.id === j.id; })[0]; if (v === false && k === "aus") delete x[k]; else x[k] = v; stlSetzen(s); j = x; }
+    box.innerHTML = '<div class="cms-ed-kopf"><div><span class="eyebrow">Stelle</span><h2>' + esc(j.label || "Neue Stelle") + "</h2></div>" +
+      '<div class="cms-ed-aktion"><a class="cms-btn ghost" href="karriere.html#stellen" target="_blank" rel="noopener">Seite «Karriere» ↗</a><button type="button" class="cms-btn ghost" data-loeschen>Löschen</button></div></div>' +
+      sek("Status", '<div class="cms-seg" data-offen><button type="button" data-v="1" aria-pressed="' + !!j.offen + '">Offene Stelle – wir suchen aktiv</button><button type="button" data-v="0" aria-pressed="' + !j.offen + '">Nur Initiativbewerbung</button></div>' +
+        '<p class="cms-hilfe">' + (j.offen ? "Erscheint mit «Offene Stelle». Tipp: zusätzlich eine Meldung unter «Aktuell» schreiben." : "Erscheint mit dem Hinweis, dass die Stelle zurzeit nicht aktiv besetzt wird.") + "</p>" +
+        '<label class="cms-chk"><input type="checkbox" data-s="aus"' + (j.aus ? " checked" : "") + "> Auf der Website ausblenden</label>") +
+      sek("Angaben", '<div class="cms-grid">' +
+        feld("Bezeichnung (Liste und Betreff der Bewerbung)", '<input class="cms-in" data-s="label" value="' + esc(j.label || "") + '" placeholder="z. B. Projektleiter/-in">') +
+        feld("Titel im Text", '<input class="cms-in" data-s="titel" value="' + esc(j.titel || "") + '" placeholder="z. B. Projektleiter / Projektleiterin">') +
+        feld("Pensum", '<input class="cms-in" data-s="pensum" value="' + esc(j.pensum || "") + '" placeholder="z. B. 80–100%">') +
+        feld("Referenz", '<input class="cms-in" data-s="ref" value="' + esc(j.ref || "") + '" placeholder="z. B. HP-PJL-2701">') +
+        feld("Kontakt", '<input class="cms-in" data-s="kontakt" value="' + esc(j.kontakt || "") + '">') + "</div>") +
+      sek("Text", '<p class="cms-hilfe">Ein Absatz pro Feld: Profil, «Wir sind keine Planfabrik …», «Wir bieten Ihnen …», Bewerbung. Keine Altersangaben.</p><ul class="cms-zeilen gross cms-abs"></ul><button type="button" class="cms-btn ghost" data-plus-abs>+ Absatz</button>') +
+      sek("Englisch", enListe([j.label, j.titel, j.pensum].concat(j.abschnitte || [])));
+    function absaetze() {
+      var ul = $(".cms-abs", box), a = j.abschnitte || [];
+      ul.innerHTML = a.map(function (t, i) { return '<li data-i="' + i + '"><span class="cms-griff" title="Ziehen zum Sortieren">⋮⋮</span><textarea class="cms-in" rows="4" data-abs="' + i + '">' + esc(t) + '</textarea><div class="cms-mini"><button type="button" data-schieb="-1">↑</button><button type="button" data-schieb="1">↓</button><button type="button" data-weg title="Entfernen">✕</button></div></li>'; }).join("");
+      sortierbar(ul, function (ord) { aendern("abschnitte", umordnen(j.abschnitte, ord)); absaetze(); });
+      $$("[data-abs]", ul).forEach(function (t) { t.addEventListener("change", function () { var a2 = j.abschnitte.slice(); a2[+t.dataset.abs] = t.value; aendern("abschnitte", a2); }); });
+      $$("[data-weg]", ul).forEach(function (b) { b.addEventListener("click", function () { var a2 = j.abschnitte.slice(); a2.splice(+b.closest("li").dataset.i, 1); aendern("abschnitte", a2); absaetze(); }); });
+    }
+    absaetze();
+    $("[data-plus-abs]", box).addEventListener("click", function () { aendern("abschnitte", (j.abschnitte || []).concat([""])); absaetze(); var l = $$(".cms-abs textarea", box); l[l.length - 1].focus(); });
+    $$("[data-s]", box).forEach(function (inp) { inp.addEventListener("change", function () {
+      var k = inp.dataset.s; aendern(k, inp.type === "checkbox" ? inp.checked : inp.value.trim());
+      if (k === "label" || k === "aus" || k === "pensum") { var y = window.scrollY; stellenTab(); window.scrollTo(0, y); }
+    }); });
+    $$("[data-offen] button", box).forEach(function (b) { b.addEventListener("click", function () { aendern("offen", b.dataset.v === "1"); stellenTab(); }); });
+    $("[data-loeschen]", box).addEventListener("click", function () {
+      if (!confirm("Stelle «" + (j.label || "ohne Bezeichnung") + "» löschen? (Ausblenden geht auch.)")) return;
+      var s = stl(); s.liste = s.liste.filter(function (x) { return x.id !== j.id; }); stlSetzen(s); stlSel = null; stellenTab();
+    });
+    enFelder(box);
+  }
+  function lehreEditor() {
+    var box = $(".cms-edit", body), l = stl().lehre, g = l.gespraeche || ["", ""];
+    box.innerHTML = '<div class="cms-ed-kopf"><div><span class="eyebrow">Lehrlingsausbildung</span><h2>Lehrstelle Zeichner/-in EFZ</h2></div><div class="cms-ed-aktion"><a class="cms-btn ghost" href="karriere.html#lehrstelle" target="_blank" rel="noopener">Seite «Karriere» ↗</a></div></div>' +
+      sek("Termine", '<div class="cms-grid">' + feld("Lehrbeginn", '<input class="cms-in" type="month" data-l="beginn" value="' + esc(l.beginn) + '">', 2) +
+        feld("Bewerbungsgespräche von", '<input class="cms-in" type="month" data-l="g0" value="' + esc(g[0]) + '">') + feld("bis", '<input class="cms-in" type="month" data-l="g1" value="' + esc(g[1]) + '">') + "</div>" +
+        '<p class="cms-hilfe">Ändert Titel und Texte auf der Seite «Karriere» (deutsch und englisch). Eine Meldung unter «Aktuell» zur Lehrstelle bitte dort selbst anpassen.</p>');
+    $$("[data-l]", box).forEach(function (inp) { inp.addEventListener("change", function () {
+      var s = stl(), k = inp.dataset.l; if (!inp.value) return;
+      if (k === "beginn") s.lehre.beginn = inp.value; else { s.lehre.gespraeche = (s.lehre.gespraeche || ["", ""]).slice(); s.lehre.gespraeche[k === "g0" ? 0 : 1] = inp.value; }
+      stlSetzen(s); var y = window.scrollY; stellenTab(); window.scrollTo(0, y);
+    }); });
+  }
+
   /* ================= Veröffentlichen ================= */
   function token() { try { return sessionStorage.getItem(TOKEN_KEY) || localStorage.getItem(TOKEN_KEY) || ""; } catch (e) { return ""; } }
   function gemerkt() { try { return !!localStorage.getItem(TOKEN_KEY); } catch (e) { return false; } }
   // Prüfung vor dem Veröffentlichen: Fehler sperren das Veröffentlichen, Hinweise nicht
   function pruefen() {
     var out = [], sichtbar = function (id) { return !ov(id).versteckt && (byId[id] || istNeu(id)); };
-    function f(stufe, id, t) { out.push({ stufe: stufe, id: id, t: t }); }
+    function f(stufe, id, t, w) { out.push(Object.assign({ stufe: stufe, id: id, t: t }, w)); }
     alleIds().filter(function (id) { return geaendert(id) && !ov(id).versteckt; }).forEach(function (id) {
       var n = wert(id, "name"), bi = wert(id, "bilder").filter(function (x) { return !x.aus; }), fa = wert(id, "facts") || [], de = wert(id, "desc") || [];
       if (!String(n || "").trim()) f("fehler", id, "Name fehlt.");
@@ -575,17 +768,36 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
       });
     });
     if ((st.hero || HERO_STD).length < 3) f("hinweis", null, "Startbilder: weniger als 3 Projekte.");
+    if (DRAFT.aktuell) akt().filter(function (n) { return !n.aus; }).forEach(function (n) {
+      var w = { tab: "aktuell", sel: n.id, name: n.titel || "Meldung ohne Titel" };
+      if (!String(n.titel || "").trim()) f("fehler", null, "Titel fehlt.", w);
+      if (!/^\d{4}-\d{2}$/.test(n.datum || "")) f("fehler", null, "Datum fehlt.", w);
+      if (!String(n.text || "").trim()) f("hinweis", null, "Kein Text.", w);
+      if (n.link && !/^(https:\/\/|[a-z0-9-]+\.html)/.test(n.link)) f("fehler", null, "Link ungültig (Seite dieser Website oder https-Adresse).", w);
+      if (n.projekt && !(byId[n.projekt] || istNeu(n.projekt))) f("fehler", null, "Verknüpftes Projekt gibt es nicht mehr.", w);
+      else if (n.projekt && ov(n.projekt).versteckt) f("hinweis", null, "Verknüpftes Projekt ist ausgeblendet – der Link führt ins Leere.", w);
+    });
+    if (DRAFT.stellen) {
+      stl().liste.filter(function (j) { return !j.aus; }).forEach(function (j) {
+        var w = { tab: "stellen", sel: j.id, name: j.label || "Stelle ohne Bezeichnung" };
+        if (!String(j.label || "").trim()) f("fehler", null, "Bezeichnung fehlt.", w);
+        if (!(j.abschnitte || []).some(function (t) { return t.trim(); })) f("hinweis", null, "Kein Text.", w);
+        if (j.offen && !j.ref) f("hinweis", null, "Offene Stelle ohne Referenz.", w);
+      });
+      var g = stl().lehre.gespraeche || [];
+      if (g[0] && g[1] && g[0] > g[1]) f("fehler", null, "Bewerbungsgespräche: «von» liegt nach «bis».", { tab: "stellen", sel: "__lehre", name: "Lehrstelle" });
+    }
     return out;
   }
   function pubTab() {
     var ids = alleIds().filter(geaendert), u = Object.keys(UPL);
     var st = JSON.stringify(DRAFT.startseite || {}) !== JSON.stringify(PUB.startseite || {}), se = JSON.stringify(DRAFT.seiten || {}) !== JSON.stringify(PUB.seiten || {});
-    var pr = pruefen(), fehler = pr.filter(function (x) { return x.stufe === "fehler"; }).length, offen = ids.length || st || se;
+    var pr = pruefen(), fehler = pr.filter(function (x) { return x.stufe === "fehler"; }).length, offen = ids.length || st || se || bereicheGeaendert().length;
     body.innerHTML = '<div class="cms-pub"><div class="cms-ed-kopf"><div><span class="eyebrow">Veröffentlichen</span><h2>Entwurf prüfen und online stellen</h2></div></div>' +
-      sek("Änderungen im Entwurf", (ids.length || st || se ? "<ul class=\"cms-aend\">" + ids.map(function (id) { return "<li><b>" + esc(wert(id, "name")) + "</b> <small>" + esc(id) + (istNeu(id) ? " · neu" : "") + (ov(id).versteckt ? " · ausgeblendet" : "") + "</small></li>"; }).join("") +
-        (st ? "<li><b>Startseite</b> <small>Startbilder / Auswahl-Leiste</small></li>" : "") + (se ? "<li><b>Startseite</b> <small>Blöcke</small></li>" : "") + "</ul>" : '<p class="cms-hilfe">Keine Änderungen – alles ist veröffentlicht.</p>') +
+      sek("Änderungen im Entwurf", (ids.length || st || se || bereicheGeaendert().length ? "<ul class=\"cms-aend\">" + ids.map(function (id) { return "<li><b>" + esc(wert(id, "name")) + "</b> <small>" + esc(id) + (istNeu(id) ? " · neu" : "") + (ov(id).versteckt ? " · ausgeblendet" : "") + "</small></li>"; }).join("") +
+        (st ? "<li><b>Startseite</b> <small>Startbilder / Auswahl-Leiste</small></li>" : "") + (se ? "<li><b>Startseite</b> <small>Blöcke</small></li>" : "") + bereicheGeaendert().map(function (b) { return "<li><b>" + b[1] + "</b> <small>" + b[2] + "</small></li>"; }).join("") + "</ul>" : '<p class="cms-hilfe">Keine Änderungen – alles ist veröffentlicht.</p>') +
         (u.length ? '<p class="cms-hilfe">' + u.length + " neue Bilddatei(en) werden mitgeschickt. Sie sind in diesem Browser gesichert, bis sie veröffentlicht sind – aber nur hier, nicht auf anderen Geräten.</p>" : "")) +
-      (offen ? sek("Prüfung", pr.length ? '<ul class="cms-pruef">' + pr.map(function (x) { return '<li class="' + x.stufe + '"><i>' + (x.stufe === "fehler" ? "Fehler" : "Hinweis") + "</i><span>" + (x.id ? '<button type="button" class="cms-link" data-zu="' + esc(x.id) + '">' + esc(wert(x.id, "name") || x.id) + "</button> " : "") + esc(x.t) + "</span></li>"; }).join("") + "</ul>" +
+      (offen ? sek("Prüfung", pr.length ? '<ul class="cms-pruef">' + pr.map(function (x) { return '<li class="' + x.stufe + '"><i>' + (x.stufe === "fehler" ? "Fehler" : "Hinweis") + "</i><span>" + (x.id || x.tab ? '<button type="button" class="cms-link" data-zu="' + esc(x.id || x.sel) + '" data-zu-tab="' + (x.tab || "projekte") + '">' + esc(x.name || wert(x.id, "name") || x.id) + "</button> " : "") + esc(x.t) + "</span></li>"; }).join("") + "</ul>" +
         (fehler ? '<p class="cms-hilfe">Fehler zuerst beheben – sonst würde die Website unvollständig.</p>' : "") : '<p class="cms-ok">✓ Alles in Ordnung.</p>') : "") +
       sek("Zugang zu GitHub", '<p class="cms-hilfe">Veröffentlichen schreibt einen Commit ins Repository; GitHub baut die Seite danach in rund 3 Minuten neu. Dafür braucht es einen persönlichen Zugangsschlüssel (Fine-grained Token) mit Zugriff nur auf <b>' + REPO.owner + "/" + REPO.name + '</b> und der Berechtigung <b>Contents: Read and write</b> – erstellen unter GitHub → Settings → Developer settings → Fine-grained tokens. Der Schlüssel bleibt in diesem Browser-Tab – ausser Sie wählen «auf diesem Gerät merken» (nur auf dem eigenen, gesperrten Arbeitsgerät).</p>' +
         '<div class="cms-reihe"><input class="cms-in" type="password" autocomplete="off" placeholder="github_pat_…" data-tok value="' + esc(token()) + '"><button type="button" class="cms-btn ghost" data-tok-ok>Übernehmen</button></div>' +
@@ -598,7 +810,9 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
       meldung(v ? (m ? "Schlüssel auf diesem Gerät gemerkt." : "Schlüssel für diesen Tab übernommen.") : "Schlüssel entfernt.");
     }
     $("[data-tok-ok]", body).addEventListener("click", tokSetzen); $("[data-tok-merk]", body).addEventListener("change", tokSetzen);
-    $$("[data-zu]", body).forEach(function (b) { b.addEventListener("click", function () { aktuell = b.dataset.zu; tab = "projekte"; zeichnen(); }); });
+    $$("[data-zu]", body).forEach(function (b) { b.addEventListener("click", function () {
+      tab = b.dataset.zuTab; if (tab === "aktuell") aktSel = b.dataset.zu; else if (tab === "stellen") stlSel = b.dataset.zu; else aktuell = b.dataset.zu; zeichnen();
+    }); });
     $("[data-exp]", body).addEventListener("click", function () { var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(DRAFT, null, 2)], { type: "application/json" })); a.download = "cms-entwurf-" + new Date().toISOString().slice(0, 10) + ".json"; a.click(); if (u.length) meldung("Hinweis: neue Bilder sind in der Datei nicht enthalten.", true); });
     $("[data-imp]", body).addEventListener("change", function (e) { var f = e.target.files[0]; if (!f) return; f.text().then(function (t) { try { var j = JSON.parse(t); if (!j.projekte) throw 0; DRAFT = j; speichern(); meldung("Entwurf geladen."); pubTab(); } catch (x) { meldung("Datei ist kein CMS-Entwurf.", true); } }); });
     $("[data-weg-alle]", body).addEventListener("click", function () { if (!confirm("Den ganzen Entwurf verwerfen? Veröffentlichte Inhalte bleiben unverändert.")) return; DRAFT = clone(PUB); UPL = {}; dateienLeeren(); speichern(); pubTab(); });
@@ -616,7 +830,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
     function l(t) { log.insertAdjacentHTML("beforeend", "<p>" + esc(t) + "</p>"); }
     if (!token()) { meldung("Bitte zuerst den GitHub-Schlüssel eintragen und «Übernehmen».", true); return; }
     // nur Bilder mitschicken, die im Entwurf noch verwendet werden
-    var benutzt = {}; alleIds().forEach(function (id) { wert(id, "bilder").concat(wert(id, "plaene")).forEach(function (x) { benutzt[x.src] = 1; }); });
+    var benutzt = {}; alleIds().forEach(function (id) { wert(id, "bilder").concat(wert(id, "plaene")).forEach(function (x) { benutzt[x.src] = 1; }); }); akt().forEach(function (n) { if (n.bild) benutzt[n.bild] = 1; });
     var dateien = Object.keys(UPL).filter(function (p) { return benutzt[p.replace(/-orig\.(jpg|png)$/, "")]; });
     var aus = clone(DRAFT), remote = null; aus._hinweis = PUB._hinweis || "Änderungen aus dem CMS (cms.html)."; aus.version = 1; aus.stand = new Date().toISOString();
     if (pruefen().some(function (x) { return x.stufe === "fehler"; })) { meldung("Zuerst die Fehler unter «Prüfung» beheben.", true); return; }
