@@ -263,7 +263,7 @@
     if (R) rows.push([t("Zulässiges Baufeld", "Permitted envelope"), "ca. " + zahl(R.flaeche) + " m²", "calc", t("Parzelle minus Grenzabstand ", "Plot minus boundary distance ") + (z.ga_k ? zahl(z.ga_k, 1) + " m" : "–") + (z.ga_g ? t(" / gross ", " / large ") + zahl(z.ga_g, 1) + (R.gDir ? t(" m auf der Seite ", " m on side ") + seiteName(R.gDir) + t(" (Seite frei wählbar laut BZO, vom Tool die mit dem grössten Baufeld gewählt" + (feld(a, "grosser_abstand_frei") === "strasse" ? "; an der Strasse gilt nur der Strassenabstand" : "") + ")", " (side freely selectable, tool picks the largest envelope)") : t(" m vor südorientierten Grenzen", " m in front of south-facing boundaries")) : "") + t(", Vorzone zur Strasse, hinter Baulinien (ÖREB)", ", forecourt to the street, behind building lines (PLR)")]);
     if (R) { var gk = z.ga_k || 3.5, gg = z.ga_g || gk; rows.push([t("Abstand zwischen eigenen Bauten", "Distance between own buildings"), zahl(gk, 1) + " m + " + zahl(gg, 1) + " m = " + zahl(gk + gg, 1) + " m", "calc", t("§ 271 PBG: Summe der beidseitig nötigen Grenzabstände, als läge eine Grenze dazwischen – vor der Hauptseite der grosse, gegenüber der kleine Abstand, je mit Mehrlängenzuschlag" + (R.hoch ? "; Bauten mehr als 20 m hinter der Strasse mindestens " + zahl(R.hoch, 1) + " m je Seite (§ 270 Abs. 2 PBG, Auslegung)" : "") + ". Gilt für Zeilen, Kombinationen und Siedlungen.", "§ 271 PBG: sum of the boundary distances required on both sides, as if a boundary lay between them (large one in front of the main facade).")]); }
     if (R && R.hoch) rows.push([t("Kantonaler Mindestabstand", "Cantonal minimum distance"), "3.5 m + (" + zahl(R.hoehe270, 1) + " m − 12 m) = " + zahl(R.hoch, 1) + " m", "calc", t("§ 270 Abs. 2 PBG: Ab 12 m Höhe wächst der Mindestabstand weiter hinten und rückwärtig um die Mehrhöhe (höchstens 16.5 m); seitlich innerhalb von 20 m ab der Strasse bleiben 3.5 m. Gerechnet mit der zulässigen Fassadenhöhe (Attika zurückversetzt nicht eingerechnet); Strassengrenze als Ersatz für die Verkehrsbaulinie – Auslegung, mit Bauamt klären.", "§ 270 para. 2 PBG: above 12 m height the minimum distance grows by the extra height (max. 16.5 m), except laterally within 20 m of the street.")]);
-    if (R && (R.sperr || R.nLinien)) rows.push([t("Linien und Sperrflächen (ÖREB)", "Lines and no-build areas (PLR)"), (R.nLinien ? R.nLinien + t(" Linie(n)", " line(s)") : "") + (R.sperr ? (R.nLinien ? " · " : "") + R.sperr + t(" Gewässerraum-Fläche(n)", " riparian area(s)") : ""), "amt", t("Baulinien (§ 96 ff. PBG), Waldabstandslinien (§ 262 PBG) und Gewässerabstandslinien (§ 67 PBG) dürfen nicht überschritten werden; im Gewässerraum nur standortgebundene Anlagen (Art. 41c GSchV). Die verbotene Seite einer Linie bestimmt das Werkzeug als den kleineren Parzellenteil – Auslegung, im Plan prüfen.", "Building, forest and water distance lines may not be crossed; riparian zones are excluded. Forbidden side = smaller part of the plot (check the plan).")]);
+    if (R && (R.sperr || R.nLinien)) rows.push([t("Linien und Sperrflächen (ÖREB)", "Lines and no-build areas (PLR)"), (R.nLinien ? R.nLinien + t(" Linie(n)", " line(s)") : "") + (R.sperr ? (R.nLinien ? " · " : "") + R.sperr + t(" Gewässerraum-Fläche(n)", " riparian area(s)") : ""), "amt", t("Baulinien (§ 96 ff. PBG), Waldabstandslinien (§ 262 PBG) und Gewässerabstandslinien (§ 67 PBG) dürfen nicht überschritten werden; im Gewässerraum nur standortgebundene Anlagen (Art. 41c GSchV). " + (R.sperrGeplant ? "Der Gewässerraum ist erst geplant (Änderung ohne Vorwirkung). Bis zur Festlegung gilt beidseits ein Streifen von 8 m plus Gerinnesohle (bei Sohle über 12 m und Seen über 0.5 ha: 20 m; Übergangsbestimmungen GSchV zur Änderung vom 4. Mai 2011, Abs. 2). Das Tool nimmt die geplante Fläche als Näherung – Auslegung, mit Bauamt klären. " : "") + "Die verbotene Seite einer Linie bestimmt das Werkzeug als den kleineren Parzellenteil – Auslegung, im Plan prüfen.", "Building, forest and water distance lines may not be crossed; riparian zones are excluded. Forbidden side = smaller part of the plot (check the plan).")]);
     if (R && R.nahe && R.nahe.length) rows.push([t("Nachbarbauten nahe der Grenze", "Neighbours close to boundary"), R.nahe.length + " " + t("Gebäude", "buildings") + " (" + R.nahe.map(function (x) { return zahl(x.abst, 1) + " m"; }).join(", ") + ")", "calc", t("§ 274 PBG: Abstand zum Nachbargebäude = eigener Grenzabstand + 3.5 m; im Baufeld berücksichtigt (Gebäude aus der amtlichen Vermessung, Kleinbauten < 50 m² ausgenommen)", "§ 274 PBG: own boundary distance + 3.5 m to the neighbouring building")]);
     var nBl = R ? R.kanten.filter(function (e) { return e.baulinie; }).length : 0;
     rows.push([t("Strassenabstand", "Street setback"), (z.vorzone != null ? z.vorzone : VORZONE) + " m" + (nBl ? t(" · an " + nBl + " Kante(n) Baulinie", " · building line on " + nBl + " edge(s)") : ""), z.vorzone != null ? "bzo" : "calc", t("§ 265 PBG: 6 m gegenüber Strassen, wo Baulinien fehlen; wo eine Baulinie besteht, gilt nur sie", "§ 265 PBG: 6 m from streets where no building line exists; otherwise the building line governs") + (R && R.baulinienIgnoriert ? t(" – Baulinien hier nicht eindeutig zuordenbar, daher 6 m gerechnet", " – building lines ambiguous, 6 m used") : "")]);
@@ -312,6 +312,22 @@
     calc: [t("berechnet", "calculated"), t("Aus den obigen Werten berechnet – Formel siehe «Rechenweg und Annahmen»", "Calculated from the values above")] };
   function marke(src) { return src ? '<em class="pz-q pz-q-' + src + '" title="' + esc(QUELLE[src][1]) + '">' + esc(QUELLE[src][0]) + "</em>" : ""; }
   function zeile(l, v, q, inf, src) { var ik = iKnopf(inf), cut = ik.indexOf("<span"); if (src && v) v = v + " " + marke(src); return v == null || v === "" ? "" : '<div class="pz-kv"><span>' + esc(l) + (cut > 0 ? ik.slice(0, cut) : "") + "</span><b>" + v + "</b>" + (q ? "<small>" + q + "</small>" : "") + (cut > 0 ? ik.slice(cut) : "") + "</div>"; }
+  // Gelände aus dem amtlichen Höhenmodell (swisstopo swissALTI3D, DTM 2 m) entlang der Parzellengrenze
+  function gelaende(k) {
+    if (!k.ring || typeof fetch !== "function") return Promise.resolve(null);
+    var c = k.ring.concat([k.ring[0]]).map(function (p) { return [Math.round(p[0] * 10) / 10, Math.round(p[1] * 10) / 10]; });
+    return fetch("https://api3.geo.admin.ch/rest/services/profile.json?sr=2056&nb_points=80&geom=" + encodeURIComponent(JSON.stringify({ type: "LineString", coordinates: c })))
+      .then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+        if (!d || !d.length) return null;
+        var P = d.map(function (x) { return { h: x.alts.DTM2 != null ? x.alts.DTM2 : x.alts.COMB, x: x.easting, y: x.northing }; }).filter(function (q) { return q.h != null; });
+        if (P.length < 4) return null;
+        var n = P.length, mx = 0, my = 0, mh = 0; P.forEach(function (q) { mx += q.x / n; my += q.y / n; mh += q.h / n; });
+        var sxx = 0, syy = 0, sxy = 0, sxh = 0, syh = 0; P.forEach(function (q) { var x = q.x - mx, y = q.y - my, h = q.h - mh; sxx += x * x; syy += y * y; sxy += x * y; sxh += x * h; syh += y * h; });
+        var det = sxx * syy - sxy * sxy; if (Math.abs(det) < 1e-6) return null;   // Ausgleichsebene durch die Grenzpunkte = mittleres Gefälle
+        var ga = (sxh * syy - syh * sxy) / det, gb = (syh * sxx - sxh * sxy) / det, hs = P.map(function (q) { return q.h; });
+        return { min: Math.min.apply(null, hs), max: Math.max.apply(null, hs), dh: Math.max.apply(null, hs) - Math.min.apply(null, hs), gef: Math.hypot(ga, gb) * 100, fall: [-ga / (Math.hypot(ga, gb) || 1), -gb / (Math.hypot(ga, gb) || 1)] };
+      }).catch(function () { return null; });
+  }
   function render(a, k) {
     var z = a.zone, g = a.gem, re = a.re;
     var res = root.querySelector(".pz-res");
@@ -337,6 +353,7 @@
       if (z.az_bonus && g.gewerbe_bonus) werte += '<p class="pz-hint">' + esc(g.gewerbe_bonus) + "</p>";
       if (g.areal && (re.LandRegistryArea >= 2500 || a.eintraege.some(function (e) { return /Arealüberbauung zulässig/i.test(e.legende); }))) werte += '<p class="pz-hint">' + t("Arealüberbauung: ", "Special development: ") + esc(g.areal) + iKnopf(INFO.areal) + "</p>";
       if (rsText(g)) werte += '<p class="pz-hint warn">' + rsText(g) + "</p>";
+      werte += '<p class="pz-hint pz-gel" hidden></p>';
       werte += '<p class="muted small">' + t("Quelle: ", "Source: ") + '<a href="' + esc(g.quelle) + '" target="_blank" rel="noopener">BZO ' + esc(g.name) + "</a> · " + esc(g.stand) + "</p>";
     } else {
       werte = '<p class="pz-hint warn">' + (a.gem ? t("Diese Zone ist noch nicht in unserer Tabelle (nur Wohnzonen erfasst). ", "This zone is not yet in our table (residential zones only). ")
@@ -351,6 +368,18 @@
       '<div class="pz-ampel"><h4>' + t("ÖREB-Kataster", "PLR cadastre") + " " + marke("amt") + "</h4><ul>" + amp + "</ul><p class=\"muted small\">" + a.nicht + t(" weitere Themen nicht betroffen (z. B. Gewässerraum, Wald, belastete Standorte).", " further topics not affected.") + "</p></div></div>" +
       '<div class="pz-rw-box"></div>';
     res.hidden = false;
+    gelaende(k).then(function (gl) {
+      a.gel = gl; var el = res.querySelector(".pz-gel"); if (!gl || !el || aktuell !== a) return;
+      gl.gef = Math.round(gl.gef); var hang = gl.gef >= 10, leicht = !hang && gl.gef >= 5;
+      el.classList.toggle("warn", hang); el.hidden = false;
+      el.innerHTML = t("Gelände: ", "Terrain: ") + zahl(gl.min, 1) + "–" + zahl(gl.max, 1) + t(" m ü. M. entlang der Grenze, Höhenunterschied ", " m a.s.l. along the boundary, difference ") + zahl(gl.dh, 1) + " m (" + t("ca. ", "approx. ") + zahl(gl.gef, 0) + t(" % mittleres Gefälle", " % mean slope") + (gl.gef >= 5 ? t(" nach ", " towards ") + seiteName(gl.fall) : "") + ") " + marke("amt") + ". " +
+        (hang ? t("Hanglage: Fassaden- und Gesamthöhe gelten ab massgebendem Terrain (§ 5 ABV), talseitig wird die Höhe früher erreicht. ", "Sloping site: heights are measured from the relevant terrain (§ 5 ABV). ") +
+          (ivhb(g) ? t("Ein Hanggeschoss gilt als Untergeschoss, wenn der Boden darüber im Mittel höchstens 2.5 m und nirgends mehr als 3 m über die Fassadenlinie ragt (§ 275 Abs. 3 PBG). ", "A slope storey counts as basement if the floor above protrudes on average max. 2.5 m, nowhere more than 3 m (§ 275 para. 3 PBG). ")
+            : t("Ein Untergeschoss ragt ganz oder teilweise in den gewachsenen Boden und zählt erst als Geschoss, wenn es mehrheitlich darüber liegt (§§ 275 Abs. 3, 276 Abs. 1 PBG, alte Fassung). ", "A basement counts as storey only if mostly above natural ground (old §§ 275, 276 PBG). ")) +
+          t("Das Tool rechnet eben – Geschosszahl und Volumen mit Schnitt prüfen.", "The tool assumes flat ground – check with a section.")
+          : leicht ? t("Leicht geneigt: talseitig die Fassadenhöhe ab massgebendem Terrain prüfen (§ 5 ABV); das Tool rechnet eben.", "Gently sloping: check facade height on the downhill side (§ 5 ABV); the tool assumes flat ground.")
+          : t("Weitgehend eben; die Annahme ebenes Gelände im Tool ist vertretbar.", "Largely flat; the tool's flat-terrain assumption is reasonable."));
+    });
     rwAktualisieren(null);
     aktuellR = null; letzteParzelle = null; letzte = null;
     zeichneParzelle(a, k);
@@ -456,13 +485,13 @@
     });
     // Baulinien: verbotene Seite = Seite der Strasse
     // dazu Waldabstandslinien (§ 262 PBG) und Gewässerabstandslinien (§ 67 PBG): Gebäude dürfen sie nicht überschreiten
-    var linien = [], linienBau = [], sperr = [];
+    var linien = [], linienBau = [], sperr = [], sperrGeplant = 0;
     a.eintraege.forEach(function (e) {
       var tx = e.code + " " + e.legende + " " + e.thema;
       if (e.geo && /Baulinie|Waldabstandslinie|Gewässerabstandslinie|Gewaesserabstandslinie/i.test(tx) && !/Niveaulinie/i.test(tx))
         e.geo.forEach(function (gg) { var l = gg.Line || gg.line; if (l && l.coordinates) { linien.push(l.coordinates); linienBau.push(/Baulinie/i.test(tx) && !/Wald|Gewässer|Gewaesser/i.test(e.legende)); } });
       if (e.geo && /Gewässerraum|Gewaesserraum/i.test(tx) && !/Verzicht|kein/i.test(e.legende))   // Gewässerraum: nur standortgebundene Anlagen (Art. 41c GSchV)
-        e.geo.forEach(function (gg) { var sf = gg.Surface || gg.surface; if (!sf || !sf.coordinates) return; (sf.type === "MultiPolygon" ? sf.coordinates.map(function (pl) { return pl[0]; }) : [sf.coordinates[0]]).forEach(function (rg) { sperr.push(rg); }); });
+        e.geo.forEach(function (gg) { var sf = gg.Surface || gg.surface; if (!sf || !sf.coordinates) return; (sf.type === "MultiPolygon" ? sf.coordinates.map(function (pl) { return pl[0]; }) : [sf.coordinates[0]]).forEach(function (rg) { sperr.push(rg); if (/ohne ?Vorwirkung|OhneVorwirkung/i.test(tx)) sperrGeplant++; }); });
     });
     function seite(l, p, nurVor) {          // Seite der Baulinie; mit nurVor nur im Bereich direkt vor/hinter der Linie (nicht über die Enden hinaus)
       var best = 1e9, sg = 0, inner = false;
@@ -521,7 +550,7 @@
     }
     fuellen();
     if (anz * R.h * R.h < 80 && linien.length) { ohneLinien = true; kanten.forEach(function (e) { if (e.baulinie) { e.d = e.d0; e.baulinie = false; } }); fuellen(); R.baulinienIgnoriert = true; }   // Baulinien nicht eindeutig zuordenbar
-    R.flaeche = anz * R.h * R.h; R.gDir = opt && opt.gDir; R.kanten = kanten; R.c = c; R.nahe = nahe; R.sperr = sperr.length; R.nLinien = linien.length;
+    R.flaeche = anz * R.h * R.h; R.gDir = opt && opt.gDir; R.kanten = kanten; R.c = c; R.nahe = nahe; R.sperr = sperr.length; R.sperrGeplant = sperrGeplant; R.nLinien = linien.length;
     R.frei = function (x, y) { var i = Math.round((x - R.x0) / R.h), j = Math.round((y - R.y0) / R.h); return i >= 0 && j >= 0 && i < R.nx && j < R.ny && R.m[j * R.nx + i] === 1; };
     R.passt = function (p) {                // Rechteck liegt vollständig im zulässigen Raster (Rand dicht, Inneres grob)
       var u = [Math.cos(p.ang), Math.sin(p.ang)], v = [-u[1], u[0]];
@@ -1472,7 +1501,7 @@
           y3 += h; doc.setDrawColor.apply(doc, LINIE); doc.line(M, y3 - 2.4, W - M, y3 - 2.4); y3 += 1.5;
         });
         y3 += 4; y3 = abschnitt(M, y3, t("Nicht berücksichtigt", "Not considered"));
-        NICHT_BERUECKSICHTIGT.forEach(function (x) { doc.setFont("helvetica", "normal"); doc.setFontSize(8.2); doc.setTextColor.apply(doc, DUNKEL); var tx = doc.splitTextToSize("– " + x, W - 2 * M); y3 = platz(y3, tx.length * 3.8); doc.text(tx, M, y3); y3 += tx.length * 3.8 + 1; });
+        (a.gel ? [t("Gelände (amtlich, swissALTI3D): ", "Terrain (official, swissALTI3D): ") + zahl(a.gel.min, 1) + "–" + zahl(a.gel.max, 1) + t(" m ü. M., ca. ", " m a.s.l., approx. ") + zahl(a.gel.gef, 0) + t(" % mittleres Gefälle", " % mean slope") + (a.gel.gef >= 10 ? t(" – Hanglage: Höhen ab massgebendem Terrain (§ 5 ABV), im Tool eben gerechnet", " – sloping site, tool assumes flat ground") : "")] : []).concat(NICHT_BERUECKSICHTIGT).forEach(function (x) { doc.setFont("helvetica", "normal"); doc.setFontSize(8.2); doc.setTextColor.apply(doc, DUNKEL); var tx = doc.splitTextToSize("– " + x, W - 2 * M); y3 = platz(y3, tx.length * 3.8); doc.text(tx, M, y3); y3 += tx.length * 3.8 + 1; });
         y3 += 5; y3 = abschnitt(M, y3, t("Quellen", "Sources"));
         [t("Amtliche Vermessung: geodienste.ch (AV-WFS), swisstopo / geo.admin.ch – live abgefragt", "Official survey: geodienste.ch, swisstopo – live"),
          t("ÖREB-Kataster Kanton Zürich: maps.zh.ch/oereb – Auszug vom ", "PLR cadastre Canton of Zurich – extract of ") + (a.datum ? new Date(a.datum).toLocaleDateString("de-CH") : "") + " (" + t("offizieller Auszug: ", "official extract: ") + a.pdf + ")",
