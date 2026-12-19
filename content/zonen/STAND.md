@@ -4,7 +4,7 @@ Erzeugt von `tools/zonen_stand.py`. Reihenfolge: apb-Orte und Nachbarn, Bezirke 
 
 Status: **geprüft** = Abstände/Längen aus BZO-Text mit Seitenbeleg (`tools/zonen_belege_pruefen.py`) und Stichprobe ok · **erfasst** = Kennwerte aus dem kantonalen Datensatz (Dichte, Geschosse, Höhen; keine Abstände/Längen) · **unsicher** = abweichende Werte im Datensatz oder Stichprobe ohne Treffer · **fehlt** = keine Dichte.
 
-Zählung: erfasst 18, fehlt 4, geprüft 135, unsicher 3
+Zählung: erfasst 14, fehlt 4, geprüft 141, unsicher 1
 
 | Gemeinde | Bezirk | Status | Daten | Wohnzonen mit Dichte | mit Abstand | unsicher | Stichprobe | Quelle | Laufend |
 |---|---|---|---|---|---|---|---|---|---|
@@ -79,15 +79,15 @@ Zählung: erfasst 18, fehlt 4, geprüft 135, unsicher 3
 | Feuerthalen | Andelfingen | **geprüft** | kt+bzo | 8/10 | 10 | 1 | 2/2 | [Bauordnung Gemeide Feuerthalen (Stand 03.10.2026)](https://oerebdocs.zh.ch/getDoc?docid=8902) |  |
 | Flaach | Andelfingen | **geprüft** | kt+bzo | 3/4 | 4 | 0 | 2/2 | [Bauordnung Gemeinde Flaach (Stand 22.11.2017)](https://oerebdocs.zh.ch/getDoc?docid=12814) |  |
 | Flurlingen | Andelfingen | **geprüft** | kt+bzo | 5/6 | 6 | 0 | 2/2 | [Bauordnung Gemeinde Flurlingen (Stand 24.02.2018)](https://oerebdocs.zh.ch/getDoc?docid=9319) | Teilrevision Nutzungsplanung (öffentliche Auflage vom 16.01.2026 bis 18.03.2026) (Vorpruef |
-| Henggart | Andelfingen | **erfasst** | kt | 9/9 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Henggart (Stand 29.03.2010)](https://oerebdocs.zh.ch/getDoc?docid=9310) | Teilrevision Bau- und Zonenordnung IVHB (Festsetzung, 3.6.2026); Kant. Nutzungszonen / Sta |
-| Kleinandelfingen | Andelfingen | **erfasst** | kt | 3/5 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Kleinandelfingen (Stand 29.04.2019)](https://oerebdocs.zh.ch/getDoc?docid=11131) |  |
-| Laufen-Uhwiesen | Andelfingen | **unsicher** | kt | 4/5 | 0 | 1 | 2/2 | [Bauordnung Gemeinde Laufen-Uhwiesen (Stand 10.03.2025)](https://oerebdocs.zh.ch/getDoc?docid=11132) |  |
+| Henggart | Andelfingen | **geprüft** | kt+bzo | 9/9 | 9 | 2 | 2/2 | [Bauordnung Gemeinde Henggart (Stand 29.03.2010)](https://oerebdocs.zh.ch/getDoc?docid=9310) | Teilrevision Bau- und Zonenordnung IVHB (Festsetzung, 3.6.2026); Kant. Nutzungszonen / Sta |
+| Kleinandelfingen | Andelfingen | **geprüft** | kt+bzo | 3/5 | 5 | 0 | 2/2 | [Bauordnung Gemeinde Kleinandelfingen (Stand 29.04.2019)](https://oerebdocs.zh.ch/getDoc?docid=11131) |  |
+| Laufen-Uhwiesen | Andelfingen | **geprüft** | kt+bzo | 4/5 | 5 | 0 | 2/2 | [Bauordnung Gemeinde Laufen-Uhwiesen (Stand 10.03.2025)](https://oerebdocs.zh.ch/getDoc?docid=11132) |  |
 | Marthalen | Andelfingen | **erfasst** | kt | 3/4 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Marthalen (Stand 15.12.2010)](https://oerebdocs.zh.ch/getDoc?docid=10958) | Teilrevision Nutzungsplanung Seeben Nord (Genehmigung, 30.11.2025); Teilrevision Nutzungsp |
 | Ossingen | Andelfingen | **unsicher** | kt | 5/7 | 0 | 2 | 2/2 | [Bauordnung Gemeinde Ossingen (Stand 23.11.2011)](https://oerebdocs.zh.ch/getDoc?docid=12841) | Teilrevision Nutzungsplanung (öffentliche Auflage 09.05. bis 09.07.2025) (Vorpruefung / oe |
 | Rheinau | Andelfingen | **erfasst** | kt | 5/8 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Rheinau (Stand 08.01.2026)](https://oerebdocs.zh.ch/getDoc?docid=11366) |  |
-| Stammheim | Andelfingen | **unsicher** | kt | 6/9 | 0 | 1 | 2/2 | [Bauordnung Stammheim (Stand: März 2024)](https://oerebdocs.zh.ch/getDoc?docid=16715) | Kant. Nutzungszonen / Stat. WaG (OeA 27.03.-26.05.2026) (Vorpruefung / oeffentliche Auflag |
-| Thalheim an der Thur | Andelfingen | **erfasst** | kt | 3/5 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Thalheim an der Thur (Stand 02.07.2016)](https://oerebdocs.zh.ch/getDoc?docid=12144) | Teilrevision Nutzungsplanung (Genehmigung, 5.10.2026) |
-| Truttikon | Andelfingen | **erfasst** | kt | 3/4 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Truttikon (Stand 30.08.2017)](https://oerebdocs.zh.ch/getDoc?docid=12418) |  |
+| Stammheim | Andelfingen | **geprüft** | kt+bzo | 6/9 | 8 | 1 | 2/2 | [Bauordnung Stammheim (Stand: März 2024)](https://oerebdocs.zh.ch/getDoc?docid=16715) | Kant. Nutzungszonen / Stat. WaG (OeA 27.03.-26.05.2026) (Vorpruefung / oeffentliche Auflag |
+| Thalheim an der Thur | Andelfingen | **geprüft** | kt+bzo | 3/5 | 5 | 1 | 2/2 | [Bauordnung Gemeinde Thalheim an der Thur (Stand 02.07.2016)](https://oerebdocs.zh.ch/getDoc?docid=12144) | Teilrevision Nutzungsplanung (Genehmigung, 5.10.2026) |
+| Truttikon | Andelfingen | **geprüft** | kt+bzo | 3/4 | 4 | 0 | 2/2 | [Bauordnung Gemeinde Truttikon (Stand 30.08.2017)](https://oerebdocs.zh.ch/getDoc?docid=12418) |  |
 | Trüllikon | Andelfingen | **erfasst** | kt | 5/6 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Trüllikon (Stand 24.06.2010)](https://oerebdocs.zh.ch/getDoc?docid=12295) | Teilrevision BZO Windenergie (Festsetzung, 17.6.2025) |
 | Volken | Andelfingen | **erfasst** | kt | 1/1 | 0 | 0 | 1/1 | [Bauordnung Gemeinde Volken (Stand 05.04.2019)](https://oerebdocs.zh.ch/getDoc?docid=12417) | Teilrevision Nutzungsplanung (Genehmigung, 12.10.2026) |
 | Bachenbülach | Bülach | **geprüft** | kt+bzo | 6/7 | 6 | 1 | 2/2 | [Bauordnung Gemeinde Bachenbülach (Stand 26. Juli 2017)](https://oerebdocs.zh.ch/getDoc?docid=6380) | Teilrevision BZO, Genehmigung vom 14.10.2026 (Genehmigung, 14.10.2026) |

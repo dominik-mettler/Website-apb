@@ -1002,6 +1002,18 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - W1/20: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: ja
 - K: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: ja
 
+## Stammheim (BFS 292)
+
+- KI: Belege ok
+- KII: Belege ok
+- KIII: Belege ok
+- KW: Belege ok
+- KWG: Belege ok
+- W1/25: Belege ok
+- W2a/25: Belege ok
+- W2b/25: Belege ok
+- WG2/28: Belege ok
+
 ## Wädenswil (BFS 293)
 
 - W2/30%: Belege ok
@@ -1136,6 +1148,22 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - W2/25: Belege ok
 - WG2/25: Belege ok
 
+## Laufen-Uhwiesen (BFS 34)
+
+- K: Belege ok
+- W1/20: Belege ok
+- W2/30: Belege ok
+- W2/40: Belege ok
+- WG2/40: Belege ok
+
+## Thalheim an der Thur (BFS 39)
+
+- KA: Belege ok
+- KB: Belege ok
+- W1: Belege ok
+- W2: Belege ok
+- WG2: Belege ok
+
 ## Hausen am Albis (BFS 4)
 
 - KI: Belege ok
@@ -1146,6 +1174,13 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - W/1.8: Belege ok
 - WG/2.0: Belege ok
 - WG/3.0: Belege ok
+
+## Truttikon (BFS 41)
+
+- KI: Belege ok
+- KII: Belege ok
+- W1: Belege ok
+- W2: Belege ok
 
 ## Hedingen (ZH) (BFS 5)
 

@@ -13,7 +13,7 @@ Branch: `claude/busy-hypatia-n8acj7`. `assets/js/potenzial.js` ist **nicht** ge�
   aus dem ÖREB findet in **318 von 318** Fällen den Eintrag in `bzo.json`, mit derselben Logik wie `auswerten()` (`tools/zonen_stichprobe.py`).
   Im Werkzeug selbst (lokal, Login apb/apb110) geöffnet: 6 Parzellen in Zürich, Schwerzenbach, Wetzikon, Dietikon, Bauma und Uster.
   Gemeinde und Zone wurden erkannt, die Werte erscheinen im Rechenweg.
-- Stand je Gemeinde: `content/zonen/STAND.md`. Zählung: **135 geprüft, 18 erfasst, 3 unsicher, 4 fehlt** (160). Bezirke Horgen, Dietikon, Affoltern, Bülach und Dielsdorf vollständig mit BZO-Werten; Winterthur vollständig; Andelfingen in Arbeit (offen ab Henggart).
+- Stand je Gemeinde: `content/zonen/STAND.md`. Zählung: **141 geprüft, 14 erfasst, 1 unsicher, 4 fehlt** (160). Bezirke Horgen, Dietikon, Affoltern, Bülach und Dielsdorf vollständig mit BZO-Werten; Winterthur vollständig; Andelfingen in Arbeit (offen: Marthalen, Ossingen, Rheinau, Trüllikon, Volken).
 
 ## Was geprüft ist und was nicht
 - **geprüft** (Status in STAND.md): BZO-Ergänzung mit Seitenbeleg. `tools/zonen_belege_pruefen.py` sucht jede Zahl auf der angegebenen
@@ -123,3 +123,4 @@ Branch: `claude/busy-hypatia-n8acj7`. `assets/js/potenzial.js` ist **nicht** ge�
 - Andelfingen: drei Bauordnungen (Andelfingen/Adlikon/Humlikon), ivhb je Zone; WG2/WG3 Grund-BMZ 1.8/2.5 (Kanton führt Gewerbebonus als Grundwert 2.2/2.7). Humlikon W 2/30 fehlt im Kantonsdatensatz.
 - Berg am Irchel: Gebiet Ifang W mit Gebäudehöhe 6.7 m (Kanton 7.0) nur im hinweis. Feuerthalen W 1.6: grosser Grundabstand 8.0 mit Fussnote «Gemeinderatsbeschluss 2.11.2026» → unsicher.
 - `ZONEN_OHNE=31,33` lässt beim Bauen unfertige bzo-Dateien weg (laufende Erfassung).
+- Henggart WG2/WG3: Widerspruch Art. 17 Fn. 4 (5/6 m allseitig vor Gewerbe) vs. Art. 21 Abs. 2 (3.5 m) → unsicher. Thalheim: WG2 nicht als Zone im BZO (nur Gewerbeerleichterung Art. 20), Masse von W2 übernommen, unsicher; Revision 16724 genehmigt 5.10.2026, Inkraftsetzung offen → `rechtsstand: pruefen`. Stammheim KWG ohne Grundmasse.

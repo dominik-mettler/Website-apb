@@ -1,0 +1,98 @@
+{
+ "bfs": 41,
+ "name": "Truttikon",
+ "modus": "ergaenzen",
+ "docid": 12418,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=12418",
+ "stand": "Bauordnung Truttikon, Stand 30.8.2017 (in Kraft; Teilrevision docid 8253 gleichen Datums); altes Recht (Gebäudehöhe)",
+ "artikel": "Art. 4, 24",
+ "grosser_abstand": "gilt vor der Hauptwohnseite, in der Regel vor der längeren, am meisten nach Süden gerichteten Gebäudeseite (Art. 29)",
+ "areal": "",
+ "gewerbe_bonus": "",
+ "laufend": "",
+ "ivhb": false,
+ "rechtsstand": "in_kraft",
+ "zonen": {
+  "KI": {
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 7.5,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "ga_g": 6,
+   "artikel": "Art. 4, 31",
+   "seite": [
+    4,
+    10
+   ],
+   "beleg": "Grundmasse KI K II Überbauungsziffer % max. - 25 Vollgeschosse 2 2 ... Gebäudehöhe max. 7.5 m 7.5 m Gebäudelänge max. 30 m 25 m Gebäudebreite max. 16 m 14 m grosser Grundabstand mind. 6 m 6 m kleiner Grundabstand mind. 3.5 m 3.5 m; Art. 31 Fassadenlängen von mehr als 16 m 1/5",
+   "hinweis": "Grosser Grundabstand vor der Hauptwohnseite (meist Süden), Art. 29; Mehrlängenzuschlag gilt laut Art. 31 nur für K II, W1, W2; Gebäudebreite max. 16 m. Kernzonenvorschriften beachten."
+  },
+  "KII": {
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 7.5,
+   "laenge": 25,
+   "ga_k": 3.5,
+   "ga_g": 6,
+   "mlz": [
+    0.2,
+    16
+   ],
+   "artikel": "Art. 4, 31",
+   "seite": [
+    4,
+    10
+   ],
+   "beleg": "Überbauungsziffer % max. - 25 ... Gebäudehöhe max. 7.5 m 7.5 m Gebäudelänge max. 30 m 25 m Gebäudebreite max. 16 m 14 m grosser Grundabstand mind. 6 m 6 m kleiner Grundabstand mind. 3.5 m 3.5 m; Art. 31 Fassadenlängen von mehr als 16 m 1/5",
+   "hinweis": "Grosser Grundabstand vor der Hauptwohnseite (meist Süden), Art. 29; Mehrlängenzuschlag 1/5 der Mehrlänge bei Fassaden über 16 m (Art. 31); Gebäudebreite max. 14 m. Kernzonenvorschriften beachten.",
+   "uez": 0.25
+  },
+  "W1": {
+   "uez": 0.22,
+   "vg": 1,
+   "dg": 1,
+   "ug": 1,
+   "laenge": 20,
+   "ga_k": 3.5,
+   "ga_g": 6,
+   "mlz": [
+    0.2,
+    16
+   ],
+   "artikel": "Art. 24, 31",
+   "seite": [
+    9,
+    10
+   ],
+   "beleg": "Grundmasse W1 W2 Ueberbauungsziffer % max. 22 22 ... Gebäudelänge max. 20 m 20 m ... grosser Grundabstand mind. 6 m 6 m ... kleiner Grundabstand mind. 3.5 m 3.5 m; Art. 31 Fassadenlängen von mehr als 16 m ... um 1/5 der Mehrlänge",
+   "hinweis": "Grosser Grundabstand vor der Hauptwohnseite (Art. 29); Mehrlängenzuschlag 1/5 der Mehrlänge bei Fassaden über 16 m (Art. 31). Zusammenbauen bis Gesamtlänge 25 m (Art. 32)."
+  },
+  "W2": {
+   "uez": 0.22,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "laenge": 20,
+   "ga_k": 3.5,
+   "ga_g": 6,
+   "mlz": [
+    0.2,
+    16
+   ],
+   "artikel": "Art. 24, 31",
+   "seite": [
+    9,
+    10
+   ],
+   "beleg": "Grundmasse W1 W2 Ueberbauungsziffer % max. 22 22 ... Gebäudelänge max. 20 m 20 m ... grosser Grundabstand mind. 6 m 6 m ... kleiner Grundabstand mind. 3.5 m 3.5 m; Art. 31 Fassadenlängen von mehr als 16 m ... um 1/5 der Mehrlänge",
+   "hinweis": "Grosser Grundabstand vor der Hauptwohnseite (Art. 29); Mehrlängenzuschlag 1/5 der Mehrlänge bei Fassaden über 16 m (Art. 31). Zusammenbauen bis Gesamtlänge 25 m (Art. 32)."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "KI: Mehrlängenzuschlag Art. 31 nennt nur K II, W1, W2 – für KI nicht erfasst"
+ ]
+}
