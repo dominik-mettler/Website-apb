@@ -4,15 +4,15 @@ Erzeugt von `tools/zonen_stand.py`. Reihenfolge: apb-Orte und Nachbarn, Bezirke 
 
 Status: **geprüft** = Abstände/Längen aus BZO-Text mit Seitenbeleg (`tools/zonen_belege_pruefen.py`) und Stichprobe ok · **erfasst** = Kennwerte aus dem kantonalen Datensatz (Dichte, Geschosse, Höhen; keine Abstände/Längen) · **unsicher** = abweichende Werte im Datensatz oder Stichprobe ohne Treffer · **fehlt** = keine Dichte.
 
-Zählung: erfasst 43, fehlt 4, geprüft 104, unsicher 9
+Zählung: erfasst 41, fehlt 4, geprüft 106, unsicher 9
 
 | Gemeinde | Bezirk | Status | Daten | Wohnzonen mit Dichte | mit Abstand | unsicher | Stichprobe | Quelle | Laufend |
 |---|---|---|---|---|---|---|---|---|---|
 | Bonstetten | Affoltern | **geprüft** | kt+bzo | 10/10 | 10 | 0 | 2/2 | [Bauordnung Gemeinde Bonstetten (Stand 18. März 2023)](https://oerebdocs.zh.ch/getDoc?docid=9362) | Gesamtrevision Nutzungsplanung (öffentliche Auflage vom 14.04.-14.06.2026) (Vorpruefung /  |
 | Wallisellen | Bülach | **geprüft** | kt+bzo | 11/11 | 11 | 0 | 2/2 | [Bauordnung Gemeinde Wallisellen vom 9. Juni 2015](https://oerebdocs.zh.ch/getDoc?docid=757) | Teilrevision Nutzungsplanung Paket 2 (öffentl. Auflage vom 05.09.-04.11.2025) (Vorpruefung |
 | Niederweningen | Dielsdorf | **geprüft** | kt+bzo | 7/7 | 7 | 0 | 2/2 | [Bauordnung Gemeinde Niederweningen (Stand 21.07.2014)](https://oerebdocs.zh.ch/getDoc?docid=10956) | Festsetzung (35 Flächen) |
-| Dietikon | Dietikon | **geprüft** | kt+bzo | 10/13 | 10 | 0 | 2/2 | [Bauordnung Stadt Dietikon (Stand 30. Januar 2014)](https://oerebdocs.zh.ch/getDoc?docid=5054) | Gesamtrevision Nutzungsplanung (Überweisung Legislative vom 8. Dez. 2025) (Vorpruefung / o |
-| Schlieren | Dietikon | **geprüft** | kt+bzo | 14/17 | 11 | 0 | 2/2 | [Bauordnung Stadt Schlieren (Stand 16. September 1996)](https://oerebdocs.zh.ch/getDoc?docid=5053) | Teilrevision Zentrum (Überweisung Legislative vom 26.11.2025) (Vorpruefung / oeffentliche  |
+| Dietikon | Dietikon | **geprüft** | kt+bzo | 10/13 | 12 | 0 | 2/2 | [Bauordnung Stadt Dietikon (Stand 30. Januar 2014)](https://oerebdocs.zh.ch/getDoc?docid=5054) | Gesamtrevision Nutzungsplanung (Überweisung Legislative vom 8. Dez. 2025) (Vorpruefung / o |
+| Schlieren | Dietikon | **geprüft** | kt+bzo | 14/17 | 16 | 0 | 2/2 | [Bauordnung Stadt Schlieren (Stand 16. September 1996)](https://oerebdocs.zh.ch/getDoc?docid=5053) | Teilrevision Zentrum (Überweisung Legislative vom 26.11.2025) (Vorpruefung / oeffentliche  |
 | Gossau (ZH) | Hinwil | **erfasst** | hand+kt | 6/8 | 7 | 0 | 2/2 | [Bauordnung Gemeinde Gossau (01.09.2026)](https://oerebdocs.zh.ch/getDoc?docid=6888) |  |
 | Grüningen | Hinwil | **erfasst** | hand+kt | 5/7 | 5 | 0 | 2/2 | [Bauordnung Gemeinde Grüningen (Stand Juni 2022)](https://oerebdocs.zh.ch/getDoc?docid=7582) | Teilrevision BZO (öffent. Auflage vom 11.12.2026-09.02.2027) (Vorpruefung / oeffentliche A |
 | Wald (ZH) | Hinwil | **geprüft** | kt+bzo | 10/13 | 12 | 0 | 2/2 | [Bauordnung Gemeinde Wald (Stand 26.05.2017)](https://oerebdocs.zh.ch/getDoc?docid=12825) | Teilrevision Nutzungsplanung IVHB/ MWA (öffentliche Auflage 06.02.-07.04.26) (Vorpruefung  |
@@ -23,13 +23,13 @@ Zählung: erfasst 43, fehlt 4, geprüft 104, unsicher 9
 | Küsnacht (ZH) | Meilen | **geprüft** | kt+bzo | 12/16 | 15 | 2 | 2/2 | [Bauordnung Gemeinde Küsnacht (Stand Juli 2019)](https://oerebdocs.zh.ch/getDoc?docid=1468) | Teilrevision BZO (Festsetzung vom 22.06.2026) (Festsetzung, 16.5.2025) |
 | Meilen | Meilen | **geprüft** | kt+bzo | 12/16 | 15 | 0 | 2/2 | [Bauordnung Gemeinde Meilen (Stand 01.05.2025)](https://oerebdocs.zh.ch/getDoc?docid=5986) | E2E Probe Dokument (Genehmigung, 15.11.2026); docid08122026_2 (Genehmigung, 2.11.2026); Fe |
 | Pfäffikon | Pfäffikon | **erfasst** | hand+kt | 7/9 | 8 | 0 | 2/2 | [Bauordnung Gemeinde Pfäffikon (Stand 05.06.2025)](https://oerebdocs.zh.ch/getDoc?docid=8899) | Teilrevision Bau- u. Zonenordnung Windenergie (Nichtgenehmigung) (Genehmigung, 12.6.2026) |
-| Dübendorf | Uster | **geprüft** | kt+bzo | 10/13 | 11 | 1 | 2/2 | [Bauordnung Stadt Dübendorf (Stand 27.01.2024)](https://oerebdocs.zh.ch/getDoc?docid=99) | Gesamtrevision BZO (Festsetzung vom 31.03.2026) (Festsetzung, 10.12.2021); Rodung Bushalte |
+| Dübendorf | Uster | **geprüft** | kt+bzo | 10/13 | 13 | 1 | 2/2 | [Bauordnung Stadt Dübendorf (Stand 27.01.2024)](https://oerebdocs.zh.ch/getDoc?docid=99) | Gesamtrevision BZO (Festsetzung vom 31.03.2026) (Festsetzung, 10.12.2021); Rodung Bushalte |
 | Egg | Uster | **erfasst** | hand+kt | 10/10 | 8 | 0 | 2/2 | [Bauordnung Gemeinde Egg (Stand 1. Oktober 2025)](https://oerebdocs.zh.ch/getDoc?docid=8223) |  |
 | Fällanden | Uster | **erfasst** | hand+kt | 9/10 | 10 | 0 | 2/2 | [Bauordnung Gemeinde Fällanden (29.November 2023)](https://oerebdocs.zh.ch/getDoc?docid=1964) |  |
 | Greifensee | Uster | **erfasst** | hand+kt | 9/12 | 11 | 0 | 2/2 | [Bauordnung Gemeinde Greifensee (Stand 26.11.2025)](https://oerebdocs.zh.ch/getDoc?docid=4793) |  |
 | Maur | Uster | **erfasst** | hand+kt | 6/8 | 7 | 0 | 2/2 | [Bauordnung Gemeinde Maur (Stand 26.09.2023)](https://www.maur.ch/public/upload/assets/7271/Bau-%20und%20Zonenordnung%20%28BZO%29.pdf) |  |
 | Mönchaltorf | Uster | **erfasst** | hand+kt | 6/8 | 4 | 0 | 2/2 | [Bauordnung Gemeinde Mönchaltorf (Stand 01.09.2026)](https://oerebdocs.zh.ch/getDoc?docid=5981) | Teilrevision Mehrwertausgleich (Festsetzung, 13.10.2023) |
-| Schwerzenbach | Uster | **erfasst** | hand+kt | 11/14 | 9 | 0 | 2/2 | [Bauordnung Gemeinde Schwerzenbach (Stand 18.12.2021)](https://www.schwerzenbach.ch/fileadmin/user_upload/Rechtssammlung/7_Bauen__Ver-_und_Entsorgen/Bau-_und_Zonenordnung.pdf) | Kant. Nutzungszonen / Stat. WaG (OeA 13.02.-14.04.2026) (Vorpruefung / oeffentliche Auflag |
+| Schwerzenbach | Uster | **erfasst** | hand+kt | 11/14 | 9 | 0 | 2/2 | [Bauordnung Gemeinde Schwerzenbach (Stand 18.12.2021)](https://oerebdocs.zh.ch/getDoc?docid=14888) | Kant. Nutzungszonen / Stat. WaG (OeA 13.02.-14.04.2026) (Vorpruefung / oeffentliche Auflag |
 | Uster | Uster | **erfasst** | hand+kt | 14/17 | 17 | 0 | 2/2 | [Bauordnung Stadt Uster (Stand 25.03.2022)](https://oerebdocs.zh.ch/getDoc?docid=17301) | Teilrevision Nutzungsplanung (Festsetzung vom 13.04.2026) (Festsetzung, 13.4.2026) |
 | Volketswil | Uster | **erfasst** | hand+kt | 9/13 | 10 | 0 | 2/2 | [Bauordnung Gemeinde Volketswil (Stand 28. März 2024)](https://www.volketswil.ch/public/upload/assets/11757/70.1%2B70.2%20BZO%20Bau-%20und%20Zonenordnung%20inkl.%20Parkplatzverordnung.pdf?fp=2) |  |
 | Zürich | Zürich | **geprüft** | kt+bzo | 12/39 | 12 | 1 | 2/2 | [Bauordnung Stadt Zürich 2016 (V45 Stand 15.04.2026)](https://oerebdocs.zh.ch/getDoc?docid=6) | Zonenplanänderung Quartierpark und Sportanlage Grünau (10.12.2026-12.02.2026) (Vorpruefung |
@@ -152,8 +152,8 @@ Zählung: erfasst 43, fehlt 4, geprüft 104, unsicher 9
 | Altikon | Winterthur | **erfasst** | kt | 2/3 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Altikon (Stand 09.08.2016)](https://oerebdocs.zh.ch/getDoc?docid=11879) | Teilrevision Nutzungsplanung (Festsetzung, 5.5.2026) |
 | Brütten | Winterthur | **erfasst** | kt | 6/6 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Brütten (Stand 16.11.2021)](https://oerebdocs.zh.ch/getDoc?docid=11133) |  |
 | Dinhard | Winterthur | **erfasst** | kt | 3/4 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Dinhard (Stand 20.01.2015)](https://oerebdocs.zh.ch/getDoc?docid=12394) | Teilrevision Nutzungsplanung (Festsetzung, 17.11.2025); Kant. Nutzungszonen/Stat. Waldgren |
-| Dägerlen | Winterthur | **erfasst** | kt | 2/3 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Dägerlen (Stand 01.09.2017)](https://oerebdocs.zh.ch/getDoc?docid=11876) | Gesamtrevision Nutzungsplanung (Festsetzung, 17.12.2025); Genehmigung vom 9. Mai 2016 (Anp |
-| Dättlikon | Winterthur | **erfasst** | kt | 3/5 | 0 | 0 | 2/2 | [–](https://maps.zh.ch/oereb) | Teilrevision Nutzungsplanung (Genehmigung, 3.7.2026) |
+| Dägerlen | Winterthur | **geprüft** | kt+bzo | 2/3 | 3 | 0 | 2/2 | [Bauordnung Gemeinde Dägerlen (Stand 01.09.2017)](https://oerebdocs.zh.ch/getDoc?docid=11876) | Gesamtrevision Nutzungsplanung (Festsetzung, 17.12.2025); Genehmigung vom 9. Mai 2016 (Anp |
+| Dättlikon | Winterthur | **geprüft** | kt+bzo | 3/5 | 5 | 0 | 2/2 | [–](https://oerebdocs.zh.ch/getDoc?docid=16738) | Teilrevision Nutzungsplanung (Genehmigung, 3.7.2026) |
 | Elgg | Winterthur | **unsicher** | kt | 11/12 | 0 | 1 | 2/2 | [Bau- und Zonenordnung der Gemeinde Elgg (Stand 24.06.2023)](https://oerebdocs.zh.ch/getDoc?docid=12419) |  |
 | Ellikon an der Thur | Winterthur | **erfasst** | kt | 2/3 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Ellikon an der Thur (Stand 13.02.2025)](https://oerebdocs.zh.ch/getDoc?docid=12445) |  |
 | Elsau | Winterthur | **erfasst** | kt | 5/7 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Elsau (Stand 29.11.2025)](https://oerebdocs.zh.ch/getDoc?docid=5989) |  |

@@ -1,0 +1,60 @@
+{
+ "bfs": 214,
+ "name": "Dägerlen",
+ "modus": "ergaenzen",
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=11876",
+ "stand": "Bau- und Zonenordnung Gemeinde Dägerlen, Stand 1.9.2017 (in Kraft; Art. 26 Abs. 1 neu festgesetzt 18.5.2017, Genehmigung 2016 eingearbeitet); altes Recht (Gebäudehöhe). PDF ohne Textlayer, Seiten visuell geprüft.",
+ "artikel": "Art. 13 / Art. 35",
+ "grosser_abstand": "gilt vor der Hauptwohnseite, in der Regel vor der längeren, am meisten nach Süden gerichteten Gebäudeseite (Art. 48)",
+ "areal": "Art. 46/47: Arealüberbauung in allen Wohnzonen ab 2000 m² Arealfläche; Überbauungsziffer max. +10 %",
+ "gewerbe_bonus": "",
+ "laufend": "Gesamtrevision Nutzungsplanung (docid 17448), Festsetzung 17.12.2025 – nicht übernommen",
+ "zonen": {
+  "K": {
+   "vg": 2,
+   "dg": 2,
+   "gh": 8.1,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "artikel": "Art. 12/13",
+   "seite": 6,
+   "beleg_bild": "Textlayer des PDF fehlt (Scan); PDF-Seite 6 am Seitenbild geprüft 19.12.2026",
+   "beleg": "Art. 12 allseitig ein minimaler Grenzabstand von 3.50 m. Art. 13 Vollgeschosse max. 2; Dachgeschosse bei erreichter Vollgeschosszahl max. 2; Gebäudehöhe max. 8.10 m; Gebäudelänge max. 30 m",
+   "hinweis": "Gebäudehöhe (altes Recht) 8.10 m. Grenzabstand allseitig 3.50 m, sofern der Kernzonenplan keine anderen Masse oder Fassaden/Freiräume bezeichnet. Freiraumflächen im Kernzonenplan sind von Hauptbauten freizuhalten (Art. 11)."
+  },
+  "W1": {
+   "uez": 0.3,
+   "vg": 1,
+   "dg": 1,
+   "ug": 1,
+   "laenge": 24,
+   "ga_k": 3.5,
+   "ga_g": 7,
+   "artikel": "Art. 35",
+   "seite": 10,
+   "beleg_bild": "Textlayer des PDF fehlt (Scan); PDF-Seite 10 am Seitenbild geprüft 19.12.2026",
+   "beleg": "Überbauungsziffer max. 30%; Vollgeschosse max. 1; Dachgeschosse max. 1; Untergeschosse max. 1; Gebäudelänge max. 24.0 m; kleiner Grundabstand min. 3.5 m; grosser Grundabstand min. 7.0 m",
+   "hinweis": "Grosser Grundabstand vor der Hauptwohnseite, in der Regel vor der längeren, am meisten nach Süden gerichteten Gebäudeseite (Art. 48). Kein Mehrlängenzuschlag in der BZO geregelt. Arealüberbauung ab 2000 m², Überbauungsziffer +10 % (Art. 46/47)."
+  },
+  "W2": {
+   "uez": 0.35,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "ga_g": 5,
+   "artikel": "Art. 35",
+   "seite": 10,
+   "beleg_bild": "Textlayer des PDF fehlt (Scan); PDF-Seite 10 am Seitenbild geprüft 19.12.2026",
+   "beleg": "Überbauungsziffer max. 35%; Vollgeschosse max. 2; Dachgeschosse max. 2; Untergeschosse max. 1; Gebäudelänge max. 30.0 m; kleiner Grundabstand min. 3.5 m; grosser Grundabstand min. 5.0 m",
+   "hinweis": "Grosser Grundabstand vor der Hauptwohnseite, in der Regel vor der längeren, am meisten nach Süden gerichteten Gebäudeseite (Art. 48). Kein Mehrlängenzuschlag in der BZO geregelt. Arealüberbauung ab 2000 m², Überbauungsziffer +10 % (Art. 46/47)."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "BZO enthält keine Regel zum Mehrlängenzuschlag (nicht ausdrücklich ausgeschlossen).",
+  "W2: grosser Grundabstand 5.0 m ist kleiner als der in W1 (7.0 m) – so im Text gedruckt (Art. 35), vom kleinen Grundabstand 3.5 m aus gesehen aber plausibel; Wert wörtlich übernommen."
+ ],
+ "docid": 11876
+}

@@ -77,6 +77,9 @@ def zone_aus_wfs(code, zw):
     return z
 
 
+PBG270 = re.compile(r"§\s*270|kantonal\w* (Mindest|Grund|Grenz)abst|kantonalrechtliche Mindestabst|Grenzabstand nach PBG")
+
+
 def recht(zonen):
     c = collections.Counter()
     for z in zonen.values():
@@ -174,6 +177,10 @@ def main():
                     del nz[k]
             eintrag["geprueft"] = e.get("geprueft", "")
         eintrag["recht"] = recht(eintrag["zonen"])
+        if not (hg and hg.get("zonen")):
+            for c, z in eintrag["zonen"].items():
+                if z.get("wohnen") is not False and not c.upper().startswith("Q") and not z.get("ga_k") and not z.get("ga_g") and PBG270.search(z.get("hinweis", "")):
+                    z["ga_k"] = 3.5
         if not (hg and hg.get("zonen")):
             if eintrag["recht"].startswith("IVHB"): eintrag["ivhb"] = True
             elif eintrag["recht"].startswith("altes"): eintrag["ivhb"] = False

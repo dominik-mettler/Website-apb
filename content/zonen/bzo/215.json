@@ -1,0 +1,121 @@
+{
+ "bfs": 215,
+ "name": "Dättlikon (ZH)",
+ "modus": "ergaenzen",
+ "docid": 16738,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=16738",
+ "stand": "Kein konsolidierter BZO-Text im ÖREB-Dokumentenverzeichnis. Quelle: Synopse (Spalte «Rechtskräftige BZO») in der Genehmigung vom 3.7.2026 der Teilrevision «Technische Revision BZO»; entspricht dem geltenden Recht (Gebäudehöhe, altes Recht) vor Inkrafttreten der Revision.",
+ "artikel": "Art. 13",
+ "grosser_abstand": "gilt für die am stärksten gegen Süden gerichtete Längsseite; bei genauer Ost-/West-Orientierung bzw. quadratischem Grundriss für die Seite mit der grössten Fensterfläche (Art. 25)",
+ "areal": "",
+ "gewerbe_bonus": "Art. 19 (WG2): Baumassenziffer bis +1/5 (Arealbonus eingeschlossen) bei dauernd gewerblicher Nutzung",
+ "laufend": "Technische Revision BZO (IVHB, Fassadenhöhe/Gesamthöhe statt Gebäudehöhe/Firsthöhe; Klein- und Anbauten): am 3.7.2026 vom ARE genehmigt (docid 16738); Inkraftsetzung durch Gemeinderat nicht geprüft – nicht übernommen. Neu u. a. W2/1.4 Fassadenhöhe 7.5 m, Gesamthöhe 11.0 m; W2/1.6 und WG2 Fassadenhöhe 7.5 m, Gesamthöhe 12.5 m; Kleinbauten-Abstand 3.5 m; Art. 8 Abs. 5 (Grenzabstand Kernzone 3.5 m) aufgehoben.",
+ "zonen": {
+  "W2/1.4": {
+   "bmz": 1.4,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 7.5,
+   "firsthoehe": 3.5,
+   "laenge": 20,
+   "ga_k": 5,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 13, 25, 26",
+   "seite": [
+    23,
+    24,
+    32
+   ],
+   "beleg": "Art. 13: Baumassenziffer max. 1.4; Vollgeschosse max 2; Anrechenbare Dachgeschosse max. 1; Anrechenbare Untergeschosse max. 1; Gesamtlänge max. 20 m; Gebäudehöhe max. 7.50 m; Firsthöhe max. 3.50 m; kleiner Grundabstand mind. 5.00 m; grosser Grundabstand mind. 8.00 m. Art. 26: Fassaden von mehr als 15 m Länge ... um ¼ der Mehrlänge, jedoch höchstens um 5 m",
+   "hinweis": "Altes Recht (Gebäudehöhe 7.5 m; zusätzlich mittlere Gebäudehöhe 6.5 m). Grosser Grundabstand gegen Süden (Art. 25). Teil «Bluemetshalden»: Gestaltungsplanpflicht (Art. 18)."
+  },
+  "W2/1.6": {
+   "bmz": 1.6,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 7.5,
+   "firsthoehe": 5.0,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 13, 25, 26",
+   "seite": [
+    23,
+    24,
+    32
+   ],
+   "beleg": "Art. 13: Baumassenziffer max. 1.6; Vollgeschosse max 2; Anrechenbare Dachgeschosse max. 1; Anrechenbare Untergeschosse max. 1; Gesamtlänge max. 25 m; Gebäudehöhe max. 7.50 m; Firsthöhe max. 5.00 m; kleiner Grundabstand mind. 5.00 m; grosser Grundabstand mind. 10 m. Art. 26: Mehrlänge ¼ höchstens 5 m",
+   "hinweis": "Altes Recht (Gebäudehöhe 7.5 m). Grosser Grundabstand gegen Süden (Art. 25)."
+  },
+  "WG2": {
+   "bmz": 1.6,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 7.5,
+   "firsthoehe": 5.0,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 13, 25, 26",
+   "seite": [
+    23,
+    24,
+    32
+   ],
+   "gewerbe": true,
+   "beleg": "Art. 13: Baumassenziffer max. 1.6; Vollgeschosse max 2; Anrechenbare Dachgeschosse max. 1; Anrechenbare Untergeschosse max. 1; Gesamtlänge max. 30 m; Gebäudehöhe max. 7.50 m ¹); Firsthöhe max. 5.00 m; kleiner Grundabstand mind. 5.00 m; grosser Grundabstand mind. 10 m. Art. 26: Mehrlänge ¼ höchstens 5 m",
+   "hinweis": "Altes Recht. Gebäudehöhe bei rein gewerblichen Flachdachbauten max. 9.0 m. Gewerbebonus Art. 19: Baumassenziffer bis +1/5 bei dauernd gewerblicher Nutzung (inkl. Arealbonus). Grosser Grundabstand gegen Süden."
+  },
+  "KI": {
+   "vg": 2,
+   "dg": 2,
+   "gh": 7.5,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "artikel": "Art. 8",
+   "seite": [
+    17,
+    18
+   ],
+   "beleg": "Art. 8 Abs. 4 Grundmasse Kernzonen KI und KII: Vollgeschosse max. 2; Anrechenbare Dachgeschosse max. 2; Gesamtlänge max. 30 m; Gebäudebreite max. 12 m; Gebäudehöhe max. 7.50 m. Abs. 5: allseitig ein minimaler Grenzabstand von 3.50 m",
+   "hinweis": "Altes Recht (Gebäudehöhe). Neubauten nur in den Baubereichen des Kernzonenplans; dort eingetragene Masse gehen vor. Gebäudebreite max. 12 m. Grenzabstand 3.5 m nur, wenn im Plan nichts anderes eingetragen."
+  },
+  "KII": {
+   "vg": 2,
+   "dg": 2,
+   "gh": 7.5,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "artikel": "Art. 8",
+   "seite": [
+    17,
+    18
+   ],
+   "beleg": "Art. 8 Abs. 4 Grundmasse Kernzonen KI und KII: Vollgeschosse max. 2; Anrechenbare Dachgeschosse max. 2; Gesamtlänge max. 30 m; Gebäudebreite max. 12 m; Gebäudehöhe max. 7.50 m. Abs. 5: allseitig ein minimaler Grenzabstand von 3.50 m",
+   "hinweis": "Altes Recht (Gebäudehöhe). Neubauten nur in den Baubereichen des Kernzonenplans; dort eingetragene Masse gehen vor. Gebäudebreite max. 12 m. Grenzabstand 3.5 m nur, wenn im Plan nichts anderes eingetragen."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Ob die Revision (Genehmigung 3.7.2026, publiziert 2.9.2026) inzwischen in Kraft gesetzt ist, ist nicht geprüft; dann gälte Fassadenhöhe statt Gebäudehöhe.",
+  "Kein konsolidierter BZO-Text vorhanden; Werte aus Spalte «Rechtskräftige BZO» der Synopse."
+ ]
+}

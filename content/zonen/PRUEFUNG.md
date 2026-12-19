@@ -530,6 +530,24 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - Z6: Belege ok
 - Z7: Belege ok
 
+## Uster (BFS 198)
+
+- L2/30: Belege ok
+- W2/30: Belege ok
+- W2/40: Belege ok
+- W2/40G: Belege ok
+- W2/50G: Belege ok
+- W3/50: Belege ok
+- W3/50G: Belege ok
+- W3/70G: Belege ok
+- W4/70: Belege ok
+- W4/70G: Belege ok
+- Z3: Belege ok
+- Z5: Belege ok
+- K3: Belege ok
+- K3/4: Belege ok
+- D2: Belege ok
+
 ## Volketswil (BFS 199)
 
 - W1/30: Belege ok · Abweichung zum Kanton: fh BZO 5.0 / Kanton 5.5
@@ -571,6 +589,20 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - WG2 50%: Belege ok
 - WG3 60%: Belege ok
 - Z4 130%: Belege ok
+
+## Dägerlen (BFS 214)
+
+- K: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: True
+- W1: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: True
+- W2: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: True
+
+## Dättlikon (ZH) (BFS 215)
+
+- W2/1.4: Belege ok
+- W2/1.6: Belege ok
+- WG2: Belege ok
+- KI: Belege ok
+- KII: Belege ok
 
 ## Aesch (ZH) (BFS 241)
 
