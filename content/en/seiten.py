@@ -596,7 +596,7 @@ UI = {
 'Das Referenzblatt zu diesem Projekt wird zurzeit erstellt.': 'The reference sheet for this project is currently being prepared.',
 'Projektbeschrieb': 'Project description', 'Projektteam': 'Project team', 'Pläne': 'Drawings', 'Zum Vergrössern anklicken': 'Click to enlarge',
 'Verwandte Projekte': 'Related projects', 'Nächstes Projekt': 'Next project', 'Standort auf der Karte': 'Location on the map',
-'Schliessen': 'Close', 'Vorheriges Bild': 'Previous image', 'Nächstes Bild': 'Next image', 'Bauablauf im Zeitraffer': 'Construction in time-lapse',
+'Bildergalerie': 'Image gallery', 'Automatischen Wechsel anhalten': 'Pause automatic change', 'Automatischen Wechsel fortsetzen': 'Resume automatic change', 'Schliessen': 'Close', 'Vorheriges Bild': 'Previous image', 'Nächstes Bild': 'Next image', 'Bauablauf im Zeitraffer': 'Construction in time-lapse',
 'Ton aus': 'Sound off', 'Ton an': 'Sound on', 'Ton einschalten': 'Turn sound on', 'Ton ausschalten': 'Turn sound off', 'Zeitraffer abspielen': 'Play time-lapse',
 'Zeitraffer pausieren': 'Pause time-lapse', 'Position im Bauablauf': 'Position in the construction process', 'Geschwindigkeit': 'Speed', 'Zeitraffer': 'Time-lapse',
 'Wettbewerbe und Architekten-Auswahlverfahren – apb architekten ag': 'Competitions and architect selection procedures – apb architekten ag',

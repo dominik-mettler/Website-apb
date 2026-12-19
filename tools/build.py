@@ -130,7 +130,7 @@ HERO_A = """<section class="hero" data-slides="333-kff,319-sag,308-mzu,310-gws,3
       <div class="hero-title" aria-live="polite"></div>
       <div class="hero-side">
         <span class="hero-count"></span>
-        <div class="hero-ctrl"><button type="button" class="prev" aria-label="Vorheriges Projekt"><span class="arr"></span></button><button type="button" class="next" aria-label="Nächstes Projekt"><span class="arr"></span></button></div>
+        <div class="hero-ctrl"><button type="button" class="prev" aria-label="Vorheriges Projekt"><span class="arr"></span></button><button type="button" class="pause" aria-label="Automatischen Wechsel anhalten" aria-pressed="false"><span></span></button><button type="button" class="next" aria-label="Nächstes Projekt"><span class="arr"></span></button></div>
       </div>
     </div>
     <div class="wrap"><div class="hero-bars"></div></div>
@@ -743,7 +743,7 @@ kontakt = '''
         <div class="field"><input id="f-name" name="name" placeholder=" " autocomplete="name" required><label for="f-name">Name</label></div>
         <div class="field"><input id="f-mail" name="email" type="email" placeholder=" " autocomplete="email"><label for="f-mail">E-Mail</label></div>
         <div class="field"><input id="f-tel" name="telefon" type="tel" placeholder=" " autocomplete="tel"><label for="f-tel">Telefon</label></div>
-        <div class="field"><textarea id="f-msg" name="nachricht" placeholder=" "></textarea><label for="f-msg">Nachricht</label></div>
+        <div class="field"><textarea id="f-msg" name="nachricht" placeholder=" " required></textarea><label for="f-msg">Nachricht</label></div>
         <button class="btn" type="submit">Nachricht senden<span class="arr"></span></button>
         <p class="form-note">Die Anfrage wird in Ihrem E-Mail-Programm vorbereitet. Ihre Angaben werden ausschliesslich zur Bearbeitung Ihrer Anfrage verwendet.</p>
       </form>

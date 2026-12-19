@@ -70,7 +70,7 @@ DATEN = {
            ('Elektroingenieur', 'Elprom Partner AG, Dübendorf'), ('HLKS-Ingenieur', 'Schoch Reibenschuh AG, Volketswil'), ('Bauphysik', 'Wichser Bauphysik und Akustik AG, Zürich')],
  },
  '319-sag': {
-  'facts': [('Bearbeitung', 'SIA-Phasen 3.1 Vorprojekt bis 5.3 Inbetriebnahme'), ('Bauherr', 'Gemeinde Grüningen'),
+  'facts': [('Status', 'Realisiert'), ('Fertigstellung', 'Oktober 2023 (2. Etappe)'), ('Bearbeitung', 'SIA-Phasen 3.1 Vorprojekt bis 5.3 Inbetriebnahme'), ('Bauherr', 'Gemeinde Grüningen'),
             ('1. Etappe Neubau', '07/2017 – 10/2018, ca. 7.1 Mio. Fr. (BKP 1–9)'), ('2. Etappe Aufstockung', '04/2023 – 10/2023, ca. 3.9 Mio. Fr. (BKP 1–9)'),
             ('Kenndaten', "ca. 8'700 m3 GV, ca. 2'540 m2 GF (nach 2. Etappe)"), ('Adresse', 'Schlüssbergstrasse 10, 8627 Grüningen')],
   'drop': ['Kosten', 'Bauzeit', 'Fertigstellung', 'Status', 'Termine 1. Etappe', 'Termine 2. Etappe', 'Kennwerte'], 'status': 'Realisiert', 'year': 2023,

@@ -289,9 +289,15 @@ TRENN = ['drin-genden', 'Aussen-hülle', 'über-hohen', 'wel-ches', 'unter-strei
          'hochrecht-eckigen', 'grundle-gend', 'be-stückt', 'Strassen-fassade', 'Photovoltaikan-lage', 'Naturschutzge-biet',
          'Morä-nenwalls', 'Massiv-bau', 'Lochble-che', 'Lehrer-zimmers', 'Fassa-denkonstruktion', 'Far-bimpulse',
          'Beleuchtungsstär-ke', 'Bau-körper', 'Bastel-raum', 'Aluminiumpa-neel']
+FIX = [('Pfäiffikon', 'Pfäffikon'), ('Planerwahl. 1. Rang', 'Planerwahl 1. Rang'), ('St.Katharina', 'St. Katharina'),
+       ('Pirmin Jung Ing. für', 'Pirmin Jung Ingenieure für'), ('PIRMIN JUNG Ingenieure', 'Pirmin Jung Ingenieure')]
 def _ent(o):
     if isinstance(o, str):
         for w in TRENN: o = o.replace(w, w.replace('-', ''))
+        for a, b in FIX: o = o.replace(a, b)
+        o = re.sub(r'Mio\. Fr(?![.\w])', 'Mio. Fr.', o)
+        o = re.sub(r'BKP (\d)-(\d)', r'BKP \1–\2', o)
+        o = re.sub(r'(?<![A-Za-z])m([23])(?![\w])', lambda m: 'm²' if m.group(1) == '2' else 'm³', o)
         return o
     if isinstance(o, list): return [_ent(x) for x in o]
     if isinstance(o, dict): return {k: _ent(v) for k, v in o.items()}

@@ -189,7 +189,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
     $("input", body).addEventListener("input", function (e) { listeQ = e.target.value; liste(); });
     $(".cms-lf", body).addEventListener("change", function (e) { listeF = e.target.value; liste(); });
     $("[data-neu]", body).addEventListener("click", neuesProjekt);
-    liste(); if (aktuell && alleIds().indexOf(aktuell) > -1) editor(aktuell); else $(".cms-edit", body).innerHTML = '<p class="cms-leer">Projekt links auswählen oder ein neues anlegen.</p>';
+    liste(); if (aktuell && alleIds().indexOf(aktuell) > -1) editor(aktuell); else $(".cms-edit", body).innerHTML = '<p class="cms-leer">Projekt ' + (innerWidth <= 900 ? "oben" : "links") + ' auswählen oder ein neues anlegen.</p>';
   }
   function liste() {
     var q = listeQ.toLowerCase();

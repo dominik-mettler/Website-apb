@@ -289,10 +289,14 @@
         count.innerHTML = "<b>" + String(n + 1).padStart(2, "0") + "</b> / " + String(slides.length).padStart(2, "0");
         restart();
       }
-      function restart() { clearTimeout(timer); if (!hero.classList.contains("paused")) timer = setTimeout(function () { go(cur + 1); }, DUR); }
+      function restart() { clearTimeout(timer); if (!hero.classList.contains("paused") && !hero.classList.contains("stopped")) timer = setTimeout(function () { go(cur + 1); }, DUR); }
       barEls.forEach(function (b, i) { b.addEventListener("click", function () { go(i); }); });
       $(".hero-ctrl .prev", hero).addEventListener("click", function () { go(cur - 1); });
       $(".hero-ctrl .next", hero).addEventListener("click", function () { go(cur + 1); });
+      var pz = $(".hero-ctrl .pause", hero);
+      function halt(on) { hero.classList.toggle("stopped", on); if (pz) { pz.setAttribute("aria-pressed", on); pz.setAttribute("aria-label", on ? (D.lang === "en" ? "Resume automatic change" : "Automatischen Wechsel fortsetzen") : (D.lang === "en" ? "Pause automatic change" : "Automatischen Wechsel anhalten")); } restart(); }
+      if (pz) pz.addEventListener("click", function () { halt(!hero.classList.contains("stopped")); });
+      if (reduced) halt(true);
       hero.addEventListener("mouseenter", function () { hero.classList.add("paused"); clearTimeout(timer); });
       hero.addEventListener("mouseleave", function () { hero.classList.remove("paused"); restart(); });
       var tx = null;
@@ -426,6 +430,9 @@
     if (h.get("thema") && (catLabel[h.get("thema")] || h.get("thema") === "auswahl")) state.cat = h.get("thema");
     if (h.get("ansicht")) state.view = h.get("ansicht");
     state.mit = h.get("mit") && (D.beteiligte || {})[h.get("mit")] ? h.get("mit") : "";
+    if (h.get("merkmal")) state.tags = h.get("merkmal").split(",").filter(function (t) { return TAGS.some(function (x) { return x[0] === t; }); });
+    if (COSTS.some(function (c) { return c[0] === h.get("kosten"); })) state.cost = h.get("kosten");
+    state.q = (h.get("suche") || "").trim();
 
     var chips = $("#chips"), grid = $("#pgrid"), tbody = $("#plist tbody"), countEl = $("#count"), empty = $(".empty");
     var views = { raster: $("#v-raster"), liste: $("#v-liste"), karte: $("#v-karte"), zeitachse: $("#v-zeitachse") };
@@ -460,7 +467,17 @@
     SYN.forEach(function (s) { if (s[0].test(st)) out = out.concat(s[1]); });
     return out.map(function (x) { return x.replace(/ä/g, "a").replace(/ö/g, "o").replace(/ü/g, "u"); });
   }
-  function suchTreffer(hay, w) { hay = hay.replace(/ä/g, "a").replace(/ö/g, "o").replace(/ü/g, "u").replace(/é|è/g, "e").replace(/ß/g, "ss"); return suchFormen(w).some(function (f) { return f && hay.indexOf(f) > -1; }); }
+  function dl1(a, b) {
+    if (Math.abs(a.length - b.length) > 1) return false;
+    var i = 0; while (i < a.length && a[i] === b[i]) i++;
+    if (i >= Math.min(a.length, b.length)) return true;
+    return a.slice(i + 1) === b.slice(i + 1) || a.slice(i + 1) === b.slice(i) || a.slice(i) === b.slice(i + 1) || (a[i] === b[i + 1] && a[i + 1] === b[i] && a.slice(i + 2) === b.slice(i + 2));
+  }
+  function unscharf(hay, w) {
+    if (w.length < 5) return false;
+    return hay.split(/[^a-z0-9]+/).some(function (t) { return t.length >= w.length - 1 && (dl1(w, t.slice(0, w.length)) || dl1(w, t.slice(0, w.length + 1)) || dl1(w, t.slice(0, w.length - 1))); });
+  }
+  function suchTreffer(hay, w) { hay = hay.replace(/ä/g, "a").replace(/ö/g, "o").replace(/ü/g, "u").replace(/é|è/g, "e").replace(/ß/g, "ss"); return suchFormen(w).some(function (f) { return f && hay.indexOf(f) > -1; }) || unscharf(hay, suchFormen(w)[0]); }
     function match(p) {
       if (state.mit && !(p.team || []).some(function (t) { return (t[2] || []).indexOf(state.mit) > -1; })) return false;
       if (state.cat === "auswahl" && !p.sel) return false;
@@ -468,7 +485,7 @@
       if (state.cost) { var c = COSTS.filter(function (x) { return x[0] === state.cost; })[0]; if (!p.mio || p.mio < c[2] || p.mio >= c[3]) return false; }
       if (state.cat !== "alle" && state.cat !== "auswahl" && p.cats.indexOf(state.cat) < 0) return false;
       if (state.q) {
-        var hay = (p.name + " " + p.ort + " " + p.sub + " " + p.text + " " + p.facts.map(function (f) { return f[1]; }).join(" ") + " " + p.cats.map(function (c) { return catLabel[c]; }).join(" ") + " " + (p.team || []).map(function (t) { return t[1] + " " + (t[2] || []).map(function (k) { return (D.beteiligte || {})[k] ? D.beteiligte[k].n : ""; }).join(" "); }).join(" ")).toLowerCase();
+        var hay = (p.nr + " " + p.name + " " + p.ort + " " + p.sub + " " + p.text + " " + p.facts.map(function (f) { return f[1]; }).join(" ") + " " + p.cats.map(function (c) { return catLabel[c]; }).join(" ") + " " + (p.team || []).map(function (t) { return t[1] + " " + (t[2] || []).map(function (k) { return (D.beteiligte || {})[k] ? D.beteiligte[k].n : ""; }).join(" "); }).join(" ")).toLowerCase();
         return state.q.toLowerCase().split(/\s+/).filter(Boolean).every(function (w) { return suchTreffer(hay, w); });
       }
       return true;
@@ -533,6 +550,9 @@
       if (state.cat !== "alle") hs.set("thema", state.cat);
       if (state.view !== "raster") hs.set("ansicht", state.view);
       if (state.mit) hs.set("mit", state.mit);
+      if (state.tags.length) hs.set("merkmal", state.tags.join(","));
+      if (state.cost) hs.set("kosten", state.cost);
+      if (state.q) hs.set("suche", state.q);
       history.replaceState(null, "", hs.toString() ? "#" + hs.toString() : location.pathname + location.search);
     }
 
@@ -558,6 +578,8 @@
     chips.addEventListener("click", function (e) { var b = e.target.closest(".chip"); if (!b) return; state.cat = b.dataset.cat; render(); });
     $$(".views button").forEach(function (b) { b.addEventListener("click", function () { state.view = b.dataset.view; render(); }); });
     var qi = $("#q"), qt;
+    if (state.q) qi.value = state.q;
+    if (fpanel && (state.tags.length || state.cost)) { fpanel.hidden = false; fbtn.setAttribute("aria-expanded", true); }
     qi.addEventListener("input", function () { clearTimeout(qt); qt = setTimeout(function () { state.q = qi.value.trim(); render(); }, 120); });
     $$("#plist th button").forEach(function (b) {
       b.addEventListener("click", function () {
@@ -861,10 +883,19 @@
     var f = $("#contact-form");
     if (f) f.addEventListener("submit", function (e) {
       e.preventDefault();
+      var bad = $$("[required]", f).filter(function (x) {
+        var leer = !x.value.trim(), fe = x.parentNode.querySelector(".f-err");
+        x.setAttribute("aria-invalid", leer);
+        if (leer && !fe) { fe = el('<p class="f-err" id="' + x.id + '-err"></p>'); fe.textContent = D.lang === "en" ? "Please fill in this field." : "Bitte ausfüllen."; x.parentNode.appendChild(fe); x.setAttribute("aria-describedby", fe.id); }
+        if (!leer && fe) { fe.remove(); x.removeAttribute("aria-describedby"); }
+        return leer;
+      });
+      if (bad.length) { bad[0].focus(); return; }
       var d = new FormData(f), topic = d.get("anliegen") || "Anfrage";
       var body = (d.get("nachricht") || "") + "\n\n—\n" + (d.get("name") || "") + (d.get("telefon") ? "\nTel. " + d.get("telefon") : "") + (d.get("email") ? "\n" + d.get("email") : "");
       location.href = "mailto:info@apb-architekten.ch?subject=" + encodeURIComponent(topic + " – " + (d.get("name") || "Website")) + "&body=" + encodeURIComponent(body);
     });
+    if (f) f.addEventListener("input", function (e) { var x = e.target, fe = x.parentNode && x.parentNode.querySelector(".f-err"); if (fe && x.value.trim()) { fe.remove(); x.removeAttribute("aria-invalid"); x.removeAttribute("aria-describedby"); } });
     var cm = $("#contact-map");
     if (cm) withLeaflet(function () { var m = makeMap(cm, { center: OFFICE, zoom: 14 }); if (m) m.setView([OFFICE[0], OFFICE[1] - (innerWidth > 900 ? 0.0012 : 0)], 17); });
   }
