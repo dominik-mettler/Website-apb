@@ -218,7 +218,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
     });
     $(".cms-liste ul", body).innerHTML = ids.map(function (id) {
       var b = wert(id, "bilder").filter(function (x) { return !x.aus; })[0];
-      return '<li><button type="button" data-id="' + id + '" aria-current="' + (id === aktuell) + '">' + (b ? '<img src="' + esc(bildUrl(b.src, true)) + '" alt="" loading="lazy">' : '<span class="cms-noimg"></span>') +
+      return '<li><button type="button" data-id="' + esc(id) + '" aria-current="' + (id === aktuell) + '">' + (b ? '<img src="' + esc(bildUrl(b.src, true)) + '" alt="" loading="lazy">' : '<span class="cms-noimg"></span>') +
         "<span><b>" + esc(wert(id, "name")) + "</b><small>" + esc(id) + " · " + esc(wert(id, "ort") || "") + (wert(id, "year") ? " · " + wert(id, "year") : "") + "</small></span>" +
         (istNeu(id) ? '<i class="tag neu">neu</i>' : geaendert(id) ? '<i class="tag">geändert</i>' : "") + (ov(id).versteckt ? '<i class="tag aus">aus</i>' : "") + "</button></li>";
     }).join("") || '<li class="cms-leer">Keine Projekte gefunden.</li>';
@@ -369,7 +369,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
     out.innerHTML = "<li>Suche …</li>";
     fetch("https://api3.geo.admin.ch/rest/services/api/SearchServer?type=locations&origins=address&limit=5&sr=4326&searchText=" + encodeURIComponent(q)).then(function (r) { return r.json(); }).then(function (j) {
       var rs = j.results || [];
-      out.innerHTML = rs.map(function (r, i) { return '<li><button type="button" data-g="' + i + '">' + r.attrs.label.replace(/<[^>]+>/g, "") + "</button></li>"; }).join("") || "<li>Nichts gefunden.</li>";
+      out.innerHTML = rs.map(function (r, i) { return '<li><button type="button" data-g="' + i + '">' + esc(r.attrs.label.replace(/<[^>]+>/g, "")) + "</button></li>"; }).join("") || "<li>Nichts gefunden.</li>";
       $$("[data-g]", out).forEach(function (b) { b.addEventListener("click", function () { var a = rs[+b.dataset.g].attrs; setze(id, "geo", [Math.round(a.lat * 1e6) / 1e6, Math.round(a.lon * 1e6) / 1e6]); $(".cms-geo", box).textContent = a.lat.toFixed(5) + ", " + a.lon.toFixed(5); out.innerHTML = ""; meldung("Standort gesetzt."); }); });
     }).catch(function () { out.innerHTML = "<li>Suche nicht erreichbar.</li>"; });
   }
@@ -482,7 +482,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
     var f = medienFilter;
     body.innerHTML = '<div class="cms-medien"><div class="cms-mfilter"><input type="search" class="cms-in" placeholder="Suchen: Projekt, Ort, Bildunterschrift, Datei …" value="' + esc(f.q) + '">' +
       '<select class="cms-in" data-f="art"><option value="">Fotos und Pläne</option><option value="foto">Nur Fotos</option><option value="plan">Nur Pläne</option></select>' +
-      '<select class="cms-in" data-f="projekt"><option value="">Alle Projekte</option>' + alleIds().map(function (id) { return '<option value="' + id + '">' + esc(id + " · " + wert(id, "name")) + "</option>"; }).join("") + "</select>" +
+      '<select class="cms-in" data-f="projekt"><option value="">Alle Projekte</option>' + alleIds().map(function (id) { return '<option value="' + esc(id) + '">' + esc(id + " · " + wert(id, "name")) + "</option>"; }).join("") + "</select>" +
       '<label class="cms-chk"><input type="checkbox" data-f="aus"> nur ausgeblendete</label><span class="cms-mzahl"></span></div><ul class="cms-mraster"></ul></div>';
     $("[data-f=art]", body).value = f.art; $("[data-f=projekt]", body).value = f.projekt; $("[data-f=aus]", body).checked = f.aus;
     $("input[type=search]", body).addEventListener("input", function (e) { f.q = e.target.value; raster(); });
@@ -537,7 +537,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
       sek("Startbilder (Karussell oben)", '<p class="cms-hilfe">3–8 Projekte. Gezeigt wird jeweils das Titelbild. Ziehen zum Sortieren.</p><ul class="cms-pliste raster" data-l="hero"></ul>' + waehler("hero")) +
       sek("Projektauswahl (Leiste «Ausgewählte Arbeiten»)", '<p class="cms-hilfe">4–10 Projekte, ziehen zum Sortieren.</p><ul class="cms-pliste raster" data-l="leiste"></ul>' + waehler("leiste")) +
       sek("Blöcke der Startseite", '<p class="cms-hilfe">Reihenfolge der Abschnitte ziehen oder mit den Pfeilen ändern, einzelne ausblenden. Startbilder und Abschluss bleiben fest – so kann die Seite nicht «kaputt» gehen.</p><ul class="cms-bloecke"></ul>') +
-      sek("Projekte in «Auswahl»", '<p class="cms-hilfe">Filter «Auswahl» auf der Projektseite. Antippen zum Ein-/Ausschalten.</p><div class="cms-chips">' + alleIds().map(function (id) { return '<button type="button" class="cms-chip" data-sel="' + id + '" aria-pressed="' + !!wert(id, "sel") + '">' + esc(wert(id, "name")) + "</button>"; }).join("") + "</div>") + "</div>";
+      sek("Projekte in «Auswahl»", '<p class="cms-hilfe">Filter «Auswahl» auf der Projektseite. Antippen zum Ein-/Ausschalten.</p><div class="cms-chips">' + alleIds().map(function (id) { return '<button type="button" class="cms-chip" data-sel="' + esc(id) + '" aria-pressed="' + !!wert(id, "sel") + '">' + esc(wert(id, "name")) + "</button>"; }).join("") + "</div>") + "</div>";
     projListe("hero", hero); projListe("leiste", leiste);
     var ul = $(".cms-bloecke", body);
     ul.innerHTML = reih.map(function (k, i) {
@@ -552,7 +552,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
     $$("[data-baus]", ul).forEach(function (b) { b.addEventListener("click", function () { var s = DRAFT.seiten["index.html"] = Object.assign({}, DRAFT.seiten["index.html"] || {}), a = (s.aus || []).slice(), i = a.indexOf(b.dataset.baus); if (i > -1) a.splice(i, 1); else a.push(b.dataset.baus); s.aus = a; speichern(); startTab(); }); });
     $$("[data-sel]", body).forEach(function (b) { b.addEventListener("click", function () { var v = !wert(b.dataset.sel, "sel"); setze(b.dataset.sel, "sel", v); b.setAttribute("aria-pressed", v); }); });
   }
-  function waehler(l) { return '<div class="cms-reihe"><select class="cms-in" data-add="' + l + '"><option value="">+ Projekt hinzufügen …</option>' + alleIds().map(function (id) { return '<option value="' + id + '">' + esc(id + " · " + wert(id, "name") + ", " + (wert(id, "ort") || "")) + "</option>"; }).join("") + "</select></div>"; }
+  function waehler(l) { return '<div class="cms-reihe"><select class="cms-in" data-add="' + l + '"><option value="">+ Projekt hinzufügen …</option>' + alleIds().map(function (id) { return '<option value="' + esc(id) + '">' + esc(id + " · " + wert(id, "name") + ", " + (wert(id, "ort") || "")) + "</option>"; }).join("") + "</select></div>"; }
   function projListe(l, ids) {
     var ul = $('[data-l="' + l + '"]', body), max = l === "hero" ? 8 : 10;
     ul.innerHTML = ids.map(function (id, i) { var b = wert(id, "bilder").filter(function (x) { return !x.aus; })[0]; return '<li data-i="' + i + '"><div class="cms-thumb">' + (b ? '<img src="' + esc(bildUrl(b.src, true)) + '" alt="" loading="lazy">' : "") + '<i class="tag">' + (i + 1) + "</i></div><b>" + esc(wert(id, "name") || id) + "</b><small>" + esc(wert(id, "ort") || "") + '</small><div class="cms-mini"><button type="button" data-schieb="-1">←</button><button type="button" data-schieb="1">→</button><button type="button" data-weg="' + i + '">Entfernen</button></div></li>'; }).join("");
@@ -613,7 +613,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
         feld('Text <small class="cms-zahl"></small>', '<textarea class="cms-in" rows="4" data-n="text" placeholder="2–3 Sätze: was, wo, wann.">' + esc(n.text || "") + "</textarea>", 2) +
         feld("Sichtbarkeit", '<label class="cms-chk"><input type="checkbox" data-n="aus"' + (n.aus ? " checked" : "") + "> Auf der Website ausblenden</label>", 2) + "</div>") +
       sek("Verknüpfung", '<div class="cms-grid">' +
-        feld("Projekt", '<select class="cms-in" data-n="projekt"><option value="">– kein Projekt –</option>' + alleIds().map(function (id) { return '<option value="' + id + '"' + (id === n.projekt ? " selected" : "") + ">" + esc(id + " · " + wert(id, "name") + ", " + (wert(id, "ort") || "")) + "</option>"; }).join("") + "</select>", 2) +
+        feld("Projekt", '<select class="cms-in" data-n="projekt"><option value="">– kein Projekt –</option>' + alleIds().map(function (id) { return '<option value="' + esc(id) + '"' + (id === n.projekt ? " selected" : "") + ">" + esc(id + " · " + wert(id, "name") + ", " + (wert(id, "ort") || "")) + "</option>"; }).join("") + "</select>", 2) +
         feld("Eigener Link (optional)", '<input class="cms-in" data-n="link" value="' + esc(n.link || "") + '" placeholder="leer = zum Projekt · z. B. karriere.html oder https://…">') +
         feld("Linktext", '<input class="cms-in" data-n="linktext" value="' + esc(n.linktext || "") + '" placeholder="' + (n.projekt ? "Zum Projekt" : "z. B. Zur Chronik") + '">') + "</div>") +
       sek("Bild", '<div class="cms-seg" data-bildart>' + [["projekt", "Titelbild des Projekts"], ["eigen", "Eigenes Bild"], ["kein", "Kein Bild"]].map(function (x) { return '<button type="button" data-v="' + x[0] + '" aria-pressed="' + (x[0] === bildArt) + '">' + x[1] + "</button>"; }).join("") + "</div>" +

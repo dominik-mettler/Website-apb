@@ -71,7 +71,8 @@ def kopf_meta(doc, lang, fn, titel=None, beschr=None, bildurl=None, typ='website
     link('alternate', abs_url('de', fn), 'de-CH'); link('alternate', abs_url('en', fn), 'en'); link('alternate', abs_url('de', fn), 'x-default')
     return str(soup)
 
-def jsonld(obj): return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False, separators=(',', ':')) + '</script>'
+def ldjson(obj): return json.dumps(obj, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')   # Texte aus dem CMS dürfen das Script nicht beenden
+def jsonld(obj): return '<script type="application/ld+json">' + ldjson(obj) + '</script>'
 
 def brotkrumen(lang, kette):
     return {'@type': 'BreadcrumbList', 'itemListElement': [
@@ -138,7 +139,7 @@ def seiten_meta():
             if fn != 'index.html':
                 b = BROT[lang]
                 ld = {'@context': 'https://schema.org', **brotkrumen(lang, [(b['index.html'], abs_url(lang, 'index.html')), (b[fn], abs_url(lang, fn))])}
-                doc = doc.replace('</head>', '<script type="application/ld+json" data-seo>' + json.dumps(ld, ensure_ascii=False, separators=(',', ':')) + '</script>\n</head>', 1)
+                doc = doc.replace('</head>', '<script type="application/ld+json" data-seo>' + ldjson(ld) + '</script>\n</head>', 1)
             open(pfad, 'w', encoding='utf-8').write(doc)
 
 def sitemap(alle):

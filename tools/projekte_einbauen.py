@@ -188,7 +188,7 @@ def _cms_anwenden(p, c):
 for _n in CMS.get('aktuell') or []:   # Bilder zu Meldungen, im CMS hochgeladen (ohne Dateiendung)
     if _n.get('bild') and not re.search(r'\.\w{3,4}$', _n['bild']): _varianten(_n['bild'])
 for pid, c in (CMS.get('neu') or {}).items():
-    if pid in byid: continue
+    if pid in byid or not re.match(r'^\d{3}(-\d+)?-[a-z0-9]{2,6}$', pid): continue   # ID wird Dateiname und Adresse: nur gültige
     p = {'id': pid, 'nr': c.get('nr') or pid.split('-')[0], 'name': c.get('name', pid), 'ort': c.get('ort', ''), 'sub': c.get('sub', ''), 'text': c.get('text', ''),
          'facts': [], 'year': None, 'status': 'Realisiert', 'cats': [], 'neu': True}
     D['projects'].append(p); byid[pid] = p

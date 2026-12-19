@@ -185,11 +185,12 @@ def _news_img(n, big=False):
     return base + '01' + ('.webp' if big else '-s.webp')
 def news_card(n, big=False):
     p = _P.get(n.get('projekt'))
-    href = n.get('link') or (p.get('url') or f"projekt.html?p={p['id']}" if p else '')
-    im = _news_img(n, big)
+    link = n.get('link') if re.match(r'^(https://[^\s"<>]+|[a-z0-9-]+\.html(#[\w-]+)?)$', n.get('link') or '') else ''   # nur eigene Seiten oder https (Daten aus dem CMS)
+    href = html.escape(link or (p.get('url') or f"projekt.html?p={p['id']}" if p else ''))
+    im = html.escape(_news_img(n, big))
     media = f'<div class="media"><img src="{im}" alt="" loading="lazy" width="800" height="533"></div>' if im else '<div class="media news-blank"><span>apb</span></div>'
-    lt = n.get('linktext') or ('Zum Projekt' if p else '')
-    return (f'<article class="news rv"><a href="{href}" class="news-a" data-cursor="Lesen">{media}<div class="news-t"><span class="news-meta"><b>{n.get("art", "")}</b> · {_mon(n["datum"])}</span>'
+    lt = html.escape(n.get('linktext') or ('Zum Projekt' if p else ''))
+    return (f'<article class="news rv"><a href="{href}" class="news-a" data-cursor="Lesen">{media}<div class="news-t"><span class="news-meta"><b>{html.escape(n.get("art", ""))}</b> · {_mon(n["datum"])}</span>'
             f'<h3>{html.escape(n["titel"])}</h3><p>{html.escape(n["text"])}</p>' + (f'<span class="link">{lt}<span class="arr"></span></span>' if lt else '') + '</div></a></article>')
 
 # ---------------------------------------------------------------- HOME
