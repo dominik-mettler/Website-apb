@@ -17,8 +17,6 @@
   plus Auswahl auf Startseite/Themenseiten; im CMS als Feld pro Projekt. Achtung öffentliche Bauherrschaften: Behördenmitglieder/Verwaltung
   dürfen sich wegen Neutralität im Beschaffungswesen oft nicht öffentlich für Anbieter aussprechen → vorher fragen, ggf. nur Sachaussage
   oder Referenzauskunft. Ergänzend: Google-Bewertungen (Unternehmensprofil).
-  → 3 Darstellungsvarianten (19.12.2026): `varianten/kundenstimmen/` – A Zitat auf Projektseite (+ Sachaussage für öffentliche Bauherren),
-  B Stimmen-Band Start/Themenseiten, C «Wiederkehrende Bauherrschaften» (geht schon ohne Zitate: SBB 10, Stadt Uster 6, RAK AG u. a. 4 Projekte).
 - **Farbvarianten (später umsetzen, als umschaltbare Varianten):** OG dunkel (heute) · A Hell/Papier (#f4f2ed / Text #1a1917 / Akzent #d94a1f)
   · B Beton/Sand (#d9d4ca / #1f1d1a / #c2451c) · C Anthrazit/Salbei (#1b1f1e / #e8ebe7 / Akzent #9fb8a0 oder apb-Orange). Kontraste geprüft (siehe Chat 14.12.2026).
 - **UI-Feinschliff, 10 Details (Video von Dominik, 14.12.2026, berkan.ki) – bei Gelegenheit auf der ganzen Seite prüfen:**
