@@ -204,6 +204,12 @@ def main():
         if not any(norm(x["name"]) == norm(g["name"]) for x in out.values()):
             out[k] = g
     json.dump(out, open(os.path.join(ROOT, "assets", "data", "bzo.json"), "w"), ensure_ascii=False, separators=(",", ":"))
+    pl = os.path.join(ROOT, "content", "potenzial", "bzo-laufend.json")
+    if os.path.exists(pl):
+        for k, g in json.load(open(pl)).items():
+            alt = laufend.get(k, {})
+            laufend[k] = dict(g, bfs=out.get(k, {}).get("bfs", alt.get("bfs")), verfahren=g.get("verfahren") or g.get("stand", ""),
+                              rechtsstand=g.get("rechtsstand", "festgesetzt"))
     json.dump(laufend, open(os.path.join(ROOT, "assets", "data", "bzo-laufend.json"), "w"), ensure_ascii=False, separators=(",", ":"))
     json.dump(stand, open(os.path.join(Z, "stand.json"), "w"), ensure_ascii=False, indent=1)
     with open(os.path.join(Z, "ABGLEICH.md"), "w") as f:
