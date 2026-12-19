@@ -295,6 +295,15 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
     };
   }
   function umordnen(arr, ord) { return ord.map(function (i) { return arr[i]; }); }
+  // Englisch zu Listen-Einträgen (z. B. «desc.3.1», «alt.2») beim Umsortieren/Löschen mitnehmen; ord[neu] = alt
+  function enMit(id, praefixe, ord) {
+    var e = wert(id, "en"); if (!e || !Object.keys(e).length) return;
+    var n = {};
+    function neu(k) { var t = k.split("."); if (praefixe.indexOf(t[0]) < 0 || t.length < 2) return k; var j = ord.indexOf(+t[1]); if (j < 0) return null; t[1] = j; return t.join("."); }
+    function um(o) { var r = {}; Object.keys(o).forEach(function (k) { var m = neu(k); if (m) r[m] = o[k]; }); return r; }
+    Object.keys(e).forEach(function (k) { if (k[0] === "_") n[k] = k === "_quelle" || k === "_hand" ? um(e[k]) : e[k]; else { var m = neu(k); if (m) n[m] = e[k]; } });
+    setze(id, "en", n);
+  }
 
   /* ================= Projekte ================= */
   var listeQ = "", listeF = "alle";
@@ -470,7 +479,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
         '<textarea class="cms-in cms-alt' + (UPL[x.src + "-orig.jpg"] && !(x.alt || "").trim() ? " fehlt" : "") + '" rows="2" placeholder="Was ist zu sehen?' + (UPL[x.src + "-orig.jpg"] ? " (Pflicht)" : "") + '" aria-label="Bildbeschreibung (Alt-Text) Bild ' + (i + 1) + '" data-alt="' + i + '">' + esc(x.alt || "") + "</textarea>" +
         '<div class="cms-mini"><button type="button" data-schieb="-1" title="nach vorne">←</button><button type="button" data-schieb="1" title="nach hinten">→</button><button type="button" data-crop="' + i + '">Zuschneiden</button><button type="button" data-aus="' + i + '">' + (x.aus ? "Einblenden" : "Ausblenden") + "</button></div></li>";
     }).join("") || '<li class="cms-leer">Noch keine Fotos.</li>';
-    sortierbar(ul, function (ord) { setze(id, "bilder", umordnen(wert(id, "bilder"), ord)); bilderListe(id); liste(); });
+    sortierbar(ul, function (ord) { enMit(id, ["cap", "alt"], ord); setze(id, "bilder", umordnen(wert(id, "bilder"), ord)); bilderListe(id); liste(); enNeu(id, body); });
     $$("[data-cap]", ul).forEach(function (inp) { inp.addEventListener("change", function () { var a = clone(wert(id, "bilder")); a[+inp.dataset.cap].cap = inp.value; setze(id, "bilder", a); }); });
     $$("[data-alt]", ul).forEach(function (inp) { inp.addEventListener("change", function () { var a = clone(wert(id, "bilder")), v = inp.value.trim(); if (v) a[+inp.dataset.alt].alt = v; else delete a[+inp.dataset.alt].alt; setze(id, "bilder", a); enNeu(id, body); inp.classList.toggle("fehlt", !v && !!UPL[a[+inp.dataset.alt].src + "-orig.jpg"]); }); });
     $$("[data-aus]", ul).forEach(function (bt) { bt.addEventListener("click", function () { var a = clone(wert(id, "bilder")), k = +bt.dataset.aus; if (a[k].aus) delete a[k].aus; else a[k].aus = true; setze(id, "bilder", a); bilderListe(id); }); });
@@ -486,7 +495,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
         '<input class="cms-in" placeholder="Zusatz, z. B. Erdgeschoss" aria-label="Zusatz zur Planart Plan ' + (i + 1) + '" value="' + esc(planArt(x.cap)[1]) + '" data-zusatz="' + i + '"></div>' +
         '<div class="cms-mini"><button type="button" data-schieb="-1">←</button><button type="button" data-schieb="1">→</button><button type="button" data-aus="' + i + '">' + (x.aus ? "Einblenden" : "Ausblenden") + "</button></div></li>";
     }).join("") || '<li class="cms-leer">Noch keine Pläne.</li>';
-    sortierbar(ul, function (ord) { setze(id, "plaene", umordnen(wert(id, "plaene"), ord)); planListe(id); });
+    sortierbar(ul, function (ord) { enMit(id, ["plan"], ord); setze(id, "plaene", umordnen(wert(id, "plaene"), ord)); planListe(id); enNeu(id, body); });
     $$("[data-art],[data-zusatz]", ul).forEach(function (inp) { inp.addEventListener("change", function () {
       var k = +(inp.dataset.art || inp.dataset.zusatz), li = inp.closest("li"), a = clone(wert(id, "plaene"));
       a[k].cap = [$("[data-art]", li).value, $("[data-zusatz]", li).value.trim()].filter(Boolean).join(" "); setze(id, "plaene", a);
@@ -501,7 +510,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
         (k === "desc" ? '<textarea class="cms-in" rows="4" placeholder="' + ph[1] + '" data-z="1">' + esc(z[1]) + "</textarea>" : '<input class="cms-in" placeholder="' + ph[1] + '" value="' + esc(z[1]) + '" data-z="1"' + (k === "quellen" ? ' type="url"' : "") + ">") +
         '<div class="cms-mini"><button type="button" data-schieb="-1">↑</button><button type="button" data-schieb="1">↓</button><button type="button" data-weg title="Entfernen">✕</button></div></li>';
     }).join("");
-    sortierbar(ul, function (ord) { setze(id, k, umordnen(wert(id, k), ord)); zeilen(id, k); });
+    sortierbar(ul, function (ord) { enMit(id, [k], ord); setze(id, k, umordnen(wert(id, k), ord)); zeilen(id, k); enNeu(id, body); });
     $$("li", ul).forEach(function (li) {
       var i = +li.dataset.i;
       $$("[data-z]", li).forEach(function (inp) { inp.addEventListener("change", function () {
@@ -509,7 +518,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
         if (k === "quellen" && inp.dataset.z === "1" && inp.value && !/^https:\/\//.test(inp.value)) { meldung("Nachweise brauchen eine https-Adresse.", true); return; }
         n[i][+inp.dataset.z] = inp.value; setze(id, k, n);
       }); });
-      $("[data-weg]", li).addEventListener("click", function () { var n = clone(wert(id, k) || []); n.splice(i, 1); setze(id, k, n); zeilen(id, k); });
+      $("[data-weg]", li).addEventListener("click", function () { var n = clone(wert(id, k) || []); enMit(id, [k], n.map(function (_, x) { return x; }).filter(function (x) { return x !== i; })); n.splice(i, 1); setze(id, k, n); zeilen(id, k); enNeu(id, body); });
     });
     var plus = $('[data-plus="' + k + '"]', body);
     plus.onclick = function () { var n = clone(wert(id, k) || []); n.push(["", ""]); setze(id, k, n); zeilen(id, k); var l = $$("li", ul); if (l.length) $("input,textarea", l[l.length - 1]).focus(); };

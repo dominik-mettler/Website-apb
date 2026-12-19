@@ -37,3 +37,14 @@ ok(w+': Entwurf: _hand.name=false, kein name',d._hand.name===false&&!('name' in 
 ok(w+': kein Überlauf',await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
 ok(w+': keine JS-Fehler '+errs.join('|'),!errs.length);await p.close();}
 await b.close();})();
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1280,height:900}});const errs=[];p.on('pageerror',e=>errs.push(e.message));p.on('dialog',d=>d.accept());
+await p.goto(U+'cms.html');
+await p.evaluate(()=>{sessionStorage.setItem('apb-cms','76ca705cf50bdf7e8fadd4c47ebe6ee61c84d5c7ef99a57abb565d18ad04ef8d');localStorage.clear();
+ localStorage.setItem('apb-cms-entwurf',JSON.stringify({projekte:{'333-kff':{desc:[['A','Text A'],['B','Text B'],['C','Text C']],en:{'desc.0.1':'A EN','desc.1.1':'B EN','desc.2.1':'C EN',name:'N',_quelle:{'desc.0.1':'Text A','desc.1.1':'Text B','desc.2.1':'Text C'},_hand:{'desc.1.1':true}}}},neu:{},startseite:{},seiten:{}}));});
+await p.reload();await p.waitForSelector('.cms-liste button');await p.click('[data-id="333-kff"]');await p.waitForTimeout(500);
+const en=()=>p.evaluate(()=>JSON.parse(localStorage.getItem('apb-cms-entwurf')).projekte['333-kff'].en);
+await p.click('[data-liste="desc"] li[data-i="0"] [data-schieb="1"]');await p.waitForTimeout(300);
+let e=await en();ok('Liste: Englisch wandert beim Verschieben mit',e['desc.0.1']==='B EN'&&e['desc.1.1']==='A EN'&&e._quelle['desc.0.1']==='Text B'&&e._hand['desc.0.1']===true&&!e._hand['desc.1.1']&&e.name==='N');
+await p.click('[data-liste="desc"] li[data-i="0"] [data-weg]');await p.waitForTimeout(300);
+e=await en();ok('Liste: Englisch des gelöschten Eintrags fällt weg',e['desc.0.1']==='A EN'&&e['desc.1.1']==='C EN'&&!('desc.2.1' in e)&&!Object.keys(e._hand).length);
+ok('Liste: keine JS-Fehler '+errs.join('|'),!errs.length);await b.close();})();

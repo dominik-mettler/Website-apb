@@ -46,7 +46,7 @@ Ohne CMS-Daten sind `index.html`, `buero.html`, `kontakt.html`, `aktuell.html` (
 |---|---|
 | `test.js` (Entwurf, Bilder, Prüfung, Nachführen) | 7/7 |
 | `test2.js` (Aktuell, Stellen, Lehre) | 17/17 |
-| `entest.js` (Englisch Feld für Feld, Zusammenführen) | 21/21 |
+| `entest.js` (Englisch Feld für Feld, Zusammenführen, Listen umsortieren) | 24/24 |
 | `bildtest.js` (Alt-Text, Planart, Löschen mit Namen) | 20/20 |
 | `projtest.js` (Beteiligte, Karte, SEO + Google-Vorschau) | 24/24 |
 | `vorschautest.js` (Desktop/Handy) | 12/12 |
@@ -70,8 +70,8 @@ geprüft wurde mit der Nachbildung, das Ergebnis per `git push` auf `claude/cms-
 
 ## Offen
 - `content/tests/BEFUNDE.md` existiert auf keinem Branch – keine Befunde der Testerin abzuarbeiten.
-- Englisch-Schlüssel für Listen sind positionsbezogen (`desc.2.1`, `alt.3`): nach Umsortieren kann eine Hand-Übersetzung beim falschen Eintrag landen –
-  die Prüfung meldet dann «Englisch prüfen». Besser wäre eine Zuordnung über den deutschen Text (grösserer Umbau).
+- Englisch-Schlüssel für Listen sind positionsbezogen (`desc.2.1`, `alt.3`). Beim Umsortieren und Löschen im CMS wandern sie mit (`enMit`).
+  Ändert eine andere Person gleichzeitig die Reihenfolge, kann beim Zusammenführen eine Übersetzung beim falschen Eintrag landen; die Prüfung meldet dann «Englisch prüfen».
 - Adresse des Büros ist nicht im CMS (ändert sich nur bei Umzug; viele feste Texte, Karte).
 - Der Workflow baut nur `claude/apb-website-redesign-jmiwyv`; im Testmodus gibt es deshalb keinen Baustatus.
 - Aus der älteren Notiz: `chronik.html` nennt «August 2028» fest; Referenznummer steht auch im Stellentext;
