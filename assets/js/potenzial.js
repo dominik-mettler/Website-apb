@@ -117,7 +117,7 @@
   /* ---------- Auswertung ---------- */
   var AMPEL = [
     [/Belastete|Gewaesserraum|Gewaesserabstand|Wald|Planungszone|Projektierungszone|Sicherheitszone/i, "rot"],
-    [/Grundwasser|Baulinie|AenderungMitVorwirkung|Ueberlagernd/i, "gelb"],
+    [/Grundwasser|Baulinie|AenderungMitVorwirkung|Ueberlagernd|Leitung|Starkstrom|Gefahren|Denkmal|Schutzobjekt|Archaeolog|Archäolog|Inventar/i, "gelb"],
   ];
   function ampelFarbe(code, sub, legende) {
     if (/Laermempfindlich/i.test(code)) return /IV/.test(legende) ? "rot" : /III/.test(legende) ? "gelb" : "gruen";
