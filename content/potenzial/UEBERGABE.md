@@ -113,3 +113,8 @@ Rechtsgrundlage: §§ 234 f. PBG. Eine festgesetzte, noch nicht genehmigte Revis
   - Höhen: geltend Gebäudehöhe, Revision Fassadenhöhe, mit denselben Zahlen laut Synopse. Trotzdem gilt «nicht vergleichbar», weil die Begriffe anders definiert sind.
   - Arealmindestfläche: In der geltenden BZO steht sie nur als Text (gleich 3000 bzw. 6000 m²), deshalb gilt der Zahlenwert der Revision. Das Resultat ändert sich nicht.
 - **Tests:** siehe TESTS.md, Abschnitt «Strengerer Wert je Regel».
+- Nachtrag (Test mit Zonen-Stand b68526f, 67 Gemeinden in bzo-laufend.json):
+  - Einträge ohne `rechtsstand: "festgesetzt"` stammen aus dem kantonalen Layer «laufende Änderungen» und enthalten nur die geänderten Zonen. Eingerechnet wird nur eine Zone mit `stand` «festgesetzt …». Fehlt eine Zone dort, gilt sie als unverändert, ohne Hinweis.
+  - Vollständige Erfassungen aus `L` (Uster, Wetzikon) melden fehlende Zonen.
+  - Mindestmasse, die nur in der Revision stehen, gelten nur, wenn sie > 0 sind. Der Strassenabstand (vorzone) der Revision gilt nicht, wenn die geltende BZO keinen nennt, denn vorzone 0 wäre eine Lockerung (Befund Seestrasse Uster Z5).
+  - Altikon (Festsetzung 5.5.2026): Die Grünflächenziffer 35 % aus der Revision ist als strenger eingerechnet.
