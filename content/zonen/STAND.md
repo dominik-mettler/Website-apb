@@ -4,7 +4,7 @@ Erzeugt von `tools/zonen_stand.py`. Reihenfolge: apb-Orte und Nachbarn, Bezirke 
 
 Status: **geprüft** = Abstände/Längen aus BZO-Text mit Seitenbeleg (`tools/zonen_belege_pruefen.py`) und Stichprobe ok · **erfasst** = Kennwerte aus dem kantonalen Datensatz (Dichte, Geschosse, Höhen; keine Abstände/Längen) · **unsicher** = abweichende Werte im Datensatz oder Stichprobe ohne Treffer · **fehlt** = keine Dichte.
 
-Zählung: erfasst 12, fehlt 4, geprüft 143, unsicher 1
+Zählung: erfasst 10, fehlt 4, geprüft 146
 
 | Gemeinde | Bezirk | Status | Daten | Wohnzonen mit Dichte | mit Abstand | unsicher | Stichprobe | Quelle | Laufend |
 |---|---|---|---|---|---|---|---|---|---|
@@ -82,9 +82,9 @@ Zählung: erfasst 12, fehlt 4, geprüft 143, unsicher 1
 | Henggart | Andelfingen | **geprüft** | kt+bzo | 9/9 | 9 | 2 | 2/2 | [Bauordnung Gemeinde Henggart (Stand 29.03.2010)](https://oerebdocs.zh.ch/getDoc?docid=9310) | Teilrevision Bau- und Zonenordnung IVHB (Festsetzung, 3.6.2026); Kant. Nutzungszonen / Sta |
 | Kleinandelfingen | Andelfingen | **geprüft** | kt+bzo | 3/5 | 5 | 0 | 2/2 | [Bauordnung Gemeinde Kleinandelfingen (Stand 29.04.2019)](https://oerebdocs.zh.ch/getDoc?docid=11131) |  |
 | Laufen-Uhwiesen | Andelfingen | **geprüft** | kt+bzo | 4/5 | 5 | 0 | 2/2 | [Bauordnung Gemeinde Laufen-Uhwiesen (Stand 10.03.2025)](https://oerebdocs.zh.ch/getDoc?docid=11132) |  |
-| Marthalen | Andelfingen | **erfasst** | kt | 3/4 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Marthalen (Stand 15.12.2010)](https://oerebdocs.zh.ch/getDoc?docid=10958) | Teilrevision Nutzungsplanung Seeben Nord (Genehmigung, 30.11.2025); Teilrevision Nutzungsp |
-| Ossingen | Andelfingen | **unsicher** | kt | 5/7 | 0 | 2 | 2/2 | [Bauordnung Gemeinde Ossingen (Stand 23.11.2011)](https://oerebdocs.zh.ch/getDoc?docid=12841) | Teilrevision Nutzungsplanung (öffentliche Auflage 09.05. bis 09.07.2025) (Vorpruefung / oe |
-| Rheinau | Andelfingen | **erfasst** | kt | 5/8 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Rheinau (Stand 08.01.2026)](https://oerebdocs.zh.ch/getDoc?docid=11366) |  |
+| Marthalen | Andelfingen | **geprüft** | kt+bzo | 3/4 | 4 | 0 | 2/2 | [Bauordnung Gemeinde Marthalen (Stand 15.12.2010)](https://oerebdocs.zh.ch/getDoc?docid=10958) | Teilrevision Nutzungsplanung Seeben Nord (Genehmigung, 30.11.2025); Teilrevision Nutzungsp |
+| Ossingen | Andelfingen | **geprüft** | kt+bzo | 5/7 | 5 | 0 | 2/2 | [Bauordnung Gemeinde Ossingen (Stand 23.11.2011)](https://oerebdocs.zh.ch/getDoc?docid=12841) | Teilrevision Nutzungsplanung (öffentliche Auflage 09.05. bis 09.07.2025) (Vorpruefung / oe |
+| Rheinau | Andelfingen | **geprüft** | kt+bzo | 5/8 | 7 | 1 | 2/2 | [Bauordnung Gemeinde Rheinau (Stand 08.01.2026)](https://oerebdocs.zh.ch/getDoc?docid=16485) |  |
 | Stammheim | Andelfingen | **geprüft** | kt+bzo | 6/9 | 8 | 1 | 2/2 | [Bauordnung Stammheim (Stand: März 2024)](https://oerebdocs.zh.ch/getDoc?docid=16715) | Kant. Nutzungszonen / Stat. WaG (OeA 27.03.-26.05.2026) (Vorpruefung / oeffentliche Auflag |
 | Thalheim an der Thur | Andelfingen | **geprüft** | kt+bzo | 3/5 | 5 | 1 | 2/2 | [Bauordnung Gemeinde Thalheim an der Thur (Stand 02.07.2016)](https://oerebdocs.zh.ch/getDoc?docid=12144) | Teilrevision Nutzungsplanung (Genehmigung, 5.10.2026) |
 | Truttikon | Andelfingen | **geprüft** | kt+bzo | 3/4 | 4 | 0 | 2/2 | [Bauordnung Gemeinde Truttikon (Stand 30.08.2017)](https://oerebdocs.zh.ch/getDoc?docid=12418) |  |

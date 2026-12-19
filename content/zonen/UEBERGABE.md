@@ -13,7 +13,7 @@ Branch: `claude/busy-hypatia-n8acj7`. `assets/js/potenzial.js` ist **nicht** ge�
   aus dem ÖREB findet in **318 von 318** Fällen den Eintrag in `bzo.json`, mit derselben Logik wie `auswerten()` (`tools/zonen_stichprobe.py`).
   Im Werkzeug selbst (lokal, Login apb/apb110) geöffnet: 6 Parzellen in Zürich, Schwerzenbach, Wetzikon, Dietikon, Bauma und Uster.
   Gemeinde und Zone wurden erkannt, die Werte erscheinen im Rechenweg.
-- Stand je Gemeinde: `content/zonen/STAND.md`. Zählung: **141 geprüft, 14 erfasst, 1 unsicher, 4 fehlt** (160). Bezirke Horgen, Dietikon, Affoltern, Bülach und Dielsdorf vollständig mit BZO-Werten; Winterthur vollständig; Andelfingen in Arbeit (offen: Marthalen, Ossingen, Rheinau).
+- Stand je Gemeinde: `content/zonen/STAND.md`. Zählung: **146 geprüft, 10 erfasst, 4 fehlt** (160). **Alle Bezirke des Kantons ZH sind mit BZO-Werten erfasst.** Die 10 «erfasst» sind die Hand-Gemeinden der Potenzial-Session (Egg, Fällanden, Gossau, Greifensee, Grüningen, Maur, Mönchaltorf, Pfäffikon, Seegräben, Volketswil; Werte dort von Hand am BZO-Text erfasst, nicht über bzo-Dateien). Die 4 «fehlt» haben in der BZO selbst keine Dichteziffer.
 
 ## Was geprüft ist und was nicht
 - **geprüft** (Status in STAND.md): BZO-Ergänzung mit Seitenbeleg. `tools/zonen_belege_pruefen.py` sucht jede Zahl auf der angegebenen
@@ -125,3 +125,4 @@ Branch: `claude/busy-hypatia-n8acj7`. `assets/js/potenzial.js` ist **nicht** ge�
 - `ZONEN_OHNE=31,33` lässt beim Bauen unfertige bzo-Dateien weg (laufende Erfassung).
 - Henggart WG2/WG3: Widerspruch Art. 17 Fn. 4 (5/6 m allseitig vor Gewerbe) vs. Art. 21 Abs. 2 (3.5 m) → unsicher. Thalheim: WG2 nicht als Zone im BZO (nur Gewerbeerleichterung Art. 20), Masse von W2 übernommen, unsicher; Revision 16724 genehmigt 5.10.2026, Inkraftsetzung offen → `rechtsstand: pruefen`. Stammheim KWG ohne Grundmasse.
 - Trüllikon: Zonencode K2E nicht im BZO-Text (nicht erfasst). Volken: Revision 17634 genehmigt 12.10.2026, nicht ausgewertet. Generator lässt `null` weg (null in bzo-Datei = Kantonswert verwerfen).
+- Marthalen: Revision IVHB/Grünflächenziffer teilweise nicht genehmigt (15.10.2026, docid 17112), Inkraftsetzung offen → geltende BZO, `rechtsstand: pruefen`. Ossingen W3/55, WG3/55: UG «--» → `ug: 0`. Rheinau: Werte aus Synopse der IVHB-Revision (docid 16485, genehmigt 13.6.2025); die konsolidierte BZO (docid 11366, Stand 8.1.2026) ist ein Scan und nicht abgeglichen – bei Stichprobe prüfen.

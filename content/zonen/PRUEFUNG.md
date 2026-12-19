@@ -1156,6 +1156,34 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - W2/40: Belege ok
 - WG2/40: Belege ok
 
+## Marthalen (ZH) (BFS 35)
+
+- K: Belege ok
+- W 1.6: Belege ok
+- W 2.2: Belege ok
+- W 2.5: Belege ok
+
+## Ossingen (ZH) (BFS 37)
+
+- K1: Belege ok
+- K2: Belege ok
+- W1/25: Belege ok
+- W2/40: Belege ok
+- WG2/40: Belege ok
+- W3/55: Belege ok
+- WG3/55: Belege ok
+
+## Rheinau (ZH) (BFS 38)
+
+- K1: Belege ok
+- K2: Belege ok
+- K3: Belege ok
+- W1/20: Belege ok
+- W1/25: Belege ok
+- W2/30: Belege ok
+- W2/35: Belege ok
+- WG2/35: Belege ok
+
 ## Thalheim an der Thur (BFS 39)
 
 - KA: Belege ok

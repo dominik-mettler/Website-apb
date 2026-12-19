@@ -1,0 +1,116 @@
+{
+ "bfs": 37,
+ "name": "Ossingen (ZH)",
+ "modus": "ergaenzen",
+ "docid": 12841,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=12841",
+ "stand": "Bau- und Zonenordnung Gemeinde Ossingen, Stand 23.11.2011 (in Kraft); altes Recht (Gebäudehöhe, Ausnützungsziffer), keine IVHB",
+ "artikel": "Art. 14",
+ "grosser_abstand": "nur W3/55 und WG3/55: gegenüber der am meisten gegen Süden gerichteten Längsseite (Art. 15 Abs. 1)",
+ "areal": "Art. 20: in allen Wohnzonen; Arealfläche mind. 2'500 m²; Ausnützungsziffer max. +1/5; Gebäudelänge frei; mind. 80 % erneuerbare Energien",
+ "gewerbe_bonus": "",
+ "laufend": "Teilrevision Nutzungsplanung (IVHB), öffentliche Auflage 9.5.–9.7.2025 (docid 17186) – nicht übernommen",
+ "zonen": {
+  "K1": {
+   "vg": 2,
+   "dg": 1,
+   "gh": 8.1,
+   "artikel": "Art. 4",
+   "seite": [
+    4,
+    5
+   ],
+   "beleg": "Art. 4 Abs. 2 Neubauten dürfen höchstens 2 Vollgeschosse und 1 Dachgeschoss aufweisen. ... Gebäudehöhe max. 8.1 m. Abs. 4 Die Grenz- und Gebäudeabstände richten sich nach §§ 269-272 und 274 PBG",
+   "hinweis": "Kernzone: Grenzabstand nach §§ 269–272 und 274 PBG, keine eigene Gebäudelänge in der BZO. Gebäudehöhe 8.1 m, sofern nicht die Rücksicht auf bestehende Gebäude eine geringere erfordert. Zusammenbauen gestattet; an einer Grenze nur nach § 287 PBG mit Zustimmung des Nachbarn. Bestehende Gebäude dürfen im bisherigen Profil umgebaut/ersetzt werden (Art. 3). K1: zusätzliche Gestaltungsvorschriften (Art. 12–13)."
+  },
+  "K2": {
+   "vg": 2,
+   "dg": 1,
+   "gh": 8.1,
+   "artikel": "Art. 4",
+   "seite": [
+    4,
+    5
+   ],
+   "beleg": "Art. 4 Abs. 2 Neubauten dürfen höchstens 2 Vollgeschosse und 1 Dachgeschoss aufweisen. ... Gebäudehöhe max. 8.1 m. Abs. 4 Die Grenz- und Gebäudeabstände richten sich nach §§ 269-272 und 274 PBG",
+   "hinweis": "Kernzone: Grenzabstand nach §§ 269–272 und 274 PBG, keine eigene Gebäudelänge in der BZO. Gebäudehöhe 8.1 m, sofern nicht die Rücksicht auf bestehende Gebäude eine geringere erfordert. Zusammenbauen gestattet; an einer Grenze nur nach § 287 PBG mit Zustimmung des Nachbarn. Bestehende Gebäude dürfen im bisherigen Profil umgebaut/ersetzt werden (Art. 3). K1: zusätzliche Gestaltungsvorschriften (Art. 12–13)."
+  },
+  "W1/25": {
+   "az": 0.25,
+   "vg": 1,
+   "dg": 1,
+   "gh": 4.8,
+   "laenge": 25,
+   "ga_k": 4,
+   "artikel": "Art. 14",
+   "seite": 9,
+   "ug": 1,
+   "beleg": "Art. 14 Grundwerte: Ausnützungsziffer max. 25 % 40 % 55 %; Grundabstand min. 4.0 m 5.0 m 5.0 m; grosser Grundabstand min. -- -- 8.0 m; Vollgeschosse max. 1 2 3; Anrechenbare Dachgeschosse max. 1 1 1; Anrechenbare Untergeschosse max. 1 1 --; Gesamtlänge max. 25.0 m 40.0 m 40.0 m; Gebäudehöhe max. 4.8 m 8.1 m 11.4 m",
+   "hinweis": "Kein grosser Grundabstand. Gebäudehöhe (altes Recht). Arealüberbauung ab 2'500 m²: Ausnützung bis +1/5, Gebäudelänge frei (Art. 20)."
+  },
+  "W2/40": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 1,
+   "gh": 8.1,
+   "laenge": 40,
+   "ga_k": 5,
+   "artikel": "Art. 14",
+   "seite": 9,
+   "ug": 1,
+   "beleg": "Art. 14 Grundwerte: Ausnützungsziffer max. 25 % 40 % 55 %; Grundabstand min. 4.0 m 5.0 m 5.0 m; grosser Grundabstand min. -- -- 8.0 m; Vollgeschosse max. 1 2 3; Anrechenbare Dachgeschosse max. 1 1 1; Anrechenbare Untergeschosse max. 1 1 --; Gesamtlänge max. 25.0 m 40.0 m 40.0 m; Gebäudehöhe max. 4.8 m 8.1 m 11.4 m",
+   "hinweis": "Kein grosser Grundabstand. Gebäudehöhe (altes Recht). Arealüberbauung ab 2'500 m²: Ausnützung bis +1/5, Gebäudelänge frei (Art. 20)."
+  },
+  "WG2/40": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 1,
+   "gh": 8.1,
+   "laenge": 40,
+   "ga_k": 5,
+   "artikel": "Art. 14",
+   "seite": 9,
+   "ug": 1,
+   "gewerbe": true,
+   "beleg": "Art. 14 Grundwerte: Ausnützungsziffer max. 25 % 40 % 55 %; Grundabstand min. 4.0 m 5.0 m 5.0 m; grosser Grundabstand min. -- -- 8.0 m; Vollgeschosse max. 1 2 3; Anrechenbare Dachgeschosse max. 1 1 1; Anrechenbare Untergeschosse max. 1 1 --; Gesamtlänge max. 25.0 m 40.0 m 40.0 m; Gebäudehöhe max. 4.8 m 8.1 m 11.4 m",
+   "hinweis": "Kein grosser Grundabstand; mässig störendes Gewerbe zulässig (Art. 19). Gebäudehöhe (altes Recht). Arealüberbauung ab 2'500 m²: Ausnützung bis +1/5, Gebäudelänge frei (Art. 20)."
+  },
+  "W3/55": {
+   "az": 0.55,
+   "vg": 3,
+   "dg": 1,
+   "gh": 11.4,
+   "laenge": 40,
+   "ga_k": 5,
+   "artikel": "Art. 14",
+   "seite": 9,
+   "ga_g": 8,
+   "beleg": "Art. 14 Grundwerte: Ausnützungsziffer max. 25 % 40 % 55 %; Grundabstand min. 4.0 m 5.0 m 5.0 m; grosser Grundabstand min. -- -- 8.0 m; Vollgeschosse max. 1 2 3; Anrechenbare Dachgeschosse max. 1 1 1; Anrechenbare Untergeschosse max. 1 1 --; Gesamtlänge max. 25.0 m 40.0 m 40.0 m; Gebäudehöhe max. 4.8 m 8.1 m 11.4 m",
+   "hinweis": "Grosser Grundabstand 8 m gegenüber der am meisten gegen Süden gerichteten Längsseite (Art. 15); Attikageschoss möglich (Art. 18, max. 2/3 der Fläche des 3. Vollgeschosses); keine anrechenbaren Untergeschosse. Flach-/Pultdächer nur mit Gestaltungsplan (Art. 17). Gebäudehöhe (altes Recht). Arealüberbauung ab 2'500 m²: Ausnützung bis +1/5, Gebäudelänge frei (Art. 20).",
+   "attika": 1,
+   "ug": 0
+  },
+  "WG3/55": {
+   "az": 0.55,
+   "vg": 3,
+   "dg": 1,
+   "gh": 11.4,
+   "laenge": 40,
+   "ga_k": 5,
+   "artikel": "Art. 14",
+   "seite": 9,
+   "ga_g": 8,
+   "gewerbe": true,
+   "beleg": "Art. 14 Grundwerte: Ausnützungsziffer max. 25 % 40 % 55 %; Grundabstand min. 4.0 m 5.0 m 5.0 m; grosser Grundabstand min. -- -- 8.0 m; Vollgeschosse max. 1 2 3; Anrechenbare Dachgeschosse max. 1 1 1; Anrechenbare Untergeschosse max. 1 1 --; Gesamtlänge max. 25.0 m 40.0 m 40.0 m; Gebäudehöhe max. 4.8 m 8.1 m 11.4 m",
+   "hinweis": "Grosser Grundabstand 8 m gegenüber der am meisten gegen Süden gerichteten Längsseite (Art. 15); keine anrechenbaren Untergeschosse; mässig störendes Gewerbe zulässig (Art. 19). Flach-/Pultdächer nur mit Gestaltungsplan (Art. 17); Attikaregel Art. 18 gilt nur für W3/55. Gebäudehöhe (altes Recht). Arealüberbauung ab 2'500 m²: Ausnützung bis +1/5, Gebäudelänge frei (Art. 20).",
+   "ug": 0
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Kein Mehrlängenzuschlag in der BZO (nicht erfasst)",
+  "Kernzonen K1/K2: keine Gebäudelänge und keine Grundabstände in der BZO (Verweis auf §§ 269–272, 274 PBG)"
+ ],
+ "rechtsstand": "in_kraft",
+ "ivhb": false
+}
