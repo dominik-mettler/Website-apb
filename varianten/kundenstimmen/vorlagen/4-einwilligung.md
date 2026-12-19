@@ -35,6 +35,8 @@ apb architekten ag, Seestrasse 110a, 8610 Uster (nachfolgend «apb»)
 
 **Widerruf:** Diese Einwilligung ist freiwillig und kann jederzeit ohne Begründung widerrufen werden – formlos per E-Mail an info@apb-architekten.ch oder Telefon 044 944 60 80. apb entfernt die Stimme dann innert 5 Arbeitstagen von der Website. Bereits gedruckte Unterlagen sind davon nicht betroffen. Änderungen am Wortlaut veröffentlicht apb nur nach erneuter Freigabe.
 
+**Hinweis zur Technik:** Die Inhalte der Website werden in einem öffentlich einsehbaren Verzeichnis mit Versionsverlauf verwaltet. Nach einem Widerruf ist die Stimme nicht mehr auf der Website; auf ausdrücklichen Wunsch entfernt apb sie auch aus dem Versionsverlauf.
+
 **Datenschutz:** apb bearbeitet die Angaben gemäss dem Bundesgesetz über den Datenschutz (DSG) nur für den genannten Zweck und gibt sie nicht weiter.
 
 Ort, Datum: ______________________  Unterschrift: ______________________
