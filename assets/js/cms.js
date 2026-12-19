@@ -219,6 +219,20 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
     if (e.key !== "Escape") return; var d = $$(".cms-dlg").pop(); if (!d) return;
     var x = $("[data-abbr], .cms-dlg-x", d); if (x) { e.preventDefault(); x.click(); }
   });
+  // Vorschau Desktop/Handy: die echte Seite mit dem Entwurf (?cms=1) in einem verkleinerten Rahmen
+  document.addEventListener("click", function (e) { var b = e.target.closest && e.target.closest("[data-vorschau]"); if (b) { tippenSichern(); vorschau(b.dataset.vorschau, b); } });
+  function vorschau(url, zurueck) {
+    var d = document.createElement("div"); d.className = "cms-dlg cms-vs"; d.setAttribute("role", "dialog"); d.setAttribute("aria-modal", "true"); d.setAttribute("aria-label", "Vorschau");
+    d.innerHTML = '<div class="cms-vs-kopf"><b>Vorschau – Entwurf, noch nicht veröffentlicht</b><div class="cms-seg" role="group" aria-label="Bildschirm"><button type="button" data-w="1280" aria-pressed="true">Desktop</button><button type="button" data-w="375" aria-pressed="false">Handy</button></div>' +
+      '<a class="cms-btn ghost" href="' + esc(url) + '" target="_blank" rel="noopener">In neuem Tab ↗</a><button type="button" class="cms-btn cms-dlg-x">Vorschau schliessen</button></div><div class="cms-vs-buehne"><div class="cms-vs-rahmen"><iframe title="Vorschau der Seite" src="' + esc(url) + '"></iframe></div></div>';
+    document.body.appendChild(d);
+    var bu = $(".cms-vs-buehne", d), ra = $(".cms-vs-rahmen", d), fr = $("iframe", d), w = 1280;
+    function passen() { var f = Math.min(1, (bu.clientWidth - 24) / w), h = w === 375 ? 780 : (bu.clientHeight - 24) / f; ra.style.width = w * f + "px"; ra.style.height = h * f + "px"; fr.style.width = w + "px"; fr.style.height = h + "px"; fr.style.transform = "scale(" + f + ")"; }
+    $$("[data-w]", d).forEach(function (b) { b.addEventListener("click", function () { w = +b.dataset.w; $$("[data-w]", d).forEach(function (x) { x.setAttribute("aria-pressed", x === b); }); passen(); }); });
+    function zu() { window.removeEventListener("resize", passen); d.remove(); if (zurueck && zurueck.isConnected) zurueck.focus(); }
+    $(".cms-dlg-x", d).addEventListener("click", zu);
+    window.addEventListener("resize", passen); passen(); $(".cms-dlg-x", d).focus();
+  }
   function zeichnen() {
     $$(".cms-tabs button", root).forEach(function (b) { b.setAttribute("aria-selected", b.dataset.tab === tab); });
     ({ projekte: projekteTab, medien: medienTab, startseite: startTab, aktuell: aktuellTab, stellen: stellenTab, veroeffentlichen: pubTab })[tab]();
@@ -294,7 +308,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
     var cats = wert(id, "cats") || [], en = wert(id, "en") || {}, geo = wert(id, "geo");
     box.innerHTML =
       '<div class="cms-ed-kopf"><div><span class="eyebrow">' + (istNeu(id) ? "Neues Projekt" : "Projekt") + " " + esc(id) + '</span><h2>' + esc(wert(id, "name")) + ' <span>' + esc(wert(id, "ort") || "") + "</span></h2></div>" +
-      '<div class="cms-ed-aktion"><a class="cms-btn ghost" target="_blank" rel="noopener" href="projekt.html?p=' + encodeURIComponent(id) + '&cms=1">Vorschau ↗</a>' +
+      '<div class="cms-ed-aktion"><button type="button" class="cms-btn ghost" data-vorschau="projekt.html?p=' + esc(encodeURIComponent(id)) + '&amp;cms=1">Vorschau</button>' +
       (geaendert(id) ? '<button type="button" class="cms-btn ghost" data-verwerfen>Änderungen verwerfen</button>' : "") + (istNeu(id) ? '<button type="button" class="cms-btn ghost gefahr" data-loeschen>Projekt löschen</button>' : "") + "</div></div>" +
       sek("Grunddaten", '<div class="cms-grid">' +
         feld("Name", '<input class="cms-in" data-k="name" value="' + esc(wert(id, "name")) + '">') + feld("Ort", '<input class="cms-in" data-k="ort" value="' + esc(wert(id, "ort") || "") + '">') +
@@ -685,7 +699,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
     var reih = (bl.reihenfolge || []).slice(); BLOECKE.forEach(function (b) { if (reih.indexOf(b[0]) < 0) reih.push(b[0]); });
     reih = ["hero"].concat(reih.filter(function (k) { return k !== "hero" && k !== "kontakt"; })).concat(["kontakt"]);
     var aus = bl.aus || [];
-    body.innerHTML = '<div class="cms-start"><div class="cms-ed-kopf"><div><span class="eyebrow">Startseite</span><h2>Was zeigt die Startseite?</h2></div><div class="cms-ed-aktion"><a class="cms-btn ghost" href="index.html?cms=1" target="_blank" rel="noopener">Vorschau ↗</a></div></div>' +
+    body.innerHTML = '<div class="cms-start"><div class="cms-ed-kopf"><div><span class="eyebrow">Startseite</span><h2>Was zeigt die Startseite?</h2></div><div class="cms-ed-aktion"><button type="button" class="cms-btn ghost" data-vorschau="index.html?cms=1">Vorschau</button></div></div>' +
       sek("Startbilder (Karussell oben)", '<p class="cms-hilfe">3–8 Projekte. Gezeigt wird jeweils das Titelbild. Ziehen zum Sortieren.</p><ul class="cms-pliste raster" data-l="hero"></ul>' + waehler("hero")) +
       sek("Projektauswahl (Leiste «Ausgewählte Arbeiten»)", '<p class="cms-hilfe">4–10 Projekte, ziehen zum Sortieren.</p><ul class="cms-pliste raster" data-l="leiste"></ul>' + waehler("leiste")) +
       sek("Blöcke der Startseite", '<p class="cms-hilfe">Reihenfolge der Abschnitte ziehen oder mit den Pfeilen ändern, einzelne ausblenden. Startbilder und Abschluss bleiben fest – so kann die Seite nicht «kaputt» gehen.</p><ul class="cms-bloecke"></ul>') +

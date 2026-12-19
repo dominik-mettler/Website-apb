@@ -45,3 +45,9 @@ details.cms-hilfe summary { cursor: pointer; color: var(--ink); }
 .cms-seo-bild label { position: relative; cursor: pointer; } .cms-seo-bild input { position: absolute; opacity: 0; }
 .cms-seo-bild img { width: 96px; height: 64px; object-fit: cover; display: block; border: 3px solid transparent; }
 .cms-seo-bild input:checked + img { border-color: var(--accent); } .cms-seo-bild input:focus-visible + img { outline: 2px solid var(--ink); outline-offset: 2px; }
+.cms-vs { display: flex; flex-direction: column; place-items: stretch; padding: 0; background: #1c1c1a; }
+.cms-vs-kopf { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; padding: 10px 16px; background: var(--paper, #fff); }
+.cms-vs-kopf b { margin-right: auto; font-size: 14px; }
+.cms-vs-buehne { flex: 1; overflow: auto; display: flex; justify-content: center; align-items: flex-start; padding: 12px; }
+.cms-vs-rahmen { overflow: hidden; background: #fff; box-shadow: 0 10px 40px rgba(0,0,0,.4); flex: none; }
+.cms-vs-rahmen iframe { border: 0; transform-origin: 0 0; display: block; }

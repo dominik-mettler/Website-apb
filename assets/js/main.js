@@ -17,6 +17,8 @@
       if ("desc" in c) p.desc = c.desc.filter(function (x) { return x[1]; });
       if (c.geo) { p.geo = c.geo; p.geoExakt = true; }
       if ("quellen" in c) p.quellen = c.quellen.filter(function (q) { return /^https:\/\//.test(q[1]); });
+      if ("team" in c) p.team = c.team.filter(function (x) { return x[0] && x[1]; }).map(function (x) { return [x[0], x[1], x[2] || []]; }); if ("seo" in c) p.seo = c.seo;
+      if (c.bilder) { p.alt = {}; c.bilder.filter(function (x) { return x.src && !x.aus; }).forEach(function (x, i) { if (x.alt) p.alt[i + 1] = x.alt; }); }
       if (c.bilder) { var b = c.bilder.filter(function (x) { return x.src && !x.aus; }); p.files = b.map(function (x) { return x.src; }); p.img = b.map(function (x) { return x.dim || [1600, 1067]; }); p.cap = {}; b.forEach(function (x, i) { if (x.cap) p.cap[i + 1] = x.cap; }); p.fv = ""; }
       if (c.plaene) { var q = c.plaene.filter(function (x) { return x.src && !x.aus; }); p.planfiles = q.map(function (x) { return x.src; }); p.plans = q.map(function (x) { return x.cap || ""; }); p.pv = ""; }
     };
