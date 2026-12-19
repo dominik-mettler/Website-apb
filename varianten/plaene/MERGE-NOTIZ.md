@@ -35,3 +35,6 @@ Gebaute Dateien (`*.html`, `data.js`, `data-en.js`, `01-m.webp`) sind nicht comm
 
 ## Ungenutzte alte Lagegrafiken (nur aufgelistet, nicht gelöscht)
 `assets/img/projects/`: 318-epu/22, 319-sag/13, 321-pbv/18, 324-kbg/15, 325-kjw/13, 326-shu/08, 327-sdu/13, 329-sam/08 (je .jpg, -s.jpg, -s.webp) – diese Projekte zeigen Bilder aus `p2/`.
+
+## Offen
+- Live-Prüfung des 3D-Nachtrags nach Merge und Build.
