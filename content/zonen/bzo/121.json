@@ -162,5 +162,7 @@
   "Kein Dach-/Attikageschoss-Feld: altes Recht mit freier Geschossaufteilung innerhalb Gebäude-/Gesamthöhe",
   "Zone ZB und Gewerbe-/Industriezonen nicht erfasst (ZB nicht im kantonalen Datensatz)",
   "Hinweis: Unterschrift auf Titelseite von docid 8898 trägt Datum 19.10.2023; Stand laut Kanton und Art. 50: Ergänzung 3.10.2022 genehmigt"
- ]
+ ],
+ "ivhb": false,
+ "rechtsstand": "in_kraft"
 }

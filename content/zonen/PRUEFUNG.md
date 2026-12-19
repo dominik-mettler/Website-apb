@@ -590,11 +590,26 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - WG3 60%: Belege ok
 - Z4 130%: Belege ok
 
+## Altikon (BFS 211)
+
+- K: Belege ok
+- W1: Belege ok
+- W2: Belege ok
+
+## Brütten (BFS 213)
+
+- K1: Belege ok
+- K2: Belege ok
+- W1/20: Belege ok
+- W2/30: Belege ok
+- W2/40: Belege ok
+- W3/60: Belege ok
+
 ## Dägerlen (BFS 214)
 
-- K: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: True
-- W1: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: True
-- W2: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: True
+- K: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: Textlayer des PDF fehlt (Scan); PDF-Seite 6 am Seitenbild geprüft 19.12.2026
+- W1: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: Textlayer des PDF fehlt (Scan); PDF-Seite 10 am Seitenbild geprüft 19.12.2026
+- W2: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: Textlayer des PDF fehlt (Scan); PDF-Seite 10 am Seitenbild geprüft 19.12.2026
 
 ## Dättlikon (ZH) (BFS 215)
 
@@ -603,6 +618,52 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - WG2: Belege ok
 - KI: Belege ok
 - KII: Belege ok
+
+## Dinhard (ZH) (BFS 216)
+
+- W1: Belege ok
+- W2: Belege ok
+- WG2: Belege ok
+- K: Belege ok
+
+## Ellikon an der Thur (BFS 218)
+
+- K: Belege ok
+- W1: Belege ok
+- W2: Belege ok
+
+## Elsau (BFS 219)
+
+- K: Belege ok
+- K Fu: Belege ok
+- K OS: Belege ok
+- W1: Belege ok
+- W2A: Belege ok
+- W2B: Belege ok
+- W3: Belege ok
+
+## Hagenbuch (BFS 220)
+
+- K l: Belege ok
+- K ll: Belege ok
+- W1/20: Belege ok
+- W2/35: Belege ok
+- WG2.5: Belege ok
+
+## Hettlingen (BFS 221)
+
+- W1/20: Belege ok
+- W2/35: Belege ok
+- K: Belege ok
+
+## Neftenbach (BFS 223)
+
+- W2/25: Belege ok
+- W2/30: Belege ok
+- W2/40: Belege ok
+- W3/60: Belege ok
+- WG2/45: Belege ok
+- K: Belege ok
 
 ## Aesch (ZH) (BFS 241)
 

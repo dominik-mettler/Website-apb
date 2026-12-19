@@ -275,5 +275,23 @@
   "Kein 'grosser Grundabstand' in der BZO geregelt (kantonale Regel gilt).",
   "Teilrevision Schliifi Nord 2023 (docid 13067) ist ein privater Gestaltungsplan-Bericht, ändert keine Grundmasse.",
   "W2/50G: BZO-Spalte W2/50, Kantonswert az 0.5 übereinstimmend."
+ ],
+ "ivhb": false,
+ "rechtsstand": "in_kraft",
+ "areal_min": 4000,
+ "areal_laenge": "frei",
+ "areal_artikel": "Art. 40/41",
+ "areal_zonen": [
+  "W2/30",
+  "W2/40",
+  "W2/40G",
+  "W2/50G",
+  "W3/50",
+  "W3/50G",
+  "W3/70G",
+  "W4/70",
+  "W4/70G",
+  "Z3",
+  "Z5"
  ]
 }

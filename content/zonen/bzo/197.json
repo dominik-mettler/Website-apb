@@ -7,7 +7,7 @@
  "stand": "Teilrevision BZO (IVHB, neue Zonen W3L/WG5/Z6/Z7), festgesetzt 30.11.2025, genehmigt Baudirektion 20.3.2026 (BDV 0054/26); synoptische BZO «Stand Genehmigung», rechte Spalte; teilweise in Kraft gesetzt (Publikation 28.8.2026); IVHB-Begriffe (Fassadenhöhe, Baumassenziffer)",
  "artikel": "Art. 15",
  "grosser_abstand": "Der grosse Grundabstand gilt für die am meisten gegen Süden gerichtete längere Fassade, der kleine für die übrigen Seiten (Art. 27)",
- "areal": "Art. 24-26: Arealüberbauung in W1D, W2, W3, WG3, W4, WG4 (nicht W1L); Mindestfläche 3'000 m² (W1D, W2) bzw. 4'000 m² (W3, WG3, W4); Vollgeschosszahl frei, in 2-/3-geschossigen Zonen ab 6'000 m² Fassadenhöhe +3.0 m",
+ "areal": "Art. 24–26: ab 3000 m2 (W1D, W2) bzw. 4000 m2 (W3, WG3, W4, WG4); Vollgeschosszahl frei innerhalb der Fassadenhöhe; in den 2-/3-geschossigen Zonen FH +3.0 m ab 6000 m2 (nur ohne zusätzliches UG nach Art. 32); Gesamtlänge +10 m; Zuschlag besondere Gebäude +0.1; Nutzungsverschiebung max. 1/5",
  "gewerbe_bonus": "Art. 19: BMZ +1/10 (WG3) bzw. +1/5 (WG4) für dauernd betrieblich genutzte Gebäudeteile",
  "laufend": "Kant. Nutzungszonen / Stat. WaG (docid 17631), öffentliche Auflage 13.2.–14.4.2026 (Vorprüfung); keine Wirkung auf Grundmasse",
  "zonen": {
@@ -288,5 +288,23 @@
   "Mehrlängenzuschlag Art. 28 nennt W3L, WG5, Z6, Z7 nicht (nur Wohnzonen ohne Gestaltungsplanpflicht und WG3/WG4); dort nicht erfasst",
   "Zuschlag Kleinbauten (0.3 m³/m²) nicht als Feld erfasst; W1L südlich Greifenseestrasse Sonderregel (Fussnoten)",
   "Kernzone: Baubereiche/Abweichungen laut Kernzonenplan; Q1 ohne Ziffernwerte"
- ]
+ ],
+ "ivhb": true,
+ "kleinbauten_bmz": 0.3,
+ "abstand_red_3m": 1.0,
+ "abstand_red_artikel": "Art. 29",
+ "mlz_max": 6,
+ "hinweis": "Art. 15: Zuschlag besondere Gebäude 0.3 (W1L: nicht südlich der Greifenseestrasse; dort ÜZ 15 % + 5 % für besondere Gebäude). Art. 28: Mehrlängenzuschlag gilt nicht für dauernd gewerblich genutzte EG/UG der Kern-/WG-Zonen. Art. 33: bei hohem Grundwasserstand Höhe +1.0 m, Basis-BMZ +0.2. Art. 36: Parkplätze nach Parkplatzverordnung (nicht im Text).",
+ "areal_zonen": [
+  "W1D",
+  "W2",
+  "W3",
+  "WG3",
+  "W4",
+  "WG4"
+ ],
+ "areal_vg_frei": true,
+ "areal_laenge": "+10",
+ "rechtsstand": "teilweise",
+ "gemeindefelder_geprueft": "Gemeindefelder von der Potenzial-Session am Text docid 14888 geprüft (Art. 15, 24–29), 19.12.2026"
 }

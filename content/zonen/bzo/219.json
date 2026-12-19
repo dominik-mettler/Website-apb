@@ -1,0 +1,24 @@
+{
+ "bfs": 219,
+ "name": "Elsau",
+ "modus": "ergaenzen",
+ "docid": 5989,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=5989",
+ "stand": "Bau- und Zonenordnung Elsau vom 28. November 2025 (Stand 29.11.2025, in Kraft); Fassadenhöhe (neues Recht), Gesamtrevision Nutzungsplanung in Kraft seit 8.9.2025. Kein Mehrlängenzuschlag in der BZO.",
+ "artikel": "Art. 10, 49",
+ "grosser_abstand": "gilt auf der Gebäudeseite, auf der die Fensterfläche der Hauptwohnräume mehrheitlich liegt (Art. 68)",
+ "areal": "Art. 60/61: Arealüberbauung in W2A (min. 4000 m²), W2B (6000 m²), W3 (8000 m²); AZ +10 %; Gebäudelänge max. 50/60/70 m; in W2B 3 Vollgeschosse möglich",
+ "gewerbe_bonus": "",
+ "laufend": "",
+ "zonen": {
+  "K": {"az": 0.45, "vg": 2, "dg": 2, "fh": 8.1, "laenge": 50, "ga_k": 3.5, "ga_g": 3.5, "artikel": "Art. 10", "seite": 8, "beleg": "Ausnützungsziffer max. 45 % (entfällt in Unterschnasberg); Vollgeschosse 2; Dachgeschosse 2; Fassadenhöhe (traufseitig) max. 8.1 m; kleiner Grenzabstand min. 3.5 m; grosser Grenzabstand min. 3.5 m; Gebäudelänge max. 50.0 m", "hinweis": "Gilt für Neubauten; historische Bauten nur innerhalb des bisherigen Gebäudeprofils (Art. 7). In Unterschnasberg entfällt die Ausnützungsziffer. Kernzonenpläne beachten."},
+  "K Fu": {"unsicher": true, "artikel": "Art. 18, 19", "seite": 10, "beleg": "Neue Hauptbauten sind nicht zulässig. Die bestehenden Gebäude dürfen innerhalb des bisherigen Gebäudeprofils um- und ausgebaut werden", "hinweis": "Kernzone Fulau (Weiler): keine neuen Hauptbauten, Um- und Ausbau nur innerhalb des bisherigen Gebäudeprofils; keine Grundmasse festgelegt."},
+  "K OS": {"unsicher": true, "artikel": "Art. 38, 39", "seite": 14, "beleg": "Neue Hauptbauten sind nicht zulässig. Die bestehenden Gebäude dürfen innerhalb des bisherigen Gebäudeprofils um- und ausgebaut werden", "hinweis": "Kernzone Oberschnasberg (Weiler): keine neuen Hauptbauten, Um- und Ausbau nur innerhalb des bisherigen Gebäudeprofils; keine Grundmasse festgelegt."},
+  "W1": {"az": 0.2, "vg": 1, "dg": 1, "ug": 1, "attika": 1, "fh": 7.5, "laenge": 30, "ga_k": 5, "ga_g": 10, "artikel": "Art. 49", "seite": 17, "beleg": "Ausnützungsziffer max. % 20 35 40 55; Untergeschosse 1; Vollgeschosse 1; Dachgeschosse 1; Attikageschosse 1; kleiner Grundabst. min. m 5 4 4 5; grosser Grundabst. min. m 10 8 8 10; Gebäudelänge max. m 30 30 40 50; Fassadenhöhe (traufseitig) max. m 7.5 7.5 8.1 11.4", "hinweis": "Grosser Grundabstand nach Art. 68."},
+  "W2A": {"az": 0.35, "vg": 2, "dg": 1, "ug": 1, "attika": 1, "fh": 7.5, "laenge": 30, "ga_k": 4, "ga_g": 8, "artikel": "Art. 49", "seite": 17, "beleg": "Ausnützungsziffer max. % 20 35 40 55; Untergeschosse 1; Vollgeschosse 1 2 2 3; Dachgeschosse 1 1 2 2; Attikageschosse 1; kleiner Grundabst. min. m 5 4 4 5; grosser Grundabst. min. m 10 8 8 10; Gebäudelänge max. m 30 30 40 50; Fassadenhöhe (traufseitig) max. m 7.5 7.5 8.1 11.4", "hinweis": "Erweiterungsbonus +5 % AZ (Art. 54), Arealüberbauung +10 % (Art. 61)."},
+  "W2B": {"az": 0.4, "vg": 2, "dg": 2, "ug": 1, "attika": 1, "fh": 8.1, "laenge": 40, "ga_k": 4, "ga_g": 8, "artikel": "Art. 49", "seite": 17, "beleg": "Ausnützungsziffer max. % 20 35 40 55; Vollgeschosse 1 2 2 3; Dachgeschosse 1 1 2 2; kleiner Grundabst. min. m 5 4 4 5; grosser Grundabst. min. m 10 8 8 10; Gebäudelänge max. m 30 30 40 50; Fassadenhöhe (traufseitig) max. m 7.5 7.5 8.1 11.4", "hinweis": "Erweiterungsbonus +5 % AZ (Art. 54), Arealüberbauung +10 % (Art. 61)."},
+  "W3": {"az": 0.55, "vg": 3, "dg": 2, "ug": 1, "attika": 1, "fh": 11.4, "laenge": 50, "ga_k": 5, "ga_g": 10, "artikel": "Art. 49", "seite": 17, "beleg": "Ausnützungsziffer max. % 20 35 40 55; Vollgeschosse 1 2 2 3; Dachgeschosse 1 1 2 2; kleiner Grundabst. min. m 5 4 4 5; grosser Grundabst. min. m 10 8 8 10; Gebäudelänge max. m 30 30 40 50; Fassadenhöhe (traufseitig) max. m 7.5 7.5 8.1 11.4", "hinweis": "Arealüberbauung +10 % AZ (Art. 61)."}
+ },
+ "abweichungen_kanton": [],
+ "unsicher": ["Gestaltungsplanpflicht für Gebiete Rietwiesen und Im Rifenbrunnen (Art. 65-67) nicht erfasst.", "K Fu / K OS: BZO nennt keine Grundmasse (keine neuen Hauptbauten)."]
+}

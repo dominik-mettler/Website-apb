@@ -13,7 +13,7 @@ Branch: `claude/busy-hypatia-n8acj7`. `assets/js/potenzial.js` ist **nicht** ge�
   aus dem ÖREB findet in **318 von 318** Fällen den Eintrag in `bzo.json`, mit derselben Logik wie `auswerten()` (`tools/zonen_stichprobe.py`).
   Im Werkzeug selbst (lokal, Login apb/apb110) geöffnet: 6 Parzellen in Zürich, Schwerzenbach, Wetzikon, Dietikon, Bauma und Uster.
   Gemeinde und Zone wurden erkannt, die Werte erscheinen im Rechenweg.
-- Stand je Gemeinde: `content/zonen/STAND.md`. Zählung: **104 geprüft, 43 erfasst, 9 unsicher, 4 fehlt** (160). Bezirke Horgen, Dietikon, Affoltern, Bülach und Dielsdorf vollständig mit BZO-Werten; offen sind Winterthur und Andelfingen.
+- Stand je Gemeinde: `content/zonen/STAND.md`. Zählung: **117 geprüft, 31 erfasst, 8 unsicher, 4 fehlt** (160). Bezirke Horgen, Dietikon, Affoltern, Bülach und Dielsdorf vollständig mit BZO-Werten; Winterthur in Arbeit, Andelfingen offen.
 
 ## Was geprüft ist und was nicht
 - **geprüft** (Status in STAND.md): BZO-Ergänzung mit Seitenbeleg. `tools/zonen_belege_pruefen.py` sucht jede Zahl auf der angegebenen
@@ -33,8 +33,7 @@ Branch: `claude/busy-hypatia-n8acj7`. `assets/js/potenzial.js` ist **nicht** ge�
 - **Rechtsstand:** Laufende Revisionen (Auflage, Festsetzung, Genehmigung) sind nicht übernommen. Sie stehen in `stand`/`laufend` und
   in `assets/data/bzo-laufend.json`. Festgesetzte Revisionen mit möglicher Vorwirkung gibt es z. B. in Uster (13.4.2026), Dübendorf, Rüti, Thalwil,
   Meilen, Winterthur und Erlenbach.
-  Ausnahme ist **Uster**: Die Handerfassung bildet die festgesetzte Revision 2026 ab (so von der Potenzial-Session angelegt), nicht die geltende BZO.
-  Bitte entscheiden, welche Fassung gelten soll.
+  **Uster, Wetzikon:** Entscheid Dominik 19.12.2026 – gerechnet wird nach geltender BZO (Uster Stand 25.3.2022, docid 9309; Wetzikon 3.10.2022, docid 8898), erfasst in `bzo/198.json` und `bzo/121.json`. Die festgesetzten Revisionen liegen bei der Potenzial-Session (`content/potenzial/bzo-laufend.json`); das Werkzeug nimmt je Regel den strengeren Wert.
 - **Bubikon:** Das BZO-PDF hat keinen lesbaren Textlayer, die IVHB-Revision ist am 10.9.2026 genehmigt, die Inkraftsetzung ist ungeklärt.
   Es gibt nur Kantonsdaten.
 - **Einzelfälle aus der BZO-Erfassung:**
@@ -105,3 +104,9 @@ Branch: `claude/busy-hypatia-n8acj7`. `assets/js/potenzial.js` ist **nicht** ge�
 - `tools/zonen_*.py` (8 neue Skripte)
 - `content/zonen/` (alles neu): `STAND.md`, `KONZEPT-SCHWEIZ.md`, `UEBERGABE.md`, `ANLEITUNG-ERFASSUNG.md`, `ABGLEICH.md`, `PRUEFUNG.md`,
   `bzo/<BFS>.json` (Ergänzungen), Zwischendaten `wfs_zonen.json`, `wfs_zonen_proj.json`, `dokumente.json`, `stand.json`, `stichproben.json`, `bezirke.json`
+
+## Arbeitsteilung mit der Potenzial-Session (ab 19.12.2026)
+- `assets/data/bzo.json` erzeugt nur `tools/zonen_bzo_bauen.py`, nie von Hand.
+- 10 Hand-Gemeinden gehören der Potenzial-Session (`content/potenzial/bzo_daten.py`, `G`) und werden vollständig mit allen Feldern übernommen; nur fehlende Kantonszonen kommen dazu. Uster, Wetzikon, Schwerzenbach kommen aus `content/zonen/bzo/198|121|197.json`.
+- Gemeindefelder aus den BZO-Dateien (alle ausser bfs, modus, docid, zonen, abweichungen_kanton, unsicher) gehen unverändert nach bzo.json, z. B. `areal_min`, `abstand_red_3m`, `rechtsstand`, `ivhb`.
+- `rechtsstand`/`ivhb` setzt der Generator für alle übrigen Gemeinden (ivhb fehlt bei gemischtem Recht; potenzial.js leitet es dann je Zone aus fh/gh ab). `ga_k` 3.5, wo der Hinweis auf § 270 PBG/kantonale Mindestabstände verweist.

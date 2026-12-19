@@ -80,6 +80,9 @@ def zone_aus_wfs(code, zw):
 PBG270 = re.compile(r"§\s*270|kantonal\w* (Mindest|Grund|Grenz)abst|kantonalrechtliche Mindestabst|Grenzabstand nach PBG")
 
 
+OHNE = ("bfs", "modus", "docid", "zonen", "abweichungen_kanton", "unsicher", "geprueft", "gemeindefelder_geprueft")
+
+
 def recht(zonen):
     c = collections.Counter()
     for z in zonen.values():
@@ -157,8 +160,8 @@ def main():
         if e:
             if e.get("modus") == "ersetzen" or not hg:
                 eintrag = dict(eintrag, daten="kt+bzo")
-            for k in ("name", "stand", "quelle", "artikel", "grosser_abstand", "areal", "gewerbe_bonus", "dach", "recht_hinweis"):
-                if e.get(k): eintrag[k] = e[k]
+            for k, v in e.items():
+                if k not in OHNE and v not in (None, "", []): eintrag[k] = v
             for c, zv in e.get("zonen", {}).items():
                 ziel = next((k for k in eintrag["zonen"] if norm(k) == norm(c)), c)
                 alt = eintrag["zonen"].get(ziel, {})
@@ -185,7 +188,7 @@ def main():
             if eintrag["recht"].startswith("IVHB"): eintrag["ivhb"] = True
             elif eintrag["recht"].startswith("altes"): eintrag["ivhb"] = False
             s = (e or {}).get("stand", "").lower()
-            eintrag["rechtsstand"] = ("teilweise" if "teilweise" in s else "in_kraft" if ("in kraft" in s or "genehmigt" in s) else "pruefen") if e else "in_kraft"
+            eintrag["rechtsstand"] = e["rechtsstand"] if e and e.get("rechtsstand") else ("teilweise" if "teilweise" in s else "in_kraft" if ("in kraft" in s or "genehmigt" in s) else "pruefen") if e else "in_kraft"
         out[key or norm(name)] = eintrag
         if bfs in proj:
             lz = {c: zone_aus_wfs(c, zw) for c, zw in proj[bfs]["zonen"].items()}

@@ -55,7 +55,7 @@ def main():
             if not text:
                 fehlt = ["keine Seite/docid angegeben"]
             if fehlt and z.get("beleg_bild"):
-                fehlt, diff = [], diff + ["Beleg von Hand am Seitenbild: " + z["beleg_bild"]]
+                fehlt, diff = [], diff + ["Beleg von Hand am Seitenbild: " + (z["beleg_bild"] if isinstance(z["beleg_bild"], str) else "ja")]
             fehler += bool(fehlt)
             zeilen.append("- %s: %s%s" % (c, "Belege ok" if not fehlt else "**nicht auf Seite %s gefunden: %s**" % (s, ", ".join(fehlt)),
                                           (" · Abweichung zum Kanton: " + "; ".join(diff)) if diff else ""))

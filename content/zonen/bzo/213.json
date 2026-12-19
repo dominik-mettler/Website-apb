@@ -1,0 +1,126 @@
+{
+ "bfs": 213,
+ "name": "Brütten",
+ "modus": "ergaenzen",
+ "docid": 11133,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=11133",
+ "stand": "Bau- und Zonenordnung Gemeinde Brütten, Stand 16.11.2021 (in Kraft, Teilrevision docid 13387 bereits eingearbeitet); neues Recht (Fassadenhöhe/Gesamthöhe)",
+ "artikel": "Art. 4 / Art. 12",
+ "grosser_abstand": "gilt für die nach der südlichen Hälfte der Himmelsrichtung orientierte Gebäudeseite mit der grössten Fensterfläche an Wohn-, Schlaf- und Arbeitsräumen (Art. 21)",
+ "areal": "",
+ "gewerbe_bonus": "K II: Ausnützungszuschlag 1/4 für dauernd gewerblich genutzte Gebäudeteile (Art. 4)",
+ "laufend": "keine laufenden Verfahren gelistet",
+ "zonen": {
+  "K1": {
+   "az": 0.5,
+   "vg": 2,
+   "dg": 2,
+   "ug": 0,
+   "fh": 7.5,
+   "gesamthoehe": 14.5,
+   "laenge": 40,
+   "ga_k": 3.5,
+   "ga_g": 7,
+   "artikel": "Art. 4",
+   "seite": 6,
+   "beleg": "Für Neubauten max. % 50 50; Kleiner Grenzabstand min m 3.5 5.0; Grosser Grenzabstand min. m 7.0 10.0; Vollgeschosse max. 2 2; Anrechenbare Dachgeschosse max. 2 2; Anrechenbare Untergeschosse max. 0 0; Gebäudelänge max. m 40 40; Traufseitige Fassadenhöhe max. m 7.5 7.5; Gesamthöhe max. m 14.5 14.5",
+   "hinweis": "Kernzone I: Um- und Ersatzbauten nur im bisherigen Gebäudeprofil (Art. 5), externes Fachgutachten nötig (Art. 8b). Kein Mehrlängenzuschlag in der BZO geregelt."
+  },
+  "K2": {
+   "az": 0.5,
+   "vg": 2,
+   "dg": 2,
+   "ug": 0,
+   "fh": 7.5,
+   "gesamthoehe": 14.5,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 10,
+   "artikel": "Art. 4",
+   "seite": 6,
+   "beleg": "Für Neubauten max. % 50 50; Zuschlag für dauernd gewerblich genutzte Gebäudeteile max. - 1/4; Kleiner Grenzabstand min m 3.5 5.0; Grosser Grenzabstand min. m 7.0 10.0; Vollgeschosse max. 2 2; Anrechenbare Dachgeschosse max. 2 2; Anrechenbare Untergeschosse max. 0 0; Gebäudelänge max. m 40 40; Traufseitige Fassadenhöhe max. m 7.5 7.5; Gesamthöhe max. m 14.5 14.5",
+   "hinweis": "Kernzone II: Ausnützungszuschlag 1/4 für dauernd gewerblich genutzte Gebäudeteile. Kein Mehrlängenzuschlag in der BZO geregelt."
+  },
+  "W1/20": {
+   "az": 0.2,
+   "vg": 1,
+   "dg": 1,
+   "ug": 1,
+   "fh": 4,
+   "gesamthoehe": 7.5,
+   "laenge": 25,
+   "ga_k": 3.5,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "artikel": "Art. 12",
+   "seite": 8,
+   "beleg": "Wohnzonen Art. 12: Ausnützungsziffer max. % 20; Kleiner Grundabstand min. m 3.5; Grosser Grundabstand min. m 8; Vollgeschosse max. 1; Anrechenbare Dachgeschosse max. 1; Anrechenbare Untergeschosse max. 1; Gebäudelänge max. m 25; Traufseitige Fassadenhöhe max. m 4; Gesamthöhe max. m 7.5; Art. 13 Fassaden, deren Länge 20 m überschreiten ... um einen Viertel der Mehrlänge",
+   "hinweis": "Wohnzonen: Mehrlängenzuschlag 1/4 der Mehrlänge bei Fassaden über 20 m (Art. 13). Grosser Grundabstand für die gegen Süden orientierte Gebäudeseite mit der grössten Fensterfläche (Art. 21). Traufseitige Fassadenhöhe und Gesamthöhe (neues Recht). Untergeschoss nur in Hanglagen (Art. 12 Abs. 2)."
+  },
+  "W2/30": {
+   "az": 0.3,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "fh": 6.5,
+   "gesamthoehe": 10,
+   "laenge": 25,
+   "ga_k": 3.5,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "artikel": "Art. 12",
+   "seite": 8,
+   "beleg": "Wohnzonen Art. 12: Ausnützungsziffer max. % 30; Kleiner Grundabstand min. m 3.5; Grosser Grundabstand min. m 8; Vollgeschosse max. 2; Anrechenbare Dachgeschosse max. 1; Anrechenbare Untergeschosse max. 1; Gebäudelänge max. m 25; Traufseitige Fassadenhöhe max. m 6.5; Gesamthöhe max. m 10; Art. 13 Fassaden, deren Länge 20 m überschreiten ... um einen Viertel der Mehrlänge",
+   "hinweis": "Wohnzonen: Mehrlängenzuschlag 1/4 der Mehrlänge bei Fassaden über 20 m (Art. 13). Grosser Grundabstand für die gegen Süden orientierte Gebäudeseite mit der grössten Fensterfläche (Art. 21). Traufseitige Fassadenhöhe und Gesamthöhe (neues Recht). Untergeschoss nur in Hanglagen (Art. 12 Abs. 2)."
+  },
+  "W2/40": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "fh": 6.5,
+   "gesamthoehe": 10,
+   "laenge": 40,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "artikel": "Art. 12",
+   "seite": 8,
+   "beleg": "Wohnzonen Art. 12: Ausnützungsziffer max. % 40; Kleiner Grundabstand min. m 4; Grosser Grundabstand min. m 8; Vollgeschosse max. 2; Anrechenbare Dachgeschosse max. 1; Anrechenbare Untergeschosse max. 1; Gebäudelänge max. m 40; Traufseitige Fassadenhöhe max. m 6.5; Gesamthöhe max. m 10; Art. 13 Fassaden, deren Länge 20 m überschreiten ... um einen Viertel der Mehrlänge",
+   "hinweis": "Wohnzonen: Mehrlängenzuschlag 1/4 der Mehrlänge bei Fassaden über 20 m (Art. 13). Grosser Grundabstand für die gegen Süden orientierte Gebäudeseite mit der grössten Fensterfläche (Art. 21). Traufseitige Fassadenhöhe und Gesamthöhe (neues Recht). Untergeschoss nur in Hanglagen (Art. 12 Abs. 2)."
+  },
+  "W3/60": {
+   "az": 0.6,
+   "vg": 3,
+   "dg": 1,
+   "ug": 1,
+   "fh": 9.5,
+   "gesamthoehe": 13.5,
+   "laenge": 40,
+   "ga_k": 4,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "artikel": "Art. 12",
+   "seite": 8,
+   "beleg": "Wohnzonen Art. 12: Ausnützungsziffer max. % 60; Kleiner Grundabstand min. m 4; Grosser Grundabstand min. m 10; Vollgeschosse max. 3; Anrechenbare Dachgeschosse max. 1; Anrechenbare Untergeschosse max. 1; Gebäudelänge max. m 40; Traufseitige Fassadenhöhe max. m 9.5; Gesamthöhe max. m 13.5; Art. 13 Fassaden, deren Länge 20 m überschreiten ... um einen Viertel der Mehrlänge",
+   "hinweis": "Wohnzonen: Mehrlängenzuschlag 1/4 der Mehrlänge bei Fassaden über 20 m (Art. 13). Grosser Grundabstand für die gegen Süden orientierte Gebäudeseite mit der grössten Fensterfläche (Art. 21). Traufseitige Fassadenhöhe und Gesamthöhe (neues Recht). Untergeschoss nur in Hanglagen (Art. 12 Abs. 2)."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Kernzonen K1/K2: BZO kennt keinen Mehrlängenzuschlag.",
+  "Ausnützungsbonus 1/10 bei Altbausanierung mit zusätzlicher Familienwohnung in W1/20, W2/30, W2/40 (Art. 26) nicht als Zahl erfasst."
+ ]
+}
