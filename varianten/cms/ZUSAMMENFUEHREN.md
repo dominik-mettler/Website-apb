@@ -1,5 +1,7 @@
 # CMS: Aktuell und Stellen – zum Zusammenführen
 
+> Aktuelle, vollständige Übergabe: `content/cms/UEBERGABE.md`.
+
 Branch: `claude/adoring-cori-0lwvx2` (Stand 19.12.2026). Enthält **nur Quelldateien**, keine gebauten Seiten –
 nach dem Zusammenführen einmal neu bauen (Befehl aus CLAUDE.md), dann pushen.
 
