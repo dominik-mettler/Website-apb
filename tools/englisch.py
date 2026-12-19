@@ -144,7 +144,7 @@ def seite(fn):
     # Sprachumschalter, hreflang, Skripte
     for a in soup.select('a.lang'):
         a['href'] = '../' + fn; a['hreflang'] = 'de'; a['lang'] = 'de'; a.string = 'DE'
-        a['aria-label'] = 'Deutsche Version'
+        a['aria-label'] = 'DE – Deutsche Version'
     for l in soup.find_all('link', rel='canonical'):
         l['href'] = l['href'].replace('/Website-apb/', '/Website-apb/en/')
     for s in soup.find_all('script'):
