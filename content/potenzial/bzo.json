@@ -353,7 +353,7 @@
  },
  "greifensee": {
   "name": "Greifensee",
-  "stand": "BZO vom 26.11.2025 (IVHB)",
+  "stand": "BZO festgesetzt 26.11.2025, genehmigt 17.4.2026 (BDV 0071/25), in Kraft 10.7.2026 (IVHB)",
   "quelle": "https://oerebdocs.zh.ch/getDoc?docid=4793",
   "artikel": "Art. 25–27",
   "grosser_abstand": "für die beiden am meisten gegen Süden gerichteten Gebäudeseiten (Art. 26)",
@@ -550,7 +550,7 @@
   "abstand_red_vg": 1.0,
   "pp_regel": "Art. 42: Wohnungen/REFH 1.25 PP/Wohnung + Besucher 1 PP je 4 Wohnungen; EFH 2 PP + 1 Besucher",
   "hinweis": "Art. 41: Untergeschoss max. 1, ohne Wohnnutzung (nur untergeordnete Abgrabungen). Art. 46: Klein-/Anbauten zusammen bis 5 % der anrechenbaren Grundstücksfläche. Art. 33 (WG): AZ + gewerbliche Fläche (max. 1/5); überhohes EG (≥ 3.5 m Raumhöhe) FH +1.0 m; Grenzabstand für das ganze Gebäude 3.5 m ohne Mehrlängenzuschlag. QEZ (Art. 19–22): keine Neubaukapazität.",
-  "rechtsstand": "pruefen"
+  "rechtsstand": "in_kraft"
  },
  "faellanden": {
   "name": "Fällanden",
@@ -723,7 +723,7 @@
  },
  "moenchaltorf": {
   "name": "Mönchaltorf",
-  "stand": "BZO 2026 (IVHB)",
+  "stand": "BZO 2026, festgesetzt 8.12.2025, genehmigt 22.5. und 16.9.2026 (BDV 0014/26, 0013/26), im ÖREB-Kataster in Kraft (Stand 1.9.2026) (IVHB)",
   "quelle": "https://oerebdocs.zh.ch/getDoc?docid=5981",
   "artikel": "Art. 35–37",
   "grosser_abstand": "für die stärker gegen Süden gerichtete längere Gebäudeseite (Art. 36); Mehrlängenzuschlag ab 16 m (Art. 37)",
@@ -819,11 +819,11 @@
   "areal_laenge": "frei",
   "pp_regel": "Art. 58/59: Wohnbauten 1.0 PP/Wohnung, bei Wohnungen > 100 m2 1.0 PP je 100 m2 GF; Besucher 1.0 PP je 10 Wohnungen; Reduktion in ÖV-Güteklasse C/D",
   "hinweis": "Art. 37: Fassadenlängen von Gebäuden mit < 7 m Gebäudeabstand werden zusammengezählt; bei dauernd gewerblich genutztem EG in WG3/50 kann der Mehrlängenzuschlag entfallen (Art. 41). Nichtstörendes Gewerbe in W: max. 1/2 (W2E/30, W2/30) bzw. 1/3 (W3/50) der GF. Areal (Art. 48–50): Nutzungsverschiebung max. 1/5.",
-  "rechtsstand": "pruefen"
+  "rechtsstand": "in_kraft"
  },
  "egg": {
   "name": "Egg",
-  "stand": "BZO vom 2.9.2024 (IVHB)",
+  "stand": "BZO festgesetzt 2.9.2024, genehmigt 6.8.2025 (KS-0175/25), in Kraft 1.10.2025 (IVHB)",
   "quelle": "https://oerebdocs.zh.ch/getDoc?docid=8223",
   "artikel": "Art. 19bis–20",
   "dach": "Steildächer 25°–40° und Flachdächer zulässig",
@@ -999,7 +999,7 @@
   ],
   "pp_regel": "Art. 33/34: EFH 2 PP + 1 Besucher; REFH 2 PP + 1 je 3 Wohnungen; MFH 1 PP je 80 m2 GNF, min. 1 PP/Wohnung, Besucher 1 PP je 3 Wohnungen; Reduktion nach Güteklasse B/C/D",
   "hinweis": "Art. 22: dauernd gewerblich genutzte eingeschossige Gebäudeteile bis FH 4.0 m: nur kleiner Grundabstand. Art. 30 Abs. 3: Mehrlängenzuschlag in WG-Zonen ohne gewerblich genutztes EG. Art. 41: Grünflächenziffer in WG reduzierbar um Gewerbeanteil (min. 15 %). Wohnzonen: Dachneigung 25–40°, Flachdach zulässig.",
-  "rechtsstand": "pruefen"
+  "rechtsstand": "in_kraft"
  },
  "maur": {
   "name": "Maur",
