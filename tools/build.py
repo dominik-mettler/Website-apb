@@ -828,7 +828,7 @@ cms_body = """
 })();
 </script>
 """.replace('__HERO__', _hero_std) + '<script type="application/json" id="cms-std">' + json.dumps({'aktuell': CI.aktuell_std(), 'stellen': CI.stellen_std(), 'lehre': CI.LEHRE_STD, 'arten': list(CI.ARTEN)}, ensure_ascii=False).replace('</', '<\\/') + '</script>\n<script src="' + V('assets/js/cms.js') + '" defer></script>\n'
-page('cms.html', 'cms.html', 'CMS · apb architekten', 'Interner Bereich: Inhalte der Website bearbeiten.', cms_body, 'cms', extra_head='<meta name="robots" content="noindex, nofollow">')
+page('cms.html', 'cms.html', 'CMS · apb architekten', 'Interner Bereich: Inhalte der Website bearbeiten.', cms_body, 'cms', extra_head='<meta name="robots" content="noindex, nofollow"><link rel="stylesheet" href="' + V('assets/css/cms.css') + '">')
 
 page('potenzial.html', 'potenzial.html', 'Potenzial – Machbarkeit & Areal-Check · apb architekten', 'Interner Bereich der apb architekten ag: Machbarkeitsstudien und Potenzialanalysen für Grundstücke.', potenzial, 'potenzial', extra_head='' if PREVIEW else '<meta name="robots" content="noindex, nofollow">')
 

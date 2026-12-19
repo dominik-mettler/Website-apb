@@ -1,0 +1,18 @@
+/* CMS – nur auf cms.html geladen (gemeinsame style.css bleibt möglichst unberührt) */
+.cms-liste.mehr li { display: flex; align-items: center; gap: 4px; }
+.cms-liste.mehr li button { display: flex; gap: 8px; align-items: center; flex: 1; min-width: 0; }
+.cms-liste.mehr li button > span { flex: 1; min-width: 0; } .cms-liste.mehr li button > img, .cms-liste.mehr .cms-noimg { flex: none; }
+.cms-liste.mehr .cms-mini { flex-direction: column; flex-wrap: nowrap; } .cms-liste.mehr .cms-mini button { padding: 0 6px; line-height: 1.4; }
+.cms-liste-kopf .cms-hilfe { grid-column: 1 / -1; margin: 0; }
+.tag.offen { background: #4f9a5a; color: #fff; }
+.cms-zeilen.cms-abs li { grid-template-columns: 18px 1fr auto; } .cms-abs textarea, .cms-akt textarea { field-sizing: content; min-height: 5.5em; }
+.cms-liste .cms-tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; } .cms-liste .cms-tags:empty { display: none; }
+.cms-akt { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 36px; align-items: start; }
+.cms-vorschau { position: sticky; top: 90px; padding-top: 26px; } .cms-vorschau .eyebrow { display: block; margin-bottom: 14px; }
+.cms-vorschau .news { opacity: 1; transform: none; } .cms-vorschau .news h3 { font-size: 20px; }
+.cms-drop.klein { margin-top: 14px; padding: 14px; }
+.cms-feld .cms-zahl { color: var(--mute); font-weight: 400; }
+@media (max-width: 1100px) { .cms-akt { grid-template-columns: 1fr; } .cms-vorschau { position: static; max-width: 360px; } }
+.cms-testband { background: repeating-linear-gradient(135deg, #f1c40f 0 14px, #e0b400 14px 28px); color: #111; font-weight: 600; font-size: 14px; padding: 8px clamp(18px, 3vw, 40px); }
+.cms-test-ein { margin-top: 16px; } .cms-test-ein summary { cursor: pointer; color: var(--ink-2); font-size: 14px; }
+.cms-reihe .cms-feld.breit { flex: 1; margin: 0; }

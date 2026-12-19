@@ -7,7 +7,11 @@
 document.addEventListener("DOMContentLoaded", function () {   // erst nach data.js (wird am Seitenende geladen)
   "use strict";
   var REPO = { owner: "dominik-mettler", name: "Website-apb", branch: "claude/apb-website-redesign-jmiwyv" };
-  var KEY = "apb-cms-entwurf", TOKEN_KEY = "apb-cms-token";
+  var KEY = "apb-cms-entwurf", TOKEN_KEY = "apb-cms-token", ZIEL_KEY = "apb-cms-ziel", LIVE = REPO.branch;
+  try { localStorage.removeItem(TOKEN_KEY); } catch (e) {}   // früher «auf diesem Gerät merken»: Schlüssel gehört nur in sessionStorage
+  // Ziel-Branch: nur für Tests umstellbar, gilt nur in diesem Tab
+  function ziel() { try { return sessionStorage.getItem(ZIEL_KEY) || LIVE; } catch (e) { return LIVE; } }
+  function testmodus() { return ziel() !== LIVE; }
   var D = window.APB || { projects: [], cats: [] };
   var $ = function (s, c) { return (c || document).querySelector(s); };
   var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
@@ -135,13 +139,14 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
     '<div class="cms-bar"><nav class="cms-tabs" role="tablist">' +
     [["projekte", "Projekte"], ["medien", "Medien"], ["startseite", "Startseite"], ["aktuell", "Aktuell"], ["stellen", "Stellen"], ["veroeffentlichen", "Veröffentlichen"]].map(function (t) { return '<button type="button" role="tab" data-tab="' + t[0] + '">' + t[1] + "</button>"; }).join("") +
     '</nav><span class="cms-status" aria-live="polite"></span><button type="button" class="cms-btn ghost" data-cms-out>Abmelden</button></div>' +
-    '<div class="cms-meldung" role="status" hidden></div><div class="cms-body"></div>';
+    '<div class="cms-testband" role="note" hidden></div><div class="cms-meldung" role="status" hidden></div><div class="cms-body"></div>';
   var body = $(".cms-body", root);
   $$(".cms-tabs button", root).forEach(function (b) { b.addEventListener("click", function () { tab = b.dataset.tab; zeichnen(); }); });
   function status() {
     var n = anzahlAenderungen(), u = Object.keys(UPL).length;
     $(".cms-status", root).innerHTML = n ? "<b>" + n + "</b> " + (n === 1 ? "Änderung" : "Änderungen") + (u ? " · " + u + " neue Datei" + (u > 1 ? "en" : "") : "") + " im Entwurf" : "Alles veröffentlicht";
     $(".cms-status", root).classList.toggle("offen", !!n);
+    var t = $(".cms-testband", root); t.hidden = !testmodus(); t.textContent = testmodus() ? "Testmodus – Veröffentlichen geht auf «" + ziel() + "», nicht auf die Website" : "";
   }
   var mt = null;
   function meldung(t, fehler) { var m = $(".cms-meldung", root); m.textContent = t; m.hidden = false; m.classList.toggle("fehler", !!fehler); clearTimeout(mt); mt = setTimeout(function () { m.hidden = true; }, fehler ? 9000 : 4000); }
@@ -741,8 +746,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
   }
 
   /* ================= Veröffentlichen ================= */
-  function token() { try { return sessionStorage.getItem(TOKEN_KEY) || localStorage.getItem(TOKEN_KEY) || ""; } catch (e) { return ""; } }
-  function gemerkt() { try { return !!localStorage.getItem(TOKEN_KEY); } catch (e) { return false; } }
+  function token() { try { return sessionStorage.getItem(TOKEN_KEY) || ""; } catch (e) { return ""; } }
   // Prüfung vor dem Veröffentlichen: Fehler sperren das Veröffentlichen, Hinweise nicht
   function pruefen() {
     var out = [], sichtbar = function (id) { return !ov(id).versteckt && (byId[id] || istNeu(id)); };
@@ -799,17 +803,25 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
         (u.length ? '<p class="cms-hilfe">' + u.length + " neue Bilddatei(en) werden mitgeschickt. Sie sind in diesem Browser gesichert, bis sie veröffentlicht sind – aber nur hier, nicht auf anderen Geräten.</p>" : "")) +
       (offen ? sek("Prüfung", pr.length ? '<ul class="cms-pruef">' + pr.map(function (x) { return '<li class="' + x.stufe + '"><i>' + (x.stufe === "fehler" ? "Fehler" : "Hinweis") + "</i><span>" + (x.id || x.tab ? '<button type="button" class="cms-link" data-zu="' + esc(x.id || x.sel) + '" data-zu-tab="' + (x.tab || "projekte") + '">' + esc(x.name || wert(x.id, "name") || x.id) + "</button> " : "") + esc(x.t) + "</span></li>"; }).join("") + "</ul>" +
         (fehler ? '<p class="cms-hilfe">Fehler zuerst beheben – sonst würde die Website unvollständig.</p>' : "") : '<p class="cms-ok">✓ Alles in Ordnung.</p>') : "") +
-      sek("Zugang zu GitHub", '<p class="cms-hilfe">Veröffentlichen schreibt einen Commit ins Repository; GitHub baut die Seite danach in rund 3 Minuten neu. Dafür braucht es einen persönlichen Zugangsschlüssel (Fine-grained Token) mit Zugriff nur auf <b>' + REPO.owner + "/" + REPO.name + '</b> und der Berechtigung <b>Contents: Read and write</b> – erstellen unter GitHub → Settings → Developer settings → Fine-grained tokens. Der Schlüssel bleibt in diesem Browser-Tab – ausser Sie wählen «auf diesem Gerät merken» (nur auf dem eigenen, gesperrten Arbeitsgerät).</p>' +
-        '<div class="cms-reihe"><input class="cms-in" type="password" autocomplete="off" placeholder="github_pat_…" data-tok value="' + esc(token()) + '"><button type="button" class="cms-btn ghost" data-tok-ok>Übernehmen</button></div>' +
-        '<label class="cms-chk"><input type="checkbox" data-tok-merk' + (gemerkt() ? " checked" : "") + '> auf diesem Gerät merken</label>') +
+      sek("Zugang zu GitHub", '<p class="cms-hilfe">Veröffentlichen schreibt einen Commit ins Repository; GitHub baut die Seite danach in rund 3 Minuten neu. Dafür braucht es einen persönlichen Zugangsschlüssel (Fine-grained Token) mit Zugriff nur auf <b>' + REPO.owner + "/" + REPO.name + '</b> und der Berechtigung <b>Contents: Read and write</b> – erstellen unter GitHub → Settings → Developer settings → Fine-grained tokens. Der Schlüssel bleibt nur in diesem Browser-Tab und ist nach dem Schliessen weg (Anleitung: content/cms/ANLEITUNG.md).</p>' +
+        '<div class="cms-reihe"><label class="cms-feld breit"><span>Zugangsschlüssel</span><input class="cms-in" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…" data-tok value="' + esc(token()) + '"></label><button type="button" class="cms-btn ghost" data-tok-ok>Schlüssel übernehmen</button></div>' +
+        '<details class="cms-test-ein"' + (testmodus() ? " open" : "") + '><summary>Für Tests: Ziel-Branch</summary><p class="cms-hilfe">Nur zum Ausprobieren. Steht hier etwas anderes als <b>' + esc(LIVE) + '</b>, landet das Veröffentlichen dort und nicht auf der Website. Gilt nur in diesem Tab.</p>' +
+        '<div class="cms-reihe"><label class="cms-feld breit"><span>Ziel-Branch</span><input class="cms-in" data-ziel spellcheck="false" value="' + esc(ziel()) + '"></label><button type="button" class="cms-btn ghost" data-ziel-ok>Ziel übernehmen</button><button type="button" class="cms-btn ghost" data-ziel-live>Zurück zur Website</button></div></details>') +
       sek("Aktion", '<div class="cms-reihe"><button type="button" class="cms-btn" data-pub' + (offen && !fehler ? "" : " disabled") + '>Jetzt veröffentlichen</button><button type="button" class="cms-btn ghost" data-exp>Entwurf als Datei sichern</button>' +
         '<label class="cms-btn ghost">Entwurf laden<input type="file" accept="application/json" hidden data-imp></label><button type="button" class="cms-btn ghost" data-weg-alle>Ganzen Entwurf verwerfen</button></div><div class="cms-pub-log" aria-live="polite"></div>') + "</div>";
-    function tokSetzen() {
-      var v = $("[data-tok]", body).value.trim(), m = $("[data-tok-merk]", body).checked;
-      try { sessionStorage.setItem(TOKEN_KEY, v); if (m && v) localStorage.setItem(TOKEN_KEY, v); else localStorage.removeItem(TOKEN_KEY); } catch (e) {}
-      meldung(v ? (m ? "Schlüssel auf diesem Gerät gemerkt." : "Schlüssel für diesen Tab übernommen.") : "Schlüssel entfernt.");
+    $("[data-tok-ok]", body).addEventListener("click", function () {
+      var v = $("[data-tok]", body).value.trim();
+      if (v && !/^(github_pat_|ghp_)[A-Za-z0-9_]{20,}$/.test(v)) { meldung("Das sieht nicht wie ein GitHub-Zugangsschlüssel aus (beginnt mit «github_pat_»). Bitte ganz kopieren, ohne Leerzeichen.", true); return; }
+      try { sessionStorage.setItem(TOKEN_KEY, v); } catch (e) {}
+      meldung(v ? "Schlüssel für diesen Tab übernommen." : "Schlüssel entfernt.");
+    });
+    function zielSetzen(v) {
+      if (!/^[A-Za-z0-9._\/-]{1,100}$/.test(v) || /\.\.|^\/|\/$/.test(v)) { meldung("Ungültiger Branch-Name.", true); return; }
+      try { if (v === LIVE) sessionStorage.removeItem(ZIEL_KEY); else sessionStorage.setItem(ZIEL_KEY, v); } catch (e) {}
+      meldung(v === LIVE ? "Ziel ist wieder die Website." : "Testmodus: Veröffentlichen geht auf «" + v + "».", v !== LIVE); zeichnen();
     }
-    $("[data-tok-ok]", body).addEventListener("click", tokSetzen); $("[data-tok-merk]", body).addEventListener("change", tokSetzen);
+    $("[data-ziel-ok]", body).addEventListener("click", function () { zielSetzen($("[data-ziel]", body).value.trim()); });
+    $("[data-ziel-live]", body).addEventListener("click", function () { zielSetzen(LIVE); });
     $$("[data-zu]", body).forEach(function (b) { b.addEventListener("click", function () {
       tab = b.dataset.zuTab; if (tab === "aktuell") aktSel = b.dataset.zu; else if (tab === "stellen") stlSel = b.dataset.zu; else aktuell = b.dataset.zu; zeichnen();
     }); });
@@ -837,7 +849,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
     knopf.disabled = true; log.innerHTML = ""; l("Verbinde mit GitHub …");
     var basis, baum;
     // zuerst den aktuellen Stand holen: inzwischen Veröffentlichtes (anderer Browser, automatisches Englisch) nicht überschreiben
-    gh("/contents/assets/data/cms.json?ref=" + encodeURIComponent(REPO.branch)).then(function (j) {
+    gh("/contents/assets/data/cms.json?ref=" + encodeURIComponent(ziel())).then(function (j) {
       try { remote = JSON.parse(decodeURIComponent(escape(atob(String(j.content || "").replace(/\s/g, ""))))); } catch (e) { return; }
       if (JSON.stringify(remote) !== JSON.stringify(PUB)) {
         var k = nachfuehren(PUB, remote, aus);
@@ -845,12 +857,12 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
       }
       enUebernehmen(remote, aus);
     }, function () {})
-      .then(function () { return gh("/git/ref/heads/" + encodeURIComponent(REPO.branch)); }).then(function (r) { basis = r.object.sha; return gh("/git/commits/" + basis); })
+      .then(function () { return gh("/git/ref/heads/" + encodeURIComponent(ziel())); }).then(function (r) { basis = r.object.sha; return gh("/git/commits/" + basis); })
       .then(function (c) { baum = c.tree.sha; l(dateien.length ? dateien.length + " Bild(er) hochladen …" : "Änderungen vorbereiten …");
         return dateien.reduce(function (pr, pfad) { return pr.then(function (acc) { return b64(UPL[pfad]).then(function (d) { return gh("/git/blobs", { method: "POST", body: { content: d, encoding: "base64" } }); }).then(function (bl) { acc.push({ path: pfad, mode: "100644", type: "blob", sha: bl.sha }); l("✓ " + pfad.split("/").pop()); return acc; }); }); }, Promise.resolve([])); })
       .then(function (eintraege) { return gh("/git/blobs", { method: "POST", body: { content: utf8b64(JSON.stringify(aus, null, 1)), encoding: "base64" } }).then(function (bl) { eintraege.push({ path: "assets/data/cms.json", mode: "100644", type: "blob", sha: bl.sha }); return gh("/git/trees", { method: "POST", body: { base_tree: baum, tree: eintraege } }); }); })
       .then(function (t) { return gh("/git/commits", { method: "POST", body: { message: "CMS: Inhalte aktualisiert (" + anzahlAenderungen() + " Änderungen" + (dateien.length ? ", " + dateien.length + " Bilder" : "") + ")", tree: t.sha, parents: [basis] } }); })
-      .then(function (c) { return gh("/git/refs/heads/" + encodeURIComponent(REPO.branch), { method: "PATCH", body: { sha: c.sha } }).then(function () { return c; }); })
+      .then(function (c) { return gh("/git/refs/heads/" + encodeURIComponent(ziel()), { method: "PATCH", body: { sha: c.sha } }).then(function () { return c; }); })
       .then(function (c) {
         PUB = clone(aus); DRAFT = clone(aus); UPL = {}; dateienLeeren(); speichern(); basisMerken();
         l("Veröffentlicht (Commit " + c.sha.slice(0, 7) + "). GitHub baut die Seite jetzt neu und übersetzt neue Texte ins Englische – in rund 3 Minuten ist alles online. Das Englisch erscheint danach im CMS (Seite neu laden) und kann dort korrigiert werden.");
