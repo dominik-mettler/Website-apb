@@ -20,17 +20,18 @@
   function feld(a, n) { var z = a.zone || {}, g = a.gem || {}; return z[n] != null ? z[n] : g[n]; }   // Zonenwert vor Gemeindewert
   function seiteName(d) { return d[1] < -0.5 ? t("Süd", "south") : d[1] > 0.5 ? t("Nord", "north") : d[0] < 0 ? t("West", "west") : t("Ost", "east"); }
   function rsText(g) {
-    var r = (g || {}).rechtsstand;
-    if (r === "festgesetzt") return t("Rechtsstand: Die BZO ist festgesetzt, aber noch nicht genehmigt. Bis zur Inkraftsetzung gilt die bisherige BZO; die neue wirkt nur einschränkend (§§ 234 f. PBG, negative Vorwirkung). Gerechnet ist nach der neuen BZO. Auslegung – mit dem Bauamt klären, welche Werte für ein Gesuch gelten.", "Legal status: the new code is adopted but not yet approved. Until it takes effect the previous code applies; the new one only restricts (§§ 234 f. PBG). Calculated with the new code – check with the building authority.");
-    if (r === "teilweise") return t("Rechtsstand: Teile der BZO sind nicht genehmigt. Werte der betroffenen Artikel mit dem Bauamt prüfen.", "Legal status: parts of the code are not approved – check with the building authority.");
-    if (r === "pruefen") return t("Rechtsstand der erfassten BZO nicht belegt (Inkraftsetzung prüfen).", "Legal status of the recorded code not verified.");
-    return "";
+    g = g || {}; var r = g.rechtsstand, x = "";
+    if (r === "festgesetzt") x = t("Rechtsstand: Die BZO ist festgesetzt, aber noch nicht genehmigt. Bis zur Inkraftsetzung gilt die bisherige BZO; die neue wirkt nur einschränkend (§§ 234 f. PBG, negative Vorwirkung). Gerechnet ist nach der neuen BZO. Auslegung – mit dem Bauamt klären.", "Legal status: code adopted but not yet approved; the previous code applies, the new one restricts (§§ 234 f. PBG).");
+    else if (r === "teilweise") x = t("Rechtsstand: Teile der BZO sind nicht genehmigt. Werte der betroffenen Artikel mit dem Bauamt prüfen.", "Legal status: parts of the code are not approved – check with the building authority.");
+    else if (r === "pruefen") x = t("Rechtsstand der erfassten BZO nicht belegt (Inkraftsetzung prüfen).", "Legal status of the recorded code not verified.");
+    if (g.laufend) x += (x ? " " : "") + t("Laufende Planung: ", "Pending revision: ") + g.laufend + t(". Gerechnet ist nach der geltenden BZO. Eine beantragte oder festgesetzte Revision kann einem Vorhaben entgegengehalten werden, wenn sie es nachteilig beeinflusst, längstens drei Jahre (§§ 234 f. PBG) – strengere Werte der Revision mit dem Bauamt prüfen.", ". Computed with the code in force; a pending revision may restrict a project (§§ 234 f. PBG).");
+    return x;
   }
-  function ivhb(g) { g = g || {}; return g.ivhb != null ? !!g.ivhb : /IVHB/.test(g.stand || "") && !/vor IVHB/.test(g.stand); }
+  function ivhb(g, z) { g = g || {}; z = z || {}; if (z.ivhb != null) return !!z.ivhb; if (g.ivhb != null) return !!g.ivhb; if (z.fh) return true; if (z.gh) return false; return /IVHB/.test(g.stand || "") && !/vor IVHB/.test(g.stand); }   // Zone vor Gemeinde (gemischte Gemeinden), sonst aus Höhenbegriff
   // Fläche eines Dach-/Attikageschosses als Anteil der Grundfläche. Harmonisiert: Attika nur an den Traufseiten um ½ Höhe zurück (§ 275 Abs. 4 PBG), Kniestock bis 1.5 m (Abs. 2)
   function dachAnteil(z, dach, g) {
-    if (dach === "attika" && (z.attika || z.dg)) return ivhb(g) ? Math.round((TIEFE - GH) / TIEFE * 100) / 100 : 0.6;
-    if (dach === "sattel" && z.dg) return ivhb(g) ? 0.65 : 0.55;
+    if (dach === "attika" && (z.attika || z.dg)) return ivhb(g, z) ? Math.round((TIEFE - GH) / TIEFE * 100) / 100 : 0.6;
+    if (dach === "sattel" && z.dg) return ivhb(g, z) ? 0.65 : 0.55;
     return 0;
   }
   // § 255 Abs. 3 PBG (alt Abs. 2): Dach-, Attika- und Untergeschosse zählen nur, soweit sie je Geschoss GF max ÷ zulässige Vollgeschosse übersteigen. Baumassenziffer: alles Oberirdische zählt.
@@ -268,7 +269,7 @@
     var nBl = R ? R.kanten.filter(function (e) { return e.baulinie; }).length : 0;
     rows.push([t("Strassenabstand", "Street setback"), (z.vorzone != null ? z.vorzone : VORZONE) + " m" + (nBl ? t(" · an " + nBl + " Kante(n) Baulinie", " · building line on " + nBl + " edge(s)") : ""), z.vorzone != null ? "bzo" : "calc", t("§ 265 PBG: 6 m gegenüber Strassen, wo Baulinien fehlen; wo eine Baulinie besteht, gilt nur sie", "§ 265 PBG: 6 m from streets where no building line exists; otherwise the building line governs") + (R && R.baulinienIgnoriert ? t(" – Baulinien hier nicht eindeutig zuordenbar, daher 6 m gerechnet", " – building lines ambiguous, 6 m used") : "")]);
     rows.push([t("Gebäudetiefe", "Building depth"), TIEFE + " m · " + t("Punkthaus ", "point block ") + PUNKT + " × " + PUNKT + " m", "ann", t("Startwerte des Generators, im Entwurf veränderbar", "generator start values")]);
-    var neu = ivhb(g);
+    var neu = ivhb(g, z);
     rows.push([t("Dach-/Attikageschoss", "Attic storey"), (neu ? Math.round((TIEFE - GH) / TIEFE * 100) + " % (Attika) / 65 % (DG)" : "60 % (Attika) / 55 % (DG)"), "ann", neu ? t("Harmonisierte BZO: Attika nur an den Traufseiten um ½ Höhe zurückversetzt (§ 275 Abs. 4 PBG), Kniestock bis 1.5 m (§ 275 Abs. 2 PBG)", "harmonised code: attic set back by half its height on the eaves sides only (§ 275 para. 4 PBG)") : t("Anteil der Geschossfläche des darunterliegenden Geschosses (BZO vor der Harmonisierung)", "share of the storey below")]);
     if (k.dgPlus) rows.push([t("Dach/Attika anrechnungsfrei", "Attic not counted"), t("bis ", "up to ") + (isFinite(dgFrei(z, k)) ? zahl(dgFrei(z, k)) + " m² " + t("je Geschoss", "per storey") + " (" + zahl(k.gf) + " ÷ " + (z.vg_bzo || z.vg || k.geschosse) + t(" zulässige VG)", " permitted storeys)") : t("ohne Ziffer frei", "free")), "calc", t("§ 255 Abs. 3 PBG: Dach-, Attika- und Untergeschosse zählen nur, soweit sie je Geschoss die gleichmässig auf die Vollgeschosse verteilte Ausnützung übersteigen (VB.2020.00319)", "§ 255 para. 3 PBG: attic and basement floors count only above the per-storey share of the permitted floor area")]);
     rows.push([t("Hauptnutzfläche", "Usable area"), "GF × " + Math.round(EFF * 100) + " %", "ann", t("Abzug für Wände, Erschliessung, Technik", "deduction for walls, circulation")]);
@@ -377,7 +378,7 @@
       el.classList.toggle("warn", hang); el.hidden = false;
       el.innerHTML = t("Gelände: ", "Terrain: ") + zahl(gl.min, 1) + "–" + zahl(gl.max, 1) + t(" m ü. M. entlang der Grenze, Höhenunterschied ", " m a.s.l. along the boundary, difference ") + zahl(gl.dh, 1) + " m (" + t("ca. ", "approx. ") + zahl(gl.gef, 0) + t(" % mittleres Gefälle", " % mean slope") + (gl.gef >= 5 ? t(" nach ", " towards ") + seiteName(gl.fall) : "") + ") " + marke("amt") + ". " +
         (hang ? t("Hanglage: Fassaden- und Gesamthöhe gelten ab massgebendem Terrain (§ 5 ABV), talseitig wird die Höhe früher erreicht. ", "Sloping site: heights are measured from the relevant terrain (§ 5 ABV). ") +
-          (ivhb(g) ? t("Ein Hanggeschoss gilt als Untergeschoss, wenn der Boden darüber im Mittel höchstens 2.5 m und nirgends mehr als 3 m über die Fassadenlinie ragt (§ 275 Abs. 3 PBG). ", "A slope storey counts as basement if the floor above protrudes on average max. 2.5 m, nowhere more than 3 m (§ 275 para. 3 PBG). ")
+          (ivhb(g, z) ? t("Ein Hanggeschoss gilt als Untergeschoss, wenn der Boden darüber im Mittel höchstens 2.5 m und nirgends mehr als 3 m über die Fassadenlinie ragt (§ 275 Abs. 3 PBG). ", "A slope storey counts as basement if the floor above protrudes on average max. 2.5 m, nowhere more than 3 m (§ 275 para. 3 PBG). ")
             : t("Ein Untergeschoss ragt ganz oder teilweise in den gewachsenen Boden und zählt erst als Geschoss, wenn es mehrheitlich darüber liegt (§§ 275 Abs. 3, 276 Abs. 1 PBG, alte Fassung). ", "A basement counts as storey only if mostly above natural ground (old §§ 275, 276 PBG). ")) +
           t("Das Tool rechnet eben – Geschosszahl und Volumen mit Schnitt prüfen.", "The tool assumes flat ground – check with a section.")
           : leicht ? t("Leicht geneigt: talseitig die Fassadenhöhe ab massgebendem Terrain prüfen (§ 5 ABV); das Tool rechnet eben.", "Gently sloping: check facade height on the downhill side (§ 5 ABV); the tool assumes flat ground.")
@@ -1630,7 +1631,7 @@
   /* ---------- Hebel: was das Baurecht zusätzlich erlaubt (je Parzelle geprüft, mit Rechtsgrundlage) ---------- */
   // Status: drin = im Volumen eingerechnet · ja = auf dieser Parzelle anwendbar (Wirkung berechnet) · bed = mit Voraussetzung · nein = hier nicht anwendbar
   function hebelListe(a, k, R, umg, vs) {
-    var z = a.zone || {}, g = a.gem || {}, A = a.re.LandRegistryArea, neu = ivhb(g), H = [], gf = k.gf || 0, art = function (x) { return x ? "BZO " + g.name + " " + x : ""; };
+    var z = a.zone || {}, g = a.gem || {}, A = a.re.LandRegistryArea, neu = ivhb(g, z), H = [], gf = k.gf || 0, art = function (x) { return x ? "BZO " + g.name + " " + x : ""; };
     function h(st, titel, wirkung, text, recht) { H.push({ st: st, titel: titel, wirkung: wirkung, text: text, recht: recht }); }
     if (!gf || k.keinWohnen) return H;
     var gMax = Math.max.apply(null, (vs || []).map(function (v) { return v.gf; }).concat([0]));

@@ -439,7 +439,14 @@ for _k, _r in {'uster': 'festgesetzt', 'gossau': 'in_kraft', 'volketswil': 'in_k
                'grueningen': 'in_kraft', 'pfaeffikon': 'teilweise', 'seegraeben': 'in_kraft'}.items():
     G[_k]['rechtsstand'] = _r
 
+# Entscheid Dominik 19.12.2026: Uster und Wetzikon rechnen mit der geltenden BZO (Zonen-Session, content/zonen/bzo/198.json bzw. 121.json);
+# die hier erfassten Werte der festgesetzten Revisionen bleiben für eine spätere Revisions-Variante in bzo-laufend.json.
+# Schwerzenbach: teilweise geltende Revision 2026 in content/zonen/bzo/197.json (Zonen-Session), Gemeindefelder dort aus dem Text.
+LAUFEND = {k: G.pop(k) for k in ('uster', 'wetzikon')}
+SCHWERZENBACH_ALT = G.pop('schwerzenbach')
+
 if __name__ == '__main__':
+    json.dump(LAUFEND, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'bzo-laufend.json'), 'w'), ensure_ascii=False, indent=1)
     out = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'bzo.json')
     json.dump(G, open(out, 'w'), ensure_ascii=False, indent=1)
     if '--web' in sys.argv:   # nur zum Testen ohne Zonen-Generator; sonst erzeugt tools/zonen_bzo_bauen.py assets/data/bzo.json (160 Gemeinden)

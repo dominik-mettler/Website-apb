@@ -84,3 +84,13 @@ Für alle, die Gemeinden erfassen (z. B. `assets/data/bzo-zh-neu.json`). Gleiche
 ## Prüfen vor Abgabe
 - JSON gültig (`python3 -m json.tool datei.json`).
 - Für jede Gemeinde eine Test-Adresse im Werkzeug öffnen: Zone erkannt, Werte stimmen mit der BZO-Tabelle überein.
+
+
+## Nachtrag 19.12.2026 (Abstimmung mit der Zonen-Session)
+- `ivhb` auch auf **Zonenebene** möglich, für Gemeinden, die altes Recht und IVHB mischen. Reihenfolge im Werkzeug: Zone, dann Gemeinde. Fehlt beides: `fh` gesetzt → IVHB; nur `gh` → altes Recht; sonst Text in `stand`.
+- `laufend` (Gemeinde, Text): laufende oder festgesetzte Revision. Das Werkzeug rechnet mit der geltenden BZO und zeigt einen Warnhinweis (§§ 234 f. PBG: beantragte oder festgesetzte Planung kann entgegengehalten werden, längstens 3 Jahre).
+- Wo die BZO keinen Grenzabstand festlegt, bitte `ga_k: 3.5` (kantonales Minimum, § 270 Abs. 1 PBG) explizit setzen. Fehlt `ga_k`, warnt das Werkzeug «nicht erfasst, mit 3.5 m gerechnet».
+- Uster und Wetzikon (geltende BZO) sowie Schwerzenbach kommen aus `content/zonen/bzo/198.json`, `121.json` und `197.json`. Die Revisionswerte von Uster und Wetzikon liegen in `content/potenzial/bzo-laufend.json`.
+- **Felder, die das Werkzeug zusätzlich auswertet** (bitte aus dem geltenden Text erfassen, soweit geregelt):
+  - Gemeinde: `abstand_red_vg` oder `abstand_red_3m` mit `abstand_red_artikel`; `grosser_abstand_frei` bzw. `grosser_abstand_seiten`; `areal_min`, `areal_zonen`, `areal_bonus_rel`/`_abs`, `areal_vg_plus`/`areal_vg`/`areal_vg_frei`, `areal_fh_plus`/`areal_fh`, `areal_laenge`; `dachaufbauten`; `gewerbe_bonus_rel`; `pp_regel`; `rechtsstand`.
+  - Zone: `gf_modus: "baufeld"` (Kernzonen ohne Ziffer, mit VG und Abstand), `vorzone`, `mlz`/`mlz_g`/`mlz_max`, `tiefe_max`.
