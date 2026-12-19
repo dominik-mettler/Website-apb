@@ -159,16 +159,20 @@ HERO = {'A': HERO_A, 'B': HERO_B, 'C': HERO_C}[HOME_VARIANT]
 CMS = json.load(open(os.path.join(OUT, 'assets/data/cms.json'), encoding='utf-8')) if os.path.exists(os.path.join(OUT, 'assets/data/cms.json')) else {}
 _hero_ids = (CMS.get('startseite') or {}).get('hero')
 if _hero_ids: HERO = re.sub(r'data-slides="[^"]*"', 'data-slides="%s"' % ','.join(_hero_ids), HERO, count=1)
-def _hero_bild(klein):
+def _hero_bild():
     pid = (_hero_ids or ['333-kff'])[0]
     try:
         _s = open(os.path.join(OUT, 'assets/js/data.js'), encoding='utf-8').read(); _d = json.loads(_s[_s.index('{'):_s.rindex('}') + 1])
         _p = next(x for x in _d['projects'] if x['id'] == pid)
-        if _p.get('files'): return _p['files'][0] + ('-s.webp' if klein else '.jpg')
-        return (_p.get('base') or 'assets/img/projects/%s/' % pid) + ('01-s.webp' if klein else '01.webp')
     except Exception:
-        return 'assets/img/p2/333-kff/' + ('01-s.webp' if klein else '01.webp')
-HERO_PRELOAD = '<link rel="preload" as="image" href="%s" media="(min-width: 900px)" fetchpriority="high"><link rel="preload" as="image" href="%s" media="(max-width: 899px)" fetchpriority="high">' % (_hero_bild(False), _hero_bild(True))
+        _p = {'base': 'assets/img/p2/333-kff/'}
+    v = '?v=' + _p['fv'] if _p.get('fv') else ''
+    if _p.get('files'): return _p['files'][0] + '.jpg' + v, _p['files'][0] + '-s.webp' + v, None
+    b = _p.get('base') or 'assets/img/projects/%s/' % pid
+    return b + '01.webp' + v, b + '01-s.webp' + v, (b + '01-m.webp' + v if _p.get('mv') else None)
+_hg, _hs, _hm = _hero_bild()
+_pl = '<link rel="preload" as="image" href="%s" media="%s" fetchpriority="high">'
+HERO_PRELOAD = (_pl % (_hm, '(max-aspect-ratio: 3/4)') + _pl % (_hs, '(max-width: 899px) and (min-aspect-ratio: 3/4)') + _pl % (_hg, '(min-width: 900px) and (min-aspect-ratio: 3/4)')) if _hm else (_pl % (_hg, '(min-width: 900px)') + _pl % (_hs, '(max-width: 899px)'))
 
 # ---------------------------------------------------------------- AKTUELL (Daten)
 _aj = {}; exec(open(os.path.join(OUT, 'content/aktuell.py')).read(), _aj); AKTUELL = _aj['AKTUELL']
@@ -177,11 +181,13 @@ _P = {p['id']: p for p in _dat['projects']}
 MONATE = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember']
 def _mon(d): y, m = d.split('-'); return f'{MONATE[int(m) - 1]} {y}'
 def _news_img(n, big=False):
-    if n.get('bild'): return n['bild']
+    if n.get('bild'):
+        k = re.sub(r'\.(jpg|webp)$', '-s.webp', n['bild'])
+        return k if not big and k != n['bild'] and os.path.exists(os.path.join(OUT, k)) else n['bild']
     p = _P.get(n.get('projekt'))
     if not p: return ''
     base = p.get('base') or f"assets/img/projects/{p['id']}/"
-    return base + '01' + ('.webp' if big else '-s.webp')
+    return base + '01' + ('.webp' if big else '-s.webp') + ('?v=' + p['fv'] if p.get('fv') else '')
 def news_card(n, big=False):
     p = _P.get(n.get('projekt'))
     href = n.get('link') or (p.get('url') or f"projekt.html?p={p['id']}" if p else '')
@@ -282,7 +288,7 @@ home = f'''
 
 <section class="section stone">
   <div class="wrap two-col" style="align-items:end">
-    <div class="l"><div class="media rv-img" style="aspect-ratio:4/3"><img src="assets/img/atelier.webp" srcset="assets/img/atelier-s.webp 900w, assets/img/atelier.webp 1800w" sizes="(max-width: 860px) 100vw, 50vw" alt="Atelier im Turicum-Gebäude in Uster" loading="lazy"></div></div>
+    <div class="l"><div class="media rv-img" style="aspect-ratio:4/3"><img src="assets/img/atelier.webp" srcset="assets/img/atelier-s.webp 900w, assets/img/atelier.webp 1800w" sizes="(max-width: 860px) 66vw, 50vw" alt="Atelier im Turicum-Gebäude in Uster" loading="lazy"></div></div>
     <div class="r">
       <span class="eyebrow rv">Karriere</span>
       <h2 class="h2" data-split style="margin-top:18px">Ambition.<br>Profession.<br>Begeisterung.</h2>
@@ -539,7 +545,7 @@ buero = f'''
 
 <section class="section" id="atelier">
   <div class="wrap atelier">
-    <div class="media rv-img"><img src="assets/img/atelier.webp" srcset="assets/img/atelier-s.webp 900w, assets/img/atelier.webp 1800w" sizes="(max-width: 860px) 100vw, 50vw" alt="Atelier von apb architekten im Turicum-Gebäude, Uster" loading="lazy"></div>
+    <div class="media rv-img"><img src="assets/img/atelier.webp" srcset="assets/img/atelier-s.webp 900w, assets/img/atelier.webp 1800w" sizes="(max-width: 860px) 66vw, 50vw" alt="Atelier von apb architekten im Turicum-Gebäude, Uster" loading="lazy"></div>
     <div class="txt">
       <span class="eyebrow rv">Atelier</span>
       <h2 class="h2" data-split style="margin-top:18px">Turicum-Gebäude,<br>Uster</h2>

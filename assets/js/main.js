@@ -52,6 +52,7 @@
 
   /* ---------- helpers ---------- */
   function img(p, i, small) { var n = i || 1; if (p.files && p.files[n - 1] && window.APB_BLOB && window.APB_BLOB[p.files[n - 1]]) return window.APB_BLOB[p.files[n - 1]]; if (p.files && p.files[n - 1]) return (/^(https?:|\.\.\/)/.test(p.files[n - 1]) ? "" : ROOT) + p.files[n - 1] + (small ? "-s.webp" : ".jpg") + (p.fv ? "?v=" + p.fv : ""); var b = (p.base || ROOT + "assets/img/projects/" + p.id + "/") + String(n).padStart(2, "0"); return b + (small ? "-s.webp" : n === 1 ? ".webp" : ".jpg") + (p.fv ? "?v=" + p.fv : ""); }
+  function himg(p, small) { return p.mv && !p.files && matchMedia("(max-aspect-ratio: 3/4)").matches ? (p.base || ROOT + "assets/img/projects/" + p.id + "/") + "01-m.webp" + (p.fv ? "?v=" + p.fv : "") : img(p, 1, small); }
   function plan(p, k, small) { if (p.planfiles && p.planfiles[k - 1] && window.APB_BLOB && window.APB_BLOB[p.planfiles[k - 1]]) return window.APB_BLOB[p.planfiles[k - 1]]; if (p.planfiles && p.planfiles[k - 1]) return p.planfiles[k - 1] + (small ? "-s" : "") + ".webp" + (p.pv ? "?v=" + p.pv : ""); return (p.base || "") + "plan-" + String(k).padStart(2, "0") + (small ? "-s" : "") + ".webp" + (p.pv ? "?v=" + p.pv : ""); }
   function url(p) { return p.url || "projekt.html?p=" + encodeURIComponent(p.id); }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
@@ -258,7 +259,7 @@
       var stage = $(".hero-stage", hero), titleBox = $(".hero-title", hero), bars = $(".hero-bars", hero), count = $(".hero-count", hero);
       var DUR = 7000, cur = -1, timer = null;
       stage.innerHTML = slides.map(function (p, i) {
-        var s = img(p, 1, window.innerWidth < 900);
+        var s = himg(p, window.innerWidth < 900);
         return '<div class="hero-slide" aria-hidden="true"><img ' + (i ? 'data-src="' : 'fetchpriority="high" src="') + s + '" alt="' + esc(p.name + ", " + p.ort) + '"></div>';
       }).join("");
       bars.innerHTML = slides.map(function (p, i) { return '<button type="button" aria-label="Projekt ' + (i + 1) + ": " + esc(p.name) + '"><i></i>' + esc(p.name) + "</button>"; }).join("");
@@ -336,7 +337,7 @@
       rail.innerHTML = sel.map(function (p) {
         return '<div class="rail-item">' + card(p) + "</div>";
       }).join("");
-      $$(".card", rail).forEach(function (c) { c.setAttribute("data-cursor", "Ziehen"); var im = c.querySelector("img"), q = byId[c.dataset.id]; im.srcset = img(q, 1, true) + " 800w, " + img(q, 1) + " 1600w"; im.sizes = "(max-width: 860px) 80vw, 36vw"; });
+      $$(".card", rail).forEach(function (c) { c.setAttribute("data-cursor", "Ziehen"); var im = c.querySelector("img"), q = byId[c.dataset.id]; if (innerWidth > 860) { im.srcset = img(q, 1, true) + " 800w, " + img(q, 1) + " 1600w"; im.sizes = "36vw"; } });
       dragScroll(rail);
       var bar = $(".rail-progress i");
       var upd = function () {
@@ -644,7 +645,7 @@
     }
 
     root.innerHTML =
-      '<section class="p-hero" data-cursor="Vergrössern"><img src="' + img(p, 1) + '" alt="' + esc(p.name + ", " + p.ort) + '" fetchpriority="high">' +
+      '<section class="p-hero" data-cursor="Vergrössern"><img src="' + himg(p) + '" alt="' + esc(p.name + ", " + p.ort) + '" fetchpriority="high">' +
       '<div class="wrap"><span class="eyebrow">Projekt ' + p.nr + " · " + p.cats.map(function (c) { return catLabel[c]; }).join(" · ") + "</span>" +
       '<h1><span class="split-line in"><span>' + esc(p.name) + '</span></span><span class="split-line in ort"><span style="--d:.1s">' + esc(p.ort) + "</span></span></h1></div></section>" +
       '<div class="wrap"><div class="p-crumbs"><nav aria-label="Brotkrumen"><a href="index.html">Start</a><span>/</span><a href="projekte.html">Projekte</a><span>/</span><span aria-current="page">' + esc(p.name) + "</span></nav>" +
@@ -664,7 +665,7 @@
       (p.team && p.team.length ? '<section class="section tight p-team"><div class="wrap"><div class="section-head"><h2 class="h2 rv">Beteiligte</h2></div><dl class="team-list rv">' +
         p.team.map(function (t) { return "<div><dt>" + esc(t[0]) + "</dt><dd>" + betHTML(t) + "</dd></div>"; }).join("") + "</dl></div></section>" : "") +
       (related.length ? '<section class="section tight related"><div class="wrap"><div class="section-head"><h2 class="h2">Verwandte Projekte</h2><a class="link" href="projekte.html#thema=' + p.cats[0] + '">Alle Projekte «' + catLabel[p.cats[0]] + '»<span class="arr"></span></a></div><div class="pgrid">' + related.map(card).join("") + "</div></div></section>" : "") +
-      '<a class="next-project" href="' + url(nextP) + '" data-cursor="Weiter"><img src="' + img(nextP, 1) + '" alt="" loading="lazy"><div class="wrap"><span class="eyebrow">Nächstes Projekt</span><h2 class="display">' + esc(nextP.name) + "</h2></div></a>";
+      '<a class="next-project" href="' + url(nextP) + '" data-cursor="Weiter"><img src="' + img(nextP, 1, innerWidth < 900) + '" alt="" loading="lazy"><div class="wrap"><span class="eyebrow">Nächstes Projekt</span><h2 class="display">' + esc(nextP.name) + "</h2></div></a>";
 
     /* lightbox */
     var lbImgs = []; for (var k = 1; k <= n; k++) lbImgs.push({ src: img(p, k), th: img(p, k, true), cap: p.cap[String(k)] || "" });

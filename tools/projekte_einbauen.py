@@ -205,6 +205,16 @@ for p in D['projects']:                   # Versionskennung, wenn die Bildliste 
                 fp = os.path.join(R, st + suf)
                 if os.path.exists(fp): _x.update(str(os.path.getsize(fp)).encode() + open(fp, 'rb').read(4096))
         p['fv'] = _x.hexdigest()[:8]
+for p in D['projects']:                   # Titelbild im Hochformat-Ausschnitt fürs Handy (01-m.webp, Mitte, 3:4)
+    if p.get('files'): continue
+    b = os.path.join(R, (p.get('base') or 'assets/img/projects/%s/' % p['id']).replace('../', ''))
+    q, z = os.path.join(b, '01.jpg'), os.path.join(b, '01-m.webp')
+    if not os.path.exists(q): q = os.path.join(b, '01.webp')
+    if not os.path.exists(q): continue
+    if not os.path.exists(z) or os.path.getmtime(z) < os.path.getmtime(q):
+        im = Image.open(q).convert('RGB'); w, h = im.size; cw = min(w, round(h * .75)); x = (w - cw) // 2
+        im = im.crop((x, 0, x + cw, h)); im.thumbnail((800, 1067), Image.LANCZOS); im.save(z, 'WEBP', quality=76, method=6)
+    p['mv'] = 1
 
 # 6: Merkmale
 def mio(p):
