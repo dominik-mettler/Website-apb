@@ -1,0 +1,231 @@
+{
+ "bfs": 69,
+ "name": "Wallisellen",
+ "modus": "ergaenzen",
+ "docid": 757,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=757",
+ "stand": "Bauordnung Gemeinde Wallisellen vom 9. Juni 2015 (in Kraft); Teilrevisionen 2018 (Umzonungen P&R/Wägelwiesen) und 3.12.2024 (kommunaler Mehrwertausgleich) betreffen die Grundmasse nicht; altes Recht (Gebäudehöhe, BMZ)",
+ "artikel": "Ziff. 2–4",
+ "grosser_abstand": "gilt wahlweise für eine Gebäudeseite im 180°-Sektor West–Süd–Ost (Ziff. 4.3.1)",
+ "areal": "Ziff. 4.7: ab 3'000 m²; BMZ +1/10, Gebäudehöhe +3.0 m",
+ "gewerbe_bonus": "WG3.5/WG4.0: für dauernd gewerblich genutzte Gebäudeteile bis 4.0 m (Schrägdach 5.0 m) Höhe gilt allseitig der kleine Grundabstand (Ziff. 4.3.3)",
+ "laufend": "Teilrevision Nutzungsplanung Paket 1 (Festsetzung 3.4.2025, docid 17379) und Paket 2 (öffentliche Auflage 5.9.–4.11.2025, docid 16660): nicht übernommen, Inhalt nicht geprüft",
+ "zonen": {
+  "W1.4": {
+   "bmz": 1.4,
+   "gh": 8.1,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.2,
+    12
+   ],
+   "mlz_max": 5,
+   "artikel": "Ziff. 4.1, 4.3, 4.4",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "Baumassenziffer Hauptgebäude (max.) 1.4 ... Kleiner Grundabstand 5.0 m ... Grosser Grundabstand 10 m ... Gebäude-/Gesamtlänge 25 m ... Gebäudehöhe 8.1 m; Mehrlängenzuschlag 1/5 ab 12.0 m, max. 5.0 m",
+   "hinweis": "Gebäudehöhe nach altem Recht (ohne Dachgeschoss-Vorgabe; Aufteilung auf Voll-/Dach-/Untergeschosse frei, Ziff. 4.2). Grosser Grundabstand gilt wahlweise für eine Seite im Sektor West–Süd–Ost."
+  },
+  "W1.6": {
+   "bmz": 1.6,
+   "gh": 8.1,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.2,
+    12
+   ],
+   "mlz_max": 5,
+   "artikel": "Ziff. 4.1, 4.3, 4.4",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "Baumassenziffer Hauptgebäude (max.) 1.6 ... Kleiner Grundabstand 5.0 m ... Grosser Grundabstand 10 m ... Gebäude-/Gesamtlänge 30 m ... Gebäudehöhe 8.1 m; Mehrlängenzuschlag 1/5 ab 12.0 m, max. 5.0 m",
+   "hinweis": "Gebäudehöhe nach altem Recht (ohne Dachgeschoss-Vorgabe; Aufteilung auf Voll-/Dach-/Untergeschosse frei, Ziff. 4.2). Grosser Grundabstand gilt wahlweise für eine Seite im Sektor West–Süd–Ost."
+  },
+  "W1.9": {
+   "bmz": 1.9,
+   "gh": 8.1,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.2,
+    12
+   ],
+   "mlz_max": 5,
+   "artikel": "Ziff. 4.1, 4.3, 4.4",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "Baumassenziffer Hauptgebäude (max.) 1.9 ... Kleiner Grundabstand 5.0 m ... Grosser Grundabstand 10 m ... Gebäude-/Gesamtlänge 30 m ... Gebäudehöhe 8.1 m; Mehrlängenzuschlag 1/5 ab 12.0 m, max. 5.0 m",
+   "hinweis": "Gebäudehöhe nach altem Recht (ohne Dachgeschoss-Vorgabe; Aufteilung auf Voll-/Dach-/Untergeschosse frei, Ziff. 4.2). Grosser Grundabstand gilt wahlweise für eine Seite im Sektor West–Süd–Ost."
+  },
+  "W2.4": {
+   "bmz": 2.4,
+   "gh": 11.4,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 12,
+   "mlz": [
+    0.2,
+    12
+   ],
+   "mlz_max": 5,
+   "artikel": "Ziff. 4.1, 4.3, 4.4",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "Baumassenziffer Hauptgebäude (max.) 2.4 ... Kleiner Grundabstand 5.0 m ... Grosser Grundabstand 12 m ... Gebäude-/Gesamtlänge 40 m ... Gebäudehöhe 11.4 m; Mehrlängenzuschlag 1/5 ab 12.0 m, max. 5.0 m",
+   "hinweis": "Gebäudehöhe nach altem Recht (ohne Dachgeschoss-Vorgabe; Aufteilung auf Voll-/Dach-/Untergeschosse frei, Ziff. 4.2). Grosser Grundabstand gilt wahlweise für eine Seite im Sektor West–Süd–Ost."
+  },
+  "W2.7": {
+   "bmz": 2.7,
+   "gh": 11.4,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 12,
+   "mlz": [
+    0.2,
+    12
+   ],
+   "mlz_max": 5,
+   "artikel": "Ziff. 4.1, 4.3, 4.4",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "Baumassenziffer Hauptgebäude (max.) 2.7 ... Kleiner Grundabstand 5.0 m ... Grosser Grundabstand 12 m ... Gebäude-/Gesamtlänge 40 m ... Gebäudehöhe 11.4 m; Mehrlängenzuschlag 1/5 ab 12.0 m, max. 5.0 m",
+   "hinweis": "Gebäudehöhe nach altem Recht (ohne Dachgeschoss-Vorgabe; Aufteilung auf Voll-/Dach-/Untergeschosse frei, Ziff. 4.2). Grosser Grundabstand gilt wahlweise für eine Seite im Sektor West–Süd–Ost."
+  },
+  "W3.0": {
+   "bmz": 3.0,
+   "gh": 11.4,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 12,
+   "mlz": [
+    0.2,
+    12
+   ],
+   "mlz_max": 5,
+   "artikel": "Ziff. 4.1, 4.3, 4.4",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "Baumassenziffer Hauptgebäude (max.) 3.0 ... Kleiner Grundabstand 5.0 m ... Grosser Grundabstand 12 m ... Gebäude-/Gesamtlänge 40 m ... Gebäudehöhe 11.4 m; Mehrlängenzuschlag 1/5 ab 12.0 m, max. 5.0 m",
+   "hinweis": "Gebäudehöhe nach altem Recht (ohne Dachgeschoss-Vorgabe; Aufteilung auf Voll-/Dach-/Untergeschosse frei, Ziff. 4.2). Grosser Grundabstand gilt wahlweise für eine Seite im Sektor West–Süd–Ost."
+  },
+  "WG3.5": {
+   "bmz": 3.5,
+   "gh": 14.7,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 12,
+   "mlz": [
+    0.2,
+    12
+   ],
+   "mlz_max": 5,
+   "artikel": "Ziff. 4.1, 4.3, 4.4",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "Baumassenziffer Hauptgebäude (max.) 3.5 ... Kleiner Grundabstand 5.0 m ... Grosser Grundabstand 12 m ... Gebäude-/Gesamtlänge 40 m ... Gebäudehöhe 14.7 m; Mehrlängenzuschlag 1/5 ab 12.0 m, max. 5.0 m",
+   "hinweis": "Gebäudehöhe nach altem Recht (ohne Dachgeschoss-Vorgabe; Aufteilung auf Voll-/Dach-/Untergeschosse frei, Ziff. 4.2). Grosser Grundabstand gilt wahlweise für eine Seite im Sektor West–Süd–Ost.",
+   "gewerbe": true
+  },
+  "WG4.0": {
+   "bmz": 4.0,
+   "gh": 16.5,
+   "laenge": 45,
+   "ga_k": 5,
+   "ga_g": 12,
+   "mlz": [
+    0.2,
+    12
+   ],
+   "mlz_max": 5,
+   "artikel": "Ziff. 4.1, 4.3, 4.4",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "Baumassenziffer Hauptgebäude (max.) 4.0 ... Kleiner Grundabstand 5.0 m ... Grosser Grundabstand 12 m ... Gebäude-/Gesamtlänge 45 m ... Gebäudehöhe 16.5 m; Mehrlängenzuschlag 1/5 ab 12.0 m, max. 5.0 m",
+   "hinweis": "Gebäudehöhe nach altem Recht (ohne Dachgeschoss-Vorgabe; Aufteilung auf Voll-/Dach-/Untergeschosse frei, Ziff. 4.2). Grosser Grundabstand gilt wahlweise für eine Seite im Sektor West–Süd–Ost.",
+   "gewerbe": true
+  },
+  "KI": {
+   "bmz": 2.5,
+   "gh": 7.5,
+   "ga_k": 4.5,
+   "ga_g": 12,
+   "mlz": [
+    0.2,
+    12
+   ],
+   "mlz_g": [
+    0.2,
+    20
+   ],
+   "mlz_max": 5,
+   "artikel": "Ziff. 2.2, 2.4",
+   "seite": [
+    8,
+    9
+   ],
+   "beleg": "Kernzone (I und II) Baumassenziffer Hauptgebäude (max.) 2.5 ... Kleiner Grundabstand 4.5 m ... Grosser Grundabstand 12.0 m ... Gebäudehöhe 7.5 m; grosse Fassadenlängen über 20.0 m 1/5 höchstens 5.0 m; kleine über 12.0 m",
+   "hinweis": "Kernzone Rieden. Geschossaufteilung frei (Ziff. 2.2.2). Gestaltungsvorschriften Ziff. 2.5 beachten."
+  },
+  "KII": {
+   "bmz": 2.5,
+   "gh": 7.5,
+   "ga_k": 4.5,
+   "ga_g": 12,
+   "mlz": [
+    0.2,
+    12
+   ],
+   "mlz_g": [
+    0.2,
+    20
+   ],
+   "mlz_max": 5,
+   "artikel": "Ziff. 2.2, 2.4",
+   "seite": [
+    8,
+    9
+   ],
+   "beleg": "Kernzone (I und II) Baumassenziffer Hauptgebäude (max.) 2.5 ... Kleiner Grundabstand 4.5 m ... Grosser Grundabstand 12.0 m ... Gebäudehöhe 7.5 m; grosse Fassadenlängen über 20.0 m 1/5 höchstens 5.0 m; kleine über 12.0 m",
+   "hinweis": "Kernzone Rieden. Geschossaufteilung frei (Ziff. 2.2.2). Gestaltungsvorschriften Ziff. 2.5 beachten."
+  },
+  "Z": {
+   "bmz": 5.0,
+   "gh": 13.5,
+   "laenge": 25,
+   "ga_k": 3.5,
+   "artikel": "Ziff. 3.1, 3.2",
+   "seite": 10,
+   "beleg": "Baumassenziffer Hauptgebäude (max.) 5.0 ... Allseitiger Grundabstand (min.) 3.5 m ... Gebäudelänge (max.) 25.0 m ... Gebäudehöhe (max.) 13.5 m",
+   "hinweis": "Allseitiger Grundabstand 3.5 m plus Mehrhöhenzuschlag, kein Mehrlängenzuschlag (Ziff. 3.2). Attika an Hauptstrassen 3.5 m zurückversetzt (Ziff. 3.6)."
+  }
+ },
+ "abweichungen_kanton": [
+  "Kanton markiert W1.6, W1.9, W3.0 als 'gewerbe'; die BZO kennt Gewerbeerleichterung nur in WG3.5/WG4.0 (Ziff. 4.6.1: schraffierte Wohnzonen nur mässig störende Betriebe, Nichtwohnanteil 1/2) – hier nicht als Gewerbezone gesetzt."
+ ],
+ "unsicher": [
+  "Mehrlängenzuschlag in den Kernzonen und Zentrumszone: Zentrumszone hat laut Ziff. 3.2 keinen; Kernzone ab 12 m (klein) bzw. 20 m (gross) – wie im Text.",
+  "Schraffierte Wohnzonen (Nichtwohnanteil 1/2) sind im Zonenplan, nicht in den Zonencodes, unterscheidbar.",
+  "Revisionen Paket 1/2 (2025) nicht gelesen; vor Verwendung ÖREB-Stand prüfen."
+ ]
+}

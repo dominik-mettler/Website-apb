@@ -1,0 +1,228 @@
+{
+ "bfs": 176,
+ "name": "Lindau",
+ "modus": "ergaenzen",
+ "docid": 5384,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=5384",
+ "stand": "Bauordnung Lindau, Stand 30.10.2023 (in Kraft; Gesamtrevision BZO, IVHB-Begriffe; Art. 7 Abs. 6 und Art. 31 nicht genehmigt, ohne Einfluss auf Grundmasse)",
+ "artikel": "Art. 5, 15, 18",
+ "grosser_abstand": "",
+ "areal": "",
+ "gewerbe_bonus": "Art. 16: +0.2 m³/m² BMZ für dauernd gewerblich genutzte Gebäudeteile in WG-Zonen",
+ "laufend": "Teilrevision kantonale Nutzungszonen/statische Waldgrenzen (docid 17259, öffentl. Auflage 18.7.–16.9.2025) – nicht übernommen",
+ "zonen": {
+  "W2/1.3": {
+   "bmz": 1.3,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "fh": 7.5,
+   "laenge": 25,
+   "ga_k": 5,
+   "gfz_gruen": 0.3,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 5,
+   "hinweis": "Gebäudelänge inkl. Klein- und Anbauten max. 35 m; bei Schrägdach (max. 45°) zusätzlich BMZ 0.15",
+   "artikel": "Art. 15, Art. 18 Abs. 3",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "Art. 15 Grundmasse, Spalte W2 1.3: BMZ 1.3, VG 2, DG 1, Fassadenhöhe 7.5, Gebäudelänge Hauptgebäude 25, Grenzabstand 5, Grünflächenziffer 30%"
+  },
+  "W2/1.5": {
+   "bmz": 1.5,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "fh": 7.5,
+   "laenge": 25,
+   "ga_k": 5,
+   "gfz_gruen": 0.3,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 5,
+   "hinweis": "Gebäudelänge inkl. Klein- und Anbauten max. 35 m; bei Schrägdach (max. 45°) zusätzlich BMZ 0.15",
+   "artikel": "Art. 15, Art. 18 Abs. 3",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "Art. 15 Grundmasse, Spalte W2 1.5: BMZ 1.5, VG 2, DG 1, Fassadenhöhe 7.5, Gebäudelänge Hauptgebäude 25, Grenzabstand 5, Grünflächenziffer 30%"
+  },
+  "W3/2.0": {
+   "bmz": 2.0,
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "fh": 10.5,
+   "laenge": 30,
+   "ga_k": 5,
+   "gfz_gruen": 0.25,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 5,
+   "hinweis": "Gebäudelänge inkl. Klein- und Anbauten max. 40 m; bei Schrägdach (max. 45°) zusätzlich BMZ 0.15",
+   "artikel": "Art. 15, Art. 18 Abs. 3",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "Art. 15 Grundmasse, Spalte W3 2.0: BMZ 2.0, VG 3, DG 2, Fassadenhöhe 10.5, Gebäudelänge Hauptgebäude 30, Grenzabstand 5, Grünflächenziffer 25%"
+  },
+  "W3/2.2": {
+   "bmz": 2.2,
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "fh": 10.5,
+   "laenge": 30,
+   "ga_k": 5,
+   "gfz_gruen": 0.25,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 5,
+   "hinweis": "Gebäudelänge inkl. Klein- und Anbauten max. 40 m; bei Schrägdach (max. 45°) zusätzlich BMZ 0.15",
+   "artikel": "Art. 15, Art. 18 Abs. 3",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "Art. 15 Grundmasse, Spalte W3 2.2: BMZ 2.2, VG 3, DG 2, Fassadenhöhe 10.5, Gebäudelänge Hauptgebäude 30, Grenzabstand 5, Grünflächenziffer 25%"
+  },
+  "W3/2.7": {
+   "bmz": 2.7,
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "fh": 10.5,
+   "laenge": 40,
+   "ga_k": 5,
+   "gfz_gruen": 0.2,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 5,
+   "hinweis": "",
+   "artikel": "Art. 15, Art. 18 Abs. 3",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "Art. 15 Grundmasse, Spalte W3 2.7: BMZ 2.7, VG 3, DG 2, Fassadenhöhe 10.5, Gebäudelänge Hauptgebäude 40, Grenzabstand 5, Grünflächenziffer 20%"
+  },
+  "W4/3.5": {
+   "bmz": 3.5,
+   "vg": 4,
+   "dg": 1,
+   "ug": 1,
+   "fh": 13.5,
+   "laenge": 45,
+   "ga_k": 5,
+   "gfz_gruen": 0.2,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 5,
+   "hinweis": "",
+   "artikel": "Art. 15, Art. 18 Abs. 3",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "Art. 15 Grundmasse, Spalte W4 3.5: BMZ 3.5, VG 4, DG 1, Fassadenhöhe 13.5, Gebäudelänge Hauptgebäude 45, Grenzabstand 5, Grünflächenziffer 20%"
+  },
+  "WG2/1.3": {
+   "bmz": 1.3,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "fh": 7.5,
+   "laenge": 25,
+   "ga_k": 5,
+   "gfz_gruen": 0.3,
+   "gewerbe": true,
+   "hinweis": "Gebäudelänge inkl. Klein- und Anbauten max. 35 m; bei Schrägdach (max. 45°) zusätzlich BMZ 0.15; Gewerbebonus +0.2 m³/m² für dauernd gewerblich genutzte Gebäudeteile (Art. 16); kein Mehrlängenzuschlag (Art. 18 Abs. 3)",
+   "artikel": "Art. 15",
+   "seite": [
+    11
+   ],
+   "beleg": "Art. 15 Grundmasse, Spalte WG2 1.3: BMZ 1.3, VG 2, DG 1, Fassadenhöhe 7.5, Gebäudelänge Hauptgebäude 25, Grenzabstand 5, Grünflächenziffer 30%"
+  },
+  "WG3/2.0": {
+   "bmz": 2.0,
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "fh": 10.5,
+   "laenge": 30,
+   "ga_k": 5,
+   "gfz_gruen": 0.25,
+   "gewerbe": true,
+   "hinweis": "Gebäudelänge inkl. Klein- und Anbauten max. 40 m; bei Schrägdach (max. 45°) zusätzlich BMZ 0.15; Gewerbebonus +0.2 m³/m² für dauernd gewerblich genutzte Gebäudeteile (Art. 16); kein Mehrlängenzuschlag (Art. 18 Abs. 3)",
+   "artikel": "Art. 15",
+   "seite": [
+    11
+   ],
+   "beleg": "Art. 15 Grundmasse, Spalte WG3 2.0: BMZ 2.0, VG 3, DG 2, Fassadenhöhe 10.5, Gebäudelänge Hauptgebäude 30, Grenzabstand 5, Grünflächenziffer 25%"
+  },
+  "WG3/2.7": {
+   "bmz": 2.7,
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "fh": 10.5,
+   "laenge": 40,
+   "ga_k": 5,
+   "gfz_gruen": 0.2,
+   "gewerbe": true,
+   "hinweis": "Gewerbebonus +0.2 m³/m² für dauernd gewerblich genutzte Gebäudeteile (Art. 16); kein Mehrlängenzuschlag (Art. 18 Abs. 3); Gewerbeanteil max. 60 % der aGF (Art. 16 Abs. 2)",
+   "artikel": "Art. 15",
+   "seite": [
+    11
+   ],
+   "beleg": "Art. 15 Grundmasse, Spalte WG3 2.7: BMZ 2.7, VG 3, DG 2, Fassadenhöhe 10.5, Gebäudelänge Hauptgebäude 40, Grenzabstand 5, Grünflächenziffer 20%"
+  },
+  "K1": {
+   "uez": 0.22,
+   "vg": 2,
+   "dg": 2,
+   "fh": 7.5,
+   "ga_k": 3.5,
+   "artikel": "Art. 5 Abs. 5",
+   "seite": 7,
+   "beleg": "Grundmasse für Neubauten: Vollgeschosse max. 2, Dachgeschosse max. 2, Fassadenhöhe max. 7.5 m, Grenzabstand mind. 3.5 m, Überbauungsziffer Gebäude 22%",
+   "hinweis": "Kernzonenplan mit Baufluchten und Bautypen A/B/C massgebend (Art. 5)"
+  },
+  "K2": {
+   "uez": 0.22,
+   "vg": 2,
+   "dg": 2,
+   "fh": 7.5,
+   "ga_k": 5.0,
+   "artikel": "Art. 5 Abs. 5",
+   "seite": 7,
+   "beleg": "Grundmasse für Neubauten: Vollgeschosse max. 2, Dachgeschosse max. 2, Fassadenhöhe max. 7.5 m, Grenzabstand mind. 5.0 m, Überbauungsziffer Gebäude 22%",
+   "hinweis": "Kernzonenplan mit Baufluchten und Bautypen A/B/C massgebend (Art. 5)"
+  }
+ },
+ "abweichungen_kanton": [
+  "W3/2.0: Kantonsdatensatz (BMZ 1.5, VG 2, DG 1, FH 7.5) entspricht nicht Art. 15 BZO (BMZ 2.0, VG 3, DG 2, FH 10.5)"
+ ],
+ "unsicher": [
+  "Zone K (ohne Ziffer, 1 Fläche): in BZO nicht als Zone geführt, weggelassen",
+  "Q2 (Koloniestrasse): keine Grundmasse, Dimensionen = Bestand + max. 10 % (Art. 12), weggelassen",
+  "Q1 laut BZO vorhanden, nicht im ÖREB-Datensatz; weggelassen"
+ ]
+}

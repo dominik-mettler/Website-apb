@@ -1,0 +1,430 @@
+{
+ "bfs": 261,
+ "name": "Zürich",
+ "modus": "ergaenzen",
+ "docid": 6,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=6",
+ "stand": "Bauordnung der Stadt Zürich (BZO 2016), Version V45, Stand 15.04.2026; Art. 13/14/18 Fassung GRB 30.11.2016, in Kraft 1.11.2018",
+ "artikel": "Art. 13, 14, 18",
+ "grosser_abstand": "",
+ "areal": "Art. 8: Arealüberbauung in allen Wohnzonen ausser W2b (W2bI/II/III) und in Zentrumszonen, Arealfläche mind. 6000 m²; Vollgeschosse W2 auf 3, W3 auf 4, W4b auf 5, übrige Zonen auf 7; Gebäudehöhe max. W2/W3 12,5 m, W4b 15,5 m, übrige 25 m; Ausnützungsbonus nach Art. 8 Abs. 6 (Formel: AZ geteilt durch Regel-Vollgeschosszahl plus 10 Prozentpunkte, abzüglich in anrechenbaren Dachgeschossen realisierter AZ), Minergie-/Energieanforderungen (Abs. 8)",
+ "gewerbe_bonus": "",
+ "laufend": "Öffentliche Auflage BZO-Totalrevision 18.03.–01.06.2026 (docid 17698); Änderung BauO Art. 9 und 81c ff. Hochhausgebiete (Festsetzung, docid 15581); Aufhebung unterirdischer Wegabstand (docid 17155); Baumerhalt (docid 17140) – nicht übernommen",
+ "zonen": {
+  "W2bI": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "attika": 1,
+   "gh": 9,
+   "ga_k": 5,
+   "ga_max": 10,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "artikel": "Art. 13, Art. 14",
+   "seite": [
+    15,
+    16
+   ],
+   "beleg": "Grundmasse (Art. 13 Abs. 1) und Mehrlängenzuschlag (Art. 14 Abs. 1), Zeile W2bI",
+   "hinweis": "Grenzabstand 5 m; ab 12 m Fassadenlänge plus ein Drittel der Mehrlänge, höchstens 10 m (Art. 14; Fassaden von Hauptgebäuden mit weniger als 7 m Gebäudeabstand werden zusammengerechnet). In Gebieten mit erhöhter Ausnützung (Zonenplan) gelten kantonale Abstände, kein Mehrlängenzuschlag (Art. 13 Abs. 2, Art. 14 Abs. 2). Attikageschoss nur mit Profil nach Art. 7a. Wohnanteil nach Zonenplan.",
+   "laenge": 25,
+   "uez": 0.22
+  },
+  "W2bII": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "attika": 1,
+   "gh": 9,
+   "ga_k": 5,
+   "ga_max": 10,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "artikel": "Art. 13, Art. 14",
+   "seite": [
+    15,
+    16
+   ],
+   "beleg": "Grundmasse (Art. 13 Abs. 1) und Mehrlängenzuschlag (Art. 14 Abs. 1), Zeile W2bII",
+   "hinweis": "Grenzabstand 5 m; ab 12 m Fassadenlänge plus ein Drittel der Mehrlänge, höchstens 10 m (Art. 14; Fassaden von Hauptgebäuden mit weniger als 7 m Gebäudeabstand werden zusammengerechnet). In Gebieten mit erhöhter Ausnützung (Zonenplan) gelten kantonale Abstände, kein Mehrlängenzuschlag (Art. 13 Abs. 2, Art. 14 Abs. 2). Attikageschoss nur mit Profil nach Art. 7a. Wohnanteil nach Zonenplan.",
+   "laenge": 20,
+   "uez": 0.22
+  },
+  "W2bIII": {
+   "az": 0.45,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "attika": 1,
+   "gh": 9,
+   "ga_k": 5,
+   "ga_max": 10,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "artikel": "Art. 13, Art. 14",
+   "seite": [
+    15,
+    16
+   ],
+   "beleg": "Grundmasse (Art. 13 Abs. 1) und Mehrlängenzuschlag (Art. 14 Abs. 1), Zeile W2bIII",
+   "hinweis": "Grenzabstand 5 m; ab 12 m Fassadenlänge plus ein Drittel der Mehrlänge, höchstens 10 m (Art. 14; Fassaden von Hauptgebäuden mit weniger als 7 m Gebäudeabstand werden zusammengerechnet). In Gebieten mit erhöhter Ausnützung (Zonenplan) gelten kantonale Abstände, kein Mehrlängenzuschlag (Art. 13 Abs. 2, Art. 14 Abs. 2). Attikageschoss nur mit Profil nach Art. 7a. Wohnanteil nach Zonenplan.",
+   "uez": 0.25
+  },
+  "W2": {
+   "az": 0.6,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "attika": 1,
+   "gh": 9,
+   "ga_k": 5,
+   "ga_max": 10,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "artikel": "Art. 13, Art. 14",
+   "seite": [
+    15,
+    16
+   ],
+   "beleg": "Grundmasse (Art. 13 Abs. 1) und Mehrlängenzuschlag (Art. 14 Abs. 1), Zeile W2",
+   "hinweis": "Grenzabstand 5 m; ab 12 m Fassadenlänge plus ein Drittel der Mehrlänge, höchstens 10 m (Art. 14; Fassaden von Hauptgebäuden mit weniger als 7 m Gebäudeabstand werden zusammengerechnet). In Gebieten mit erhöhter Ausnützung (Zonenplan) gelten kantonale Abstände, kein Mehrlängenzuschlag (Art. 13 Abs. 2, Art. 14 Abs. 2). Attikageschoss nur mit Profil nach Art. 7a. Wohnanteil nach Zonenplan."
+  },
+  "W3": {
+   "az": 0.9,
+   "vg": 3,
+   "dg": 1,
+   "ug": 0,
+   "attika": 1,
+   "gh": 9.5,
+   "ga_k": 5,
+   "ga_max": 10,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "artikel": "Art. 13, Art. 14",
+   "seite": [
+    15,
+    16
+   ],
+   "beleg": "Grundmasse (Art. 13 Abs. 1) und Mehrlängenzuschlag (Art. 14 Abs. 1), Zeile W3 ; anrechenbares Untergeschoss max. 0 (* vorbehältlich Art. 8 Abs. 7)",
+   "hinweis": "Grenzabstand 5 m; ab 12 m Fassadenlänge plus ein Drittel der Mehrlänge, höchstens 10 m (Art. 14; Fassaden von Hauptgebäuden mit weniger als 7 m Gebäudeabstand werden zusammengerechnet). In Gebieten mit erhöhter Ausnützung (Zonenplan) gelten kantonale Abstände, kein Mehrlängenzuschlag (Art. 13 Abs. 2, Art. 14 Abs. 2). Attikageschoss nur mit Profil nach Art. 7a. Wohnanteil nach Zonenplan. Im untersten Vollgeschoss Fussboden höchstens 1 m über gewachsenem Boden (Art. 13 Abs. 3)."
+  },
+  "W4b": {
+   "az": 1.05,
+   "vg": 4,
+   "dg": 1,
+   "ug": 0,
+   "attika": 1,
+   "gh": 12.5,
+   "ga_k": 5,
+   "ga_max": 11,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "artikel": "Art. 13, Art. 14",
+   "seite": [
+    15,
+    16
+   ],
+   "beleg": "Grundmasse (Art. 13 Abs. 1) und Mehrlängenzuschlag (Art. 14 Abs. 1), Zeile W4b ; anrechenbares Untergeschoss max. 0 (* vorbehältlich Art. 8 Abs. 7)",
+   "hinweis": "Grenzabstand 5 m; ab 12 m Fassadenlänge plus ein Drittel der Mehrlänge, höchstens 11 m (Art. 14; Fassaden von Hauptgebäuden mit weniger als 7 m Gebäudeabstand werden zusammengerechnet). In Gebieten mit erhöhter Ausnützung (Zonenplan) gelten kantonale Abstände, kein Mehrlängenzuschlag (Art. 13 Abs. 2, Art. 14 Abs. 2). Attikageschoss nur mit Profil nach Art. 7a. Wohnanteil nach Zonenplan. Im untersten Vollgeschoss Fussboden höchstens 1 m über gewachsenem Boden (Art. 13 Abs. 3)."
+  },
+  "W4": {
+   "az": 1.2,
+   "vg": 4,
+   "dg": 1,
+   "ug": 0,
+   "attika": 1,
+   "gh": 12.5,
+   "ga_k": 5,
+   "ga_max": 11,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "artikel": "Art. 13, Art. 14",
+   "seite": [
+    15,
+    16
+   ],
+   "beleg": "Grundmasse (Art. 13 Abs. 1) und Mehrlängenzuschlag (Art. 14 Abs. 1), Zeile W4 ; anrechenbares Untergeschoss max. 0 (* vorbehältlich Art. 8 Abs. 7)",
+   "hinweis": "Grenzabstand 5 m; ab 12 m Fassadenlänge plus ein Drittel der Mehrlänge, höchstens 11 m (Art. 14; Fassaden von Hauptgebäuden mit weniger als 7 m Gebäudeabstand werden zusammengerechnet). In Gebieten mit erhöhter Ausnützung (Zonenplan) gelten kantonale Abstände, kein Mehrlängenzuschlag (Art. 13 Abs. 2, Art. 14 Abs. 2). Attikageschoss nur mit Profil nach Art. 7a. Wohnanteil nach Zonenplan. Im untersten Vollgeschoss Fussboden höchstens 1 m über gewachsenem Boden (Art. 13 Abs. 3)."
+  },
+  "W5": {
+   "az": 1.65,
+   "vg": 5,
+   "dg": 1,
+   "ug": 0,
+   "attika": 1,
+   "gh": 15.5,
+   "ga_k": 5,
+   "ga_max": 12,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "artikel": "Art. 13, Art. 14",
+   "seite": [
+    15,
+    16
+   ],
+   "beleg": "Grundmasse (Art. 13 Abs. 1) und Mehrlängenzuschlag (Art. 14 Abs. 1), Zeile W5 ; anrechenbares Untergeschoss max. 0 (* vorbehältlich Art. 8 Abs. 7)",
+   "hinweis": "Grenzabstand 5 m; ab 12 m Fassadenlänge plus ein Drittel der Mehrlänge, höchstens 12 m (Art. 14; Fassaden von Hauptgebäuden mit weniger als 7 m Gebäudeabstand werden zusammengerechnet). In Gebieten mit erhöhter Ausnützung (Zonenplan) gelten kantonale Abstände, kein Mehrlängenzuschlag (Art. 13 Abs. 2, Art. 14 Abs. 2). Attikageschoss nur mit Profil nach Art. 7a. Wohnanteil nach Zonenplan. Im untersten Vollgeschoss Fussboden höchstens 1 m über gewachsenem Boden (Art. 13 Abs. 3)."
+  },
+  "W6": {
+   "az": 2.05,
+   "vg": 6,
+   "dg": 1,
+   "ug": 0,
+   "attika": 1,
+   "gh": 18.5,
+   "ga_k": 5,
+   "ga_max": 13,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "artikel": "Art. 13, Art. 14",
+   "seite": [
+    15,
+    16
+   ],
+   "beleg": "Grundmasse (Art. 13 Abs. 1) und Mehrlängenzuschlag (Art. 14 Abs. 1), Zeile W6 ; anrechenbares Untergeschoss max. 0 (* vorbehältlich Art. 8 Abs. 7)",
+   "hinweis": "Grenzabstand 5 m; ab 12 m Fassadenlänge plus ein Drittel der Mehrlänge, höchstens 13 m (Art. 14; Fassaden von Hauptgebäuden mit weniger als 7 m Gebäudeabstand werden zusammengerechnet). In Gebieten mit erhöhter Ausnützung (Zonenplan) gelten kantonale Abstände, kein Mehrlängenzuschlag (Art. 13 Abs. 2, Art. 14 Abs. 2). Attikageschoss nur mit Profil nach Art. 7a. Wohnanteil nach Zonenplan. Im untersten Vollgeschoss Fussboden höchstens 1 m über gewachsenem Boden (Art. 13 Abs. 3)."
+  },
+  "Z5": {
+   "az": 2.0,
+   "vg": 5,
+   "dg": 1,
+   "ug": 1,
+   "attika": 1,
+   "gh": 19,
+   "ga_k": 3.5,
+   "artikel": "Art. 18 Abs. 1",
+   "seite": 17,
+   "beleg": "Zentrumszonen Z5 Z6 Z7 Vollgeschosse max. 5 Gebäudehöhe max. 19 Grundgrenzabstand min. 3,5 m Ausnützungsziffer max. 200 %",
+   "hinweis": "Grenzabstand 3,5 m, keine Gebäudelänge und kein Mehrlängenzuschlag in der Bauordnung. In Gebieten mit Freiflächenziffer (Zonenplan) gilt diese (Art. 18 Abs. 2). Im Erdgeschoss an Strassen und Plätzen keine Wohnnutzung (Art. 18a). Attikageschoss nur mit Profil nach Art. 7a."
+  },
+  "Z6": {
+   "az": 2.3,
+   "vg": 6,
+   "dg": 1,
+   "ug": 1,
+   "attika": 1,
+   "gh": 22,
+   "ga_k": 3.5,
+   "artikel": "Art. 18 Abs. 1",
+   "seite": 17,
+   "beleg": "Zentrumszonen Z5 Z6 Z7 Vollgeschosse max. 6 Gebäudehöhe max. 22 Grundgrenzabstand min. 3,5 m Ausnützungsziffer max. 230 %",
+   "hinweis": "Grenzabstand 3,5 m, keine Gebäudelänge und kein Mehrlängenzuschlag in der Bauordnung. In Gebieten mit Freiflächenziffer (Zonenplan) gilt diese (Art. 18 Abs. 2). Im Erdgeschoss an Strassen und Plätzen keine Wohnnutzung (Art. 18a). Attikageschoss nur mit Profil nach Art. 7a."
+  },
+  "Z7": {
+   "az": 2.6,
+   "vg": 7,
+   "dg": 1,
+   "ug": 1,
+   "attika": 1,
+   "gh": 25,
+   "ga_k": 3.5,
+   "artikel": "Art. 18 Abs. 1",
+   "seite": 17,
+   "beleg": "Zentrumszonen Z5 Z6 Z7 Vollgeschosse max. 7 Gebäudehöhe max. 25 Grundgrenzabstand min. 3,5 m Ausnützungsziffer max. 260 %",
+   "hinweis": "Grenzabstand 3,5 m, keine Gebäudelänge und kein Mehrlängenzuschlag in der Bauordnung. In Gebieten mit Freiflächenziffer (Zonenplan) gilt diese (Art. 18 Abs. 2). Im Erdgeschoss an Strassen und Plätzen keine Wohnnutzung (Art. 18a). Attikageschoss nur mit Profil nach Art. 7a."
+  },
+  "QI/3a": {
+   "vg": 3,
+   "artikel": "Art. 24g",
+   "seite": 25,
+   "beleg": "Vollgeschosse max. 3 (Plan-Eintrag)",
+   "hinweis": "Quartiererhaltungszone I: Randgebäude und Hofgebäude haben unterschiedliche, gebietsbezogene Vorschriften (Gebiete a–d: Bautiefe, hofseitige Baubegrenzung). Hier nur die Geschosszahl; Gebäude- und Abstandsvorschriften in Art. 24f–24i der Bauordnung prüfen."
+  },
+  "QI/3b": {
+   "vg": 3,
+   "artikel": "Art. 24g",
+   "seite": 25,
+   "beleg": "Vollgeschosse max. 3 (Plan-Eintrag)",
+   "hinweis": "Quartiererhaltungszone I: Randgebäude und Hofgebäude haben unterschiedliche, gebietsbezogene Vorschriften (Gebiete a–d: Bautiefe, hofseitige Baubegrenzung). Hier nur die Geschosszahl; Gebäude- und Abstandsvorschriften in Art. 24f–24i der Bauordnung prüfen."
+  },
+  "QI/3c": {
+   "vg": 3,
+   "artikel": "Art. 24g",
+   "seite": 25,
+   "beleg": "Vollgeschosse max. 3 (Plan-Eintrag)",
+   "hinweis": "Quartiererhaltungszone I: Randgebäude und Hofgebäude haben unterschiedliche, gebietsbezogene Vorschriften (Gebiete a–d: Bautiefe, hofseitige Baubegrenzung). Hier nur die Geschosszahl; Gebäude- und Abstandsvorschriften in Art. 24f–24i der Bauordnung prüfen."
+  },
+  "QI/3d": {
+   "vg": 3,
+   "artikel": "Art. 24g",
+   "seite": 25,
+   "beleg": "Vollgeschosse max. 3 (Plan-Eintrag)",
+   "hinweis": "Quartiererhaltungszone I: Randgebäude und Hofgebäude haben unterschiedliche, gebietsbezogene Vorschriften (Gebiete a–d: Bautiefe, hofseitige Baubegrenzung). Hier nur die Geschosszahl; Gebäude- und Abstandsvorschriften in Art. 24f–24i der Bauordnung prüfen."
+  },
+  "QI/4a": {
+   "vg": 4,
+   "artikel": "Art. 24g",
+   "seite": 25,
+   "beleg": "Vollgeschosse max. 4 (Plan-Eintrag)",
+   "hinweis": "Quartiererhaltungszone I: Randgebäude und Hofgebäude haben unterschiedliche, gebietsbezogene Vorschriften (Gebiete a–d: Bautiefe, hofseitige Baubegrenzung). Hier nur die Geschosszahl; Gebäude- und Abstandsvorschriften in Art. 24f–24i der Bauordnung prüfen."
+  },
+  "QI/4b": {
+   "vg": 4,
+   "artikel": "Art. 24g",
+   "seite": 25,
+   "beleg": "Vollgeschosse max. 4 (Plan-Eintrag)",
+   "hinweis": "Quartiererhaltungszone I: Randgebäude und Hofgebäude haben unterschiedliche, gebietsbezogene Vorschriften (Gebiete a–d: Bautiefe, hofseitige Baubegrenzung). Hier nur die Geschosszahl; Gebäude- und Abstandsvorschriften in Art. 24f–24i der Bauordnung prüfen."
+  },
+  "QI/4c": {
+   "vg": 4,
+   "artikel": "Art. 24g",
+   "seite": 25,
+   "beleg": "Vollgeschosse max. 4 (Plan-Eintrag)",
+   "hinweis": "Quartiererhaltungszone I: Randgebäude und Hofgebäude haben unterschiedliche, gebietsbezogene Vorschriften (Gebiete a–d: Bautiefe, hofseitige Baubegrenzung). Hier nur die Geschosszahl; Gebäude- und Abstandsvorschriften in Art. 24f–24i der Bauordnung prüfen."
+  },
+  "QI/4d": {
+   "vg": 4,
+   "artikel": "Art. 24g",
+   "seite": 25,
+   "beleg": "Vollgeschosse max. 4 (Plan-Eintrag)",
+   "hinweis": "Quartiererhaltungszone I: Randgebäude und Hofgebäude haben unterschiedliche, gebietsbezogene Vorschriften (Gebiete a–d: Bautiefe, hofseitige Baubegrenzung). Hier nur die Geschosszahl; Gebäude- und Abstandsvorschriften in Art. 24f–24i der Bauordnung prüfen."
+  },
+  "QI/5a": {
+   "vg": 5,
+   "artikel": "Art. 24g",
+   "seite": 25,
+   "beleg": "Vollgeschosse max. 5 (Plan-Eintrag)",
+   "hinweis": "Quartiererhaltungszone I: Randgebäude und Hofgebäude haben unterschiedliche, gebietsbezogene Vorschriften (Gebiete a–d: Bautiefe, hofseitige Baubegrenzung). Hier nur die Geschosszahl; Gebäude- und Abstandsvorschriften in Art. 24f–24i der Bauordnung prüfen."
+  },
+  "QI/5b": {
+   "vg": 5,
+   "artikel": "Art. 24g",
+   "seite": 25,
+   "beleg": "Vollgeschosse max. 5 (Plan-Eintrag)",
+   "hinweis": "Quartiererhaltungszone I: Randgebäude und Hofgebäude haben unterschiedliche, gebietsbezogene Vorschriften (Gebiete a–d: Bautiefe, hofseitige Baubegrenzung). Hier nur die Geschosszahl; Gebäude- und Abstandsvorschriften in Art. 24f–24i der Bauordnung prüfen."
+  },
+  "QI/5c": {
+   "vg": 5,
+   "artikel": "Art. 24g",
+   "seite": 25,
+   "beleg": "Vollgeschosse max. 5 (Plan-Eintrag)",
+   "hinweis": "Quartiererhaltungszone I: Randgebäude und Hofgebäude haben unterschiedliche, gebietsbezogene Vorschriften (Gebiete a–d: Bautiefe, hofseitige Baubegrenzung). Hier nur die Geschosszahl; Gebäude- und Abstandsvorschriften in Art. 24f–24i der Bauordnung prüfen."
+  },
+  "QI/5d": {
+   "vg": 5,
+   "artikel": "Art. 24g",
+   "seite": 25,
+   "beleg": "Vollgeschosse max. 5 (Plan-Eintrag)",
+   "hinweis": "Quartiererhaltungszone I: Randgebäude und Hofgebäude haben unterschiedliche, gebietsbezogene Vorschriften (Gebiete a–d: Bautiefe, hofseitige Baubegrenzung). Hier nur die Geschosszahl; Gebäude- und Abstandsvorschriften in Art. 24f–24i der Bauordnung prüfen."
+  },
+  "QI/6a": {
+   "vg": 6,
+   "artikel": "Art. 24g",
+   "seite": 25,
+   "beleg": "Vollgeschosse max. 6 (Plan-Eintrag)",
+   "hinweis": "Quartiererhaltungszone I: Randgebäude und Hofgebäude haben unterschiedliche, gebietsbezogene Vorschriften (Gebiete a–d: Bautiefe, hofseitige Baubegrenzung). Hier nur die Geschosszahl; Gebäude- und Abstandsvorschriften in Art. 24f–24i der Bauordnung prüfen."
+  },
+  "QI/6b": {
+   "vg": 6,
+   "artikel": "Art. 24g",
+   "seite": 25,
+   "beleg": "Vollgeschosse max. 6 (Plan-Eintrag)",
+   "hinweis": "Quartiererhaltungszone I: Randgebäude und Hofgebäude haben unterschiedliche, gebietsbezogene Vorschriften (Gebiete a–d: Bautiefe, hofseitige Baubegrenzung). Hier nur die Geschosszahl; Gebäude- und Abstandsvorschriften in Art. 24f–24i der Bauordnung prüfen."
+  },
+  "QI/6c": {
+   "vg": 6,
+   "artikel": "Art. 24g",
+   "seite": 25,
+   "beleg": "Vollgeschosse max. 6 (Plan-Eintrag)",
+   "hinweis": "Quartiererhaltungszone I: Randgebäude und Hofgebäude haben unterschiedliche, gebietsbezogene Vorschriften (Gebiete a–d: Bautiefe, hofseitige Baubegrenzung). Hier nur die Geschosszahl; Gebäude- und Abstandsvorschriften in Art. 24f–24i der Bauordnung prüfen."
+  },
+  "QI/6d": {
+   "vg": 6,
+   "artikel": "Art. 24g",
+   "seite": 25,
+   "beleg": "Vollgeschosse max. 6 (Plan-Eintrag)",
+   "hinweis": "Quartiererhaltungszone I: Randgebäude und Hofgebäude haben unterschiedliche, gebietsbezogene Vorschriften (Gebiete a–d: Bautiefe, hofseitige Baubegrenzung). Hier nur die Geschosszahl; Gebäude- und Abstandsvorschriften in Art. 24f–24i der Bauordnung prüfen."
+  },
+  "QI/7a": {
+   "vg": 7,
+   "artikel": "Art. 24g",
+   "seite": 25,
+   "beleg": "Vollgeschosse max. 7 (Plan-Eintrag)",
+   "hinweis": "Quartiererhaltungszone I: Randgebäude und Hofgebäude haben unterschiedliche, gebietsbezogene Vorschriften (Gebiete a–d: Bautiefe, hofseitige Baubegrenzung). Hier nur die Geschosszahl; Gebäude- und Abstandsvorschriften in Art. 24f–24i der Bauordnung prüfen."
+  },
+  "QII/3": {
+   "vg": 3,
+   "artikel": "Art. 24l",
+   "seite": 27,
+   "beleg": "Vollgeschosse max. 3 (Plan-Eintrag)",
+   "hinweis": "Quartiererhaltungszone II: Bautiefe max. 16 m ab Baulinie (Art. 24l Abs. 3); weitere Masse in Art. 24k–24m der Bauordnung prüfen."
+  },
+  "QII/4": {
+   "vg": 4,
+   "artikel": "Art. 24l",
+   "seite": 27,
+   "beleg": "Vollgeschosse max. 4 (Plan-Eintrag)",
+   "hinweis": "Quartiererhaltungszone II: Bautiefe max. 16 m ab Baulinie (Art. 24l Abs. 3); weitere Masse in Art. 24k–24m der Bauordnung prüfen."
+  },
+  "QIII/3a": {
+   "vg": 3,
+   "artikel": "Art. 24o",
+   "seite": 29,
+   "beleg": "Vollgeschosse max. 3 (Plan-Eintrag)",
+   "hinweis": "Quartiererhaltungszone III: Gebiete a/b mit unterschiedlicher Bautiefe (Art. 24o Abs. 5); Hofgebäude Art. 24p. Hier nur die Geschosszahl."
+  },
+  "QIII/4a": {
+   "vg": 4,
+   "artikel": "Art. 24o",
+   "seite": 29,
+   "beleg": "Vollgeschosse max. 4 (Plan-Eintrag)",
+   "hinweis": "Quartiererhaltungszone III: Gebiete a/b mit unterschiedlicher Bautiefe (Art. 24o Abs. 5); Hofgebäude Art. 24p. Hier nur die Geschosszahl."
+  },
+  "QIII/4b": {
+   "vg": 4,
+   "artikel": "Art. 24o",
+   "seite": 29,
+   "beleg": "Vollgeschosse max. 4 (Plan-Eintrag)",
+   "hinweis": "Quartiererhaltungszone III: Gebiete a/b mit unterschiedlicher Bautiefe (Art. 24o Abs. 5); Hofgebäude Art. 24p. Hier nur die Geschosszahl."
+  },
+  "QIII/5a": {
+   "vg": 5,
+   "artikel": "Art. 24o",
+   "seite": 29,
+   "beleg": "Vollgeschosse max. 5 (Plan-Eintrag)",
+   "hinweis": "Quartiererhaltungszone III: Gebiete a/b mit unterschiedlicher Bautiefe (Art. 24o Abs. 5); Hofgebäude Art. 24p. Hier nur die Geschosszahl."
+  },
+  "QIII/5b": {
+   "vg": 5,
+   "artikel": "Art. 24o",
+   "seite": 29,
+   "beleg": "Vollgeschosse max. 5 (Plan-Eintrag)",
+   "hinweis": "Quartiererhaltungszone III: Gebiete a/b mit unterschiedlicher Bautiefe (Art. 24o Abs. 5); Hofgebäude Art. 24p. Hier nur die Geschosszahl."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Es gibt zwei Bauordnungen: BZO 2016 (docid 6) und die ältere «91/99» (docid 16945). Die 91/99 gilt nur dort, wo die BZO 2016 (noch) nicht in Kraft ist (Gebiete mit hängigen Rekursen, vgl. docid 15669, 15670, 15954, 16345); erfasst ist nur BZO 2016. Parzellen in solchen Gebieten haben abweichende Werte – ÖREB-Auszug prüfen.",
+  "Kantonaler Datensatz führt je Zonencode mehrere Varianten (unterschiedlicher Wohnanteil, Freiflächenziffer, teils abweichende Gebäudehöhe z. B. W3 mit 11,5 m + anrechenbarem UG); in der Bauordnung gilt je Zone ein einheitliches Grundmass, die Varianten stammen aus Zonenplan-Eintragungen bzw. Spezialvorschriften. Wohnanteil und Freiflächenziffer sind nicht erfasst (Zonenplan).",
+  "Gebäudelänge: nur W2bI (25 m) und W2bII (20 m) in Art. 13 Abs. 1 festgelegt; für übrige Zonen keine Längenbeschränkung in der Tabelle (leere Felder).",
+  "Mehrlängenzuschlag: ein Drittel der Mehrlänge ab 12 m Fassadenlänge, als Höchstmass des Grenzabstands (ga_max) erfasst; Zusammenrechnung benachbarter Fassaden bei Gebäudeabstand unter 7 m nur im Hinweis.",
+  "Gebiete mit erhöhter Ausnützung (Zonenplan) haben abweichende Abstände und AZ-Streifen (Art. 13 Abs. 2); nicht pro Parzelle abgebildet.",
+  "Attika (attika=1): Art. 7a regelt Attikageschosse über Flachdächern (Profil 45° ab 1 m über Schnittlinie); ob zusätzlich zum anrechenbaren Dachgeschoss oder an dessen Stelle, nicht ausdrücklich im Text – als Dachgeschoss behandeln.",
+  "Wohnzone W3–W6: anrechenbares Untergeschoss 0 ausser Arealüberbauung W4–W6 (Art. 8 Abs. 7).",
+  "Quartiererhaltungszonen QI, QII, QIII (Codes mit Buchstaben/Zahl): nur Vollgeschosse erfasst; gebietsbezogene Vorschriften (Bautiefe, hofseitige Baubegrenzung, Rand-/Hofgebäude) nicht abgebildet. Codes ohne Geschosszahl (QI, QIII, K) nicht erfasst.",
+  "Kernzonen (K): gebietsbezogene Vorschriften, nicht erfasst. Zonen W1 existieren im Auftrag nicht.",
+  "Sonderbauvorschriften, Gestaltungspläne, Teilrevisionen (Friesenberg, Koch-Areal u. a., docid 15145, 15092, 13106, 11130, 13107) nicht ausgewertet; sie können für einzelne Areale abweichen.",
+  "Art. 15: Grenzabstand verringert sich um 1 m je weggelassenes Vollgeschoss (nur im Hinweis nicht erfasst)."
+ ]
+}

@@ -1,0 +1,235 @@
+{
+ "bfs": 243,
+ "name": "Dietikon (ZH)",
+ "modus": "ergaenzen",
+ "docid": 5054,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=5054",
+ "stand": "Bauordnung Stadt Dietikon, Stand 30. Januar 2014 (in Kraft, altes Recht ohne IVHB)",
+ "artikel": "Art. 6, 16–19",
+ "grosser_abstand": "",
+ "areal": "Art. 26: Arealüberbauung in allen Zonen ausser Kernzonen, W1/18 und Industriezone; Arealfläche min. 3000 m² (ein-/zweigeschossige Zonen, Zentrumszone) bzw. 5000 m² (übrige Zonen); AZ +1/10; Gebäudelängenbeschränkung entfällt; in drei- und mehrgeschossigen Zonen 2 zusätzliche Vollgeschosse, in W2/45 ein zusätzliches",
+ "gewerbe_bonus": "Art. 17 (Z4/Z5): AZ-Erhöhung bei Publikums-EG und/oder höherem Wohnanteil, Grundbucheintrag",
+ "laufend": "Gesamtrevision Nutzungsplanung (docid 16897, Überweisung Legislative 8.12.2025) und Teilrevision Niderfeld (docid 16452, öff. Auflage 2023/24) – nicht übernommen.",
+ "zonen": {
+  "W1/18%": {
+   "az": 0.18,
+   "vg": 1,
+   "dg": 1,
+   "laenge": 20,
+   "ga_k": 5,
+   "ga_max": 10,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_artikel": "Art. 19",
+   "firsthoehe": 4,
+   "artikel": "Art. 18, 19",
+   "seite": 12,
+   "ug": 1,
+   "gh": 4.5,
+   "beleg": "Tabelle Art. 18, Spalte W1/18%: AZ 0.18 VG 1 Gebäudelänge 20 Grundabstand 5 max. inkl. Mehrlängenzuschlag 10 Firsthöhe 4 Fassade länger als 15.0 m, Grundabstand um ¼ der Mehrlänge",
+   "hinweis": "Nur freistehende Bauten (Art. 21); Gebäudelänge min. 12 m; Dach- oder Untergeschoss entweder/oder."
+  },
+  "W2/30%": {
+   "az": 0.3,
+   "vg": 2,
+   "dg": 1,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_max": 10,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_artikel": "Art. 19",
+   "firsthoehe": 5,
+   "artikel": "Art. 18, 19",
+   "seite": 12,
+   "gh": 7.5,
+   "beleg": "Tabelle Art. 18, Spalte W2/30%: AZ 0.3 VG 2 Gebäudelänge 25 Grundabstand 5 max. inkl. Mehrlängenzuschlag 10 Firsthöhe 5 Fassade länger als 15.0 m, Grundabstand um ¼ der Mehrlänge",
+   "hinweis": "Gebiet mit Gestaltungsplanpflicht Terrassenhäuser: AZ 45 % (Art. 21a)."
+  },
+  "W2/45%": {
+   "az": 0.45,
+   "vg": 2,
+   "dg": 1,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_max": 11,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_artikel": "Art. 19",
+   "firsthoehe": 5,
+   "artikel": "Art. 18, 19",
+   "seite": 12,
+   "ug": 1,
+   "wohnanteil_min": 0.8,
+   "gh": 7.5,
+   "beleg": "Tabelle Art. 18, Spalte W2/45%: AZ 0.45 VG 2 Gebäudelänge 40 Grundabstand 5 max. inkl. Mehrlängenzuschlag 11 Firsthöhe 5 Fassade länger als 15.0 m, Grundabstand um ¼ der Mehrlänge"
+  },
+  "W3/65%": {
+   "az": 0.65,
+   "vg": 3,
+   "dg": 1,
+   "laenge": 60,
+   "ga_k": 5,
+   "ga_max": 12,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_artikel": "Art. 19",
+   "firsthoehe": 6,
+   "artikel": "Art. 18, 19",
+   "seite": 12,
+   "wohnanteil_min": 0.8,
+   "beleg": "Tabelle Art. 18, Spalte W3/65%: AZ 0.65 VG 3 Gebäudelänge 60 Grundabstand 5 max. inkl. Mehrlängenzuschlag 12 Firsthöhe 6 Fassade länger als 15.0 m, Grundabstand um ¼ der Mehrlänge",
+   "hinweis": "Gebäudehöhe 10.5 m laut Kanton (in der PDF-Tabelle zeilengebrochen, hier nicht automatisch belegt)."
+  },
+  "W4/80%": {
+   "az": 0.8,
+   "vg": 4,
+   "dg": 2,
+   "laenge": 60,
+   "ga_k": 6,
+   "ga_max": 13,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_artikel": "Art. 19",
+   "firsthoehe": 7,
+   "artikel": "Art. 18, 19",
+   "seite": 12,
+   "wohnanteil_min": 0.8,
+   "beleg": "Tabelle Art. 18, Spalte W4/80%: AZ 0.8 VG 4 Gebäudelänge 60 Grundabstand 6 max. inkl. Mehrlängenzuschlag 13 Firsthöhe 7 Fassade länger als 15.0 m, Grundabstand um ¼ der Mehrlänge",
+   "hinweis": "Gebäudehöhe 13.5 m laut Kanton (in der PDF-Tabelle zeilengebrochen, hier nicht automatisch belegt)."
+  },
+  "WG2/45%": {
+   "az": 0.45,
+   "vg": 2,
+   "dg": 1,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_max": 10,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_artikel": "Art. 19",
+   "firsthoehe": 5,
+   "artikel": "Art. 18, 19",
+   "seite": 12,
+   "ug": 1,
+   "gh": 7.5,
+   "gewerbe": true,
+   "beleg": "Tabelle Art. 18, Spalte WG2/45%: AZ 0.45 VG 2 Gebäudelänge 40 Grundabstand 5 max. inkl. Mehrlängenzuschlag 10 Firsthöhe 5 Fassade länger als 15.0 m, Grundabstand um ¼ der Mehrlänge",
+   "hinweis": "Für dauernd gewerblich genutzte Erdgeschossteile und darunterliegende Untergeschosse Grenzabstand 3.5 m, kein Mehrlängenzuschlag (Art. 19, 20b)."
+  },
+  "WG3/65%": {
+   "az": 0.65,
+   "vg": 3,
+   "dg": 1,
+   "laenge": 60,
+   "ga_k": 5,
+   "ga_max": 11,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_artikel": "Art. 19",
+   "firsthoehe": 6,
+   "artikel": "Art. 18, 19",
+   "seite": 12,
+   "ug": 1,
+   "gewerbe": true,
+   "beleg": "Tabelle Art. 18, Spalte WG3/65%: AZ 0.65 VG 3 Gebäudelänge 60 Grundabstand 5 max. inkl. Mehrlängenzuschlag 11 Firsthöhe 6 Fassade länger als 15.0 m, Grundabstand um ¼ der Mehrlänge",
+   "hinweis": "Für dauernd gewerblich genutzte Erdgeschossteile und darunterliegende Untergeschosse Grenzabstand 3.5 m, kein Mehrlängenzuschlag (Art. 19, 20b). Gebäudehöhe 10.5 m laut Kanton (Tabelle zeilengebrochen)."
+  },
+  "WG4/80%": {
+   "az": 0.8,
+   "vg": 4,
+   "dg": 2,
+   "laenge": 60,
+   "ga_k": 6,
+   "ga_max": 12,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_artikel": "Art. 19",
+   "firsthoehe": 7,
+   "artikel": "Art. 18, 19",
+   "seite": 12,
+   "ug": 1,
+   "gewerbe": true,
+   "beleg": "Tabelle Art. 18, Spalte WG4/80%: AZ 0.8 VG 4 Gebäudelänge 60 Grundabstand 6 max. inkl. Mehrlängenzuschlag 12 Firsthöhe 7 Fassade länger als 15.0 m, Grundabstand um ¼ der Mehrlänge",
+   "hinweis": "Für dauernd gewerblich genutzte Erdgeschossteile und darunterliegende Untergeschosse Grenzabstand 3.5 m, kein Mehrlängenzuschlag (Art. 19, 20b). Gebäudehöhe 13.5 m laut Kanton (Tabelle zeilengebrochen)."
+  },
+  "Z4": {
+   "az": 1.0,
+   "vg": 4,
+   "dg": 1,
+   "ug": 1,
+   "gh": 17.5,
+   "wohnanteil_min": 0.3,
+   "artikel": "Art. 16, 17",
+   "seite": 10,
+   "hinweis": "Nur kantonalrechtliche Mindestabstände; geschlossene Bebauung bis Tiefe 20 m. AZ-Bonus Art. 17: 1.20 (EG-Nutzung Läden/Gastro), 1.10 (Wohnanteil ≥ 40 %), 1.30 (beides).",
+   "beleg": "Z5 Z4 Vollgeschosse, max. 5 4 Ausnützungsziffer, max. % 140 100 Wohnanteil, min. % 20 30 Gebäudehöhe, max. m 21.5 17.5"
+  },
+  "Z5": {
+   "az": 1.4,
+   "vg": 5,
+   "dg": 2,
+   "ug": 1,
+   "gh": 21.5,
+   "wohnanteil_min": 0.2,
+   "artikel": "Art. 16, 17",
+   "seite": 10,
+   "hinweis": "Nur kantonalrechtliche Mindestabstände; geschlossene Bebauung bis Tiefe 20 m. AZ-Bonus Art. 17: 1.60 (EG-Nutzung Läden/Gastro), 1.50 (Wohnanteil ≥ 35 %), 1.70 (beides).",
+   "beleg": "Z5 Z4 Vollgeschosse, max. 5 4 Ausnützungsziffer, max. % 140 100 Wohnanteil, min. % 20 30 Gebäudehöhe, max. m 21.5 17.5"
+  },
+  "K2": {
+   "vg": 2,
+   "dg": 2,
+   "gh": 7.5,
+   "laenge": 30,
+   "ga_k": 4,
+   "artikel": "Art. 6",
+   "seite": 7,
+   "hinweis": "Übrige Bauten (Neubauten); Gebäudebreite max. 14 m. Strassenabstand ohne Baulinien 4 m. Bauten Typ A/B (Kernzonenplan) unterliegen eigenen Regeln.",
+   "beleg": "Übrige Bauten K2 K3 Vollgeschosse, max. 2 3 Dachgeschosse, max. 2 2 Gebäudehöhe, max. m 7.5 10 Gebäudelänge, max. m 30 35 Gebäudebreite, max. m 14 14 Grenzabstand, min. m 4 5"
+  },
+  "K3": {
+   "vg": 3,
+   "dg": 2,
+   "gh": 10,
+   "laenge": 35,
+   "ga_k": 5,
+   "artikel": "Art. 6",
+   "seite": 7,
+   "hinweis": "Übrige Bauten (Neubauten); Gebäudebreite max. 14 m. Strassenabstand ohne Baulinien 6 m. Bauten Typ A/B (Kernzonenplan) unterliegen eigenen Regeln.",
+   "beleg": "Übrige Bauten K2 K3 Vollgeschosse, max. 2 3 Dachgeschosse, max. 2 2 Gebäudehöhe, max. m 7.5 10 Gebäudelänge, max. m 30 35 Gebäudebreite, max. m 14 14 Grenzabstand, min. m 4 5"
+  },
+  "QZ": {
+   "wohnanteil_min": 0.8,
+   "artikel": "Art. 15a–15d",
+   "seite": 10,
+   "hinweis": "Quartiererhaltungszone: bisheriges Volumen beibehalten, max. 15 % Vergrösserung; Neubauten nach Nutzungsmass der Nachbargebäude. Kein Rechenwert ableitbar.",
+   "beleg": "Der Wohnanteil beträgt min. 80 %"
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Zone W2/25 steht in der BO, hat aber keinen Code im kantonalen Datensatz – nicht erfasst.",
+  "Gebäudehöhen 10.5/13.5 m (W3/65, W4/80, WG3/65, WG4/80) in der PDF-Tabelle zeilengebrochen, nicht automatisch belegt; Kantonswerte stimmen mit der Lesart «10. 5» / «13. 5» überein.",
+  "Revision Knoten Schönenwerd (docid 7316, in Kraft 17.8.2017) betrifft nur eine Umzonung W3/65 → WG3/65, nicht die Grundmasse. Genehmigung 2010 (docid 2767) nicht gelesen (älter als BO-Stand 2014).",
+  "Kernzonen: Bauten Typ A/B (Kernzonenplan) nicht erfasst, nur Masse für übrige Bauten.",
+  "Mehrlängenzuschlag mit nachbarlicher Vereinbarung (§ 270 Abs. 3 PBG) hat eigene Formel (Art. 19) – nicht abgebildet.",
+  "W2/30 und W1/18: Dachgeschoss-/Untergeschoss-Regel (Fussnote ***: entweder/oder) vereinfacht."
+ ]
+}

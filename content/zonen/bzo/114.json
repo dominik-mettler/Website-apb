@@ -1,0 +1,142 @@
+{
+ "bfs": 114,
+ "name": "Fischenthal",
+ "modus": "ergaenzen",
+ "docid": 12395,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=12395",
+ "stand": "Bau- und Zonenordnung Fischenthal, Fassung 2010 (Stand 14.4.2010); altes Recht, keine IVHB. Revisionen 2016 (Gebiet Brand, Gebiet Rohr) in Kraft: im Text keine Änderung der Grundmasse gefunden.",
+ "artikel": "Art. 10",
+ "grosser_abstand": "gilt für die am meisten gegen Süden oder Südwesten gerichtete Hauptwohnseite (Art. 10 Abs. 2)",
+ "areal": "In der BZO nicht geregelt (Arealüberbauung nach PBG)",
+ "gewerbe_bonus": "Art. 14 Abs. 1: Grenzabstand für dauernd gewerblich genutzte Gebäudeteile im EG allseitig bis 3,5 m (WG-Zonen); kein BMZ/AZ-Bonus",
+ "laufend": "",
+ "zonen": {
+  "W2/25%": {
+   "az": 0.25,
+   "uez": 0.25,
+   "vg": 2,
+   "dg": 1,
+   "gh": 7.5,
+   "firsthoehe": 6,
+   "laenge": 28,
+   "ga_k": 4.5,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 10, 11",
+   "seite": 7,
+   "beleg": "W2 / 25% Ausnützungsziffer max. 25% Überbauungsziffer 25%* Vollgeschosse 2 Dachgeschoss 1 Gebäudehöhe 7,5m Firsthöhe 6m kleiner Grundabstand 4,5m grosser Grundabstand 9m Gebäudelänge 28 m",
+   "hinweis": "Gebäude haben ähnlich einem Einfamilienhaus in Erscheinung zu treten (Art. 12). Mehrlängenzuschlag: 1/4 der Mehrlänge bei Fassaden über 18 m, max. 5 m (Art. 11). Grosser Grundabstand gilt für die am meisten gegen Süden oder Südwesten gerichtete Hauptwohnseite, sonst kleiner (Art. 10 Abs. 2). Altes Recht (Gebäudehöhe, Ausnützungsziffer, Überbauungsziffer); nur Schrägdächer ab 20° (Art. 10 Abs. 3)."
+  },
+  "W2/35%": {
+   "az": 0.35,
+   "uez": 0.3,
+   "vg": 2,
+   "dg": 1,
+   "gh": 7.5,
+   "firsthoehe": 6,
+   "laenge": 32,
+   "ga_k": 5,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 10, 11",
+   "seite": 7,
+   "beleg": "W2 / 35% Ausnützungsziffer 35% Überbauungsziffer 30%* Vollgeschosse 2 Dachgeschoss 1 Gebäudehöhe 7,5m Firsthöhe 6m 5m 9m Gebäudelänge 32 m",
+   "hinweis": "Anrechenbares Untergeschoss gestattet (Art. 12bis, 13). Mehrlängenzuschlag: 1/4 der Mehrlänge bei Fassaden über 18 m, max. 5 m (Art. 11). Grosser Grundabstand gilt für die am meisten gegen Süden oder Südwesten gerichtete Hauptwohnseite, sonst kleiner (Art. 10 Abs. 2). Altes Recht (Gebäudehöhe, Ausnützungsziffer, Überbauungsziffer); nur Schrägdächer ab 20° (Art. 10 Abs. 3)."
+  },
+  "W3/50%": {
+   "az": 0.5,
+   "uez": 0.3,
+   "vg": 3,
+   "dg": 1,
+   "gh": 10.5,
+   "firsthoehe": 6,
+   "laenge": 40,
+   "ga_k": 6,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 10, 11",
+   "seite": 7,
+   "beleg": "W3 / 50% Ausnützungsziffer 50% Überbauungsziffer 30%* Vollgeschosse 3 Dachgeschoss 1 Gebäudehöhe 10,5m Firsthöhe 6m 6m 10 m Gebäudelänge 40 m",
+   "hinweis": "Anrechenbares Untergeschoss gestattet, nicht zu Wohnzwecken (Art. 13). Mehrlängenzuschlag: 1/4 der Mehrlänge bei Fassaden über 18 m, max. 5 m (Art. 11). Grosser Grundabstand gilt für die am meisten gegen Süden oder Südwesten gerichtete Hauptwohnseite, sonst kleiner (Art. 10 Abs. 2). Altes Recht (Gebäudehöhe, Ausnützungsziffer, Überbauungsziffer); nur Schrägdächer ab 20° (Art. 10 Abs. 3)."
+  },
+  "WG2/40%": {
+   "az": 0.4,
+   "uez": 0.35,
+   "vg": 2,
+   "dg": 1,
+   "gh": 7.8,
+   "firsthoehe": 6,
+   "laenge": 32,
+   "ga_k": 4.5,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "mlz_max": 5,
+   "gewerbe": true,
+   "artikel": "Art. 10, 11",
+   "seite": 7,
+   "beleg": "WG2 / 40% Ausnützungsziffer 40% Überbauungsziffer 35%* Vollgeschosse 2 Dachgeschoss 1 Gebäudehöhe 7,8m Firsthöhe 6m 4,5m 8m Gebäudelänge 32 m",
+   "hinweis": "Gewerbeerleichterung: Grenzabstand für dauernd gewerblich genutzte Gebäudeteile im EG bis 3,5 m (Art. 14). Mehrlängenzuschlag: 1/4 der Mehrlänge bei Fassaden über 18 m, max. 5 m (Art. 11). Grosser Grundabstand gilt für die am meisten gegen Süden oder Südwesten gerichtete Hauptwohnseite, sonst kleiner (Art. 10 Abs. 2). Altes Recht (Gebäudehöhe, Ausnützungsziffer, Überbauungsziffer); nur Schrägdächer ab 20° (Art. 10 Abs. 3)."
+  },
+  "WG3/50%": {
+   "az": 0.5,
+   "uez": 0.35,
+   "vg": 3,
+   "dg": 1,
+   "gh": 10.8,
+   "firsthoehe": 6,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "mlz_max": 5,
+   "gewerbe": true,
+   "artikel": "Art. 10, 11",
+   "seite": 7,
+   "beleg": "WG3 / 50% Ausnützungsziffer 50% Überbauungsziffer 35%* Vollgeschosse 3 Dachgeschoss 1 Gebäudehöhe 10,8m Firsthöhe 6m 5m 9m Gebäudelänge 40 m",
+   "hinweis": "Gewerbeerleichterung: Grenzabstand für dauernd gewerblich genutzte Gebäudeteile im EG bis 3,5 m (Art. 14). Mehrlängenzuschlag: 1/4 der Mehrlänge bei Fassaden über 18 m, max. 5 m (Art. 11). Grosser Grundabstand gilt für die am meisten gegen Süden oder Südwesten gerichtete Hauptwohnseite, sonst kleiner (Art. 10 Abs. 2). Altes Recht (Gebäudehöhe, Ausnützungsziffer, Überbauungsziffer); nur Schrägdächer ab 20° (Art. 10 Abs. 3)."
+  },
+  "K": {
+   "az": 0.5,
+   "uez": 0.3,
+   "vg": 2,
+   "dg": 2,
+   "gh": 7.5,
+   "firsthoehe": 6,
+   "laenge": 35,
+   "ga_k": 3.5,
+   "mlz": [
+    0.25,
+    14
+   ],
+   "mlz_max": 5.5,
+   "artikel": "Art. 4",
+   "seite": 4,
+   "beleg": "Ausnützungsziffer max. 50 % Überbauungsziffer max. 30 %* Vollgeschosse max. 2 Dachgeschosse max. 2 Gebäudehöhe max. 7,5 m Firsthöhe max. 6m Grundabstand min. 3,5 m Gebäudelänge max. 35 m Fassaden von mehr als 14 m Länge Viertel der Mehrlänge höchstens um 5,5 m",
+   "hinweis": "Nur Neubauten bzw. Ersatzbauten ohne Bindung (Art. 4 Abs. 3). Rot bezeichnete Bauten nur mit Beibehaltung von Lage, Fassade, Profil und Dach, grau bezeichnete wahlweise (Abs. 1/2). In speziell bezeichneten Gebieten bis 3 Vollgeschosse + 1 Dachgeschoss bei max. 9,5 m Gebäudehöhe (Abs. 4). Grundabstand einheitlich 3,5 m; Mehrlängenzuschlag 1/4 der Mehrlänge ab 14 m, max. 5,5 m. 1-geschossige Hauptbauten nicht gestattet. Detailpläne 1:1000 massgebend."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Revisionen 2016 (docid 5898 Rohr, 4022 Brand) nur per Stichwortsuche auf Grundmasse geprüft, nicht vollständig gelesen.",
+  "Kernzone: Sonderfall 3 VG/9.5 m in 'speziell bezeichneten Gebieten' nur im Hinweis; Gebietszuordnung nur über Zonenplan.",
+  "Mehrlängenzuschlag-Schwelle in W-Zonen 18 m (Art. 11), in Kernzone 14 m (Art. 4 Abs. 9)."
+ ]
+}

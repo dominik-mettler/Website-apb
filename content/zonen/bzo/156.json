@@ -1,0 +1,264 @@
+{
+ "bfs": 156,
+ "name": "Meilen",
+ "modus": "ergaenzen",
+ "docid": 5986,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=5986",
+ "stand": "Bau- und Zonenordnung Gemeinde Meilen, Stand 01.05.2025 (BZO 2020, in Kraft seit 21.9.2021; Art. 28 Abs. 1 lit. a, e, f und Abs. 2 gemäss GRB 15.3.2022 ab 1.4.2022; Art. 1B Mehrwertausgleich ab 2025); altes Recht (Baumassenziffer, Fassadenhöhe)",
+ "artikel": "Art. 28 (Wohnzonen), Art. 24 (Zentrum), Art. 7 (Kernzonen)",
+ "grosser_abstand": "Kernzonen/Zentrumszonen: grosser Grundabstand für eine rückwärtige Gebäudeseite bzw. die am meisten gegen Süden gerichtete längere Seite (Art. 10, 27); Wohnzonen: grosser Grundabstand auf den nach der südlichen Hälfte der Himmelsrichtungen gewandten Seiten (Art. 29)",
+ "areal": "Art. 40–43: zulässig in W 1.4, W 1.8, W 2.2, WG 2.2, W 2.4, WG 2.4, W 2.6, WG 2.8; Mindestareal 3000 m² (W 1.4, W 1.8) bzw. 5000 m² (übrige); BMZ +1/10; Fassadenhöhe +3.3 m (zugleich Gesamthöhe); Gebäudelänge +50 %. Sonderbauvorschriften Wohn-/Mischzonen Art. 66–69 (Gestaltungsplan ≥ 2000 m²): BMZ +1/10, Fassadenhöhe +3.3 m",
+ "gewerbe_bonus": "Art. 30 Abs. 2: BMZ +1/5 der Grundziffer für dauernd gewerblich genutzte Gebäudeteile (nicht kumulierbar mit Art. 68)",
+ "laufend": "Mehrere Verfahren im ÖREB (u. a. Teilrevision Nutzungsplanung, Festsetzung 15.6.2026, docid 17395; Umzonung Seehaldenweg, docid 17331) – nicht in Kraft, nicht übernommen. Mehrere Einträge im ÖREB sind offensichtliche Testdokumente (z. B. «E2E Probe Dokument», «33333») und wurden ignoriert.",
+ "zonen": {
+  "K 2": {
+   "vg": 2,
+   "dg": 2,
+   "ga_g": 7,
+   "ga_k": 3.5,
+   "fh": 7.5,
+   "fh_giebel": 14.5,
+   "artikel": "Art. 6, 7, 10",
+   "seite": [
+    8,
+    9
+   ],
+   "beleg": "Grundmasse: Vollgeschosszahl max. 3 2; Dachgeschosszahl bei Schrägdächern max. 2 2; Grosser Grundabstand min. 5m 7m; Kleiner Grundabstand min. 3.5 m 3.5 m; Fassadenhöhe (traufseitig gemessen) max. 10.5 m 7.5 m; Fassadenhöhe giebelseitig 17.5 m 14.5 m",
+   "hinweis": "Neubauten nur in den Gebieten, in denen die Neubauvorschriften gelten (Kernzonenplan); sonst Um-/Ersatzbau im bisherigen Volumen (Art. 5, 6). Gebäudelänge nicht beziffert (muss dem Kernzonencharakter entsprechen, Art. 7 Abs. 2)."
+  },
+  "K 3": {
+   "vg": 3,
+   "dg": 2,
+   "ga_g": 5,
+   "ga_k": 3.5,
+   "fh": 10.5,
+   "fh_giebel": 17.5,
+   "artikel": "Art. 6, 7, 10",
+   "seite": [
+    8,
+    9
+   ],
+   "beleg": "Grundmasse: Vollgeschosszahl max. 3 2; Dachgeschosszahl bei Schrägdächern max. 2 2; Grosser Grundabstand min. 5m 7m; Kleiner Grundabstand min. 3.5 m 3.5 m; Fassadenhöhe (traufseitig gemessen) max. 10.5 m 7.5 m; Fassadenhöhe giebelseitig 17.5 m 14.5 m",
+   "hinweis": "Neubauten nur in den Gebieten, in denen die Neubauvorschriften gelten (Kernzonenplan); sonst Um-/Ersatzbau im bisherigen Volumen (Art. 5, 6). Gebäudelänge nicht beziffert (muss dem Kernzonencharakter entsprechen, Art. 7 Abs. 2)."
+  },
+  "Z 3.2": {
+   "bmz": 3.2,
+   "ga_g": 7,
+   "ga_k": 3.5,
+   "fh": 11.4,
+   "attika": 1,
+   "artikel": "Art. 24, 27",
+   "seite": [
+    13,
+    14
+   ],
+   "beleg": "Z 3.2 Z 4.5; a) Baumassenziffer max. 3.2 4.5; b) Grosser Grundabstand für Obergeschosse min. 7m 7m; c) Kleiner Grundabstand min. 3.5 m 3.5 m; d) Fassadenhöhe max. 11.4 m 15.5 m; Attikageschossen Zuschlag Fassadenhöhe um max. 3.3 m, wobei dieses Mass zugleich als Gesamthöhe gilt",
+   "hinweis": "Gewerbeanteil mind. 20 % der Gesamtnutzfläche (Art. 25). Fassadenhöhe +1.0 m bei Geländern, +3.3 m bei Attika (Gesamthöhe), bei Schrägdach giebelseitig +7 m (Art. 24 Abs. 2). Gebäudelänge nicht beschränkt."
+  },
+  "Z 4.5": {
+   "bmz": 4.5,
+   "ga_g": 7,
+   "ga_k": 3.5,
+   "fh": 15.5,
+   "attika": 1,
+   "artikel": "Art. 24, 27",
+   "seite": [
+    13,
+    14
+   ],
+   "beleg": "Z 3.2 Z 4.5; a) Baumassenziffer max. 3.2 4.5; b) Grosser Grundabstand für Obergeschosse min. 7m 7m; c) Kleiner Grundabstand min. 3.5 m 3.5 m; d) Fassadenhöhe max. 11.4 m 15.5 m; Attikageschossen Zuschlag Fassadenhöhe um max. 3.3 m, wobei dieses Mass zugleich als Gesamthöhe gilt",
+   "hinweis": "Gewerbeanteil mind. 20 % der Gesamtnutzfläche (Art. 25). Fassadenhöhe +1.0 m bei Geländern, +3.3 m bei Attika (Gesamthöhe), bei Schrägdach giebelseitig +7 m (Art. 24 Abs. 2). Gebäudelänge nicht beschränkt. Alternativ Sonderbauvorschriften Art. 70 ff. (BMZ nicht beschränkt)."
+  },
+  "W 1.0": {
+   "bmz": 1.0,
+   "laenge": 20,
+   "ga_g": 10,
+   "ga_k": 5,
+   "fh": 7.5,
+   "attika": 1,
+   "artikel": "Art. 28, 29, 32, 76",
+   "seite": [
+    15,
+    16,
+    29
+   ],
+   "mlz": [
+    0.25,
+    20
+   ],
+   "mlz_max": 5,
+   "gfz_gruen": 0.4,
+   "beleg": "Baumassenziffer max. 1.0 1.4 1.8; Gesamtlänge max. 20 m 30 m 30 m; Grosser Grundabstand min. 10 m 7m 7m; Kleiner Grundabstand min. 5m 3.5 m 3.5 m; Fassadenhöhe generelles Mass max. 7.5 m 7.5 m 7.5 m; Wohnzonen mit Gewerbeanteil 8.1 m; W 2.2 2.4 2.6/2.8; Gesamtlänge 30 m 50 m; Fassadenhöhe 10.5 m 13.5 m; Gewerbeanteil 11.4 m 14.7 m; In den Wohnzonen W 1.0, W 1.4, W 1.8 und W 2.2 gilt eine Grünflächenziffer von mindestens 40 %; W 1.0 und W 1.4 Fassaden von mehr als 20 m Länge der Grundabstand um ¼ der Mehrlänge, jedoch höchstens um 5 m",
+   "hinweis": "Fassadenhöhe +1.0 m bei Geländern, +3.3 m bei Attika (zugleich Gesamthöhe), bei Schrägdach giebelseitig +5 m (Art. 28 Abs. 2). Uferbereich Zürichsee: zusätzliche Anforderungen Art. 47."
+  },
+  "W 1.4": {
+   "bmz": 1.4,
+   "laenge": 30,
+   "ga_g": 7,
+   "ga_k": 3.5,
+   "fh": 7.5,
+   "attika": 1,
+   "artikel": "Art. 28, 29, 32, 76",
+   "seite": [
+    15,
+    16,
+    29
+   ],
+   "mlz": [
+    0.25,
+    20
+   ],
+   "mlz_max": 5,
+   "gfz_gruen": 0.4,
+   "beleg": "Baumassenziffer max. 1.0 1.4 1.8; Gesamtlänge max. 20 m 30 m 30 m; Grosser Grundabstand min. 10 m 7m 7m; Kleiner Grundabstand min. 5m 3.5 m 3.5 m; Fassadenhöhe generelles Mass max. 7.5 m 7.5 m 7.5 m; Wohnzonen mit Gewerbeanteil 8.1 m; W 2.2 2.4 2.6/2.8; Gesamtlänge 30 m 50 m; Fassadenhöhe 10.5 m 13.5 m; Gewerbeanteil 11.4 m 14.7 m; In den Wohnzonen W 1.0, W 1.4, W 1.8 und W 2.2 gilt eine Grünflächenziffer von mindestens 40 %; W 1.0 und W 1.4 Fassaden von mehr als 20 m Länge der Grundabstand um ¼ der Mehrlänge, jedoch höchstens um 5 m",
+   "hinweis": "Fassadenhöhe +1.0 m bei Geländern, +3.3 m bei Attika (zugleich Gesamthöhe), bei Schrägdach giebelseitig +5 m (Art. 28 Abs. 2)."
+  },
+  "W 1.8": {
+   "bmz": 1.8,
+   "laenge": 30,
+   "ga_g": 7,
+   "ga_k": 3.5,
+   "fh": 7.5,
+   "attika": 1,
+   "artikel": "Art. 28, 29, 76",
+   "seite": [
+    15,
+    16,
+    29
+   ],
+   "gfz_gruen": 0.4,
+   "beleg": "Baumassenziffer max. 1.0 1.4 1.8; Gesamtlänge max. 20 m 30 m 30 m; Grosser Grundabstand min. 10 m 7m 7m; Kleiner Grundabstand min. 5m 3.5 m 3.5 m; Fassadenhöhe generelles Mass max. 7.5 m 7.5 m 7.5 m; Wohnzonen mit Gewerbeanteil 8.1 m; W 2.2 2.4 2.6/2.8; Gesamtlänge 30 m 50 m; Fassadenhöhe 10.5 m 13.5 m; Gewerbeanteil 11.4 m 14.7 m; In den Wohnzonen W 1.0, W 1.4, W 1.8 und W 2.2 gilt eine Grünflächenziffer von mindestens 40 %; W 1.0 und W 1.4 Fassaden von mehr als 20 m Länge der Grundabstand um ¼ der Mehrlänge, jedoch höchstens um 5 m",
+   "hinweis": "Fassadenhöhe +1.0 m bei Geländern, +3.3 m bei Attika (zugleich Gesamthöhe), bei Schrägdach giebelseitig +5 m (Art. 28 Abs. 2)."
+  },
+  "W 2.2": {
+   "bmz": 2.2,
+   "laenge": 30,
+   "ga_g": 7,
+   "ga_k": 3.5,
+   "fh": 10.5,
+   "attika": 1,
+   "artikel": "Art. 28, 29, 76",
+   "seite": [
+    15,
+    16,
+    29
+   ],
+   "gfz_gruen": 0.4,
+   "beleg": "Baumassenziffer max. 1.0 1.4 1.8; Gesamtlänge max. 20 m 30 m 30 m; Grosser Grundabstand min. 10 m 7m 7m; Kleiner Grundabstand min. 5m 3.5 m 3.5 m; Fassadenhöhe generelles Mass max. 7.5 m 7.5 m 7.5 m; Wohnzonen mit Gewerbeanteil 8.1 m; W 2.2 2.4 2.6/2.8; Gesamtlänge 30 m 50 m; Fassadenhöhe 10.5 m 13.5 m; Gewerbeanteil 11.4 m 14.7 m; In den Wohnzonen W 1.0, W 1.4, W 1.8 und W 2.2 gilt eine Grünflächenziffer von mindestens 40 %; W 1.0 und W 1.4 Fassaden von mehr als 20 m Länge der Grundabstand um ¼ der Mehrlänge, jedoch höchstens um 5 m",
+   "hinweis": "Fassadenhöhe +1.0 m bei Geländern, +3.3 m bei Attika (zugleich Gesamthöhe), bei Schrägdach giebelseitig +5 m (Art. 28 Abs. 2). In den bezeichneten Gebieten der W 2.2 Gesamtlänge 50 m (Art. 28 Abs. 1 **)."
+  },
+  "W 2.4": {
+   "bmz": 2.4,
+   "laenge": 30,
+   "ga_g": 7,
+   "ga_k": 3.5,
+   "fh": 10.5,
+   "attika": 1,
+   "artikel": "Art. 28, 29",
+   "seite": [
+    15,
+    16
+   ],
+   "beleg": "Baumassenziffer max. 1.0 1.4 1.8; Gesamtlänge max. 20 m 30 m 30 m; Grosser Grundabstand min. 10 m 7m 7m; Kleiner Grundabstand min. 5m 3.5 m 3.5 m; Fassadenhöhe generelles Mass max. 7.5 m 7.5 m 7.5 m; Wohnzonen mit Gewerbeanteil 8.1 m; W 2.2 2.4 2.6/2.8; Gesamtlänge 30 m 50 m; Fassadenhöhe 10.5 m 13.5 m; Gewerbeanteil 11.4 m 14.7 m; In den Wohnzonen W 1.0, W 1.4, W 1.8 und W 2.2 gilt eine Grünflächenziffer von mindestens 40 %; W 1.0 und W 1.4 Fassaden von mehr als 20 m Länge der Grundabstand um ¼ der Mehrlänge, jedoch höchstens um 5 m",
+   "hinweis": "Fassadenhöhe +1.0 m bei Geländern, +3.3 m bei Attika (zugleich Gesamthöhe), bei Schrägdach giebelseitig +5 m (Art. 28 Abs. 2)."
+  },
+  "W 2.6": {
+   "bmz": 2.6,
+   "laenge": 50,
+   "ga_g": 7,
+   "ga_k": 3.5,
+   "fh": 13.5,
+   "attika": 1,
+   "artikel": "Art. 28, 29",
+   "seite": [
+    15,
+    16
+   ],
+   "beleg": "Baumassenziffer max. 1.0 1.4 1.8; Gesamtlänge max. 20 m 30 m 30 m; Grosser Grundabstand min. 10 m 7m 7m; Kleiner Grundabstand min. 5m 3.5 m 3.5 m; Fassadenhöhe generelles Mass max. 7.5 m 7.5 m 7.5 m; Wohnzonen mit Gewerbeanteil 8.1 m; W 2.2 2.4 2.6/2.8; Gesamtlänge 30 m 50 m; Fassadenhöhe 10.5 m 13.5 m; Gewerbeanteil 11.4 m 14.7 m; In den Wohnzonen W 1.0, W 1.4, W 1.8 und W 2.2 gilt eine Grünflächenziffer von mindestens 40 %; W 1.0 und W 1.4 Fassaden von mehr als 20 m Länge der Grundabstand um ¼ der Mehrlänge, jedoch höchstens um 5 m",
+   "hinweis": "Fassadenhöhe +1.0 m bei Geländern, +3.3 m bei Attika (zugleich Gesamthöhe), bei Schrägdach giebelseitig +5 m (Art. 28 Abs. 2)."
+  },
+  "WG 1.4": {
+   "bmz": 1.4,
+   "laenge": 30,
+   "ga_g": 7,
+   "ga_k": 3.5,
+   "fh": 8.1,
+   "attika": 1,
+   "artikel": "Art. 28, 29, 30",
+   "seite": [
+    15,
+    16
+   ],
+   "gewerbe": true,
+   "beleg": "Baumassenziffer max. 1.0 1.4 1.8; Gesamtlänge max. 20 m 30 m 30 m; Grosser Grundabstand min. 10 m 7m 7m; Kleiner Grundabstand min. 5m 3.5 m 3.5 m; Fassadenhöhe generelles Mass max. 7.5 m 7.5 m 7.5 m; Wohnzonen mit Gewerbeanteil 8.1 m; W 2.2 2.4 2.6/2.8; Gesamtlänge 30 m 50 m; Fassadenhöhe 10.5 m 13.5 m; Gewerbeanteil 11.4 m 14.7 m; In den Wohnzonen W 1.0, W 1.4, W 1.8 und W 2.2 gilt eine Grünflächenziffer von mindestens 40 %; W 1.0 und W 1.4 Fassaden von mehr als 20 m Länge der Grundabstand um ¼ der Mehrlänge, jedoch höchstens um 5 m",
+   "hinweis": "Fassadenhöhe +1.0 m bei Geländern, +3.3 m bei Attika (zugleich Gesamthöhe), bei Schrägdach giebelseitig +5 m (Art. 28 Abs. 2). BMZ +1/5 für dauernd gewerblich genutzte Gebäudeteile (Art. 30 Abs. 2)."
+  },
+  "WG 2.2": {
+   "bmz": 2.2,
+   "laenge": 50,
+   "ga_g": 7,
+   "ga_k": 3.5,
+   "fh": 11.4,
+   "attika": 1,
+   "artikel": "Art. 28, 29, 30",
+   "seite": [
+    15,
+    16
+   ],
+   "gewerbe": true,
+   "beleg": "Baumassenziffer max. 1.0 1.4 1.8; Gesamtlänge max. 20 m 30 m 30 m; Grosser Grundabstand min. 10 m 7m 7m; Kleiner Grundabstand min. 5m 3.5 m 3.5 m; Fassadenhöhe generelles Mass max. 7.5 m 7.5 m 7.5 m; Wohnzonen mit Gewerbeanteil 8.1 m; W 2.2 2.4 2.6/2.8; Gesamtlänge 30 m 50 m; Fassadenhöhe 10.5 m 13.5 m; Gewerbeanteil 11.4 m 14.7 m; In den Wohnzonen W 1.0, W 1.4, W 1.8 und W 2.2 gilt eine Grünflächenziffer von mindestens 40 %; W 1.0 und W 1.4 Fassaden von mehr als 20 m Länge der Grundabstand um ¼ der Mehrlänge, jedoch höchstens um 5 m",
+   "hinweis": "Fassadenhöhe +1.0 m bei Geländern, +3.3 m bei Attika (zugleich Gesamthöhe), bei Schrägdach giebelseitig +5 m (Art. 28 Abs. 2). Im Gebiet «Im Schönacher» Fassadenhöhe 7.5 m. BMZ +1/5 für gewerblich genutzte Gebäudeteile (Art. 30 Abs. 2)."
+  },
+  "WG 2.4": {
+   "bmz": 2.4,
+   "laenge": 50,
+   "ga_g": 7,
+   "ga_k": 3.5,
+   "fh": 11.4,
+   "attika": 1,
+   "artikel": "Art. 28, 29, 30",
+   "seite": [
+    15,
+    16
+   ],
+   "gewerbe": true,
+   "beleg": "Baumassenziffer max. 1.0 1.4 1.8; Gesamtlänge max. 20 m 30 m 30 m; Grosser Grundabstand min. 10 m 7m 7m; Kleiner Grundabstand min. 5m 3.5 m 3.5 m; Fassadenhöhe generelles Mass max. 7.5 m 7.5 m 7.5 m; Wohnzonen mit Gewerbeanteil 8.1 m; W 2.2 2.4 2.6/2.8; Gesamtlänge 30 m 50 m; Fassadenhöhe 10.5 m 13.5 m; Gewerbeanteil 11.4 m 14.7 m; In den Wohnzonen W 1.0, W 1.4, W 1.8 und W 2.2 gilt eine Grünflächenziffer von mindestens 40 %; W 1.0 und W 1.4 Fassaden von mehr als 20 m Länge der Grundabstand um ¼ der Mehrlänge, jedoch höchstens um 5 m",
+   "hinweis": "Fassadenhöhe +1.0 m bei Geländern, +3.3 m bei Attika (zugleich Gesamthöhe), bei Schrägdach giebelseitig +5 m (Art. 28 Abs. 2). BMZ +1/5 für dauernd gewerblich genutzte Gebäudeteile (Art. 30 Abs. 2)."
+  },
+  "WG 2.8": {
+   "bmz": 2.8,
+   "laenge": 50,
+   "ga_g": 7,
+   "ga_k": 3.5,
+   "fh": 14.7,
+   "attika": 1,
+   "artikel": "Art. 28, 29, 30",
+   "seite": [
+    15,
+    16
+   ],
+   "gewerbe": true,
+   "beleg": "Baumassenziffer max. 1.0 1.4 1.8; Gesamtlänge max. 20 m 30 m 30 m; Grosser Grundabstand min. 10 m 7m 7m; Kleiner Grundabstand min. 5m 3.5 m 3.5 m; Fassadenhöhe generelles Mass max. 7.5 m 7.5 m 7.5 m; Wohnzonen mit Gewerbeanteil 8.1 m; W 2.2 2.4 2.6/2.8; Gesamtlänge 30 m 50 m; Fassadenhöhe 10.5 m 13.5 m; Gewerbeanteil 11.4 m 14.7 m; In den Wohnzonen W 1.0, W 1.4, W 1.8 und W 2.2 gilt eine Grünflächenziffer von mindestens 40 %; W 1.0 und W 1.4 Fassaden von mehr als 20 m Länge der Grundabstand um ¼ der Mehrlänge, jedoch höchstens um 5 m",
+   "hinweis": "Fassadenhöhe +1.0 m bei Geländern, +3.3 m bei Attika (zugleich Gesamthöhe), bei Schrägdach giebelseitig +5 m (Art. 28 Abs. 2). BMZ +1/5 für dauernd gewerblich genutzte Gebäudeteile (Art. 30 Abs. 2)."
+  },
+  "QEZ": {
+   "ga_k": 3.5,
+   "artikel": "Art. 17–19",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "Quartiererhaltungszonen «Am Tobelweg», «Auf der Hürnen» und «Bahnhofstrasse»; Es gilt ein minimaler Grenzabstand von 3.5 m.",
+   "hinweis": "Drei Quartiere mit je eigenen Regeln (Ergänzungspläne): bestehende Gebäude dürfen um- und ausgebaut werden; Ersatzneubauten nur im Rahmen der Quartierstruktur. «Bahnhofstrasse» max. 4 Vollgeschosse. Keine Baumassenziffer – Potenzial nur mit Einzelprüfung beurteilbar."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "KW (Kernzone Weiler): keine Neubauten zulässig (Art. 6 Abs. 2), keine Grundmasse – nicht erfasst.",
+  "K 2/K 3: Gebäudelänge nicht beziffert; Neubau nur in den im Kernzonenplan bezeichneten Gebieten.",
+  "QEZ: nur Grenzabstand 3.5 m erfasst; Masse stehen in den Ergänzungsplänen (Pläne, nicht im BZO-Text).",
+  "Mehrlängenzuschlag nur W 1.0 und W 1.4 (Art. 32); für WG 1.4 und übrige Zonen nicht geregelt, daher nicht erfasst.",
+  "Attika: 3.3 m Zuschlag zur Fassadenhöhe gilt «zugleich als Gesamthöhe» – Gesamthöhe nicht als Zahl erfasst.",
+  "Wohnzonen: Grünflächenziffer 40 % nur für W 1.0–W 2.2 (Art. 76); WG-Zonen nicht genannt."
+ ]
+}

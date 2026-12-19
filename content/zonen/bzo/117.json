@@ -1,0 +1,155 @@
+{
+ "bfs": 117,
+ "name": "Hinwil",
+ "modus": "ergaenzen",
+ "docid": 6441,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=6441",
+ "stand": "BZO Hinwil, festgesetzt 16.6.2021 (Paket 1), 16.3.2022 (Paket 2), 21.9.2022 (Paket 3); Genehmigung 15.7.2022, 30.1.2023, 6.2.2024; konsolidierter Stand 6.9.2024 (in Kraft). IVHB-Begriffe (Fassadenhöhe, Baumassenziffer).",
+ "artikel": "Ziff. 6.1",
+ "grosser_abstand": "gilt für die am meisten gegen Süden gerichtete Hauptfassade (Ziff. 6.2); in Z-Zonen allseitig 5.0 m",
+ "areal": "Ziff. 10.1: Arealüberbauung in Z, allen W und IG; BMZ-Zuschlag (m³/m²): Z/3.5 +0.4 ab 4000 m²; Z/5.0 +0.5 ab 6000 m²; W/1.6, W/1.8 +0.2 ab 4000 m²; W/2.0 +0.3 ab 4000 m²; W/2.6, WG/2.6 +0.3 (4000–8000 m²) bzw. +0.5 (über 8000 m²), gewerblich +0.7 über 8000 m²; Gebäudelänge in W/1.6, W/1.8 zonengemäss, sonst unbeschränkt; W/2.6, WG/2.6 ab 8000 m² Fassadenhöhe 13.5 m; Minergie-ECO Pflicht (Ziff. 10.1.3)",
+ "gewerbe_bonus": "Ziff. 6.7: WG/2.6 für dauernd gewerblich genutzte Gebäudeteile BMZ 3.2, Grenzabstand 3.5 m (eingeschossig bis 5.0 m Höhe), Mehrlängenzuschlag entfällt",
+ "laufend": "Teilrevision BZO Windkraftanlagen: Nichtgenehmigung 28.1.2025 (docid 16347/16366) – ohne Bedeutung für Grundmasse.",
+ "zonen": {
+  "W/1.6": {
+   "bmz": 1.6,
+   "fh": 7.5,
+   "laenge": 22,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "mlz_max": 5,
+   "artikel": "Ziff. 6.1–6.3",
+   "seite": 35,
+   "beleg": "W/1.6 Baumassenziffer Hauptgebäude 1.6 Fassadenhöhe 7.5 m Kleiner Grundabstand 4.0 m Grosser Grundabstand 8.0 m Gebäudelänge 22.0 m",
+   "hinweis": "Grosser Grundabstand gilt für die am meisten gegen Süden gerichtete Hauptfassade (Ziff. 6.2). Mehrlängenzuschlag: 1/4 der Mehrlänge bei Fassaden über 18 m, max. 5 m, zum kleinen Grundabstand (Ziff. 6.3.1). Klein- und Anbauten zusätzlich BMZ 0.2. Fassadenhöhe: giebelseitig plus Dachhöhe bei 45°, max. 7.0 m; bei Attikageschoss auf fassadenbündigen Seiten plus max. 3.3 m (Flachdach); Brüstung nicht zurückversetzt +1.0 m (Ziff. 6.1.3)."
+  },
+  "W/1.8": {
+   "bmz": 1.8,
+   "fh": 7.5,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "mlz_max": 5,
+   "artikel": "Ziff. 6.1–6.3",
+   "seite": 35,
+   "beleg": "1.8 7.5 m 4.0 m 8.0 m 30.0 m",
+   "hinweis": "Grosser Grundabstand gilt für die am meisten gegen Süden gerichtete Hauptfassade (Ziff. 6.2). Mehrlängenzuschlag: 1/4 der Mehrlänge bei Fassaden über 18 m, max. 5 m, zum kleinen Grundabstand (Ziff. 6.3.1). Klein- und Anbauten zusätzlich BMZ 0.2. Fassadenhöhe: giebelseitig plus Dachhöhe bei 45°, max. 7.0 m; bei Attikageschoss auf fassadenbündigen Seiten plus max. 3.3 m (Flachdach); Brüstung nicht zurückversetzt +1.0 m (Ziff. 6.1.3)."
+  },
+  "W/2.0": {
+   "bmz": 2.0,
+   "fh": 7.5,
+   "laenge": 35,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "mlz_max": 5,
+   "artikel": "Ziff. 6.1–6.3",
+   "seite": 35,
+   "beleg": "2.0 7.5 m 5.0 m 10.0 m 35.0 m",
+   "hinweis": "Grosser Grundabstand gilt für die am meisten gegen Süden gerichtete Hauptfassade (Ziff. 6.2). Mehrlängenzuschlag: 1/4 der Mehrlänge bei Fassaden über 18 m, max. 5 m, zum kleinen Grundabstand (Ziff. 6.3.1). Klein- und Anbauten zusätzlich BMZ 0.2. Fassadenhöhe: giebelseitig plus Dachhöhe bei 45°, max. 7.0 m; bei Attikageschoss auf fassadenbündigen Seiten plus max. 3.3 m (Flachdach); Brüstung nicht zurückversetzt +1.0 m (Ziff. 6.1.3)."
+  },
+  "W/2.6": {
+   "bmz": 2.6,
+   "fh": 10.5,
+   "laenge": 50,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "mlz_max": 5,
+   "artikel": "Ziff. 6.1–6.3",
+   "seite": 35,
+   "beleg": "2.6 10.5 m 5.0 m 10.0 m 50.0 m",
+   "hinweis": "In Arealüberbauung ab 8000 m² Fassadenhöhe bis 13.5 m (Ziff. 10.1.7). Grosser Grundabstand gilt für die am meisten gegen Süden gerichtete Hauptfassade (Ziff. 6.2). Mehrlängenzuschlag: 1/4 der Mehrlänge bei Fassaden über 18 m, max. 5 m, zum kleinen Grundabstand (Ziff. 6.3.1). Klein- und Anbauten zusätzlich BMZ 0.2. Fassadenhöhe: giebelseitig plus Dachhöhe bei 45°, max. 7.0 m; bei Attikageschoss auf fassadenbündigen Seiten plus max. 3.3 m (Flachdach); Brüstung nicht zurückversetzt +1.0 m (Ziff. 6.1.3)."
+  },
+  "WG/2.6": {
+   "bmz": 2.6,
+   "fh": 10.5,
+   "laenge": 50,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "mlz_max": 5,
+   "gewerbe": true,
+   "artikel": "Ziff. 6.1–6.3",
+   "seite": [
+    35,
+    37
+   ],
+   "beleg": "WG/2.6 2.6 10.5 m 5.0 m 10.0 m 50.0 m",
+   "hinweis": "Gewerbeerleichterung für dauernd gewerblich genutzte Gebäudeteile: BMZ 3.2, Grenzabstand 3.5 m bei eingeschossigen Teilen bis 5.0 m Höhe, kein Mehrlängenzuschlag (Ziff. 6.7). In Arealüberbauung ab 8000 m² Fassadenhöhe bis 13.5 m (Ziff. 10.1.7). Grosser Grundabstand gilt für die am meisten gegen Süden gerichtete Hauptfassade (Ziff. 6.2). Mehrlängenzuschlag: 1/4 der Mehrlänge bei Fassaden über 18 m, max. 5 m, zum kleinen Grundabstand (Ziff. 6.3.1). Klein- und Anbauten zusätzlich BMZ 0.2. Fassadenhöhe: giebelseitig plus Dachhöhe bei 45°, max. 7.0 m; bei Attikageschoss auf fassadenbündigen Seiten plus max. 3.3 m (Flachdach); Brüstung nicht zurückversetzt +1.0 m (Ziff. 6.1.3)."
+  },
+  "K2": {
+   "vg": 2,
+   "dg": 1,
+   "fh": 7.5,
+   "laenge": 30,
+   "ga_k": 4,
+   "artikel": "Ziff. 3.1.2",
+   "seite": 23,
+   "beleg": "K2 K3 Vollgeschosse (max.) 2 3 Dachgeschosse (max.) 1 2 Allseitiger Grundabstand 4.0 m 5.0 m Gebäudelänge 30.0 m 50.0 m Fassadenhöhe 7.5 m 9.0 m",
+   "hinweis": "Nur Neubauten, die kein bestehendes Hauptgebäude ersetzen; bei Umbau/Ersatz sind Stellung und kubische Gestaltung zu erhalten (Ziff. 3.1.1). Allseitiger Grundabstand 4.0 m. Giebelseitig Fassadenhöhe plus Dachhöhe bei 45°, max. 6.0 m. Klein- und Anbauten: Grenzabstand 2.5 m (Ziff. 2.5.1)."
+  },
+  "K3": {
+   "vg": 3,
+   "dg": 2,
+   "fh": 9.0,
+   "laenge": 50,
+   "ga_k": 5,
+   "artikel": "Ziff. 3.1.2",
+   "seite": 23,
+   "beleg": "K2 K3 Vollgeschosse (max.) 2 3 Dachgeschosse (max.) 1 2 Allseitiger Grundabstand 4.0 m 5.0 m Gebäudelänge 30.0 m 50.0 m Fassadenhöhe 7.5 m 9.0 m",
+   "hinweis": "Nur Neubauten, die kein bestehendes Hauptgebäude ersetzen (Ziff. 3.1.1). Allseitiger Grundabstand 5.0 m. Giebelseitig Fassadenhöhe plus Dachhöhe bei 45°, max. 7.0 m."
+  },
+  "Q": {
+   "artikel": "Ziff. 5.1",
+   "seite": 33,
+   "beleg": "In der Quartiererhaltungszone Wihalden darf bei Neubauten und Veränderungen an bestehenden mehrgeschossigen Bauten das Ausmass des bestehenden, oberirdischen Gebäudevolumens nicht überschritten werden.",
+   "hinweis": "Quartiererhaltungszone «Wihalden»: keine Ziffern; bestehendes oberirdisches Gebäudevolumen darf nicht überschritten werden (Ziff. 5.1.1), geringfügige Vergrösserungen für Aussenisolation, Dachsanierung, Lift zulässig (5.1.3). Grenzabstände und Höhen: kantonales Recht."
+  },
+  "Z/3.5": {
+   "bmz": 3.5,
+   "fh": 13.5,
+   "ga_k": 5,
+   "laenge": 40,
+   "artikel": "Ziff. 4.1",
+   "seite": 31,
+   "beleg": "Z/3.5 Z/5.0 Baumassenziffer 3.5 m3/m2 5.0 m3/m2 Fassadenhöhe 13.5 m 17.5 m Allseitiger Grundabstand 5.0 m 5.0 m Gebäudelänge Erdgeschoss unbeschränkt Obergeschoss 40.0 m 50.0 m",
+   "hinweis": " Allseitiger Grundabstand 5.0 m. Gebäudelänge im Erdgeschoss unbeschränkt, in Obergeschossen max. 40 m. Fassadenhöhe: giebelseitig plus Dachhöhe bei 45°, max. 7.0 m; Attikageschoss +3.3 m (Flachdach)."
+  },
+  "Z/5.0": {
+   "bmz": 5.0,
+   "fh": 17.5,
+   "ga_k": 5,
+   "laenge": 50,
+   "artikel": "Ziff. 4.1",
+   "seite": 31,
+   "beleg": "Z/3.5 Z/5.0 Baumassenziffer 3.5 m3/m2 5.0 m3/m2 Fassadenhöhe 13.5 m 17.5 m Allseitiger Grundabstand 5.0 m 5.0 m Gebäudelänge Erdgeschoss unbeschränkt Obergeschoss 40.0 m 50.0 m",
+   "hinweis": " Allseitiger Grundabstand 5.0 m. Gebäudelänge im Erdgeschoss unbeschränkt, in Obergeschossen max. 50 m. Fassadenhöhe: giebelseitig plus Dachhöhe bei 45°, max. 7.0 m; Attikageschoss +3.3 m (Flachdach). Hochhäuser bis 40 m im markierten Bereich Fadwis (Ziff. 4.2)."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Q (Wihalden): keine Ziffern in der BZO, nur Volumenbegrenzung auf den Bestand; Grenzabstand/Höhe nicht erfasst.",
+  "K2/K3: allseitiger Grundabstand als ga_k erfasst (kein grosser/kleiner Unterschied).",
+  "Z/3.5, Z/5.0: Gebäudelänge Obergeschoss 40/50 m erfasst, Erdgeschoss unbeschränkt nur im Hinweis.",
+  "Kernzone Girenbad: besondere Regeln für rot bezeichnete Bauten (Ziff. 3.2a) nicht erfasst.",
+  "Gestaltungsplanpflicht-Gebiete (Ziff. 10.4/10.5) können abweichende Masse verlangen – nicht erfasst."
+ ]
+}

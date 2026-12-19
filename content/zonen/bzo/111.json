@@ -1,0 +1,171 @@
+{
+ "bfs": 111,
+ "name": "Bäretswil",
+ "modus": "ergaenzen",
+ "docid": 12294,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=12294",
+ "stand": "Bau- und Zonenordnung der Gemeinde Bäretswil, Stand 8.7.2022 (in Kraft, Teilrevision Nutzungsplanung in Kraft 11.5.2022); Ausnützungsziffer, Fassadenhöhe (altes Recht, keine IVHB)",
+ "artikel": "Art. 15–17, 21",
+ "grosser_abstand": "gilt für die am meisten gegen Süden oder Westen gerichtete Hauptfassade (Art. 16 Abs. 2)",
+ "areal": "Art. 27–28: Arealüberbauung in K1A, K1B, K2B, K3B, W2/35, W2/45, W3/55, WG2, WG3, G; Mindestfläche 2500 m² (K1A, K1B, K2B, W2/35), 3000 m² (K3B, W2/45, WG2), 4000 m² (W3/55, WG3, G); AZ +1/10; max. Gebäudelänge 35 m (K1A/K1B/K2B/W2/35), 40 m (K3B/W2/45/WG2), 48 m (W3/55/WG3); Vollgeschosse nur in W2/45 und WG2 +1 (Fassadenhöhe +3.0 m)",
+ "gewerbe_bonus": "Art. 21 Abs. 3: Ausnützung +1/5 der Grundziffer bei dauernd gewerblich genutzter Mehrfläche (WG2, WG3)",
+ "laufend": "",
+ "zonen": {
+  "K2": {
+   "az": 0.8,
+   "vg": 3,
+   "dg": 2,
+   "fh": 8.1,
+   "laenge": 32,
+   "ga_k": 3.5,
+   "artikel": "Art. 15",
+   "seite": 8,
+   "beleg": "K1B und K2B Bäretswil: Vollgeschosse bei Schrägdach max. 3 / Dachgeschosse max. 2 / Gesamtlänge max. 32 m / Fassadenhöhe bei Schrägdach max. 8.1 m / Ausnützungsziffer max. 80% / Grundabstände min. 3.5 m",
+   "hinweis": "Kernzone K2B. Drittes Vollgeschoss nur als anrechenbares Untergeschoss oder unter Wegfall eines Dachgeschosses; dann Fassadenhöhe max. 10.5 m. Kein Mehrlängenzuschlag in der Kernzone geregelt."
+  },
+  "K3": {
+   "az": 0.8,
+   "vg": 3,
+   "dg": 2,
+   "fh": 8.1,
+   "fh_flach": 13.5,
+   "laenge": 35,
+   "ga_k": 3.5,
+   "artikel": "Art. 15",
+   "seite": 8,
+   "beleg": "K3B Bäretswil: Vollgeschosse bei Schrägdach max. 3 / Vollgeschosse bei Flachdach max. 4 / Dachgeschosse max. 2 / Attikageschosse max. 0 / Gesamtlänge max. 35 m / Fassadenhöhe bei Schrägdach 8.1 m / bei Flachdach 13.5 m / Ausnützungsziffer 80% / 3.5 m",
+   "hinweis": "Kernzone K3B. Schrägdach 3 Vollgeschosse, Flachdach 4 Vollgeschosse (dann AZ 100 %, kein Attikageschoss); drittes Vollgeschoss bei Schrägdach nur als anrechenbares UG oder unter Wegfall eines Dachgeschosses (Fassadenhöhe dann 10.5 m)."
+  },
+  "K1": {
+   "dg": 2,
+   "ga_k": 3.5,
+   "artikel": "Art. 15",
+   "seite": 8,
+   "beleg": "K1B und K2B / K1A Adetswil: Dachgeschosse bei Schrägdach max. 2 / Grundabstände min. 3.5 m",
+   "hinweis": "Kernzone K1 umfasst K1B (Bäretswil: 3 VG, 32 m, AZ 80 %) und K1A (Adetswil: 2 VG, 28 m, AZ 60 %, Fassadenhöhe 7.5 m, Art. 15). Im Werkzeug nicht unterscheidbar; deshalb nur gemeinsame Werte."
+  },
+  "W2/25": {
+   "mlz": [
+    0.2,
+    15
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 16, 17",
+   "seite": 9,
+   "az": 0.25,
+   "vg": 2,
+   "dg": 1,
+   "fh": 7,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 10,
+   "beleg": "Vollgeschosszahl max. 2 / Dachgeschosse 1 / Ausnützungsziffer 25% / kleiner Grundabstand 5 m / grosser Grundabstand 10 m / Gebäudelänge 25 m / Fassadenhöhe (traufseitig) 7 m; Art. 17: mehr als 15 m Gesamtlänge ... Fünftel der Mehrlänge ... höchstens um 5 m",
+   "hinweis": "Das zweite Vollgeschoss nur als sichtbares anrechenbares Untergeschoss. Gebäudebreite max. 12.5 m. Fassadenhöhe traufseitig; giebelseitig bis +7 m (45° Dachneigung), bei Attikageschoss +3.3 m auf fassadenbündigen Seiten (Art. 16). Grosser Grundabstand: am meisten gegen Süden oder Westen gerichtete Hauptfassade."
+  },
+  "W2/35": {
+   "mlz": [
+    0.2,
+    15
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 16, 17",
+   "seite": 9,
+   "az": 0.35,
+   "vg": 2,
+   "dg": 2,
+   "fh": 7.5,
+   "laenge": 30,
+   "ga_k": 4.5,
+   "ga_g": 9,
+   "beleg": "Vollgeschosszahl 2 / Dachgeschosse 2 / Ausnützungsziffer 35% / 4.5 m / 9 m / Gebäudelänge 30 m / Fassadenhöhe (traufseitig) 7.5 m; Art. 17: 15 m Gesamtlänge ... Fünftel ... 5 m",
+   "hinweis": "Gebäudebreite max. 14 m. Fassadenhöhe traufseitig; giebelseitig bis +7 m (45° Dachneigung), bei Attikageschoss +3.3 m auf fassadenbündigen Seiten (Art. 16). Grosser Grundabstand: am meisten gegen Süden oder Westen gerichtete Hauptfassade."
+  },
+  "W2/45": {
+   "mlz": [
+    0.2,
+    15
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 16, 17",
+   "seite": 9,
+   "az": 0.45,
+   "vg": 2,
+   "dg": 2,
+   "fh": 7.8,
+   "laenge": 36,
+   "ga_k": 5,
+   "ga_g": 10,
+   "beleg": "Vollgeschosszahl 2 / Dachgeschosse 2 / Ausnützungsziffer 45% / 5 m / 10 m / Gebäudelänge 36 m / Fassadenhöhe (traufseitig) 7.8 m; Art. 17: 15 m Gesamtlänge ... Fünftel ... 5 m",
+   "hinweis": "Gebäudebreite max. 14 m. Fassadenhöhe traufseitig; giebelseitig bis +7 m (45° Dachneigung), bei Attikageschoss +3.3 m auf fassadenbündigen Seiten (Art. 16). Grosser Grundabstand: am meisten gegen Süden oder Westen gerichtete Hauptfassade."
+  },
+  "W3/55": {
+   "mlz": [
+    0.2,
+    15
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 16, 17",
+   "seite": 9,
+   "az": 0.55,
+   "vg": 3,
+   "dg": 2,
+   "fh": 11,
+   "laenge": 40,
+   "ga_k": 6,
+   "ga_g": 12,
+   "beleg": "Vollgeschosszahl 3 / Dachgeschosse 2 / Ausnützungsziffer 55% / 6 m / 12 m / Gebäudelänge 40 m / Fassadenhöhe (traufseitig) 11 m; Art. 17: 15 m Gesamtlänge ... Fünftel ... 5 m",
+   "hinweis": "Gebäudebreite max. 14 m. Fassadenhöhe traufseitig; giebelseitig bis +7 m (45° Dachneigung), bei Attikageschoss +3.3 m auf fassadenbündigen Seiten (Art. 16). Grosser Grundabstand: am meisten gegen Süden oder Westen gerichtete Hauptfassade."
+  },
+  "WG2/45": {
+   "mlz": [
+    0.2,
+    15
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 16, 17, 21",
+   "seite": [
+    9,
+    10
+   ],
+   "az": 0.45,
+   "vg": 2,
+   "dg": 2,
+   "fh": 8.1,
+   "laenge": 30,
+   "ga_k": 4.5,
+   "ga_g": 9,
+   "gewerbe": true,
+   "beleg": "Vollgeschosszahl 2 / Dachgeschosse 2 / Ausnützungsziffer 45% / 4.5 m / 9 m / Gebäudelänge 30 m / für Gebäude mit gewerblicher Nutzung 40 m / Fassadenhöhe 8.1 m; Art. 17: 15 m ... Fünftel ... 5 m; Art. 21: Fünftel der Grundziffer",
+   "hinweis": "Gebäudelänge 40 m bei gewerblicher Nutzung. Gewerbe-Erdgeschoss: Grenzabstand bis 3.5 m (Art. 21.2). AZ + 1/5 bei dauernd gewerblicher Mehrfläche (Art. 21.3). Gebäudebreite max. 14 m. Fassadenhöhe traufseitig; giebelseitig bis +7 m (45° Dachneigung), bei Attikageschoss +3.3 m auf fassadenbündigen Seiten (Art. 16). Grosser Grundabstand: am meisten gegen Süden oder Westen gerichtete Hauptfassade."
+  },
+  "WG3/50": {
+   "mlz": [
+    0.2,
+    15
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 16, 17, 21",
+   "seite": [
+    9,
+    10
+   ],
+   "az": 0.5,
+   "vg": 3,
+   "dg": 2,
+   "fh": 11.4,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 10,
+   "gewerbe": true,
+   "beleg": "Vollgeschosszahl 3 / Dachgeschosse 2 / Ausnützungsziffer 50% / 5 m / 10 m / Gebäudelänge 30 m / für Gebäude mit gewerblicher Nutzung 48 m / Fassadenhöhe 11.4 m; Art. 17: 15 m ... Fünftel ... 5 m; Art. 21: Fünftel der Grundziffer",
+   "hinweis": "Gebäudelänge 48 m bei gewerblicher Nutzung. Gewerbe-Erdgeschoss: Grenzabstand bis 3.5 m (Art. 21.2). AZ + 1/5 bei dauernd gewerblicher Mehrfläche (Art. 21.3). Gebäudebreite max. 14 m. Fassadenhöhe traufseitig; giebelseitig bis +7 m (45° Dachneigung), bei Attikageschoss +3.3 m auf fassadenbündigen Seiten (Art. 16). Grosser Grundabstand: am meisten gegen Süden oder Westen gerichtete Hauptfassade."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "K1: Kernzone K1A (Adetswil) und K1B (Bäretswil) haben verschiedene Masse, im ÖREB gleicher Code K1; nur gemeinsame Werte erfasst",
+  "Kernzonen K2/K3: Zuordnung ÖREB-Code K2 = K2B, K3 = K3B angenommen (Zonenbezeichnung im BZO K1A/K1B/K2B/K3B)",
+  "Gesamtlängen der Kernzonen (laenge) als Gesamtlänge gemäss Art. 15 erfasst",
+  "Geschlossene Überbauung / Gebäudebreite / Fassadenhöhe giebelseitig und Attika nur im Hinweis, nicht als Zahlenfeld"
+ ]
+}

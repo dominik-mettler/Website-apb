@@ -1,0 +1,292 @@
+{
+ "bfs": 197,
+ "name": "Schwerzenbach",
+ "modus": "ersetzen",
+ "docid": 14888,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=14888",
+ "stand": "Teilrevision BZO (IVHB, neue Zonen W3L/WG5/Z6/Z7), festgesetzt 30.11.2025, genehmigt Baudirektion 20.3.2026 (BDV 0054/26); synoptische BZO «Stand Genehmigung», rechte Spalte; teilweise in Kraft gesetzt (Publikation 28.8.2026); IVHB-Begriffe (Fassadenhöhe, Baumassenziffer)",
+ "artikel": "Art. 15",
+ "grosser_abstand": "Der grosse Grundabstand gilt für die am meisten gegen Süden gerichtete längere Fassade, der kleine für die übrigen Seiten (Art. 27)",
+ "areal": "Art. 24-26: Arealüberbauung in W1D, W2, W3, WG3, W4, WG4 (nicht W1L); Mindestfläche 3'000 m² (W1D, W2) bzw. 4'000 m² (W3, WG3, W4); Vollgeschosszahl frei, in 2-/3-geschossigen Zonen ab 6'000 m² Fassadenhöhe +3.0 m",
+ "gewerbe_bonus": "Art. 19: BMZ +1/10 (WG3) bzw. +1/5 (WG4) für dauernd betrieblich genutzte Gebäudeteile",
+ "laufend": "Kant. Nutzungszonen / Stat. WaG (docid 17631), öffentliche Auflage 13.2.–14.4.2026 (Vorprüfung); keine Wirkung auf Grundmasse",
+ "zonen": {
+  "KA": {
+   "az": 0.35,
+   "vg": 2,
+   "dg": 2,
+   "fh": 7.5,
+   "firsthoehe": 7,
+   "laenge": 24,
+   "ga_k": 4.5,
+   "ga_g": 10,
+   "mlz": [
+    0.2,
+    18
+   ],
+   "mlz_max": 6,
+   "hinweis": "Kernzone: zusätzlich Kernzonenplan (Baubereiche, rot bezeichnete Gebäude) und Gestaltungsvorschriften Art. 8 ff. beachten; kein anrechenbares Untergeschoss; Gebäudebreite max. 14 m.",
+   "artikel": "Art. 7 Abs. 2-6",
+   "seite": [
+    12,
+    13,
+    25
+   ],
+   "beleg": "KA ... 35% ... 2 Vollgeschosse und 2 Dachgeschosse ... 24 m ... 14 m ... 7.5 m ... Firsthöhe 7 m ... 4.5 m ... 10 m … Art. 28: 1/5 (W4/WG4 1/6) der Mehrlänge, höchstens 6 m, Fassaden mehr als 18 m"
+  },
+  "KB": {
+   "az": 0.7,
+   "vg": 2,
+   "dg": 2,
+   "fh": 7.5,
+   "firsthoehe": 7,
+   "laenge": 24,
+   "ga_k": 4.5,
+   "ga_g": 10,
+   "mlz": [
+    0.2,
+    18
+   ],
+   "mlz_max": 6,
+   "hinweis": "Kernzone: mindestens 50 % der Geschossfläche gewerblich; Kernzonenplan und Art. 8 ff. beachten; kein anrechenbares Untergeschoss; Gebäudebreite max. 14 m.",
+   "artikel": "Art. 7 Abs. 2-6",
+   "seite": [
+    12,
+    13,
+    25
+   ],
+   "beleg": "KB ... 70% ... davon mindestens 50% für gewerbliche Nutzung ... 24 m ... 7.5 m ... 4.5 m ... 10 m … Art. 28: 1/5 (W4/WG4 1/6) der Mehrlänge, höchstens 6 m, Fassaden mehr als 18 m"
+  },
+  "Q1": {
+   "hinweis": "Atriumsiedlung Halden: Umbau im bestehenden Volumen, je Haus oberirdische Vergrösserung max. 25 %; keine Ziffernwerte.",
+   "artikel": "Art. 14",
+   "seite": 16,
+   "beleg": "Die bestehenden Bauvolumen dürfen um-, aus- und wieder-aufgebaut werden ... 25%"
+  },
+  "W1L": {
+   "bmz": 1.1,
+   "vg": 2,
+   "dg": 1,
+   "laenge": 20,
+   "fh": 7.5,
+   "ga_g": 10,
+   "ga_k": 4.5,
+   "firsthoehe": 5.0,
+   "mlz": [
+    0.2,
+    18
+   ],
+   "mlz_max": 6,
+   "attika": 1,
+   "hinweis": "Südlich der Greifenseestrasse zusätzlich Überbauungsziffer max. 15 % (Hauptgebäude) bzw. 5 % (Kleinbauten), dort kein Kleinbautenzuschlag (Fussnoten 3 und 4).",
+   "artikel": "Art. 15",
+   "seite": [
+    16,
+    25,
+    73
+   ],
+   "beleg": "W1L ... 1.1 ... 2 ... 1 ... 20 m ... 7.5 m ... 5.0 m ... 10 m ... 4.5 m … (S. 73 Planungsbericht: «Basis = BMZ 1.1 m3/m2») … Art. 28: 1/5 (W4/WG4 1/6) der Mehrlänge, höchstens 6 m, Fassaden mehr als 18 m"
+  },
+  "W1D": {
+   "bmz": 1.5,
+   "vg": 2,
+   "dg": 1,
+   "laenge": 20,
+   "fh": 7.5,
+   "ga_g": 10,
+   "ga_k": 4.5,
+   "ug": 1,
+   "firsthoehe": 5.0,
+   "mlz": [
+    0.2,
+    18
+   ],
+   "mlz_max": 6,
+   "attika": 1,
+   "hinweis": "UG: in Hanglagen zusätzlich ein natürlich anfallendes anrechenbares Untergeschoss (Art. 32).",
+   "artikel": "Art. 15",
+   "seite": [
+    16,
+    25
+   ],
+   "beleg": "W1D ... 1.5 ... 2 ... 1 ... 1 ... 20 m ... 7.5 m ... 5.0 m ... 10 m ... 4.5 m … Art. 28: 1/5 (W4/WG4 1/6) der Mehrlänge, höchstens 6 m, Fassaden mehr als 18 m"
+  },
+  "W2": {
+   "bmz": 1.8,
+   "vg": 2,
+   "dg": 1,
+   "laenge": 24,
+   "fh": 7.5,
+   "ga_g": 10,
+   "ga_k": 4.5,
+   "ug": 1,
+   "firsthoehe": 6.0,
+   "mlz": [
+    0.2,
+    18
+   ],
+   "mlz_max": 6,
+   "attika": 1,
+   "hinweis": "UG: in Hanglagen zusätzlich ein natürlich anfallendes anrechenbares Untergeschoss (Art. 32).",
+   "artikel": "Art. 15",
+   "seite": [
+    16,
+    25
+   ],
+   "beleg": "W2 ... 1.8 ... 2 ... 1 ... 24 m ... 7.5 m ... 6.0 m ... 10 m ... 4.5 m … Art. 28: 1/5 (W4/WG4 1/6) der Mehrlänge, höchstens 6 m, Fassaden mehr als 18 m"
+  },
+  "W3L": {
+   "bmz": 1.8,
+   "vg": 3,
+   "dg": 0,
+   "laenge": 40,
+   "fh": 10.5,
+   "ga_g": 12,
+   "ga_k": 4.5,
+   "gfz_gruen": 0.5,
+   "hinweis": "Neue Zone (Teilrevision 2026), kein Dach-/Attikageschoss. Mehrlängenzuschlag (Art. 28) für W3L nicht genannt; Grünflächenziffer 50 %.",
+   "artikel": "Art. 15",
+   "seite": 16,
+   "beleg": "W3L ... 1.8 ... 50% ... 3 ... 0 ... 0 ... 40 m ... 10.5 m ... 12 m ... 4.5 m"
+  },
+  "W3": {
+   "bmz": 2.5,
+   "vg": 3,
+   "dg": 1,
+   "laenge": 40,
+   "fh": 10.5,
+   "ga_g": 12,
+   "ga_k": 4.5,
+   "ug": 1,
+   "firsthoehe": 6.0,
+   "mlz": [
+    0.2,
+    18
+   ],
+   "mlz_max": 6,
+   "attika": 1,
+   "hinweis": "UG: in Hanglagen zusätzlich ein natürlich anfallendes anrechenbares Untergeschoss (Art. 32). Quartierschwerpunkt Versorgung (Art. 16bis): bei Erdgeschoss für Versorgung Fassadenhöhe +3.0 m und BMZ +0.7 m³/m².",
+   "artikel": "Art. 15",
+   "seite": [
+    17,
+    25
+   ],
+   "beleg": "W3 ... 2.5 ... 3 ... 1 ... 40 m ... 10.5 m ... 6.0 m ... 12 m ... 4.5 m … Art. 28: 1/5 (W4/WG4 1/6) der Mehrlänge, höchstens 6 m, Fassaden mehr als 18 m"
+  },
+  "W4": {
+   "bmz": 3.1,
+   "vg": 4,
+   "dg": 1,
+   "laenge": 50,
+   "fh": 13.5,
+   "ga_g": 14,
+   "ga_k": 4.5,
+   "firsthoehe": 6.0,
+   "mlz": [
+    0.1667,
+    18
+   ],
+   "mlz_max": 6,
+   "attika": 1,
+   "artikel": "Art. 15",
+   "seite": [
+    17,
+    25
+   ],
+   "beleg": "W4 ... 3.1 ... 4 ... 1 ... 0 ... 50 m ... 13.5 m ... 6.0 m ... 14 m ... 4.5 m … Art. 28: 1/5 (W4/WG4 1/6) der Mehrlänge, höchstens 6 m, Fassaden mehr als 18 m"
+  },
+  "WG3": {
+   "bmz": 2.5,
+   "vg": 3,
+   "dg": 1,
+   "laenge": 40,
+   "fh": 10.5,
+   "ga_g": 10,
+   "ga_k": 5,
+   "ug": 1,
+   "firsthoehe": 6.0,
+   "mlz": [
+    0.2,
+    18
+   ],
+   "mlz_max": 6,
+   "attika": 1,
+   "gewerbe": true,
+   "hinweis": "UG: in Hanglagen zusätzlich ein natürlich anfallendes anrechenbares Untergeschoss (Art. 32). Gewerbebonus: BMZ +1/10 für dauernd betrieblich genutzte Gebäudeteile (Art. 19).",
+   "artikel": "Art. 17",
+   "seite": [
+    18,
+    25
+   ],
+   "beleg": "WG3 ... 2.5 ... 3 ... 1 ... 40 m ... 10.5 m ... 6.0 m ... 10 m ... 5 m … Art. 28: 1/5 (W4/WG4 1/6) der Mehrlänge, höchstens 6 m, Fassaden mehr als 18 m"
+  },
+  "WG4": {
+   "bmz": 3.1,
+   "vg": 4,
+   "dg": 1,
+   "laenge": 50,
+   "fh": 13.5,
+   "ga_g": 10,
+   "ga_k": 5,
+   "ug": 1,
+   "firsthoehe": 6.0,
+   "mlz": [
+    0.1667,
+    18
+   ],
+   "mlz_max": 6,
+   "attika": 1,
+   "gewerbe": true,
+   "hinweis": "UG: in Hanglagen zusätzlich ein natürlich anfallendes anrechenbares Untergeschoss (Art. 32). Gewerbebonus: BMZ +1/5 für dauernd betrieblich genutzte Gebäudeteile (Art. 19).",
+   "artikel": "Art. 17",
+   "seite": [
+    18,
+    25
+   ],
+   "beleg": "WG4 ... 3.1 ... 4 ... 1 ... 50 m ... 13.5 m ... 6.0 m ... 10 m ... 5 m … Art. 28: 1/5 (W4/WG4 1/6) der Mehrlänge, höchstens 6 m, Fassaden mehr als 18 m"
+  },
+  "WG5": {
+   "bmz": 3.7,
+   "vg": 5,
+   "dg": 0,
+   "fh": 17.5,
+   "gfz_gruen": 0.4,
+   "gewerbe": true,
+   "hinweis": "Neue Zone (Teilrevision 2026). Gebäudelänge frei, Grundabstände nicht in der Tabelle (kantonale Mindestabstände prüfen). Gewerbeanteil min. 10 %, max. 20 %; 20 % preisgünstiger Wohnraum. Zuschlag oberirdische Parkierung +0.6 m³/m². Im bezeichneten Gebiet gleisseitig 50 m: 7 Vollgeschosse, Fassadenhöhe 25 m (Art. 17 Abs. 2).",
+   "artikel": "Art. 17",
+   "seite": 18,
+   "beleg": "WG5 ... 3.7 ... 0.6 ... 40% ... 5 ... 0 ... 0 ... frei ... 17.5 m ... 10% ... 20%"
+  },
+  "Z6": {
+   "bmz": 5.0,
+   "vg": 6,
+   "dg": 0,
+   "fh": 21.5,
+   "gfz_gruen": 0.2,
+   "wohnanteil_min": 0.25,
+   "hinweis": "Neue Zone (Teilrevision 2026), Gebäudelänge frei. Gewerbeanteil min. 20 %, Wohnanteil min. 25 % (Gesamtnutzfläche). Gestaltungsplanpflicht im Gebiet Bahnhof Süd.",
+   "artikel": "Art. 19bis",
+   "seite": 19,
+   "beleg": "Z6 ... 5 ... 20 % ... 6 ... 0 ... 21.5 m ... 20% ... 25%"
+  },
+  "Z7": {
+   "bmz": 6.0,
+   "vg": 7,
+   "dg": 0,
+   "fh": 25.0,
+   "gfz_gruen": 0.2,
+   "wohnanteil_min": 0.25,
+   "hinweis": "Neue Zone (Teilrevision 2026), Gebäudelänge frei. Gewerbeanteil min. 25 %, Wohnanteil min. 25 %. Für Kat.-Nrn. 1544 und 1860 ist die Zonenänderung wegen Rekurs NICHT in Kraft (dort weiterhin bisherige Zone).",
+   "artikel": "Art. 19bis",
+   "seite": 19,
+   "beleg": "Z7 ... 6 ... 20 % ... 7 ... 0 ... 25 m ... 25% ... 25%"
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Teilrevision nur teilweise in Kraft: Grundstücke Kat.-Nrn. 1544 und 1860 (Rekurs) ausgenommen, dort gelten Zonen- und Vorschriftenstand davor (Z7-Umzonung nicht in Kraft)",
+  "Mehrlängenzuschlag Art. 28 nennt W3L, WG5, Z6, Z7 nicht (nur Wohnzonen ohne Gestaltungsplanpflicht und WG3/WG4); dort nicht erfasst",
+  "Zuschlag Kleinbauten (0.3 m³/m²) nicht als Feld erfasst; W1L südlich Greifenseestrasse Sonderregel (Fussnoten)",
+  "Kernzone: Baubereiche/Abweichungen laut Kernzonenplan; Q1 ohne Ziffernwerte"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "bfs": 112,
+ "name": "Bubikon",
+ "modus": "ergaenzen",
+ "docid": 4794,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=4794",
+ "stand": "Bauordnung Gemeinde Bubikon, Stand 16.10.2013 (docid 4794) – KEINE Werte erfasst, siehe unsicher",
+ "artikel": "",
+ "grosser_abstand": "",
+ "areal": "",
+ "gewerbe_bonus": "",
+ "laufend": "Teilrevision BZO mit IVHB-Begriffen: Genehmigung durch Baudirektion 10.9.2026 (docid 17006; BZO vom 6.11.2025, rev. 2.7.2026), Rekurs-/Inkraftsetzungsstand nicht geprüft; ÖREB-Kantonsdaten zeigen noch altes Recht. Teilrevision Mehrwertausgleich genehmigt 30.9.2025 (docid 17005, betrifft keine Grundmasse); Egli-Haus öff. Auflage 2026 (docid 17798); Windkraft Festsetzung 2025 (docid 16904).",
+ "zonen": {},
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Keine Zone erfasst: das PDF der BZO (docid 4794, 71 S.) hat eine Schrift ohne Textzuordnung; pdftotext liefert unlesbare Zeichen, Zahlen sind weder maschinell auslesbar noch mit zonen_belege_pruefen.py belegbar. Nur per OCR bzw. Sichtprüfung der Seiten möglich.",
+  "Rechtsstand unklar: genehmigte IVHB-Revision vom 10.9.2026 (docid 17006) ersetzt die Grundmasse (Art. 35d ff., Grünflächenziffer, Dachgestaltung). Sobald in Kraft, ist der alte Text 4794 für Bubikon überholt; dann sollte docid 17006 (144 S., Text lesbar) statt 4794 erfasst werden, nachdem die Inkraftsetzung bestätigt ist und die ÖREB-Zonendaten nachgeführt sind.",
+  "Kantonsdaten (AZ/VG/DG/GH) für K, W1, W2, W3, WG3, WK, Z liegen vor; Gebäudelänge, Grundabstände, Mehrlängenzuschlag fehlen."
+ ]
+}

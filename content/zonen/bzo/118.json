@@ -1,0 +1,276 @@
+{
+ "bfs": 118,
+ "name": "Rüti (ZH)",
+ "modus": "ergaenzen",
+ "docid": 6381,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=6381",
+ "stand": "Bau- und Zonenordnung Rüti (Suter • von Känel • Wild AG), Stand 01.09.2024 (in Kraft); altes Recht (Gebäudehöhe/Firsthöhe, nicht IVHB)",
+ "artikel": "Art. 16–38",
+ "grosser_abstand": "gilt für die stärker gegen Süden gerichtete Gebäudelängsseite (Art. 32/38)",
+ "areal": "",
+ "gewerbe_bonus": "",
+ "laufend": "Teilrevision Nutzungsplanung (docid 17039), Festsetzung 16.3.2026: noch nicht in Kraft, nicht übernommen. Revision Mehrwertausgleich (docid 14484, in Kraft 20.7.2022) betrifft keine Grundmasse.",
+ "zonen": {
+  "K I": {
+   "vg": 3,
+   "dg": 2,
+   "gh": 9.5,
+   "firsthoehe": 7.0,
+   "laenge": 45,
+   "ga_k": 3.5,
+   "mlz": [
+    0.333,
+    20
+   ],
+   "mlz_max": 6,
+   "gfz_gruen": 0.1,
+   "artikel": "Art. 16",
+   "seite": 11,
+   "beleg": "Vollgeschosse max. 3 Dachgeschosse max. 2 Gebäudehöhe max. 9.5 m Firsthöhe max. 7.0 m Grundabstand zur Grenze mind. 3.5 m 1/3 der Mehrlänge, höchstens 6.0 m Zuschlagsfreie Fassadenlänge 20.0 m Gebäudelänge max. 45.0 m",
+   "hinweis": "Freiflächenziffer mind. 10 %. Gebäudetiefe bzw. -breite max. 16.0 m."
+  },
+  "K II a": {
+   "vg": 3,
+   "dg": 2,
+   "gh": 9.5,
+   "firsthoehe": 7.0,
+   "laenge": 45,
+   "ga_k": 3.5,
+   "mlz": [
+    0.333,
+    20
+   ],
+   "mlz_max": 6,
+   "gfz_gruen": 0.2,
+   "artikel": "Art. 20",
+   "seite": 12,
+   "beleg": "Vollgeschosse max. 3 Dachgeschosse max. 2 Gebäudehöhe max. 9.5 m Firsthöhe max. 7.0 m Grundabstand zur Grenze mind. 3.5 m 1/3 der Mehrlänge, höchstens 6.0 m Zuschlagsfreie Fassadenlänge 20.0 m Gebäudelänge max. 45.0 m",
+   "hinweis": "Freiflächenziffer mind. 20 %. Gebäudetiefe max. 16.0 m. In den Gebieten Weinberg und Schlossberg: Gebäudelänge max. 25.0 m, Gebäudetiefe max. 14.0 m."
+  },
+  "K II b": {
+   "vg": 2,
+   "dg": 2,
+   "gh": 8.1,
+   "firsthoehe": 5.5,
+   "laenge": 16,
+   "ga_k": 5,
+   "mlz": [
+    0.333,
+    16
+   ],
+   "mlz_max": 6,
+   "gfz_gruen": 0.5,
+   "artikel": "Art. 20",
+   "seite": 12,
+   "beleg": "Vollgeschosse max. 2 Dachgeschosse max. 2 Gebäudehöhe max. 8.1 m Firsthöhe max. 5.5 m Grundabstand zur Grenze mind. 5.0 m 1/3 der Mehrlänge, höchstens 6.0 m Zuschlagsfreie Fassadenlänge 16.0 m Gebäudelänge max. 16.0 m",
+   "hinweis": "Freiflächenziffer mind. 50 %. Gebäudetiefe max. 12.0 m."
+  },
+  "K III": {
+   "vg": 2,
+   "dg": 2,
+   "gh": 7.0,
+   "firsthoehe": 7.0,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "mlz": [
+    0.333,
+    20
+   ],
+   "gfz_gruen": 0.2,
+   "artikel": "Art. 24",
+   "seite": 13,
+   "beleg": "Vollgeschosse max. 2 Dachgeschosse max. 2 Gebäudehöhe max. 7.0 m Firsthöhe max. 7.0 m Grundabstand zur Grenze mind. 3.5 m Mehrlängenzuschlag 1/3 der Mehrlänge Zuschlagsfreie Fassadenlänge 20.0 m Gebäudelänge max. 30.0 m",
+   "hinweis": "Freiflächenziffer mind. 20 %. Mehrlängenzuschlag ohne Höchstmass."
+  },
+  "Z": {
+   "az": 1.0,
+   "vg": 4,
+   "dg": 2,
+   "gh": 15.5,
+   "firsthoehe": 7.0,
+   "laenge": 50,
+   "ga_k": 5,
+   "mlz": [
+    0.333,
+    20
+   ],
+   "mlz_max": 6,
+   "gfz_gruen": 0.15,
+   "attika": 1,
+   "artikel": "Art. 28",
+   "seite": 15,
+   "beleg": "Ausnützungsziffer max. 100 % Freiflächenziffer mind. 15 % Vollgeschosse max. 4 Dachgeschosse max. 2 Gebäudehöhe max. 15.5 m Firsthöhe max. 7.0 m Grundabstand mind. 5.0 m Zuschlagsfreie Fassadenlänge 20.0 m 1/3 der Mehrlänge, höchstens 6.0 m Gebäudelänge max. 50.0 m",
+   "hinweis": "Attika fassadenbündig erlaubt, wenn Gebäudehöhe inkl. Attika eingehalten (Art. 29 Abs. 2)."
+  },
+  "W1": {
+   "az": 0.2,
+   "vg": 1,
+   "dg": 1,
+   "gh": 4.5,
+   "firsthoehe": 5.5,
+   "laenge": 25,
+   "ga_k": 6,
+   "ga_g": 10,
+   "mlz": [
+    0.333,
+    16
+   ],
+   "mlz_max": 6,
+   "attika": 1,
+   "artikel": "Art. 32",
+   "seite": 17,
+   "beleg": "Ausnützungsziffer max. 20 % 35 % 30 % 40 % 60 % 80 % Vollgeschosse 1 2 2 2 3 4 Dachgeschosse 1 - 2 2 2 2 Gebäudehöhe 4.5 m 6.5 m 7.5 m 7.5 m 10.5 m 13.5 m Firsthöhe 5.5 m 2.5 m 5.5 m 5.5 m 7.0 m 7.0 m kleiner Grundabstand 6.0 m 6.0 m 5.0 m 5.0 m 6.0 m 6.0 m grosser Grundabstand 10.0 m 10.0 m 8.0 m 8.0 m 10.0 m 12.0 m Gebäudelänge max. 25.0 m 25.0 m 25.0 m 35.0 m 50.0 m 50.0 m",
+   "hinweis": "Werte für W1 mit Schrägdach. W1 mit Flachdach: AZ 35 %, 2 Vollgeschosse, kein Dachgeschoss, Gebäudehöhe 6.5 m (gleiche Abstände, Länge 25.0 m). Grosser Grundabstand für die stärker gegen Süden gerichtete Längsseite. Zuschlagsfreie Fassadenlänge 16 m. Attika bei Flachdach fassadenbündig zulässig (Art. 33 Abs. 2)."
+  },
+  "W2a": {
+   "az": 0.3,
+   "vg": 2,
+   "dg": 2,
+   "gh": 7.5,
+   "firsthoehe": 5.5,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 8,
+   "mlz": [
+    0.333,
+    16
+   ],
+   "mlz_max": 6,
+   "attika": 1,
+   "artikel": "Art. 32",
+   "seite": 17,
+   "beleg": "Ausnützungsziffer max. 20 % 35 % 30 % 40 % 60 % 80 % Vollgeschosse 1 2 2 2 3 4 Dachgeschosse 1 - 2 2 2 2 Gebäudehöhe 4.5 m 6.5 m 7.5 m 7.5 m 10.5 m 13.5 m Firsthöhe 5.5 m 2.5 m 5.5 m 5.5 m 7.0 m 7.0 m kleiner Grundabstand 6.0 m 6.0 m 5.0 m 5.0 m 6.0 m 6.0 m grosser Grundabstand 10.0 m 10.0 m 8.0 m 8.0 m 10.0 m 12.0 m Gebäudelänge max. 25.0 m 25.0 m 25.0 m 35.0 m 50.0 m 50.0 m",
+   "hinweis": "Grosser Grundabstand für die stärker gegen Süden gerichtete Längsseite. Zuschlagsfreie Fassadenlänge 16 m. Attika bei Flachdach fassadenbündig zulässig (Art. 33 Abs. 2)."
+  },
+  "W2b": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 2,
+   "gh": 7.5,
+   "firsthoehe": 5.5,
+   "laenge": 35,
+   "ga_k": 5,
+   "ga_g": 8,
+   "mlz": [
+    0.333,
+    16
+   ],
+   "mlz_max": 6,
+   "attika": 1,
+   "artikel": "Art. 32",
+   "seite": 17,
+   "beleg": "Ausnützungsziffer max. 20 % 35 % 30 % 40 % 60 % 80 % Vollgeschosse 1 2 2 2 3 4 Dachgeschosse 1 - 2 2 2 2 Gebäudehöhe 4.5 m 6.5 m 7.5 m 7.5 m 10.5 m 13.5 m Firsthöhe 5.5 m 2.5 m 5.5 m 5.5 m 7.0 m 7.0 m kleiner Grundabstand 6.0 m 6.0 m 5.0 m 5.0 m 6.0 m 6.0 m grosser Grundabstand 10.0 m 10.0 m 8.0 m 8.0 m 10.0 m 12.0 m Gebäudelänge max. 25.0 m 25.0 m 25.0 m 35.0 m 50.0 m 50.0 m",
+   "hinweis": "Grosser Grundabstand für die stärker gegen Süden gerichtete Längsseite. Zuschlagsfreie Fassadenlänge 16 m. Attika bei Flachdach fassadenbündig zulässig (Art. 33 Abs. 2)."
+  },
+  "W3": {
+   "az": 0.6,
+   "vg": 3,
+   "dg": 2,
+   "gh": 10.5,
+   "firsthoehe": 7.0,
+   "laenge": 50,
+   "ga_k": 6,
+   "ga_g": 10,
+   "mlz": [
+    0.333,
+    16
+   ],
+   "mlz_max": 6,
+   "attika": 1,
+   "artikel": "Art. 32",
+   "seite": 17,
+   "beleg": "Ausnützungsziffer max. 20 % 35 % 30 % 40 % 60 % 80 % Vollgeschosse 1 2 2 2 3 4 Dachgeschosse 1 - 2 2 2 2 Gebäudehöhe 4.5 m 6.5 m 7.5 m 7.5 m 10.5 m 13.5 m Firsthöhe 5.5 m 2.5 m 5.5 m 5.5 m 7.0 m 7.0 m kleiner Grundabstand 6.0 m 6.0 m 5.0 m 5.0 m 6.0 m 6.0 m grosser Grundabstand 10.0 m 10.0 m 8.0 m 8.0 m 10.0 m 12.0 m Gebäudelänge max. 25.0 m 25.0 m 25.0 m 35.0 m 50.0 m 50.0 m",
+   "hinweis": "Grosser Grundabstand für die stärker gegen Süden gerichtete Längsseite. Zuschlagsfreie Fassadenlänge 16 m. Attika bei Flachdach fassadenbündig zulässig (Art. 33 Abs. 2)."
+  },
+  "W4": {
+   "az": 0.8,
+   "vg": 4,
+   "dg": 2,
+   "gh": 13.5,
+   "firsthoehe": 7.0,
+   "laenge": 50,
+   "ga_k": 6,
+   "ga_g": 12,
+   "mlz": [
+    0.333,
+    16
+   ],
+   "mlz_max": 6,
+   "attika": 1,
+   "artikel": "Art. 32",
+   "seite": 17,
+   "beleg": "Ausnützungsziffer max. 20 % 35 % 30 % 40 % 60 % 80 % Vollgeschosse 1 2 2 2 3 4 Dachgeschosse 1 - 2 2 2 2 Gebäudehöhe 4.5 m 6.5 m 7.5 m 7.5 m 10.5 m 13.5 m Firsthöhe 5.5 m 2.5 m 5.5 m 5.5 m 7.0 m 7.0 m kleiner Grundabstand 6.0 m 6.0 m 5.0 m 5.0 m 6.0 m 6.0 m grosser Grundabstand 10.0 m 10.0 m 8.0 m 8.0 m 10.0 m 12.0 m Gebäudelänge max. 25.0 m 25.0 m 25.0 m 35.0 m 50.0 m 50.0 m",
+   "hinweis": "Grosser Grundabstand für die stärker gegen Süden gerichtete Längsseite. Zuschlagsfreie Fassadenlänge 16 m. Attika bei Flachdach fassadenbündig zulässig (Art. 33 Abs. 2)."
+  },
+  "WG2": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 2,
+   "gh": 8.0,
+   "firsthoehe": 5.5,
+   "laenge": 35,
+   "ga_k": 5,
+   "ga_g": 8,
+   "mlz": [
+    0.333,
+    20
+   ],
+   "mlz_max": 6,
+   "attika": 1,
+   "gewerbe": true,
+   "artikel": "Art. 38",
+   "seite": 19,
+   "beleg": "Ausnützungsziffer max. 40 % 60 % 80 % Vollgeschosse 2 3 4 Dachgeschosse 2 2 2 Gebäudehöhe 8.0 m 11.5 m 14.5 m Firsthöhe 5.5 m 7.0 m 7.0 m kleiner Grundabstand 5.0 m 6.0 m 6.0 m grosser Grundabstand 8.0 m 10.0 m 12.0 m Zuschlagsfreie Fassadenlänge In allen Zonen 20 m 1/3 der Mehrlänge, höchstens 6.0 m Gebäudelänge max. 35.0 m 50.0 m 50.0 m",
+   "hinweis": "Grosser Grundabstand für die stärker gegen Süden gerichtete Längsseite. Zuschlagsfreie Fassadenlänge 20 m. Attika bei Flachdach fassadenbündig zulässig (Art. 39 Abs. 2)."
+  },
+  "WG3": {
+   "az": 0.6,
+   "vg": 3,
+   "dg": 2,
+   "gh": 11.5,
+   "firsthoehe": 7.0,
+   "laenge": 50,
+   "ga_k": 6,
+   "ga_g": 10,
+   "mlz": [
+    0.333,
+    20
+   ],
+   "mlz_max": 6,
+   "attika": 1,
+   "gewerbe": true,
+   "artikel": "Art. 38",
+   "seite": 19,
+   "beleg": "Ausnützungsziffer max. 40 % 60 % 80 % Vollgeschosse 2 3 4 Dachgeschosse 2 2 2 Gebäudehöhe 8.0 m 11.5 m 14.5 m Firsthöhe 5.5 m 7.0 m 7.0 m kleiner Grundabstand 5.0 m 6.0 m 6.0 m grosser Grundabstand 8.0 m 10.0 m 12.0 m Zuschlagsfreie Fassadenlänge In allen Zonen 20 m 1/3 der Mehrlänge, höchstens 6.0 m Gebäudelänge max. 35.0 m 50.0 m 50.0 m",
+   "hinweis": "Grosser Grundabstand für die stärker gegen Süden gerichtete Längsseite. Zuschlagsfreie Fassadenlänge 20 m. Attika bei Flachdach fassadenbündig zulässig (Art. 39 Abs. 2)."
+  },
+  "WG4": {
+   "az": 0.8,
+   "vg": 4,
+   "dg": 2,
+   "gh": 14.5,
+   "firsthoehe": 7.0,
+   "laenge": 50,
+   "ga_k": 6,
+   "ga_g": 12,
+   "mlz": [
+    0.333,
+    20
+   ],
+   "mlz_max": 6,
+   "attika": 1,
+   "gewerbe": true,
+   "artikel": "Art. 38",
+   "seite": 19,
+   "beleg": "Ausnützungsziffer max. 40 % 60 % 80 % Vollgeschosse 2 3 4 Dachgeschosse 2 2 2 Gebäudehöhe 8.0 m 11.5 m 14.5 m Firsthöhe 5.5 m 7.0 m 7.0 m kleiner Grundabstand 5.0 m 6.0 m 6.0 m grosser Grundabstand 8.0 m 10.0 m 12.0 m Zuschlagsfreie Fassadenlänge In allen Zonen 20 m 1/3 der Mehrlänge, höchstens 6.0 m Gebäudelänge max. 35.0 m 50.0 m 50.0 m",
+   "hinweis": "Grosser Grundabstand für die stärker gegen Süden gerichtete Längsseite. Zuschlagsfreie Fassadenlänge 20 m. Attika bei Flachdach fassadenbündig zulässig (Art. 39 Abs. 2)."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Areal-/Gewerbeboni nicht erfasst (Artikel nicht geprüft).",
+  "Kernzonen: Grenzabstand nur Grundabstand aus Grundmasstabelle; Weinberg/Schlossberg-Sonderwerte K II a nur im Hinweis.",
+  "Mehrlängenzuschlag 1/3 als 0.333 erfasst.",
+  "Kantonsdaten: Zone W1 mit Flachdach nicht separat erfasst."
+ ]
+}

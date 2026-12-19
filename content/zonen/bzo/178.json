@@ -1,0 +1,138 @@
+{
+ "bfs": 178,
+ "name": "Russikon",
+ "modus": "ergaenzen",
+ "docid": 12135,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=12135",
+ "stand": "Bauordnung Gemeinde Russikon, Stand 24.08.2024 (in Kraft); altes Recht (Fassadenhöhe, Ausnützungsziffer)",
+ "artikel": "Art. 14, 16, 34–36",
+ "grosser_abstand": "gilt für die am meisten gegen Süden gerichtete Hauptwohnseite (Art. 35)",
+ "areal": "",
+ "gewerbe_bonus": "WG2 +7 %, WG3 +10 % AZ (Art. 34 lit. b)",
+ "laufend": "",
+ "zonen": {
+  "W1": {
+   "az": 0.2,
+   "vg": 1,
+   "dg": 1,
+   "ug": 1,
+   "fh": 4.8,
+   "laenge": 24,
+   "ga_k": 5,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "hinweis": "Gesamtlänge bei geschlossener Bauweise max. 24 m, bei Überbauung mit Gebäudeabständen unter 7 m max. 45 m; zwei Dachgeschosse bei Satteldach zulässig",
+   "artikel": "Art. 34–36",
+   "seite": 12,
+   "beleg": "Art. 34 Grundmasse, Spalte W1: Vollgeschosszahl 1, Dachgeschosse 1, Fassadenhöhe 4.8 m, Gebäudelänge 24 m, grosser Grenzabstand 9 m, kleiner 5 m; Art. 36: Fassadenlänge mehr als 18 m, ¼ der Mehrlänge"
+  },
+  "W2": {
+   "az": 0.35,
+   "vg": 2,
+   "dg": 1,
+   "fh": 8.1,
+   "laenge": 24,
+   "ga_k": 5,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "hinweis": "Gesamtlänge bei geschlossener Bauweise max. 30 m, bei Überbauung mit Gebäudeabständen unter 7 m max. 45 m; zwei Dachgeschosse bei Satteldach zulässig",
+   "artikel": "Art. 34–36",
+   "seite": 12,
+   "beleg": "Art. 34 Grundmasse, Spalte W2: Vollgeschosszahl 2, Dachgeschosse 1, Fassadenhöhe 8.1 m, Gebäudelänge 24 m, grosser Grenzabstand 9 m, kleiner 5 m; Art. 36: Fassadenlänge mehr als 18 m, ¼ der Mehrlänge"
+  },
+  "W3": {
+   "vg": 3,
+   "dg": 1,
+   "fh": 11.4,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "hinweis": "Gesamtlänge bei geschlossener Bauweise max. 50 m, bei Überbauung mit Gebäudeabständen unter 7 m max. 60 m; zwei Dachgeschosse bei Satteldach zulässig; AZ-Wert im BZO-Text nicht eindeutig (siehe unsicher)",
+   "artikel": "Art. 34–36",
+   "seite": 12,
+   "beleg": "Art. 34 Grundmasse, Spalte W3: Vollgeschosszahl 3, Dachgeschosse 1, Fassadenhöhe 11.4 m, Gebäudelänge 40 m, grosser Grenzabstand 9 m, kleiner 5 m; Art. 36: Fassadenlänge mehr als 18 m, ¼ der Mehrlänge"
+  },
+  "WG2": {
+   "az": 0.35,
+   "vg": 2,
+   "dg": 1,
+   "fh": 8.1,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "gewerbe": true,
+   "hinweis": "Gesamtlänge bei geschlossener Bauweise max. 40 m, bei Überbauung mit Gebäudeabständen unter 7 m max. 50 m; zwei Dachgeschosse bei Satteldach zulässig; Gewerbebonus +7 % AZ; kein Mehrlängenzuschlag für dauernd gewerblich genutzte Gebäudeteile im Erdgeschoss (Art. 36)",
+   "artikel": "Art. 34–36",
+   "seite": 12,
+   "beleg": "Art. 34 Grundmasse, Spalte WG2: Vollgeschosszahl 2, Dachgeschosse 1, Fassadenhöhe 8.1 m, Gebäudelänge 30 m, grosser Grenzabstand 9 m, kleiner 5 m; Art. 36: Fassadenlänge mehr als 18 m, ¼ der Mehrlänge"
+  },
+  "WG3": {
+   "az": 0.5,
+   "vg": 3,
+   "dg": 1,
+   "fh": 11.4,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "gewerbe": true,
+   "hinweis": "Gesamtlänge bei geschlossener Bauweise max. 50 m, bei Überbauung mit Gebäudeabständen unter 7 m max. 60 m; zwei Dachgeschosse bei Satteldach zulässig; Gewerbebonus +10 % AZ; kein Mehrlängenzuschlag für dauernd gewerblich genutzte Gebäudeteile im Erdgeschoss (Art. 36)",
+   "artikel": "Art. 34–36",
+   "seite": 12,
+   "beleg": "Art. 34 Grundmasse, Spalte WG3: Vollgeschosszahl 3, Dachgeschosse 1, Fassadenhöhe 11.4 m, Gebäudelänge 40 m, grosser Grenzabstand 9 m, kleiner 5 m; Art. 36: Fassadenlänge mehr als 18 m, ¼ der Mehrlänge"
+  },
+  "K1": {
+   "dg": 2,
+   "fh": 7.0,
+   "laenge": 30,
+   "artikel": "Art. 14",
+   "seite": 7,
+   "beleg": "Bautyp B, Neubauten Grundmasse K1 und KW: Fassadenhöhe max. 7.0 m, Dachgeschosse max. 2, Gebäudelänge max. 30 m, Gebäudebreite 18 m",
+   "hinweis": "Neubauten nur innerhalb der im Kernzonenplan eingetragenen anrechenbaren Gebäudefläche (Typ A/B); Gebäudebreite max. 18 m; Grundabstand max. 3.5 m bzw. Baubegrenzungslinie im Plan"
+  },
+  "KW": {
+   "dg": 2,
+   "fh": 7.0,
+   "laenge": 30,
+   "artikel": "Art. 14",
+   "seite": 7,
+   "beleg": "Bautyp B, Neubauten Grundmasse K1 und KW: Fassadenhöhe max. 7.0 m, Dachgeschosse max. 2, Gebäudelänge max. 30 m, Gebäudebreite 18 m",
+   "hinweis": "Neubauten nur innerhalb der im Kernzonenplan eingetragenen anrechenbaren Gebäudefläche (Typ A/B); Gebäudebreite max. 18 m; Grundabstand max. 3.5 m bzw. Baubegrenzungslinie im Plan"
+  },
+  "K2": {
+   "az": 0.45,
+   "vg": 2,
+   "dg": 2,
+   "fh": 7.0,
+   "laenge": 30,
+   "artikel": "Art. 16",
+   "seite": 8,
+   "beleg": "Neubauten Grundmasse K2: Vollgeschosse max. 2, Dachgeschosse max. 2, Gebäudelänge max. 30 m, Gebäudebreite 18 m, Fassadenhöhe max. 7.0 m, Ausnützungsziffer max. 45 % / 50 %",
+   "hinweis": "Gebäudebreite max. 18 m; AZ 45 %, Gewerbeanteil ≥ ¼ der aGF erhöht die AZ (siehe unsicher)"
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "W3: AZ im BZO-Text (Art. 34) als «5» gedruckt (vermutlich 50 %, Kanton: 0.5) – nicht übernommen, Rückfrage Gemeinde/Gemeindetext prüfen",
+  "K2: Fussnote «AZ erhöht sich um 50 %, wenn Gewerbeanteil mind. ein Viertel der aGF» – Bedeutung (45 % → 50 % oder +50 %) unklar; nur 45 % erfasst",
+  "K1/KW/K2: Grundabstand im Text als «max.» (3.5 m bzw. 5.0 m) – nicht als Mindestabstand übernommen; K2 nicht erfasst",
+  "Art.-Nummer K2 (Art. 16) aus dem Verweis «Neubauten im Sinne von Art. 16» auf Seite 8 abgeleitet; Überschrift im Text nicht extrahierbar"
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "bfs": 91,
+ "name": "Niederweningen",
+ "modus": "ergaenzen",
+ "docid": 10956,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=10956",
+ "stand": "Bau- und Zonenordnung Niederweningen, Stand 21.07.2014 (in Kraft); kein IVHB, Baumassenziffer",
+ "artikel": "Art. 5.4, 6, 7",
+ "grosser_abstand": "gilt vor der Hauptwohnseite, in der Regel vor der längeren, am meisten nach Süden gerichteten Gebäudeseite (Art. 12.1)",
+ "areal": "Art. 22: Mindestarealfläche 3000 m² (W1.5, W2.1, WG2.1), 5000 m² (W2.4, WG2.4), in W1.2 nicht zulässig; Baumassenziffer +1/10; Gebäudehöhe in W1.5/W2.1 auf 8.10 m, in W2.4 auf 11.40 m; Gebäude-/Gesamtlänge 35 m (W1.5, W2.1, WG2.1) bzw. 40 m (W2.4, WG2.4)",
+ "gewerbe_bonus": "",
+ "laufend": "keine laufende Revision im Dokumentenverzeichnis",
+ "zonen": {
+  "W1.2": {
+   "bmz": 1.2,
+   "gh": 5.3,
+   "firsthoehe": 4,
+   "laenge": 20,
+   "ga_k": 4,
+   "ga_g": 6,
+   "artikel": "Art. 6.1",
+   "seite": 12,
+   "hinweis": "Gesamtlänge max. 25 m (bei Anbau Besonderer Gebäude bzw. geschlossener Bauweise). Grosser Grundabstand vor der Hauptwohnseite (Art. 12.1). Kein Mehrlängenzuschlag. Terrassenhäuser nur im bezeichneten Gebiet (Art. 6.4); Arealüberbauung nicht zulässig.",
+   "beleg": "Gebäudehöhe max. m 5.30 7.50 7.50 10.50 Firsthöhe max. m 4.00 4.00 7.00 7.00 Gebäudelänge max. m 20.00 25.00 25.00 30.00 Baumassenziffer für Hauptgebäude 1.20 1.50 2.10 2.40 Grosser Grundabstand 6.00 8.00 8.00 10.00 Kleiner Grundabstand 4.00 4.00 5.00 5.00"
+  },
+  "W1.5": {
+   "bmz": 1.5,
+   "gh": 7.5,
+   "firsthoehe": 4,
+   "laenge": 25,
+   "ga_k": 4,
+   "ga_g": 8,
+   "artikel": "Art. 6.1",
+   "seite": 12,
+   "hinweis": "Gesamtlänge max. 30 m (bei Anbau Besonderer Gebäude bzw. geschlossener Bauweise). Grosser Grundabstand vor der Hauptwohnseite (Art. 12.1). Kein Mehrlängenzuschlag.",
+   "beleg": "Gebäudehöhe max. m 5.30 7.50 7.50 10.50 Firsthöhe max. m 4.00 4.00 7.00 7.00 Gebäudelänge max. m 20.00 25.00 25.00 30.00 Baumassenziffer für Hauptgebäude 1.20 1.50 2.10 2.40 Grosser Grundabstand 6.00 8.00 8.00 10.00 Kleiner Grundabstand 4.00 4.00 5.00 5.00"
+  },
+  "W2.1": {
+   "bmz": 2.1,
+   "gh": 7.5,
+   "firsthoehe": 7,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 8,
+   "artikel": "Art. 6.1",
+   "seite": 12,
+   "hinweis": "Gesamtlänge max. 30 m (bei Anbau Besonderer Gebäude bzw. geschlossener Bauweise). Grosser Grundabstand vor der Hauptwohnseite (Art. 12.1). Kein Mehrlängenzuschlag.",
+   "beleg": "Gebäudehöhe max. m 5.30 7.50 7.50 10.50 Firsthöhe max. m 4.00 4.00 7.00 7.00 Gebäudelänge max. m 20.00 25.00 25.00 30.00 Baumassenziffer für Hauptgebäude 1.20 1.50 2.10 2.40 Grosser Grundabstand 6.00 8.00 8.00 10.00 Kleiner Grundabstand 4.00 4.00 5.00 5.00"
+  },
+  "W2.4": {
+   "bmz": 2.4,
+   "gh": 10.5,
+   "firsthoehe": 7,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 10,
+   "artikel": "Art. 6.1",
+   "seite": 12,
+   "hinweis": "Gesamtlänge max. 35 m (bei Anbau Besonderer Gebäude bzw. geschlossener Bauweise). Grosser Grundabstand vor der Hauptwohnseite (Art. 12.1). Kein Mehrlängenzuschlag.",
+   "beleg": "Gebäudehöhe max. m 5.30 7.50 7.50 10.50 Firsthöhe max. m 4.00 4.00 7.00 7.00 Gebäudelänge max. m 20.00 25.00 25.00 30.00 Baumassenziffer für Hauptgebäude 1.20 1.50 2.10 2.40 Grosser Grundabstand 6.00 8.00 8.00 10.00 Kleiner Grundabstand 4.00 4.00 5.00 5.00"
+  },
+  "WG2.1": {
+   "bmz": 2.1,
+   "gh": 8.1,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 8,
+   "ffz": 0.2,
+   "wohnanteil_min": 0.25,
+   "gewerbe": true,
+   "artikel": "Art. 7.1, 7.2",
+   "seite": 13,
+   "hinweis": "Gebäudebreite max. 20 m. Mind. ein Viertel der Baumasse Wohnen. Grosser Grundabstand für Wohn- und Gewerbebauten 8 m.",
+   "beleg": "Gebäudehöhe max. m 8.10 11.40 Gebäudelänge bzw. Gesamtlänge max. m 30.00 40.00 Baumassenziffer für Hauptgebäude 2.10 2.40 Freiflächenziffer min. 20 % Grosser Grundabstand 8.00 8.00 Kleiner Grundabstand 5.00 5.00 mindestens ein Viertel"
+  },
+  "WG2.4": {
+   "bmz": 2.4,
+   "gh": 11.4,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 8,
+   "ffz": 0.2,
+   "wohnanteil_min": 0.25,
+   "gewerbe": true,
+   "artikel": "Art. 7.1, 7.2",
+   "seite": 13,
+   "hinweis": "Gebäudebreite max. 25 m. Mind. ein Viertel der Baumasse Wohnen. Grosser Grundabstand für Wohn- und Gewerbebauten 8 m.",
+   "beleg": "Gebäudehöhe max. m 8.10 11.40 Gebäudelänge bzw. Gesamtlänge max. m 30.00 40.00 Baumassenziffer für Hauptgebäude 2.10 2.40 Freiflächenziffer min. 20 % Grosser Grundabstand 8.00 8.00 Kleiner Grundabstand 5.00 5.00 mindestens ein Viertel"
+  },
+  "K": {
+   "uez": 0.35,
+   "gh": 7.5,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "ga_g": 5,
+   "artikel": "Art. 5.4",
+   "seite": 7,
+   "hinweis": "Nur für Neubauten (Ziff. 5.4); ortsbaulich prägende Gebäude nur unter Beibehaltung des Gebäudeprofils (5.3). Gesamtlänge 30 m. Ökonomiegebäude: allseitig 3.5 m.",
+   "beleg": "Überbauungsziffer max. % 35 Gebäudehöhe max. m 7.50 Gebäudelänge bzw. Gesamtlänge max. m 30.00 Kleiner Grundabstand min. m 3.50 Grosser Grundabstand min. m 5.00"
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Kernzone: Geschosszahlen nicht geregelt (nur Gebäudehöhe 7.5 m); Neubau-Grundmass nach Ziff. 5.4, Kategorien Kernzonenplan nicht ausgewertet.",
+  "Kein Mehrlängenzuschlag im BZO gefunden (Art. 12 behandelt nur Grundabstände).",
+  "«laenge» = Gebäudelänge; die Gesamtlänge (Anbau/Zusammenbau) steht im Hinweis."
+ ]
+}

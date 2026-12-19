@@ -1,0 +1,162 @@
+{
+ "bfs": 152,
+ "name": "Herrliberg",
+ "modus": "ergaenzen",
+ "docid": 6112,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=6112",
+ "stand": "Bau- und Zonenordnung Herrliberg, Teilrevision 2024, festgesetzt 4.12.2024, genehmigt Baudirektion KS-0141/25 vom 20.6.2025 (docid 17193), IVHB-Begriffe (Fassadenhöhe).",
+ "artikel": "Art. 22",
+ "grosser_abstand": "Wohnzonen: grosser/kleiner Grundabstand nach Art. 32 BZO (hier nicht gelesen), Tabelle Art. 22",
+ "areal": "Art. 51: in allen Wohnzonen (nicht Kernzonen) ab 4000 m² Areal; Nutzungszuschlag 10 % der zonengemässen BMZ; Gebäudelänge nicht beschränkt. Sonderbauvorschriften Art. 53–56: +20 % Baumasse, Dachgeschoss als Vollgeschoss (+3.3 m Fassadenhöhe), nur in den im Zonenplan bezeichneten Gebieten",
+ "gewerbe_bonus": "Art. 24: gewerbliche eingeschossige Gebäude bis 4.8 m Fassadenhöhe in den violett gepunkteten Gebieten: grosser Grundabstand 6 m, kleiner 4 m",
+ "laufend": "Kant. Nutzungszonen / Stat. WaG (öffentliche Auflage 13.2.–14.4.2026) – nicht übernommen.",
+ "zonen": {
+  "W2/1.0": {
+   "bmz": 1.0,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "attika": 1,
+   "fh": 6.3,
+   "laenge": 28,
+   "ga_k": 6,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    14
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 22, 35",
+   "seite": [
+    13,
+    14,
+    18
+   ],
+   "beleg": "Grundmasse W2/1.0 Baumassenziffer 1.0; Vollgeschosse 2; Anrechenbare Dachgeschosse 2; Fassadenhöhe 6.3 m; Gebäudelänge 28 m; gr. Grundabstand 9 m; kl. Grundabstand 6 m; Fassadenlängen von mehr als 14 m ... einen Viertel der Mehrlänge, jedoch höchstens 4 m",
+   "hinweis": "Fassadenhöhe nach IVHB (traufseitig). Bei Hauptgebäuden mit Schrägdach darf die Baumassenziffer um 0.1 m³/m² erhöht werden (Art. 22 Abs. 2). Fassadenhöhe traufseitig; Zuschläge (Art. 22 Abs. 4): +1.0 m bei offenen Absturzsicherungen, bei Attikageschoss +3.3 m (Summe = Gesamthöhe), bei Schrägdach giebelseitig +7 m. Kleinbauten/Anbauten zusätzlich 0.2 m³/m². Mehrlängenzuschlag halbiert, wenn Fassadenhöhe max. 4.80 m (Art. 35 Abs. 2)."
+  },
+  "W2/1.3": {
+   "bmz": 1.3,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "attika": 1,
+   "fh": 7.3,
+   "laenge": 28,
+   "ga_k": 5,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    14
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 22, 35",
+   "seite": [
+    13,
+    14,
+    18
+   ],
+   "beleg": "Grundmasse W2/1.3 Baumassenziffer 1.3; Vollgeschosse 2; Anrechenbare Dachgeschosse 2; Fassadenhöhe 7.3 m; Gebäudelänge 28 m; gr. Grundabstand 8 m; kl. Grundabstand 5 m; Fassadenlängen von mehr als 14 m ... einen Viertel der Mehrlänge, jedoch höchstens 4 m",
+   "hinweis": "Fassadenhöhe nach IVHB (traufseitig). Bei Hauptgebäuden mit Schrägdach darf die Baumassenziffer um 0.1 m³/m² erhöht werden (Art. 22 Abs. 2). Fassadenhöhe traufseitig; Zuschläge (Art. 22 Abs. 4): +1.0 m bei offenen Absturzsicherungen, bei Attikageschoss +3.3 m (Summe = Gesamthöhe), bei Schrägdach giebelseitig +7 m. Kleinbauten/Anbauten zusätzlich 0.2 m³/m². Mehrlängenzuschlag halbiert, wenn Fassadenhöhe max. 4.80 m (Art. 35 Abs. 2)."
+  },
+  "W2/1.7": {
+   "bmz": 1.7,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "attika": 1,
+   "fh": 7.9,
+   "laenge": 32,
+   "ga_k": 5,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    14
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 22, 35",
+   "seite": [
+    13,
+    14,
+    18
+   ],
+   "beleg": "Grundmasse W2/1.7 Baumassenziffer 1.7; Vollgeschosse 2; Anrechenbare Dachgeschosse 2; Fassadenhöhe 7.9 m; Gebäudelänge 32 m; gr. Grundabstand 8 m; kl. Grundabstand 5 m; Fassadenlängen von mehr als 14 m ... einen Viertel der Mehrlänge, jedoch höchstens 4 m",
+   "hinweis": "Fassadenhöhe nach IVHB (traufseitig). Bei Hauptgebäuden mit Schrägdach darf die Baumassenziffer um 0.1 m³/m² erhöht werden (Art. 22 Abs. 2). Fassadenhöhe traufseitig; Zuschläge (Art. 22 Abs. 4): +1.0 m bei offenen Absturzsicherungen, bei Attikageschoss +3.3 m (Summe = Gesamthöhe), bei Schrägdach giebelseitig +7 m. Kleinbauten/Anbauten zusätzlich 0.2 m³/m². Mehrlängenzuschlag halbiert, wenn Fassadenhöhe max. 4.80 m (Art. 35 Abs. 2)."
+  },
+  "W3/2.7": {
+   "bmz": 2.7,
+   "vg": 3,
+   "dg": 1,
+   "ug": 1,
+   "attika": 1,
+   "fh": 10.8,
+   "laenge": 36,
+   "ga_k": 6,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    14
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 22, 35",
+   "seite": [
+    13,
+    14,
+    18
+   ],
+   "beleg": "Grundmasse W3/2.7 Baumassenziffer 2.7; Vollgeschosse 3; Anrechenbare Dachgeschosse 1; Fassadenhöhe 10.8 m; Gebäudelänge 36 m; gr. Grundabstand 9 m; kl. Grundabstand 6 m; Fassadenlängen von mehr als 14 m ... einen Viertel der Mehrlänge, jedoch höchstens 4 m",
+   "hinweis": "Fassadenhöhe nach IVHB (traufseitig). Bei Hauptgebäuden mit Schrägdach darf die Baumassenziffer um 0.1 m³/m² erhöht werden (Art. 22 Abs. 2). Fassadenhöhe traufseitig; Zuschläge (Art. 22 Abs. 4): +1.0 m bei offenen Absturzsicherungen, bei Attikageschoss +3.3 m (Summe = Gesamthöhe), bei Schrägdach giebelseitig +7 m. Kleinbauten/Anbauten zusätzlich 0.2 m³/m². Mehrlängenzuschlag halbiert, wenn Fassadenhöhe max. 4.80 m (Art. 35 Abs. 2)."
+  },
+  "Z3/2.7": {
+   "bmz": 2.7,
+   "vg": 3,
+   "dg": 1,
+   "ug": 1,
+   "attika": 1,
+   "fh": 10.8,
+   "laenge": 36,
+   "ga_k": 6,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    14
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 18, 35",
+   "seite": [
+    10,
+    18
+   ],
+   "beleg": "Zone Z 2.7; Baumassenziffer Hauptgebäude 2.7 m3/m2; Vollgeschosse 3; Anrechenbare Dachgeschosse 1; Fassadenhöhe 10.8 m; Gebäudelänge 36 m; grosser Grundabstand 9 m; kleiner Grundabstand 6 m; Fassadenlängen von mehr als 14 m ... einen Viertel der Mehrlänge, jedoch höchstens 4 m",
+   "hinweis": "Zentrumszone Z 2.7 (im ÖREB «Z3/2.7»). Fassadenhöhe nach IVHB (traufseitig); Zuschläge und Kleinbauten nach Art. 18 Abs. 2–4 (nicht einzeln erfasst)."
+  },
+  "KD": {
+   "vg": 3,
+   "dg": 2,
+   "fh": 7.9,
+   "fh_giebel": 14.9,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "ga_g": 7.0,
+   "artikel": "Art. 6, 16",
+   "seite": [
+    6,
+    9
+   ],
+   "beleg": "Kernzonen Dorf KD: Fassadenhöhe traufseitig 7.9 m; giebelseitig 14.9 m; Gebäudelänge 30 m; grosser Grundabstand 7.0 m; kleiner Grundabstand 3.5 m; Vollgeschosse 3; Dachgeschosse 2; Kernzone Dorf traufseitig Fassadenhöhen von max. 9.4 m ... 14.4 m",
+   "hinweis": "Neubauten nach Art. 6; Gebäudebreite max. 16 m, Dachneigung 35–45°. Um-/Ersatzbauten nach Bestand und Kernzonenplan (Art. 5). Mehrlängenzuschlag gilt in Kernzonen nicht (Art. 35). Mit besonders guter Gestaltung (Fachgutachten, Art. 16 Abs. 2) traufseitig bis 9.4 m und giebelseitig 14.4 m, dann ohne zweites Dachgeschoss."
+  },
+  "KW": {
+   "artikel": "Art. 6 Abs. 2",
+   "seite": 6,
+   "beleg": "In den Kernzonen Weiler sind ausser Um- und Ersatzneubauten gemäss Art. 5 und einzelnen Kleinbauten und Anbauten keine Neubauten zulässig.",
+   "hinweis": "Weilerkernzone: ausser Um- und Ersatzbauten und einzelnen Kleinbauten keine Neubauten; keine Potenzialberechnung nach Ziffern."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Art. 32 BZO (Grundabstände, Bemessung, Näherbau) nicht gelesen; Grundabstände aus der Tabelle Art. 22/18/6.",
+  "Gebäudelänge, Mehrlängenzuschlag: Zusammenrechnung benachbarter Hauptgebäude (Art. 35 Abs. 3, Art. 37 Abs. 2) nicht modelliert.",
+  "Ortsbildrelevante Kernzonen: Kernzonenpläne massgebend; Potenzial nur grob."
+ ]
+}

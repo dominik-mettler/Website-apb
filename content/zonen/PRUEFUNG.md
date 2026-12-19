@@ -1,0 +1,441 @@
+# Prüfung der BZO-Ergänzungen
+
+Erzeugt von `tools/zonen_belege_pruefen.py`.
+
+## Bäretswil (BFS 111)
+
+- K2: Belege ok
+- K3: Belege ok
+- K1: Belege ok
+- W2/25: Belege ok
+- W2/35: Belege ok
+- W2/45: Belege ok
+- W3/55: Belege ok
+- WG2/45: Belege ok
+- WG3/50: Belege ok
+
+## Bubikon (BFS 112)
+
+
+## Dürnten (BFS 113)
+
+- W 1.5: Belege ok
+- W 1.9: Belege ok
+- W 2.3: Belege ok
+- W 2.9: Belege ok
+- W/3.2: Belege ok
+- WG 2.3: Belege ok
+- WG 2.9: Belege ok
+- WG/3.2: Belege ok
+- K: Belege ok
+
+## Fischenthal (BFS 114)
+
+- W2/25%: Belege ok
+- W2/35%: Belege ok
+- W3/50%: Belege ok
+- WG2/40%: Belege ok
+- WG3/50%: Belege ok
+- K: Belege ok
+
+## Hinwil (BFS 117)
+
+- W/1.6: Belege ok
+- W/1.8: Belege ok
+- W/2.0: Belege ok
+- W/2.6: Belege ok
+- WG/2.6: Belege ok
+- K2: Belege ok
+- K3: Belege ok
+- Q: Belege ok
+- Z/3.5: Belege ok
+- Z/5.0: Belege ok
+
+## Rüti (ZH) (BFS 118)
+
+- K I: Belege ok
+- K II a: Belege ok
+- K II b: Belege ok
+- K III: Belege ok
+- Z: Belege ok
+- W1: Belege ok
+- W2a: Belege ok
+- W2b: Belege ok
+- W3: Belege ok
+- W4: Belege ok
+- WG2: Belege ok
+- WG3: Belege ok
+- WG4: Belege ok
+
+## Seegräben (ZH) (BFS 119)
+
+- K I: Belege ok
+- K II: Belege ok
+- K III: Belege ok
+- K IV: Belege ok
+- Q: Belege ok
+- W 1.4: Belege ok
+- W 1.8: Belege ok
+- WG 3.0: Belege ok
+
+## Wald (ZH) (BFS 120)
+
+- W 1.1: Belege ok
+- W 1.4: Belege ok
+- W 1.8: Belege ok
+- W 2.4: Belege ok
+- W 2.8: Belege ok
+- WG 2.0: Belege ok
+- WG 2.6: Belege ok
+- WG 2.8: Belege ok
+- K I: Belege ok
+- K II: Belege ok
+- KW: Belege ok
+- QEZ F.: Belege ok
+- QEZ H.: Belege ok
+
+## Wetzikon (ZH) (BFS 121)
+
+- W1.3A: Belege ok
+- W1.3B: Belege ok
+- W1.6: Belege ok
+- W2.4: Belege ok
+- WG2.4: Belege ok
+- WG2.9: Belege ok
+- W2.8: Belege ok
+- WG3.3: Belege ok
+- KA: Belege ok
+- KB: Belege ok
+- KC: Belege ok
+- ZA: Belege ok
+
+## Erlenbach (ZH) (BFS 151)
+
+- W2A/20: Belege ok
+- W2B/20: Belege ok
+- W2/25: Belege ok
+- W2/30: Belege ok
+- W2/35: Belege ok
+- W3/60: Belege ok
+- WG2/35: Belege ok
+- WG3/60: Belege ok
+- WG4/70: Belege ok
+- K: Belege ok
+
+## Herrliberg (BFS 152)
+
+- W2/1.0: Belege ok
+- W2/1.3: Belege ok
+- W2/1.7: Belege ok
+- W3/2.7: Belege ok
+- Z3/2.7: Belege ok
+- KD: Belege ok
+- KW: Belege ok
+
+## Hombrechtikon (BFS 153)
+
+- W 1/20: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: Textlayer des PDF ohne Ziffern; S. 21/29/31/33 am Seitenbild geprüft 19.12.2026
+- W 2/30: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: Textlayer des PDF ohne Ziffern; S. 21/29/31/33 am Seitenbild geprüft 19.12.2026
+- W 2/35: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: Textlayer des PDF ohne Ziffern; S. 21/29/31/33 am Seitenbild geprüft 19.12.2026
+- W 3/55: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: Textlayer des PDF ohne Ziffern; S. 21/29/31/33 am Seitenbild geprüft 19.12.2026
+- WG 2/35: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: Textlayer des PDF ohne Ziffern; S. 21/29/31/33 am Seitenbild geprüft 19.12.2026
+- WG 3/55: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: Textlayer des PDF ohne Ziffern; S. 21/29/31/33 am Seitenbild geprüft 19.12.2026
+- Z 3/50: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: Textlayer des PDF ohne Ziffern; S. 21/29/31/33 am Seitenbild geprüft 19.12.2026
+- KD: Belege ok · Abweichung zum Kanton: Beleg von Hand am Seitenbild: Textlayer des PDF ohne Ziffern; S. 21/29/31/33 am Seitenbild geprüft 19.12.2026
+- KW: Belege ok
+
+## Küsnacht (ZH) (BFS 154)
+
+- W2/1.00: Belege ok
+- W2/1.15: Belege ok
+- W2/1.20: Belege ok
+- W2/1.30: Belege ok
+- W2/1.40: Belege ok
+- W2/1.50: Belege ok
+- W2/1.75: Belege ok
+- WG2/2.30: Belege ok
+- W3/2.40: Belege ok
+- W3/2.75: Belege ok
+- WG3/2.75: Belege ok
+- W4/3.80: Belege ok
+- W4/oB: Belege ok
+- K2: Belege ok · Abweichung zum Kanton: dg BZO 1 / Kanton 2
+- K3: Belege ok
+- QEZ: Belege ok · Abweichung zum Kanton: vg BZO 3 / Kanton 2
+
+## Meilen (BFS 156)
+
+- K 2: Belege ok
+- K 3: Belege ok
+- Z 3.2: Belege ok
+- Z 4.5: Belege ok
+- W 1.0: Belege ok
+- W 1.4: Belege ok
+- W 1.8: Belege ok
+- W 2.2: Belege ok
+- W 2.4: Belege ok
+- W 2.6: Belege ok
+- WG 1.4: Belege ok
+- WG 2.2: Belege ok
+- WG 2.4: Belege ok
+- WG 2.8: Belege ok
+- QEZ: Belege ok
+
+## Lindau (BFS 176)
+
+- W2/1.3: Belege ok
+- W2/1.5: Belege ok
+- W3/2.0: Belege ok · Abweichung zum Kanton: bmz BZO 2.0 / Kanton 1.5; vg BZO 3 / Kanton 2; dg BZO 2 / Kanton 1; fh BZO 10.5 / Kanton 7.5
+- W3/2.2: Belege ok
+- W3/2.7: Belege ok
+- W4/3.5: Belege ok
+- WG2/1.3: Belege ok
+- WG3/2.0: Belege ok
+- WG3/2.7: Belege ok
+- K1: Belege ok
+- K2: Belege ok
+
+## Russikon (BFS 178)
+
+- W1: Belege ok
+- W2: Belege ok
+- W3: Belege ok
+- WG2: Belege ok
+- WG3: Belege ok
+- K1: Belege ok
+- KW: Belege ok
+- K2: Belege ok
+
+## Weisslingen (BFS 180)
+
+- K: Belege ok
+- KW: Belege ok
+- Z 2.5: Belege ok
+- Z 4.0: Belege ok
+- W 1.4: Belege ok
+- W 1.7: Belege ok
+- W 2.0: Belege ok
+- WG 2.5: Belege ok
+- Q: Belege ok
+
+## Wila (BFS 181)
+
+- W2a: Belege ok
+- W2b: Belege ok
+- W3: Belege ok
+- WG2: Belege ok
+- WG3a: Belege ok
+- WG3b: Belege ok
+- Z: Belege ok
+- K: Belege ok
+
+## Wildberg (BFS 182)
+
+- W2/30: Belege ok
+- W2/35: Belege ok
+- K: Belege ok
+
+## Dübendorf (BFS 191)
+
+- W2a: Belege ok
+- W2b: Belege ok
+- W2c: Belege ok
+- W3: Belege ok
+- W4: Belege ok
+- K1: Belege ok
+- K2: Belege ok
+- K3: Belege ok
+- Z1: Belege ok
+- Z2: Belege ok
+- Z3a: Belege ok
+- Z3b: Belege ok
+- Z4: Belege ok · Abweichung zum Kanton: dg BZO 0 / Kanton 1
+
+## Schwerzenbach (BFS 197)
+
+- KA: Belege ok
+- KB: Belege ok
+- Q1: Belege ok
+- W1L: Belege ok
+- W1D: Belege ok
+- W2: Belege ok
+- W3L: Belege ok
+- W3: Belege ok
+- W4: Belege ok
+- WG3: Belege ok
+- WG4: Belege ok
+- WG5: Belege ok
+- Z6: Belege ok
+- Z7: Belege ok
+
+## Volketswil (BFS 199)
+
+- W1/30: Belege ok · Abweichung zum Kanton: fh BZO 5.0 / Kanton 5.5
+- W2/30: Belege ok
+- W2/35: Belege ok
+- W2/45: Belege ok
+- W3/55: Belege ok
+- WG2/45: Belege ok
+- WG3/55: Belege ok
+- Z: Belege ok
+- KI: Belege ok
+- KII: Belege ok
+- QI: Belege ok
+- QII: Belege ok
+- QIII: Belege ok
+
+## Wangen-Brüttisellen (BFS 200)
+
+- KA: Belege ok
+- KB: Belege ok
+- Q: Belege ok
+- W2 30%: Belege ok
+- W2 50%: Belege ok
+- W3 60%: Belege ok
+- WG2 50%: Belege ok
+- WG3 60%: Belege ok
+- Z4 130%: Belege ok
+
+## Dietikon (ZH) (BFS 243)
+
+- W1/18%: Belege ok
+- W2/30%: Belege ok
+- W2/45%: Belege ok
+- W3/65%: Belege ok
+- W4/80%: Belege ok
+- WG2/45%: Belege ok
+- WG3/65%: Belege ok
+- WG4/80%: Belege ok
+- Z4: Belege ok
+- Z5: Belege ok
+- K2: Belege ok
+- K3: Belege ok
+- QZ: Belege ok
+
+## Schlieren (ZH) (BFS 247)
+
+- W2 0.30: Belege ok
+- W2 0.40: Belege ok
+- W2 0.45: Belege ok
+- W2 PBG: Belege ok
+- W3 0.60: Belege ok
+- W3 0.70: Belege ok
+- W3 PBG: Belege ok
+- W4 0.80: Belege ok
+- W4 PBG: Belege ok
+- W5 PBG: Belege ok
+- WG2 0.45: Belege ok
+- WG4 0.80: Belege ok
+- WG4 0.90: Belege ok
+- Z 1.10: Belege ok
+- Z PBG: Belege ok
+- K: Belege ok
+- QE: Belege ok
+
+## Zürich (BFS 261)
+
+- W2bI: Belege ok
+- W2bII: Belege ok
+- W2bIII: Belege ok
+- W2: Belege ok
+- W3: Belege ok
+- W4b: Belege ok
+- W4: Belege ok
+- W5: Belege ok
+- W6: Belege ok
+- Z5: Belege ok
+- Z6: Belege ok
+- Z7: Belege ok
+- QI/3a: Belege ok
+- QI/3b: Belege ok
+- QI/3c: Belege ok
+- QI/3d: Belege ok
+- QI/4a: Belege ok
+- QI/4b: Belege ok
+- QI/4c: Belege ok
+- QI/4d: Belege ok
+- QI/5a: Belege ok
+- QI/5b: Belege ok
+- QI/5c: Belege ok
+- QI/5d: Belege ok
+- QI/6a: Belege ok
+- QI/6b: Belege ok
+- QI/6c: Belege ok
+- QI/6d: Belege ok
+- QI/7a: Belege ok
+- QII/3: Belege ok
+- QII/4: Belege ok
+- QIII/3a: Belege ok
+- QIII/4a: Belege ok
+- QIII/4b: Belege ok
+- QIII/5a: Belege ok
+- QIII/5b: Belege ok
+
+## Wädenswil (BFS 293)
+
+- W2/30%: Belege ok
+- W2/40%: Belege ok
+- W3/55%: Belege ok
+- W4/70%: Belege ok
+- WG3/55%: Belege ok
+- WG4/70%: Belege ok
+- WG5/85%: Belege ok
+- KA: Belege ok
+- KB: Belege ok
+- KC: Belege ok
+- W1A: Belege ok
+- W1B: Belege ok
+- WG2: Belege ok
+- WG3A: Belege ok
+- WG3B: Belege ok
+- K I: Belege ok
+- K II: Belege ok
+
+## Bauma (ZH) (BFS 297)
+
+- K1: Belege ok
+- K2: Belege ok
+- K3: Belege ok
+- W1: Belege ok
+- W2a: Belege ok
+- W2b: Belege ok
+- W3: Belege ok
+- WG2: Belege ok
+- WG3: Belege ok
+
+## Bonstetten (BFS 3)
+
+- W2/25: Belege ok
+- W2/30: Belege ok
+- W2/40: Belege ok
+- W2/45: Belege ok
+- W3/55: Belege ok
+- WG3/55: Belege ok
+- KD: Belege ok
+- KU: Belege ok
+- KB: Belege ok
+- KH: Belege ok
+
+## Wallisellen (BFS 69)
+
+- W1.4: Belege ok
+- W1.6: Belege ok
+- W1.9: Belege ok
+- W2.4: Belege ok
+- W2.7: Belege ok
+- W3.0: Belege ok
+- WG3.5: Belege ok
+- WG4.0: Belege ok
+- KI: Belege ok
+- KII: Belege ok
+- Z: Belege ok
+
+## Niederweningen (BFS 91)
+
+- W1.2: Belege ok
+- W1.5: Belege ok
+- W2.1: Belege ok
+- W2.4: Belege ok
+- WG2.1: Belege ok
+- WG2.4: Belege ok
+- K: Belege ok

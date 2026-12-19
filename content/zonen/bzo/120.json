@@ -1,0 +1,248 @@
+{
+ "bfs": 120,
+ "name": "Wald (ZH)",
+ "modus": "ergaenzen",
+ "docid": 12825,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=12825",
+ "stand": "Bauordnung Gemeinde Wald, Stand 26.5.2017 (in Kraft); Gebäudehöhe (altes Recht, keine IVHB). Revisionen 2017/2018 in Kraft betreffen Zonenplan, nicht die Grundmasse.",
+ "artikel": "Art. 43",
+ "grosser_abstand": "gilt wahlweise für die stärker gegen Süden oder Westen gerichtete Längsseite (Art. 43.4)",
+ "areal": "Art. 61: Arealüberbauung in W/WG; min. Arealfläche 3000 m² (W 1.1–WG 2.0), 4000 m² (W 2.4–W 2.8/WG 2.6–2.8); BMZ-Bonus je 0.04–0.15 m³/m² (allg./Energie/Öko/Sozial, Art. 61.2); Gebäudelänge frei",
+ "gewerbe_bonus": "",
+ "laufend": "Teilrevision Nutzungsplanung IVHB/MWA, öffentliche Auflage 6.2.–7.4.2026 (docid 17614) – nicht übernommen; Teilrevision Windkraftanlagen 2024.",
+ "zonen": {
+  "W 1.1": {
+   "bmz": 1.1,
+   "gh": 7.5,
+   "fh_flach": 10.5,
+   "firsthoehe": 5,
+   "laenge": 25,
+   "ga_k": 4,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 43",
+   "seite": 65,
+   "beleg": "Massvorschriften Art. 43.1: Baumassenziffer 1.1; Gebäudehöhe Flachdach 10.5, Schrägdach/Attika 7.5; Firsthöhe 5; Grundabstand 4 / 9; zuschlagsfrei 20; Gebäudelänge 25",
+   "hinweis": "Gebäudehöhe (altes Recht): 7.5 m bei Schrägdach oder Attika, 10.5 m bei Flachdach ohne Attikageschoss. Grosser Grundabstand gegen Süden/Westen (Art. 43.4); Mehrlängenzuschlag 1/4 der Mehrlänge ab 20 m Fassadenlänge, max. 5 m."
+  },
+  "W 1.4": {
+   "bmz": 1.4,
+   "gh": 7.5,
+   "fh_flach": 10.5,
+   "firsthoehe": 5,
+   "laenge": 25,
+   "ga_k": 4,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 43",
+   "seite": 65,
+   "beleg": "Massvorschriften Art. 43.1: Baumassenziffer 1.4; Gebäudehöhe Flachdach 10.5, Schrägdach/Attika 7.5; Firsthöhe 5; Grundabstand 4 / 9; zuschlagsfrei 20; Gebäudelänge 25",
+   "hinweis": "Gebäudehöhe (altes Recht): 7.5 m bei Schrägdach oder Attika, 10.5 m bei Flachdach ohne Attikageschoss. Grosser Grundabstand gegen Süden/Westen (Art. 43.4); Mehrlängenzuschlag 1/4 der Mehrlänge ab 20 m Fassadenlänge, max. 5 m."
+  },
+  "W 1.8": {
+   "bmz": 1.8,
+   "gh": 7.5,
+   "fh_flach": 10.5,
+   "firsthoehe": 5,
+   "laenge": 35,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 43",
+   "seite": 65,
+   "beleg": "Massvorschriften Art. 43.1: Baumassenziffer 1.8; Gebäudehöhe Flachdach 10.5, Schrägdach/Attika 7.5; Firsthöhe 5; Grundabstand 5 / 10; zuschlagsfrei 18; Gebäudelänge 35",
+   "hinweis": "Gebäudehöhe (altes Recht): 7.5 m bei Schrägdach oder Attika, 10.5 m bei Flachdach ohne Attikageschoss. Grosser Grundabstand gegen Süden/Westen (Art. 43.4); Mehrlängenzuschlag 1/4 der Mehrlänge ab 18 m Fassadenlänge, max. 5 m."
+  },
+  "W 2.4": {
+   "bmz": 2.4,
+   "gh": 10.5,
+   "fh_flach": 14,
+   "firsthoehe": 7,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 43",
+   "seite": 65,
+   "beleg": "Massvorschriften Art. 43.1: Baumassenziffer 2.4; Gebäudehöhe Flachdach 14, Schrägdach/Attika 10.5; Firsthöhe 7; Grundabstand 5 / 10; zuschlagsfrei 18; Gebäudelänge 40",
+   "hinweis": "Gebäudehöhe (altes Recht): 10.5 m bei Schrägdach oder Attika, 14 m bei Flachdach ohne Attikageschoss. Grosser Grundabstand gegen Süden/Westen (Art. 43.4); Mehrlängenzuschlag 1/4 der Mehrlänge ab 18 m Fassadenlänge, max. 5 m."
+  },
+  "W 2.8": {
+   "bmz": 2.8,
+   "gh": 14,
+   "fh_flach": 17,
+   "firsthoehe": 7,
+   "laenge": 40,
+   "ga_k": 6,
+   "ga_g": 12,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 43",
+   "seite": 65,
+   "beleg": "Massvorschriften Art. 43.1: Baumassenziffer 2.8; Gebäudehöhe Flachdach 17, Schrägdach/Attika 14; Firsthöhe 7; Grundabstand 6 / 12; zuschlagsfrei 16; Gebäudelänge 40",
+   "hinweis": "Gebäudehöhe (altes Recht): 14 m bei Schrägdach oder Attika, 17 m bei Flachdach ohne Attikageschoss. Grosser Grundabstand gegen Süden/Westen (Art. 43.4); Mehrlängenzuschlag 1/4 der Mehrlänge ab 16 m Fassadenlänge, max. 5 m."
+  },
+  "WG 2.0": {
+   "bmz": 2.0,
+   "gh": 8,
+   "fh_flach": 11,
+   "firsthoehe": 5,
+   "laenge": 40,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 43",
+   "seite": 65,
+   "beleg": "Massvorschriften Art. 43.1: Baumassenziffer 2.0; Gebäudehöhe Flachdach 11, Schrägdach/Attika 8; Firsthöhe 5; Grundabstand 4 / 8; zuschlagsfrei 18; Gebäudelänge 40",
+   "hinweis": "Gebäudehöhe (altes Recht): 8 m bei Schrägdach oder Attika, 11 m bei Flachdach ohne Attikageschoss. Grosser Grundabstand gegen Süden/Westen (Art. 43.4); Mehrlängenzuschlag 1/4 der Mehrlänge ab 18 m Fassadenlänge, max. 5 m."
+  },
+  "WG 2.6": {
+   "bmz": 2.6,
+   "gh": 11.5,
+   "fh_flach": 15,
+   "firsthoehe": 7,
+   "laenge": 50,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 43",
+   "seite": 65,
+   "beleg": "Massvorschriften Art. 43.1: Baumassenziffer 2.6; Gebäudehöhe Flachdach 15, Schrägdach/Attika 11.5; Firsthöhe 7; Grundabstand 5 / 10; zuschlagsfrei 16; Gebäudelänge 50",
+   "hinweis": "Gebäudehöhe (altes Recht): 11.5 m bei Schrägdach oder Attika, 15 m bei Flachdach ohne Attikageschoss. Grosser Grundabstand gegen Süden/Westen (Art. 43.4); Mehrlängenzuschlag 1/4 der Mehrlänge ab 16 m Fassadenlänge, max. 5 m."
+  },
+  "WG 2.8": {
+   "bmz": 2.8,
+   "gh": 14,
+   "fh_flach": 17,
+   "firsthoehe": 7,
+   "laenge": 50,
+   "ga_k": 6,
+   "ga_g": 12,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 43",
+   "seite": 65,
+   "beleg": "Massvorschriften Art. 43.1: Baumassenziffer 2.8; Gebäudehöhe Flachdach 17, Schrägdach/Attika 14; Firsthöhe 7; Grundabstand 6 / 12; zuschlagsfrei 16; Gebäudelänge 50",
+   "hinweis": "Gebäudehöhe (altes Recht): 14 m bei Schrägdach oder Attika, 17 m bei Flachdach ohne Attikageschoss. Grosser Grundabstand gegen Süden/Westen (Art. 43.4); Mehrlängenzuschlag 1/4 der Mehrlänge ab 16 m Fassadenlänge, max. 5 m."
+  },
+  "K I": {
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 7.5,
+   "firsthoehe": 7.0,
+   "laenge": 35,
+   "ga_k": 3.5,
+   "mlz": [
+    0.2,
+    15
+   ],
+   "mlz_max": 4.5,
+   "artikel": "Art. 32.5, 32.6",
+   "seite": 47,
+   "beleg": "Gebäudehöhe 7.5 m 11.5 m; Firsthöhe 7.0 m 5.0 m; Gebäudelänge 35 m; Grundabstände 3.5 m; Fassadenlängen von mehr als 15 m ... Fünftel der Mehrlänge, jedoch höchstens um 4.5 m",
+   "hinweis": "Neubauten nicht anstelle eines Gebäudes; Ersatz unter Beibehaltung der Lage (Art. 32.1/32.2). Gebäudebreite max. 14 m. Im schraffierten Gewerbegebiet des Kernzonenplans: Gebäudehöhe 11.5 m, Firsthöhe 5.0 m, keine Längenbeschränkung. Anrechenbares UG: Gebäudehöhe bis 10.5 m."
+  },
+  "K II": {
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 7.5,
+   "firsthoehe": 7.0,
+   "ga_k": 3.5,
+   "ga_g": 5.5,
+   "mlz": [
+    0.2,
+    15
+   ],
+   "mlz_max": 4.5,
+   "artikel": "Art. 37",
+   "seite": 53,
+   "beleg": "Gebäudehöhe (max.) 7.5 m 7.5 m; Firsthöhe 7.0 m; kleiner Grundabstand 3.5 m; grosser Grundabstand 5.5 m; Fassadenlängen von mehr als 15 m ... Fünftel der Mehrlänge, jedoch höchstens um 4.5 m",
+   "hinweis": "Gilt für die Ortskerne Blattenbach, Heferen, Oberlaupen und Laupen. Gebäudelänge: 25 m (Blattenbach/Heferen/Oberlaupen) bzw. 35 m (Laupen) – nicht übernommen, da der Zonencode nicht nach Ortsteil unterscheidet. Laupen: drittes Vollgeschoss mit besserer Einordnung möglich (Gebäudehöhe 10.5 m)."
+  },
+  "KW": {
+   "artikel": "Art. 40",
+   "seite": 57,
+   "beleg": "In den Kernzonen KW von Wald sind grundsätzlich nur Ersatzbauten, Umbauten und Umnutzungen zulässig. Neubauten sind unzulässig.",
+   "hinweis": "Weilerkernzone: Neubauten unzulässig, nur Umbau, Umnutzung oder Ersatz nach Weilerkernzonenplan; keine Potenzialberechnung nach Ziffern."
+  },
+  "QEZ F.": {
+   "uez": 0.2,
+   "gh": 10.5,
+   "firsthoehe": 3.0,
+   "laenge": 35,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 47, 48.1, 43.1",
+   "seite": [
+    71,
+    65
+   ],
+   "beleg": "Überbauungsziffer Hauptgebäude 20% Gebäudehöhe 10.5 m Firsthöhe 3.0 m; Quartiererhaltungszone Felsenkeller den Bestimmungen zu den Wohnzonen W 1.8; W 1.8 Gebäudelänge 35 zuschlagsfrei 18 Grundabstand 5 10",
+   "hinweis": "Bebauung nur in den Baubereichen des Quartiererhaltungszonenplans (Art. 48.2). Abstände und Länge sinngemäss nach W 1.8 (Art. 47)."
+  },
+  "QEZ H.": {
+   "bmz": 1.5,
+   "gh": 7.5,
+   "firsthoehe": 3.0,
+   "laenge": 25,
+   "ga_k": 4,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 47, 48.1, 43.1",
+   "seite": [
+    71,
+    65
+   ],
+   "beleg": "Baumassenziffer 1.5 m3/m2 Gebäudehöhe 7.5 m Firsthöhe 3.0 m; Quartiererhaltungszone Unterer Hömel denjenigen der Wohnzone W 1.4; W 1.4 Gebäudelänge 25 zuschlagsfrei 20 Grundabstand 4 9",
+   "hinweis": "Bebauung nur in den Baubereichen des Quartiererhaltungszonenplans (Art. 48.2); Freiflächenziffer min. 20 %. Abstände und Länge sinngemäss nach W 1.4 (Art. 47)."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "K II: Gebäudelänge 25 m (Blattenbach, Heferen, Oberlaupen) vs. 35 m (Laupen) nicht übernommen, weil der Zonencode nicht nach Ortsteil trennt.",
+  "K I/K II: Kernzonen mit Kernzonenplan (Baulinien, Fassadenbereiche, blau/grau bezeichnete Bauten); Potenzial nur grob, Einzelfallprüfung.",
+  "Wohnzonen: Gebäudehöhe als 'gh' (Schrägdach/Attika), Flachdachwert in 'fh_flach'; im Text ist es Gebäudehöhe, nicht Fassadenhöhe nach IVHB.",
+  "Art. 3: Verdichtungspflicht – mind. 80 % der zulässigen Baumasse realisieren (Art. 3, nicht erfasst)."
+ ]
+}

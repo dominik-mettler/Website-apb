@@ -1,0 +1,212 @@
+{
+ "bfs": 3,
+ "name": "Bonstetten",
+ "modus": "ergaenzen",
+ "docid": 9362,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=9362",
+ "stand": "Bau- und Zonenordnung Gemeinde Bonstetten, Stand 18. März 2023 (laut ÖREB-Titel; Inkraftsetzungsdatum im Datensatz leer); altes Recht (AZ, Gebäudehöhe)",
+ "artikel": "Ziff. 2.4, 3.1, 3.2, 8, 9.1",
+ "grosser_abstand": "gilt für die mehr nach Süden oder Westen gerichtete längere Gebäudeseite (Ziff. 8.1.1)",
+ "areal": "Ziff. 9.1.1: nur in W2/45 (ab 4'000 m²) und WG3/55 (ab 6'000 m²), AZ +max. 10 %; keine Gebäudelängenbeschränkung/Dachneigung",
+ "gewerbe_bonus": "WG3/55: Ziff. 3.2.2 (gewerbliche Gebäudeteile eingeschossig: 3.5 m Grenzabstand ohne Mehrlängenzuschlag)",
+ "laufend": "Gesamtrevision Nutzungsplanung (öffentliche Auflage 14.4.–14.6.2026, docid 17761): nicht übernommen",
+ "zonen": {
+  "W2/25": {
+   "az": 0.25,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 6,
+   "laenge": 25,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    14
+   ],
+   "mlz_max": 4,
+   "artikel": "Ziff. 3.1",
+   "seite": 10,
+   "beleg": "Ausnützung max. ... Vollgeschosse max. ... Dachgeschosse max. ... grosser Grenzabstand min. ... kleiner Grenzabstand min. ... Gebäudelänge max. ... Gebäudehöhe max. ... Mehrlängenzuschlag 1/4 der Mehrlänge ab 14 m Fassadenlänge, jedoch höchstens 4 m",
+   "hinweis": "Wohnanteil min. zwei Drittel der anrechenbaren Fläche (Ziff. 3.2.1). Firsthöhe max. 4.5 m.",
+   "firsthoehe": 4.5
+  },
+  "W2/30": {
+   "az": 0.3,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 7.5,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    14
+   ],
+   "mlz_max": 4,
+   "artikel": "Ziff. 3.1",
+   "seite": 10,
+   "beleg": "Ausnützung max. ... Vollgeschosse max. ... Dachgeschosse max. ... grosser Grenzabstand min. ... kleiner Grenzabstand min. ... Gebäudelänge max. ... Gebäudehöhe max. ... Mehrlängenzuschlag 1/4 der Mehrlänge ab 14 m Fassadenlänge, jedoch höchstens 4 m",
+   "hinweis": "Wohnanteil min. zwei Drittel der anrechenbaren Fläche (Ziff. 3.2.1)."
+  },
+  "W2/40": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 7.5,
+   "laenge": 35,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    14
+   ],
+   "mlz_max": 4,
+   "artikel": "Ziff. 3.1",
+   "seite": 10,
+   "beleg": "Ausnützung max. ... Vollgeschosse max. ... Dachgeschosse max. ... grosser Grenzabstand min. ... kleiner Grenzabstand min. ... Gebäudelänge max. ... Gebäudehöhe max. ... Mehrlängenzuschlag 1/4 der Mehrlänge ab 14 m Fassadenlänge, jedoch höchstens 4 m",
+   "hinweis": "Wohnanteil min. zwei Drittel (Ziff. 3.2.1). Zweites Dachgeschoss nur giebelseitig (Ziff. 8.3)."
+  },
+  "W2/45": {
+   "az": 0.45,
+   "vg": 2,
+   "dg": 0,
+   "ug": 1,
+   "gh": 8.1,
+   "laenge": 35,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    14
+   ],
+   "mlz_max": 4,
+   "artikel": "Ziff. 3.1",
+   "seite": 10,
+   "beleg": "Ausnützung max. ... Vollgeschosse max. ... Dachgeschosse max. ... grosser Grenzabstand min. ... kleiner Grenzabstand min. ... Gebäudelänge max. ... Gebäudehöhe max. ... Mehrlängenzuschlag 1/4 der Mehrlänge ab 14 m Fassadenlänge, jedoch höchstens 4 m",
+   "hinweis": "Wohnanteil min. zwei Drittel der anrechenbaren Fläche (Ziff. 3.2.1). Kein Dachgeschoss (Tabelle: –). Arealüberbauung ab 4'000 m² (Ziff. 9.1.1)."
+  },
+  "W3/55": {
+   "az": 0.55,
+   "vg": 3,
+   "dg": 1,
+   "gh": 10.5,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    14
+   ],
+   "mlz_max": 4,
+   "artikel": "Ziff. 3.1",
+   "seite": 10,
+   "beleg": "Ausnützung max. ... Vollgeschosse max. ... Dachgeschosse max. ... grosser Grenzabstand min. ... kleiner Grenzabstand min. ... Gebäudelänge max. ... Gebäudehöhe max. ... Mehrlängenzuschlag 1/4 der Mehrlänge ab 14 m Fassadenlänge, jedoch höchstens 4 m",
+   "hinweis": "Wohnanteil min. zwei Drittel der anrechenbaren Fläche (Ziff. 3.2.1)."
+  },
+  "WG3/55": {
+   "az": 0.55,
+   "vg": 3,
+   "dg": 1,
+   "gh": 11.4,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    14
+   ],
+   "mlz_max": 4,
+   "artikel": "Ziff. 3.1",
+   "seite": 10,
+   "beleg": "Ausnützung max. ... Vollgeschosse max. ... Dachgeschosse max. ... grosser Grenzabstand min. ... kleiner Grenzabstand min. ... Gebäudelänge max. ... Gebäudehöhe max. ... Mehrlängenzuschlag 1/4 der Mehrlänge ab 14 m Fassadenlänge, jedoch höchstens 4 m",
+   "hinweis": "Wohn- und Gewerbeanteil je min. 30 % der anrechenbaren Fläche, ausser Gebiet westlich der Stationsstrasse (Ziff. 3.2.3). Gewerbliche Gebäudeteile mit nur einem Vollgeschoss und Flachdach/Firsthöhe bis 1.50 m: allseitig 3.5 m Grenzabstand ohne Mehrlängenzuschlag (Ziff. 3.2.2). Arealüberbauung ab 6'000 m² (Ziff. 9.1.1).",
+   "gewerbe": true,
+   "wohnanteil_min": 0.3,
+   "gewerbeanteil_min": 0.3
+  },
+  "KD": {
+   "uez": 0.25,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 8,
+   "laenge": 35,
+   "ga_g": 6,
+   "ga_k": 3.5,
+   "hinweis": "Überbauungsziffer Hauptgebäude 25 %, Besondere Gebäude 5 %. Gebäudehöhe 8 m, mit Aufschiebling 8.5 m. Privilegierte Bauten (Ergänzungsplan) und Gestaltungsvorschriften Ziff. 2.1/2.5 beachten; 2. Dachgeschoss nur giebelseitig (Ziff. 8.3).",
+   "mlz": [
+    0.2,
+    20
+   ],
+   "mlz_max": 4,
+   "artikel": "Ziff. 2.4.1",
+   "seite": 7,
+   "beleg": "Ausnützung max. Überbauungsziffer Vollgeschosse max. Dachgeschosse max. grosser Grenzabstand min. kleiner Grenzabstand min. Gebäudelänge max. Gebäudehöhe max. Mehrlängenzuschlag 1/5 der Mehrlänge ab 20 m Fassadenlänge, jedoch höchstens 4 m"
+  },
+  "KU": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 8,
+   "laenge": 35,
+   "ga_g": 8,
+   "ga_k": 4,
+   "hinweis": "Gebäudehöhe 8 m, mit Aufschiebling 8.5 m. Privilegierte Bauten (Ergänzungsplan) und Gestaltungsvorschriften Ziff. 2.1/2.5 beachten; 2. Dachgeschoss nur giebelseitig (Ziff. 8.3).",
+   "mlz": [
+    0.2,
+    20
+   ],
+   "mlz_max": 4,
+   "artikel": "Ziff. 2.4.1",
+   "seite": 7,
+   "beleg": "Ausnützung max. Überbauungsziffer Vollgeschosse max. Dachgeschosse max. grosser Grenzabstand min. kleiner Grenzabstand min. Gebäudelänge max. Gebäudehöhe max. Mehrlängenzuschlag 1/5 der Mehrlänge ab 20 m Fassadenlänge, jedoch höchstens 4 m"
+  },
+  "KB": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 2,
+   "gh": 7.5,
+   "laenge": 35,
+   "ga_g": 8,
+   "ga_k": 4,
+   "hinweis": "Gebäudehöhe 7.5 m, mit Aufschiebling 8 m. Kein Untergeschoss (Tabelle: –). Privilegierte Bauten (Ergänzungsplan) und Gestaltungsvorschriften Ziff. 2.1/2.5 beachten; 2. Dachgeschoss nur giebelseitig (Ziff. 8.3).",
+   "mlz": [
+    0.2,
+    20
+   ],
+   "mlz_max": 4,
+   "artikel": "Ziff. 2.4.1",
+   "seite": 7,
+   "beleg": "Ausnützung max. Überbauungsziffer Vollgeschosse max. Dachgeschosse max. grosser Grenzabstand min. kleiner Grenzabstand min. Gebäudelänge max. Gebäudehöhe max. Mehrlängenzuschlag 1/5 der Mehrlänge ab 20 m Fassadenlänge, jedoch höchstens 4 m"
+  },
+  "KH": {
+   "az": 0.6,
+   "vg": 3,
+   "dg": 2,
+   "gh": 9.5,
+   "laenge": 45,
+   "ga_g": 8,
+   "ga_k": 4,
+   "hinweis": "Gebäudehöhe 9.5 m, mit Aufschiebling 10 m. Kein Untergeschoss (Tabelle: –). Privilegierte Bauten (Ergänzungsplan) und Gestaltungsvorschriften Ziff. 2.1/2.5 beachten; 2. Dachgeschoss nur giebelseitig (Ziff. 8.3).",
+   "mlz": [
+    0.2,
+    20
+   ],
+   "mlz_max": 4,
+   "artikel": "Ziff. 2.4.1",
+   "seite": 7,
+   "beleg": "Ausnützung max. Überbauungsziffer Vollgeschosse max. Dachgeschosse max. grosser Grenzabstand min. kleiner Grenzabstand min. Gebäudelänge max. Gebäudehöhe max. Mehrlängenzuschlag 1/5 der Mehrlänge ab 20 m Fassadenlänge, jedoch höchstens 4 m"
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Inkraftsetzungsdatum der BZO 2023 im ÖREB-Datensatz leer; Stand nur aus Dokumenttitel; Fussnoten/Änderungsstände (4, 5, 6) nicht einzeln geprüft.",
+  "Wohnanteil 'zwei Drittel' (Kanton: 0.66) nicht als Zahl übernommen.",
+  "Kernzonen: Abweichungen/Ergänzungsplan privilegierte Bauten nicht erfasst; Besondere Gebäude (Grenzabstand 3.5 m, Ziff. 8.5) nicht pro Zone erfasst.",
+  "Zeile 'Gebäudehöhe' W2/25: 6 m und Firsthöhe 4.5 m wörtlich übernommen."
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "bfs": 119,
+ "name": "Seegräben (ZH)",
+ "modus": "ergaenzen",
+ "docid": 6110,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=6110",
+ "stand": "Bauordnung Seegräben, Teilrevision 2016/2017 (Gemeindeversammlung 7.12.2017, Baudirektion 19.2.2018), Ausgabe «Stand 18. Mai 2018» (in Kraft); altes Recht (Gebäudehöhe/Gesamthöhe, BMZ; nicht IVHB)",
+ "artikel": "Art. 5, 24, 28, 42",
+ "grosser_abstand": "nicht vorhanden: allseitiger Grundabstand",
+ "areal": "Art. 39–41: in allen Wohnzonen und WG 3.0 Aathal; Arealfläche mind. 3'000 m²; BMZ +1/10; Abweichung von Mindestabständen arealintern (§ 270 Abs. 3 PBG), Längenbeschränkung gilt nicht",
+ "gewerbe_bonus": "",
+ "laufend": "Teilrevision Nutzungsplanung (docid 17989), öffentliche Auflage 3.11.2026–4.1.2027: nicht in Kraft, nicht übernommen.",
+ "zonen": {
+  "K I": {
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 7.5,
+   "laenge": 30,
+   "artikel": "Art. 5",
+   "seite": 10,
+   "beleg": "Vollgeschosse Dachgeschosse anrechenbare Untergeschosse Gebäudehöhe max. m Gebäudelänge max. m Gebäudebreite Grenzabstand allseitig mind. m 2 2 2 3 2 2 2 1 1 1 1 1 7.5 7.5 7.5 10.5 30 30 30 40 12 12 12 12 3.5 3.5 3.5",
+   "hinweis": "Kein fester Grenzabstand: massgebend ist die Lage der Mantellinie im Kernzonenplan. Kernzonenplan beachten (Mantellinien, Baulinien). Gebäudebreite max. 12 m. Für reine Industrie-/Gewerbebauten südlich der Zürichstrasse gelten die Masse der IG 5.0."
+  },
+  "K II": {
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 7.5,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "artikel": "Art. 5",
+   "seite": 10,
+   "beleg": "Vollgeschosse Dachgeschosse anrechenbare Untergeschosse Gebäudehöhe max. m Gebäudelänge max. m Gebäudebreite Grenzabstand allseitig mind. m 2 2 2 3 2 2 2 1 1 1 1 1 7.5 7.5 7.5 10.5 30 30 30 40 12 12 12 12 3.5 3.5 3.5",
+   "hinweis": "Grenzabstand allseitig 3.5 m. Kernzonenplan beachten (Mantellinien, Baulinien). Gebäudebreite max. 12 m. Für reine Industrie-/Gewerbebauten südlich der Zürichstrasse gelten die Masse der IG 5.0."
+  },
+  "K III": {
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 7.5,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "artikel": "Art. 5",
+   "seite": 10,
+   "beleg": "Vollgeschosse Dachgeschosse anrechenbare Untergeschosse Gebäudehöhe max. m Gebäudelänge max. m Gebäudebreite Grenzabstand allseitig mind. m 2 2 2 3 2 2 2 1 1 1 1 1 7.5 7.5 7.5 10.5 30 30 30 40 12 12 12 12 3.5 3.5 3.5",
+   "hinweis": "Grenzabstand allseitig 3.5 m. Kernzonenplan beachten (Mantellinien, Baulinien). Gebäudebreite max. 12 m. Für reine Industrie-/Gewerbebauten südlich der Zürichstrasse gelten die Masse der IG 5.0. Gebäudeabstand südlich/nördlich min. 10 m (nicht in Ober-Aathal)."
+  },
+  "K IV": {
+   "vg": 3,
+   "dg": 1,
+   "ug": 1,
+   "gh": 10.5,
+   "laenge": 40,
+   "ga_k": 3.5,
+   "artikel": "Art. 5",
+   "seite": 10,
+   "beleg": "Vollgeschosse Dachgeschosse anrechenbare Untergeschosse Gebäudehöhe max. m Gebäudelänge max. m Gebäudebreite Grenzabstand allseitig mind. m 2 2 2 3 2 2 2 1 1 1 1 1 7.5 7.5 7.5 10.5 30 30 30 40 12 12 12 12 3.5 3.5 3.5",
+   "hinweis": "Grenzabstand allseitig 3.5 m. Kernzonenplan beachten (Mantellinien, Baulinien). Gebäudebreite max. 12 m. Für reine Industrie-/Gewerbebauten südlich der Zürichstrasse gelten die Masse der IG 5.0."
+  },
+  "Q": {
+   "artikel": "Art. 24",
+   "seite": 15,
+   "beleg": "Bei Ersatz- oder Umbauten darf die bestehende oberirdische Baumasse um maximal 10% vergrössert werden",
+   "hinweis": "Keine Ziffern: bestehende oberirdische Baumasse darf bei Ersatz-/Umbau um max. 10 % vergrössert werden; weitergehende Vergrösserungen und Neubauten nur mit Gestaltungsplan."
+  },
+  "W 1.4": {
+   "bmz": 1.4,
+   "gh": 4.5,
+   "laenge": 25,
+   "ga_k": 5,
+   "mlz": [
+    0.333,
+    16
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 28, 42",
+   "seite": [
+    16,
+    20
+   ],
+   "beleg": "Baumassenziffer Hauptgebäude max. m3/m2 1.4 1.8 3.0 Gebäudehöhe max. m 4.5 7.5 Gebäude- und Gesamthöhe max. m 17.5 Gebäude- und Gesamtlänge max. m 25 40 40 allseitiger Grundabstand mind. m 5 5 5 1/3 der Mehrlänge, jedoch höchstens um 5 m 16 m",
+   "hinweis": "Allseitiger Grundabstand 5 m; Mehrlängenzuschlag 1/3 der Mehrlänge ab 16 m Fassadenlänge, höchstens 5 m (Art. 42). Besondere Gebäude: BMZ max. 0.3, Grenzabstand 3.5 m (Art. 45). Hälfte der BMZ für Besondere Gebäude zuschlagbar, wenn Pflichtparkplätze im Hauptgebäude (Art. 29)."
+  },
+  "W 1.8": {
+   "bmz": 1.8,
+   "gh": 7.5,
+   "laenge": 40,
+   "ga_k": 5,
+   "mlz": [
+    0.333,
+    16
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 28, 42",
+   "seite": [
+    16,
+    20
+   ],
+   "beleg": "Baumassenziffer Hauptgebäude max. m3/m2 1.4 1.8 3.0 Gebäudehöhe max. m 4.5 7.5 Gebäude- und Gesamthöhe max. m 17.5 Gebäude- und Gesamtlänge max. m 25 40 40 allseitiger Grundabstand mind. m 5 5 5 1/3 der Mehrlänge, jedoch höchstens um 5 m 16 m",
+   "hinweis": "Allseitiger Grundabstand 5 m; Mehrlängenzuschlag 1/3 der Mehrlänge ab 16 m Fassadenlänge, höchstens 5 m (Art. 42). Besondere Gebäude: BMZ max. 0.3, Grenzabstand 3.5 m (Art. 45). Hälfte der BMZ für Besondere Gebäude zuschlagbar, wenn Pflichtparkplätze im Hauptgebäude (Art. 29). Im Gebiet Chnebler (speziell bezeichneter Bereich) Firsthöhe max. 4 m."
+  },
+  "WG 3.0": {
+   "bmz": 3.0,
+   "gesamthoehe": 17.5,
+   "laenge": 40,
+   "ga_k": 5,
+   "mlz": [
+    0.333,
+    16
+   ],
+   "mlz_max": 5,
+   "gewerbe": true,
+   "artikel": "Art. 28, 42",
+   "seite": [
+    16,
+    20
+   ],
+   "beleg": "Baumassenziffer Hauptgebäude max. m3/m2 1.4 1.8 3.0 Gebäudehöhe max. m 4.5 7.5 Gebäude- und Gesamthöhe max. m 17.5 Gebäude- und Gesamtlänge max. m 25 40 40 allseitiger Grundabstand mind. m 5 5 5 1/3 der Mehrlänge, jedoch höchstens um 5 m 16 m",
+   "hinweis": "Allseitiger Grundabstand 5 m; Mehrlängenzuschlag 1/3 der Mehrlänge ab 16 m Fassadenlänge, höchstens 5 m (Art. 42). Besondere Gebäude: BMZ max. 0.3, Grenzabstand 3.5 m (Art. 45). Hälfte der BMZ für Besondere Gebäude zuschlagbar, wenn Pflichtparkplätze im Hauptgebäude (Art. 29). Gesamthöhe 17.5 m; im speziell bezeichneten Bereich Aathal bis 21.5 m. Gebäudehöhe 10.5 m wurde 2018 gestrichen. Wohnanteil/Gewerbe: Art. 31."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Quelle ist die Revisionsausgabe mit Änderungsmarkierung (rot = neu, durchgestrichen = gestrichen), keine separate konsolidierte Bauordnung in der ÖREB-Ablage; Streichungen auf den Seiten 10, 16, 20 optisch geprüft (Textextraktion zeigt Streichungen nicht).",
+  "Seiten 17 (Art. 31 WG 3.0) im Text durch Markierung unleserlich vermischt: Wohnanteil-Regel nicht erfasst.",
+  "K I: kein fester Grenzabstand (Mantellinie).",
+  "Q-Zone ohne Ziffern."
+ ]
+}
