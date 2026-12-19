@@ -832,6 +832,7 @@
    }
   },
   "ivhb": true,
+  "grosser_abstand_seiten": 2,
   "abstand_red_vg": 1.0,
   "pp_regel": "Art. 42: Wohnungen/REFH 1.25 PP/Wohnung + Besucher 1 PP je 4 Wohnungen; EFH 2 PP + 1 Besucher",
   "hinweis": "Art. 41: Untergeschoss max. 1, ohne Wohnnutzung (nur untergeordnete Abgrabungen). Art. 46: Klein-/Anbauten zusammen bis 5 % der anrechenbaren Grundstücksfläche. Art. 33 (WG): AZ + gewerbliche Fläche (max. 1/5); überhohes EG (≥ 3.5 m Raumhöhe) FH +1.0 m; Grenzabstand für das ganze Gebäude 3.5 m ohne Mehrlängenzuschlag. QEZ (Art. 19–22): keine Neubaukapazität.",
@@ -1786,6 +1787,10 @@
    }
   },
   "ivhb": true,
+  "grosser_abstand_frei": [
+   "S",
+   "W"
+  ],
   "mindest_az_anteil": 0.8,
   "dachaufbauten": 0.3333333333333333,
   "areal_zonen": [

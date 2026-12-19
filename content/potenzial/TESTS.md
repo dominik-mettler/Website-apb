@@ -1,0 +1,68 @@
+# Potenzial-Werkzeug: Testparzellen vorher/nachher (Stand 19.12.2026)
+
+41 Adressen aus allen 13 erfassten Gemeinden, dazu Fälle ausserhalb (Zürich, Landwirtschafts- und Freihaltezone).
+Geprüft werden Zonentypen, kleine und grosse Parzellen, Eckparzellen, Baulinien und Kernzonen.
+Lauf: lokales Prüfskript (Playwright) gegen die Live-Dienste ÖREB ZH, AV und GWR. «vorher» = Werkzeug vom 23.11.2026.
+
+**Lesart:**
+- «GF gebaut» enthält die anrechnungsfreien Dach-/Attikaflächen (§ 255 Abs. 3 PBG). Deshalb kann sie grösser sein als «GF max.».
+- Der Prozentwert ist die **anrechenbare** Fläche im Verhältnis zur Ziffer.
+- «zu klein/schmal» heisst: Im Baufeld hat kein Gebäude mit mindestens 10 m Tiefe Platz. Das Werkzeug schlägt dann eine Aufstockung des Bestands vor.
+- «nicht erfasst» heisst: Zone oder Gemeinde fehlt in der Tabelle. Es wird nichts geschätzt.
+
+| Parzelle | Gemeinde | Zone | GF max. (Ziffer) | Baufeld | beste Variante: GF gebaut (anrechenbar in % der Ziffer) | limitierend | Arealüberbauung | vorher (Stand 23.11.) |
+|---|---|---|---|---|---|---|---|---|
+| Wilstrasse 12 8610 Uster | Uster | W4/70G | ca. 983 m² | ca. 309 m² | zu klein/schmal |  |  | – |
+| Loren-Allee 1 8610 Uster | Uster | W4/70G | ca. 1'049 m² | ca. 1'005 m² | 1'296 m² (99 %) | Ausnützungsziffer |  | 837 m² (80 %) |
+| Pündtstrasse 8 8610 Uster | Uster | W2/40 | ca. 112 m² | ca. 8 m² | zu klein/schmal |  |  | – |
+| Hanfroosenweg 7 8615 Wermatswil | Uster | L2/30 | ca. 667 m² | ca. 1'303 m² | 966 m² (95 %) | Gebäudelänge + Ausnützungsziffer |  | 520 m² (78 %) |
+| Am Pfisterhölzli 54 8606 Greifensee | Greifensee | QEZ | – | – | nicht erfasst |  |  | – |
+| Zürcherstrasse 12 8604 Volketswil | Volketswil | KI | – | – | nicht erfasst |  |  | – |
+| Böschacherstrasse 5 8624 Grüt (Gossau ZH) | Gossau (Zh) | W1.3 | ca. 800 m² | ca. 884 m² | 782 m² (98 %) | Baumassenziffer |  | 468 m² (58 %) |
+| Hinterrütistrasse 1 8625 Gossau ZH | Gossau (Zh) | Lk | – | – | nicht erfasst |  |  | – |
+| Forchstrasse 150 8032 Zürich | Zürich | W5 | – | – | nicht erfasst |  |  | – |
+| Usterstrasse 2 8617 Mönchaltorf | Mönchaltorf | K1 | – | – | nicht erfasst |  |  | – |
+| Bahnhofstrasse 20 8603 Schwerzenbach | Schwerzenbach | W4 | ca. 1'575 m² | ca. 599 m² | 1'498 m² (95 %) | Geschosse (Variante mit kleinerem Abstand) + Baufeld (Abstände, Baulinien) |  | 1'329 m² (84 %) |
+| Schwerzenbachstrasse 10 8117 Fällanden | Fällanden | KA | ca. 2 m² | ca. 0 m² | zu klein/schmal |  |  | – |
+| Zürichstrasse 1 8124 Maur | Maur | K | ca. 117 m² | ca. 0 m² | zu klein/schmal |  |  | – |
+| Bahnhofstrasse 100 8620 Wetzikon ZH | Wetzikon (Zh) | KB | – | – | nicht erfasst |  |  | – |
+| Itziker Dorf-Str. 5 8627 Grüningen | Grüningen | K2/50 | ca. 202 m² | ca. 46 m² | zu klein/schmal |  |  | – |
+| Hochstrasse 10 8330 Pfäffikon ZH | Pfäffikon | K | ca. 92 m² | ca. 17 m² | zu klein/schmal |  |  | – |
+| Dorfstrasse 10.1 8607 Aathal-Seegräben | Seegräben | Fk | – | – | nicht erfasst |  |  | – |
+| Seestrasse 1 8610 Uster | Uster | Z5 | ca. 11'010 m² | ca. 6'179 m² | 12'602 m² (99 %) | Ausnützungsziffer |  | 4'530 m² (41 %) |
+| Gschwaderstrasse 3c 8610 Uster | Uster | W4/70 | ca. 1'436 m² | ca. 1'053 m² | 1'612 m² (94 %) | Vollgeschosse + Baufeld (Abstände, Baulinien) |  | 1'329 m² (93 %) |
+| Grütstrasse 140 8624 Grüt (Gossau ZH) | Gossau (Zh) | WG2.4 | ca. 483 m² | ca. 124 m² | zu klein/schmal |  |  | neu |
+| Obere Galtbergstrasse 10 8625 Gossau ZH | Gossau (Zh) | W1.3 | ca. 186 m² | ca. 40 m² | zu klein/schmal |  |  | neu |
+| Huzlenstrasse 5 8604 Volketswil | Volketswil | W2/30 | ca. 286 m² | ca. 252 m² | zu klein/schmal |  |  | neu |
+| Alte Gasse 10 8604 Volketswil | Volketswil | KII | – | – | nicht erfasst |  |  | neu |
+| Breitistrasse 10 8606 Greifensee | Greifensee | K II | – | – | nicht erfasst |  |  | neu |
+| Im Hof 10 8606 Greifensee | Greifensee | K II | – | – | nicht erfasst |  |  | neu |
+| Einhard-Weg 10 8603 Schwerzenbach | Schwerzenbach | W2 | ca. 6'509 m² | ca. 7'659 m² | 6'354 m² (98 %) | Baumassenziffer | 6'458 m² | neu |
+| Im Breiteli 10 8117 Fällanden | Fällanden | W3D | ca. 153 m² | ca. 0 m² | zu klein/schmal |  |  | neu |
+| Rietwisstrasse 4 8617 Mönchaltorf | Mönchaltorf | öB | – | – | nicht erfasst |  |  | neu |
+| Esslingerstrasse 10 8617 Mönchaltorf | Mönchaltorf | W2/30 | ca. 221 m² | ca. 192 m² | 303 m² (99 %) | Ausnützungsziffer |  | neu |
+| Pfannenstielstrasse 10 8132 Egg b. Zürich | Egg | Erhaltung des bestehenden Dorf | – | – | nicht erfasst |  |  | neu |
+| Langackerstrasse 10 8132 Egg b. Zürich | Egg | W40 | ca. 267 m² | ca. 182 m² | 316 m² (85 %) | Vollgeschosse + Baufeld (Abstände, Baulinien) |  | neu |
+| Haldenstrasse 10 8124 Maur | Maur | W1/25 | ca. 187 m² | ca. 0 m² | zu klein/schmal |  |  | neu |
+| Bachtobelstrasse 10 8123 Ebmatingen | Maur | W2/45 | ca. 1'536 m² | ca. 2'066 m² | 2'127 m² (100 %) | Ausnützungsziffer |  | neu |
+| Kreuzackerstrasse 10 8623 Wetzikon ZH | Wetzikon (Zh) | WG3.3 | ca. 1'542 m² | ca. 718 m² | 1'534 m² (99 %) | Baumassenziffer |  | neu |
+| Guyer-Zeller-Strasse 10 8620 Wetzikon ZH | Wetzikon (Zh) | ZA | ca. 2'462 m² | ca. 407 m² | 1'150 m² (47 %) | Fassadenhöhe + Baufeld (Abstände, Baulinien) |  | neu |
+| Talacher 20 8627 Grüningen | Grüningen | W2/50 | ca. 324 m² | ca. 139 m² | zu klein/schmal |  |  | neu |
+| Russikerstrasse 2 8330 Pfäffikon ZH | Pfäffikon | K | ca. 584 m² | ca. 161 m² | zu klein/schmal |  |  | neu |
+| Seestrasse 1 8330 Pfäffikon ZH | Pfäffikon | K | ca. 451 m² | ca. 115 m² | zu klein/schmal |  |  | neu |
+| Aretshaldenstrasse # 8607 Aathal-Seegräben | Seegräben | K III | – | – | nicht erfasst |  |  | neu |
+| Brunnenstrasse 20 8610 Uster | Uster | W4/70 | ca. 3'384 m² | ca. 3'449 m² | 4'215 m² (100 %) | Ausnützungsziffer |  | neu |
+| Winterthurerstrasse 50 8610 Uster | Uster | W3/50 | ca. 443 m² | ca. 384 m² | 576 m² (97 %) | Geschosse (Variante mit kleinerem Abstand) + Baufeld (Abstände, Baulinien) |  | neu |
+
+## Wichtigste Änderungen und Gründe
+- **Wermatswil L2/30, Loren-Allee W4/70G, Gossau W1.3:** Dach/Attika werden zusätzlich gebaut (§ 255 Abs. 3 PBG). Ausnützung 58–80 % → 95–99 %.
+- **Seestrasse Uster Z5:** Der Typ «Zeilenbebauung» mit mehreren Zeilen nach § 271 PBG bringt 41 % → 99 %.
+- **Schwerzenbach W2 (grosse Parzelle):** Der neue Typ «Siedlung» bringt 98 %. Die Arealüberbauung ergibt etwas mehr (Geschosszahl frei, Länge +10 m) und ist als bedingte Variante ausgewiesen.
+- **Gschwaderstrasse W4/70:** Der Mehrlängenzuschlag hat das frühere, zu optimistische Punkthaus (93 %) korrigiert. Die Variante «−1 VG, Abstand −1 m» (Uster Art. 45) ergibt 94 %.
+- **Wilstrasse W4/70G:** Seit die doppelten ÖREB-Einträge ihre Geometrie behalten, schneiden die Baulinien das Baufeld auf einen schmalen Streifen. Das apb-MFH von 2002 steht dort. Ob es vor den heutigen Baulinien entstand oder mit Ausnahme, ist im Baulinienplan zu prüfen (offen).
+- **Kernzonen** (Volketswil, Greifensee, Mönchaltorf, Wetzikon, Seegräben, Egg): «nicht erfasst». Kernzonenpläne regeln Lage und Höhe parzellenscharf. Erfasste Kernzonen (Maur, Pfäffikon, Grüningen, Fällanden) rechnen nur Richtwerte aus Baufeld × Geschosse.
+
+## Noch nicht abgedeckt
+- Parzelle mit Gewässerraum bzw. Waldabstandslinie (Code vorhanden, Testadresse fehlt)
+- Hanglage (das Werkzeug rechnet mit ebenem Terrain)
+- Abgleich gegen den amtlichen ÖREB-PDF-Auszug: stichprobenweise, nicht automatisiert

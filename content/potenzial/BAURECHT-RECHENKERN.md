@@ -18,7 +18,14 @@ Für Gemeinden ohne IVHB-Anpassung der BZO gilt das alte Recht (vor 1.3.2017). D
 | Gebäudeabstand | auf der eigenen Parzelle: Summe der beiden Grenzabstände (inkl. Zuschlag) | § 271 PBG |
 | Nachbarbaute zu nah | steht ein Nachbargebäude näher als 3.5 m an der Grenze, muss der Neubau Grenzabstand + 3.5 m zum Gebäude einhalten | § 274 PBG |
 | Weniger Geschosse, kleinerer Abstand | wenn die BZO das vorsieht (z. B. Uster −1.0 m je weggelassenes VG): zusätzliche Variante mit kleinerem Abstand | BZO, z. B. Uster Art. 45 Abs. 2 |
+| Strassenabstand | 6 m nur, wo keine Baulinie besteht; sonst gilt die Baulinie | § 265 Abs. 1 PBG |
+| Wald/Gewässer | Waldabstands- und Gewässerabstandslinien wie Baulinien; Gewässerraum-Flächen ausgeschlossen | §§ 66, 67, 262 PBG; Art. 41c GSchV |
+| Grosser Grundabstand frei | Gossau, Fällanden: alle vier Seiten probiert, grösstes Baufeld gewählt; Gossau an der Strasse nur Strassenabstand | Gossau Art. 26, Fällanden Art. 25 |
+| Arealüberbauung | eigene, bedingte Variante mit den BZO-Boni (Ziffer, Geschosse, Höhe, Länge) ab Mindestfläche; Abstände zu Nachbarn unverändert | §§ 69–73 PBG, § 72 Abs. 2 PBG, BZO |
+| Rechtsstand | festgesetzte, nicht genehmigte BZO: Warnung, nur einschränkende Wirkung | §§ 234 f. PBG |
 | Dachaufbauten | Anteil der Fassadenlänge neu ½, alt ⅓, oder strenger nach BZO | § 292 PBG |
+
+Jede Variante zeigt, welche Regel sie begrenzt (Ziffer, Vollgeschosse, Fassadenhöhe, Gebäudelänge, Baufeld).
 
 ## 2. Hebel «Mehr herausholen» (im Tool je Parzelle mit Status)
 
@@ -44,7 +51,8 @@ Status: **drin** = in der Zahl schon enthalten · **ja** = zulässig ohne Bewill
 - Einordnung/Gestaltung (§ 238 PBG, VB.2022.00508): bleibt ein Ermessensentscheid, nur als Hinweis.
 - Kernzonen: Kernzonenpläne regeln Lage und Höhe parzellenscharf; das Tool zeigt Richtwerte.
 - Lärm, Störfall, Denkmalschutz: nur als Hinweis aus ÖREB/Katastern.
-- Arealüberbauung als eigene Variante: noch nicht gerechnet, nur als Hebel mit Zahlen.
+- Arealüberbauung: als bedingte Variante gerechnet; Gestaltungsanforderungen (§ 71 PBG) prüft das Werkzeug nicht.
+- Terrain eben; Unterscheidung Strasse/Weg (immer 6 m).
 
 ## 4. Unsicherheiten in den BZO-Daten
 Siehe Docstring in `bzo_daten.py` und Feld `hinweis` je Zone. Wichtig:

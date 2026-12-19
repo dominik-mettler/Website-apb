@@ -10,6 +10,8 @@ Neue Felder (Gemeinde-Ebene; in einer Zone unter gleichem Namen überschreibbar;
   abstand_red_vg       m, um die der Grundabstand je weggelassenes Vollgeschoss sinkt (nie unter kantonales Minimum)
   abstand_red_3m       m, um die der Grundabstand je weggelassene 3.0 m Fassadenhöhe sinkt (nie unter kantonales Minimum)
   grosser_abstand_frei True = die BZO schreibt nur «auf einer Seite grosser Abstand» vor, Seite frei wählbar
+                       ['S', 'W'] = nur diese Seiten zur Wahl (Grüningen Art. 19 und 33)
+  grosser_abstand_seiten 2 = grosser Abstand auf den beiden am meisten gegen Süden gerichteten Seiten (Greifensee Art. 26)
                        'strasse' = zusätzlich: liegt die Seite an einer Strasse, gilt nur Baulinie bzw. Strassenabstand (Gossau Art. 26)
   areal_zonen          Zonen, in denen eine Arealüberbauung (§ 69 ff. PBG) nach BZO möglich ist (fehlt = nicht belegt; [] = nach BZO nicht vorgesehen)
   areal_min            Mindestarealfläche m2 (zonenweise)
@@ -231,7 +233,7 @@ _GR.pop('W1')
 _w1 = {'uez': .20, 'vg': 1, 'dg': 1, 'fh': 4.5, 'gesamthoehe': 8.5, 'ga_g': 8, 'ga_k': 3.5, 'mlz': [1/5, 12], 'mlz_g': [1/5, 18], 'mlz_max': 5, 'laenge': 20}
 _GR['W1 Ost'] = dict(_w1, hinweis='Art. 32: Summe der seitlichen Grundabstände mind. 15 m; Untergeschoss nur sichtbar bei Höhenunterschied ≥ 1.4 m. Länge max. 20 m.', artikel='Art. 25, 32')
 _GR['W1 West'] = dict(_w1, hinweis='Art. 32: Flachdächer zulässig, Schrägdach max. 30°. Länge max. 20 m.', artikel='Art. 25, 32')
-_g('greifensee', ivhb=True, abstand_red_vg=1.0,
+_g('greifensee', ivhb=True, grosser_abstand_seiten=2, abstand_red_vg=1.0,
    pp_regel='Art. 42: Wohnungen/REFH 1.25 PP/Wohnung + Besucher 1 PP je 4 Wohnungen; EFH 2 PP + 1 Besucher',
    hinweis='Art. 41: Untergeschoss max. 1, ohne Wohnnutzung (nur untergeordnete Abgrabungen). Art. 46: Klein-/Anbauten zusammen bis 5 % der anrechenbaren Grundstücksfläche. Art. 33 (WG): AZ + gewerbliche Fläche (max. 1/5); überhohes EG (≥ 3.5 m Raumhöhe) FH +1.0 m; Grenzabstand für das ganze Gebäude 3.5 m ohne Mehrlängenzuschlag. QEZ (Art. 19–22): keine Neubaukapazität.')
 for _k, _n, _dg in (('WG2', 'W2', 1), ('WG3', 'W3', 2), ('WG4', 'W4', 1)):
@@ -355,7 +357,7 @@ _WZ['ZB'] = {'bmz': 3.5, 'fh': 13.5, 'fh_giebel': 20.5, 'fh_flach': 17.5, 'ga_k'
   'hinweis': 'Zentrumszone B (Art. 15/17): geschlossene Bauweise zulässig; Nutzweise: EG-Streifen gewerblich. Grenzabstand allseitig 5.0 m.', 'artikel': 'Art. 15, 17'}
 
 # Grüningen (BZO 14.6.2022): Art. 19 (K2), 33, 35, 36 (Areal), 41 (PP)
-_g('grueningen', ivhb=True, mindest_az_anteil=0.8, dachaufbauten=1/3, areal_zonen=['W1/25', 'W2/50', 'W3/65'], areal_min=3000, areal_bonus_rel=0.1, areal_laenge='+10',
+_g('grueningen', ivhb=True, grosser_abstand_frei=['S', 'W'], mindest_az_anteil=0.8, dachaufbauten=1/3, areal_zonen=['W1/25', 'W2/50', 'W3/65'], areal_min=3000, areal_bonus_rel=0.1, areal_laenge='+10',
    pp_regel='Art. 41: 1 PP je 80 m2 mGF je Wohneinheit, EFH min. 2; Besucher +10 % bei MFH, min. 1',
    hinweis='Art. 33 Abs. 7: mind. 80 % der zulässigen Ausnützung realisieren. Abs. 3: Anbauten (§ 2a ABV) zählen nur zur Hälfte zur Gebäudelänge; Abs. 4: Mehrlängenzuschlag 1/4 nur bei Unterschreitung des Gebäudeabstands per Nachbarvereinbarung. Art. 35: Dachaufbauten nur bei Giebeldächern ≥ 25°, Quergiebel ≤ 1/2 Fassadenlänge. Art. 36 Areal: Abstände zu Nachbarn zonengemäss; +1/10 weiterer Bonus für ökologische Projekte (§ 10a EnerG +10 % besser). K1/Weiler: keine Neubauten (Art. 11/29). Art. 45: Gewerbe-Erleichterung.')
 _GN = G['grueningen']['zonen']

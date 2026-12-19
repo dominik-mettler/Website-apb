@@ -445,7 +445,7 @@
     var kanten = ring.map(function (p, i) {
       var q = ring[(i + 1) % ring.length], n = aussenNormale(p, q, c), m = [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2];
       var strasse = umg.strassen.some(function (s) { return innen(s, m[0] + n[0] * 1.5, m[1] + n[1] * 1.5) || distRing(m, s) < 1.2; });
-      var gd = opt && opt.gDir, gross = !!z.ga_g && (gd ? n[0] * gd[0] + n[1] * gd[1] > Math.SQRT1_2 : n[1] < -Math.SQRT1_2);
+      var gd = opt && opt.gDir, gross = !!z.ga_g && (gd ? n[0] * gd[0] + n[1] * gd[1] > Math.SQRT1_2 : feld(a, "grosser_abstand_seiten") === 2 ? n[1] < -0.2 : n[1] < -Math.SQRT1_2);   // Greifensee Art. 26: die beiden am meisten gegen Süden gerichteten Seiten
       var d = gross ? z.ga_g : (z.ga_k || 4);
       if (opt && opt.red) d = Math.max(3.5, d - opt.red);                     // BZO: Abstand kleiner je weggelassenes Vollgeschoss, kantonales Minimum 3.5 m (§ 270 PBG)
       var vz = z.vorzone != null ? z.vorzone : VORZONE;
@@ -1647,7 +1647,8 @@
     if (k.keinWohnen) { box.innerHTML = '<div class="pz-sek"><h4>' + t("2 · Volumen", "2 · Massing") + '</h4><p class="pz-hint warn">' + t("In dieser Zone sind keine Wohnungen vorgesehen – deshalb kein Wohnungs-Volumen. Für eine Umzonung oder Sondernutzung ist eine Abklärung mit der Gemeinde nötig.", "No housing in this zone.") + "</p>" + keineLoesungHTML() + "</div>"; keineLoesungVerbinden(box); return; }
     umgebung(k.ring).then(function (umg) { return gwrLaden(umg).then(function () { return umg; }); }).then(function (umg) {
       var R = raster(a, k, umg);
-      if (feld(a, "grosser_abstand_frei") && (a.zone || {}).ga_g) [[0, -1], [-1, 0], [1, 0], [0, 1]].forEach(function (d) { var Rx = raster(a, k, umg, { gDir: d }); if (Rx && R && Rx.flaeche > R.flaeche + 1) R = Rx; });
+      var gaFrei = feld(a, "grosser_abstand_frei"), RICHT = { S: [0, -1], W: [-1, 0], O: [1, 0], N: [0, 1] };
+      if (gaFrei && (a.zone || {}).ga_g) (Array.isArray(gaFrei) ? gaFrei : ["S", "W", "O", "N"]).map(function (x) { return RICHT[x]; }).forEach(function (d) { var Rx = raster(a, k, umg, { gDir: d }); if (Rx && R && Rx.flaeche > R.flaeche + 1) R = Rx; });
       aktuellR = R; aktuellUmg = umg; rwAktualisieren(null);
       var bfZ = root.querySelector('[data-kv="bf"] b'), bfS = root.querySelector('[data-kv="bf"] small');
       if (bfZ && R) { bfZ.innerHTML = "ca. " + zahl(R.flaeche) + " m² " + marke("calc"); if (bfS) bfS.textContent = t("nach Grenz-, Strassen- und Nachbarabständen, Baulinien und Zonengrenze", "after boundary, street and neighbour distances, building lines and zone limits"); }
