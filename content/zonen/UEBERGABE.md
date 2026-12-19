@@ -13,7 +13,7 @@ Branch: `claude/busy-hypatia-n8acj7`. `assets/js/potenzial.js` ist **nicht** ge�
   aus dem ÖREB findet in **318 von 318** Fällen den Eintrag in `bzo.json`, mit derselben Logik wie `auswerten()` (`tools/zonen_stichprobe.py`).
   Im Werkzeug selbst (lokal, Login apb/apb110) geöffnet: 6 Parzellen in Zürich, Schwerzenbach, Wetzikon, Dietikon, Bauma und Uster.
   Gemeinde und Zone wurden erkannt, die Werte erscheinen im Rechenweg.
-- Stand je Gemeinde: `content/zonen/STAND.md`. Zählung: **117 geprüft, 31 erfasst, 8 unsicher, 4 fehlt** (160). Bezirke Horgen, Dietikon, Affoltern, Bülach und Dielsdorf vollständig mit BZO-Werten; Winterthur in Arbeit, Andelfingen offen.
+- Stand je Gemeinde: `content/zonen/STAND.md`. Zählung: **125 geprüft, 24 erfasst, 7 unsicher, 4 fehlt** (160). Bezirke Horgen, Dietikon, Affoltern, Bülach und Dielsdorf vollständig mit BZO-Werten; Winterthur in Arbeit (offen: Turbenthal, Wiesendangen, Zell, Stadt Winterthur), Andelfingen in Arbeit (Buch, Dachsen, Dorf erfasst).
 
 ## Was geprüft ist und was nicht
 - **geprüft** (Status in STAND.md): BZO-Ergänzung mit Seitenbeleg. `tools/zonen_belege_pruefen.py` sucht jede Zahl auf der angegebenen
@@ -110,3 +110,10 @@ Branch: `claude/busy-hypatia-n8acj7`. `assets/js/potenzial.js` ist **nicht** ge�
 - 10 Hand-Gemeinden gehören der Potenzial-Session (`content/potenzial/bzo_daten.py`, `G`) und werden vollständig mit allen Feldern übernommen; nur fehlende Kantonszonen kommen dazu. Uster, Wetzikon, Schwerzenbach kommen aus `content/zonen/bzo/198|121|197.json`.
 - Gemeindefelder aus den BZO-Dateien (alle ausser bfs, modus, docid, zonen, abweichungen_kanton, unsicher) gehen unverändert nach bzo.json, z. B. `areal_min`, `abstand_red_3m`, `rechtsstand`, `ivhb`.
 - `rechtsstand`/`ivhb` setzt der Generator für alle übrigen Gemeinden (ivhb fehlt bei gemischtem Recht; potenzial.js leitet es dann je Zone aus fh/gh ab). `ga_k` 3.5, wo der Hinweis auf § 270 PBG/kantonale Mindestabstände verweist.
+
+### Nachträge 19.12.2026 (Winterthur/Andelfingen)
+- Uster: `areal_vg_plus: 2` je Zone W3*/W4*/Z3/Z5 (Art. 40/41, nicht W2); `gewerbe_bonus_rel` bewusst nicht gesetzt (Gebiet nicht parzellengenau), so mit Potenzial vereinbart. Revision Uster/Wetzikon in `bzo_daten.L` → `assets/data/bzo-laufend.json`.
+- Dättlikon: Revision am 3.7.2026 genehmigt, Inkraftsetzung nicht geprüft → geltende BZO erfasst.
+- Seuzach: Mehrlängenzuschlag begrenzt auf den doppelten Grundabstand (im hinweis). Schlatt: `rechtsstand: teilweise`. Hettlingen: Mehrlängenzuschlag nur im hinweis. Pfungen: Werte am Seitenbild geprüft (`beleg_bild`).
+- Dachsen K: BZO BMZ 2.5 (Wohnen) / 3.0 (Gewerbe), Kanton 3.0 → 2.5 eingetragen, Abweichung begründet.
+- Dorf: Kernzonen Gebäudelänge nur «ortsüblich» (keine Zahl). Buch am Irchel: Kernzonen Gebäudebreite 15 m nur im hinweis.
