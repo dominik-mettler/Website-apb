@@ -1,0 +1,140 @@
+{
+ "bfs": 138,
+ "name": "Richterswil",
+ "modus": "ergaenzen",
+ "docid": 15093,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=15093",
+ "stand": "Teilrevision Nutzungsplanung (IVHB-Anpassung, Kernzonen), Gemeindeversammlung 8.9.2022, Genehmigung Baudirektion 31.5.2023, Inkraftsetzung 19.8.2023. Massgebend ist die «Neue Fassung» der Synopse (docid 15093); die BZO-Fassung 2015 (docid 5515) ist in diesen Punkten ersetzt.",
+ "artikel": "Art. 3",
+ "grosser_abstand": "Anordnung frei wählbar (Art. 3 Abs. 2)",
+ "areal": "Art. 32–34: Arealüberbauung ausser in Kernzonen zulässig; Mindestarealfläche 3000 m²; AZ +5 % nominal, 1 zusätzliches Vollgeschoss und Fassadenhöhen +3 m, Gebäudelänge nicht beschränkt; W3/WG3 preisgünstiger Wohnungsbau: AZ +10 %, bis 4 Vollgeschosse, Fassadenhöhe traufseitig 13.5 m / giebelseitig 15.5 m (Art. 34)",
+ "gewerbe_bonus": "",
+ "laufend": "Teilrevision NP Erholungszone Burgmoos, öffentliche Auflage 22.5.–21.6.2026 (docid 17813) – nicht übernommen.",
+ "zonen": {
+  "W2/30": {
+   "az": 0.3,
+   "vg": 2,
+   "dg": 1,
+   "attika": 1,
+   "ug": 1,
+   "fh": 7.5,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.5,
+    20
+   ],
+   "ga_max": 10,
+   "artikel": "Art. 3 / Art. 5",
+   "seite": [
+    14,
+    15
+   ],
+   "beleg": "Ausnützungsziffer max. Grundmass Regelüberbauungen 30% Vollgeschosse max. 2 Dach- oder Attikageschosse max. 1 Anrechenbare Untergeschosse max. 1 Fassadenhöhe max. Grundmass traufseitig 7.5 m Zuschlag giebelseitig für Bauten mit Schrägdächern 5.0 m Zuschlag giebelseitig für Attikageschosse 3.3 m Zuschlag für Flachdachbauten 1.0 m Gebäudelänge, max. 30.0 m Grundabstand klein, min. 4.0 m Grundabstand gross, min. 8.0 m; Art. 5 Mehrlängenzuschlag mehr als 20.0 m Hälfte der Mehrlänge bis auf maximal 10.0 m",
+   "hinweis": "Fassadenhöhe traufseitig 7.5 m; giebelseitig +5.0 m (Schrägdach), bei Attikageschoss +3.3 m, bei Flachdach mit nicht zurückversetzter Brüstung +1.0 m (Art. 3). Bei Hangneigung über 15 % talseits traufseitig max. 8.1 m. Mehrlängenzuschlag (Art. 5): bei Fassaden über 20 m wird der kleine Grundabstand um die Hälfte der Mehrlänge vergrössert, höchstens auf 10 m; Fassadenlängen von Gebäuden mit Abstand unter 8 m werden zusammengerechnet. Die Anordnung des grossen Grundabstandes ist frei wählbar."
+  },
+  "WG2/30": {
+   "az": 0.3,
+   "vg": 2,
+   "dg": 1,
+   "attika": 1,
+   "ug": 1,
+   "fh": 7.5,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.5,
+    20
+   ],
+   "ga_max": 10,
+   "artikel": "Art. 3 / Art. 5",
+   "seite": [
+    14,
+    15
+   ],
+   "beleg": "Ausnützungsziffer max. Grundmass Regelüberbauungen 30% Vollgeschosse max. 2 Dach- oder Attikageschosse max. 1 Anrechenbare Untergeschosse max. 1 Fassadenhöhe max. Grundmass traufseitig 7.5 m Zuschlag giebelseitig für Bauten mit Schrägdächern 5.0 m Zuschlag giebelseitig für Attikageschosse 3.3 m Zuschlag für Flachdachbauten 1.0 m Gebäudelänge, max. 30.0 m Grundabstand klein, min. 4.0 m Grundabstand gross, min. 8.0 m; Art. 5 Mehrlängenzuschlag mehr als 20.0 m Hälfte der Mehrlänge bis auf maximal 10.0 m",
+   "hinweis": "Fassadenhöhe traufseitig 7.5 m; giebelseitig +5.0 m (Schrägdach), bei Attikageschoss +3.3 m, bei Flachdach mit nicht zurückversetzter Brüstung +1.0 m (Art. 3). Bei Hangneigung über 15 % talseits traufseitig max. 8.1 m. Mehrlängenzuschlag (Art. 5): bei Fassaden über 20 m wird der kleine Grundabstand um die Hälfte der Mehrlänge vergrössert, höchstens auf 10 m; Fassadenlängen von Gebäuden mit Abstand unter 8 m werden zusammengerechnet. Die Anordnung des grossen Grundabstandes ist frei wählbar. Gewerbeerleichterung: mässig störendes Gewerbe zulässig, Gewerbeanteil nicht beschränkt (Art. 7).",
+   "gewerbe": true
+  },
+  "W3/50": {
+   "az": 0.5,
+   "vg": 3,
+   "dg": 1,
+   "attika": 1,
+   "ug": 1,
+   "fh": 10.5,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.5,
+    30
+   ],
+   "ga_max": 10,
+   "artikel": "Art. 3 / Art. 5",
+   "seite": [
+    14,
+    15
+   ],
+   "beleg": "Ausnützungsziffer max. Grundmass Regelüberbauungen 50% Vollgeschosse max. 3 Dach- oder Attikageschosse max. 1 Anrechenbare Untergeschosse max. 1 Fassadenhöhe max. Grundmass traufseitig 10.5 m Zuschlag giebelseitig für Bauten mit Schrägdächern 5.0 m Zuschlag giebelseitig für Attikageschosse 3.3 m Zuschlag für Flachdachbauten 1.0 m Gebäudelänge, max. 40.0 m Grundabstand klein, min. 5.0 m Grundabstand gross, min. 10.0 m; Art. 5 Mehrlängenzuschlag mehr als 30.0 m Hälfte der Mehrlänge bis auf maximal 10.0 m",
+   "hinweis": "Fassadenhöhe traufseitig 10.5 m; giebelseitig +5.0 m (Schrägdach), bei Attikageschoss +3.3 m, bei Flachdach mit nicht zurückversetzter Brüstung +1.0 m (Art. 3). Bei Hangneigung über 15 % talseits traufseitig max. 11.4 m. Mehrlängenzuschlag (Art. 5): bei Fassaden über 30 m wird der kleine Grundabstand um die Hälfte der Mehrlänge vergrössert, höchstens auf 10 m; Fassadenlängen von Gebäuden mit Abstand unter 8 m werden zusammengerechnet. Die Anordnung des grossen Grundabstandes ist frei wählbar. Bonus nachhaltige Siedlungserneuerung (Art. 9a): AZ +17 % (W3) bei Aufstockung von 3 auf 4 Vollgeschosse."
+  },
+  "WG3/60": {
+   "az": 0.6,
+   "vg": 3,
+   "dg": 1,
+   "attika": 1,
+   "ug": 1,
+   "fh": 10.5,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.5,
+    30
+   ],
+   "ga_max": 10,
+   "artikel": "Art. 3 / Art. 5",
+   "seite": [
+    14,
+    15
+   ],
+   "beleg": "Ausnützungsziffer max. Grundmass Regelüberbauungen 60% Vollgeschosse max. 3 Dach- oder Attikageschosse max. 1 Anrechenbare Untergeschosse max. 1 Fassadenhöhe max. Grundmass traufseitig 10.5 m Zuschlag giebelseitig für Bauten mit Schrägdächern 5.0 m Zuschlag giebelseitig für Attikageschosse 3.3 m Zuschlag für Flachdachbauten 1.0 m Gebäudelänge, max. 40.0 m Grundabstand klein, min. 5.0 m Grundabstand gross, min. 10.0 m; Art. 5 Mehrlängenzuschlag mehr als 30.0 m Hälfte der Mehrlänge bis auf maximal 10.0 m",
+   "hinweis": "Fassadenhöhe traufseitig 10.5 m; giebelseitig +5.0 m (Schrägdach), bei Attikageschoss +3.3 m, bei Flachdach mit nicht zurückversetzter Brüstung +1.0 m (Art. 3). Bei Hangneigung über 15 % talseits traufseitig max. 11.4 m. Mehrlängenzuschlag (Art. 5): bei Fassaden über 30 m wird der kleine Grundabstand um die Hälfte der Mehrlänge vergrössert, höchstens auf 10 m; Fassadenlängen von Gebäuden mit Abstand unter 8 m werden zusammengerechnet. Die Anordnung des grossen Grundabstandes ist frei wählbar. Gewerbeerleichterung: mässig störendes Gewerbe zulässig, Gewerbeanteil nicht beschränkt (Art. 7). Bonus nachhaltige Siedlungserneuerung (Art. 9a): AZ +20 % (WG3) bei Aufstockung von 3 auf 4 Vollgeschosse.",
+   "gewerbe": true
+  },
+  "KA": {
+   "vg": 3,
+   "dg": 2,
+   "fh": 11.4,
+   "fh_giebel": 18.4,
+   "ga_k": 3.5,
+   "artikel": "Art. 21",
+   "seite": 27,
+   "beleg": "Massvorschriften für Neubauten in der Kernzone KA a) Vollgeschosse max. 3 b) Dachgeschosse max. 2 c) Grundabstand min. 3.5 m d) Fassadenhöhe traufseitig max. 11.4 m e) Fassadenhöhe giebelseitig max. 18.4 m",
+   "hinweis": "Kernzone: Grundabstand 3.5 m; Fassadenhöhe traufseitig 11.4 m, giebelseitig 18.4 m. Keine Gebäudelänge und kein Mehrlängenzuschlag in der BZO geregelt."
+  },
+  "KB/90": {
+   "vg": 3,
+   "dg": 1,
+   "fh": 11.4,
+   "fh_giebel": 18.4,
+   "ga_k": 3.5,
+   "artikel": "Art. 26",
+   "seite": 30,
+   "beleg": "Massvorschriften für Neubauten in der Kernzone KB/90 a) Vollgeschosse max. 3 b) Dachgeschosse max. 1 c) Grundabstand min. 3.5 m d) Ausnützungsziffer max. 90 % e) Fassadenhöhe traufseitig max. 11.4 m f) Fassadenhöhe giebelseitig max. 18.4 m",
+   "hinweis": "Kernzone: Grundabstand 3.5 m; Fassadenhöhe traufseitig 11.4 m, giebelseitig 18.4 m. Keine Gebäudelänge und kein Mehrlängenzuschlag in der BZO geregelt. Die Geschosszahl eines einzelnen Gebäudes kann auf 4 Vollgeschosse erhöht werden, wenn dies durch ein Gebäude mit max. 2 Vollgeschossen kompensiert wird (Art. 26 Abs. 2).",
+   "az": 0.9
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Der rechtskräftige Text liegt nur als «Neue Fassung» in der Synopse der Teilrevision vor (keine konsolidierte BZO nach 2023 im Datensatz); Werte daraus gelesen, Seitenlayout mehrspaltig.",
+  "Giebelseitige Fassadenhöhe der Wohnzonen (12.5 / 15.5 m) ist in der BZO nur als Zuschlag +5.0 m zur traufseitigen Höhe geregelt – nicht als eigener Wert erfasst, Kantonswert unverändert.",
+  "Mehrlängenzuschlag als [1/2, ab 20 m (W2/WG2) bzw. 30 m (W3/WG3)] mit Höchstgrundabstand 10 m (ga_max) erfasst.",
+  "Kernzonen: Gebäudelänge und Mehrlängenzuschlag nicht geregelt (PBG-Standard nicht geprüft); Kernzonenplan (Baubegrenzungslinien, Hofräume) schränkt zusätzlich ein.",
+  "W2/WG2: ug=1 laut BZO (anrechenbare Untergeschosse max. 1)."
+ ]
+}

@@ -13,7 +13,7 @@ Branch: `claude/busy-hypatia-n8acj7`. `assets/js/potenzial.js` ist **nicht** ge�
   aus dem ÖREB findet in **318 von 318** Fällen den Eintrag in `bzo.json`, mit derselben Logik wie `auswerten()` (`tools/zonen_stichprobe.py`).
   Im Werkzeug selbst (lokal, Login apb/apb110) geöffnet: 6 Parzellen in Zürich, Schwerzenbach, Wetzikon, Dietikon, Bauma und Uster.
   Gemeinde und Zone wurden erkannt, die Werte erscheinen im Rechenweg.
-- Stand je Gemeinde: `content/zonen/STAND.md`. Zählung: **38 geprüft, 92 erfasst, 26 unsicher, 4 fehlt** (160).
+- Stand je Gemeinde: `content/zonen/STAND.md`. Zählung: **47 geprüft, 86 erfasst, 23 unsicher, 4 fehlt** (160). Bezirk Horgen vollständig mit BZO-Werten.
 
 ## Was geprüft ist und was nicht
 - **geprüft** (Status in STAND.md): BZO-Ergänzung mit Seitenbeleg. `tools/zonen_belege_pruefen.py` sucht jede Zahl auf der angegebenen
@@ -43,10 +43,14 @@ Branch: `claude/busy-hypatia-n8acj7`. `assets/js/potenzial.js` ist **nicht** ge�
   - Männedorf und Oetwil a. S.: Grenzabstände stehen teils als «max.» im Text und sind als Mindestwerte gelesen.
   - Zollikon W 2.20: `fh_giebel` ist null.
   - Russikon W3: Die Kantons-AZ «5» ist nicht übernommen.
+  - Horgen: Die Zonen von Hirzel stammen aus der Bauordnung Hirzel 1994/2011; ob sie nach der Fusion 2019 unverändert gilt, ist nicht geprüft.
+  - Richterswil: Die Werte sind aus der Synopse der Teilrevision 2023 gelesen, weil es keinen konsolidierten Text gibt.
+  - Codes mit mehreren Zonen und verschiedenen Massen (z. B. Adliswil K/QE, Kilchberg K): Diese Werte sind weggelassen und im Hinweis genannt.
+  - Thalwil Z: Der Kanton führt AZ 100 %, der BZO-Text nennt keine Ziffer.
   - Wädenswil: Die Codes W2A–C kommen doppelt vor und sind nicht erfasst.
 - **Stadt Zürich:** Erfasst ist nur die BZO 2016. In Rekursgebieten gilt noch die BZO 91/99. Kern- und Quartiererhaltungszonen sind nur mit Geschosszahl erfasst.
 - **4 Gemeinden ohne Dichte** im Kantonsdatensatz (Niederhasli, Regensberg, Rifferswil, Schleinikon) brauchen die BZO-Erfassung.
-- Übrige Gemeinden (Bezirke Affoltern, Andelfingen, Bülach, Dielsdorf, Dietikon, Horgen, Winterthur): nur Kantonsdaten. Die Erfassung geht nach
+- Übrige Gemeinden (Bezirke Affoltern, Andelfingen, Bülach, Dielsdorf, Dietikon, Winterthur): nur Kantonsdaten. Die Erfassung geht nach
   `content/zonen/ANLEITUNG-ERFASSUNG.md` weiter, etwa 3 Gemeinden pro Subagent-Lauf.
 
 ## Für die Potenzial-Session (Wissen / Änderungsvorschläge)

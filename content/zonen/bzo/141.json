@@ -1,0 +1,209 @@
+{
+ "bfs": 141,
+ "name": "Thalwil",
+ "modus": "ergaenzen",
+ "docid": 1296,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=1296",
+ "stand": "Bau- und Zonenordnung Thalwil, Teilrevision Kernzonen/Aussichtsschutz (GV 11.12.2019), in Kraft 29.4.2020; altes Recht (Gebäudehöhe, Ausnützungsziffer). Teilrevision Böni-Vogelsang-Mettli (in Kraft 1.7.2024, docid 15578) betrifft nur Erholungs-/Reservezone, nicht die Grundmasse der Wohnzonen.",
+ "artikel": "Art. 3",
+ "grosser_abstand": "kein grosser Grundabstand; einheitlicher Grundabstand 5.00 m",
+ "areal": "Art. 21/22: Mindestarealfläche 4000 m² in allen Wohn- und Wohn-/Gewerbezonen; zusätzliche Vollgeschosse (Art. 3), Gebäudelänge nicht beschränkt (ausser Terrassenhäuser), AZ-Zuschlag 10 % bei 25 % ausnützungseffizientem Wohnraum; nicht seeseits der Bahnlinie",
+ "gewerbe_bonus": "Art. 5 Abs. 2: AZ +10 % für dauernd gewerblich genutzte Geschossflächen in WG2, WGS, WG3, WG4",
+ "laufend": "Gesamtrevision BZO 2025 (docid 17207): von der Gemeindeversammlung festgesetzt, Genehmigung/Rechtskraft ausstehend (ÖREB-Status Festsetzung, 14.6.2026) – nicht übernommen.",
+ "zonen": {
+  "W1": {
+   "az": 0.3,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 7.5,
+   "firsthoehe": 4.5,
+   "laenge": 25,
+   "ga_k": 5,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 7,
+   "artikel": "Art. 3",
+   "seite": 10,
+   "beleg": "Art. 3 Grundmasse, Spalte W1: Max. Ausnützungsziffer 30 %; Max. Vollgeschosse 2; Max. Dachgeschosse 1; Max. anrechenbare Untergeschosse 1; Max. Gebäudehöhe in Meter 7.50; Max Gebäudelänge in Meter 25.00; Max. Firsthöhe in Meter 4.50; Min. Grundabstand in Meter 5.00; Mehrlängenzuschlag ¼ der Mehrlänge über der Grundlänge von 15.00 m, max. jedoch bis 7.00 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Mehrlängenzuschlag: 1/4 der Mehrlänge über 15 m Grundlänge, max. 7 m (Art. 3 Abs. 1, Fussnote e bei Näherbau). Grenzbau mit Zustimmung/Anbau erlaubt (Art. 6). Grundstücke am Seeufer: Gesamtlänge max. 50 % der Seeanstosslänge, Freiflächenziffer min. 75 % (Fussnote d)."
+  },
+  "W2": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 7.5,
+   "firsthoehe": 4.5,
+   "laenge": 30,
+   "ga_k": 5,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 7,
+   "artikel": "Art. 3",
+   "seite": 10,
+   "beleg": "Art. 3 Grundmasse, Spalte W2: Max. Ausnützungsziffer 40 %; Max. Vollgeschosse 2; Max. Dachgeschosse 1; Max. anrechenbare Untergeschosse 1; Max. Gebäudehöhe in Meter 7.50; Max Gebäudelänge in Meter 30.00; Max. Firsthöhe in Meter 4.50; Min. Grundabstand in Meter 5.00; Mehrlängenzuschlag ¼ der Mehrlänge über der Grundlänge von 15.00 m, max. jedoch bis 7.00 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Mehrlängenzuschlag: 1/4 der Mehrlänge über 15 m Grundlänge, max. 7 m (Art. 3 Abs. 1, Fussnote e bei Näherbau). Grenzbau mit Zustimmung/Anbau erlaubt (Art. 6). Arealüberbauung (ab 4000 m², Art. 21/22): bis 1 zusätzliche(s) Vollgeschoss(e)."
+  },
+  "WG2": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 7.5,
+   "firsthoehe": 4.5,
+   "laenge": 30,
+   "ga_k": 5,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 7,
+   "artikel": "Art. 3",
+   "seite": 10,
+   "beleg": "Art. 3 Grundmasse, Spalte WG2: Max. Ausnützungsziffer 40 %; Max. Vollgeschosse 2; Max. Dachgeschosse 1; Max. anrechenbare Untergeschosse 1; Max. Gebäudehöhe in Meter 7.50; Max Gebäudelänge in Meter 30.00; Max. Firsthöhe in Meter 4.50; Min. Grundabstand in Meter 5.00; Mehrlängenzuschlag ¼ der Mehrlänge über der Grundlänge von 15.00 m, max. jedoch bis 7.00 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Mehrlängenzuschlag: 1/4 der Mehrlänge über 15 m Grundlänge, max. 7 m (Art. 3 Abs. 1, Fussnote e bei Näherbau). Grenzbau mit Zustimmung/Anbau erlaubt (Art. 6). Arealüberbauung (ab 4000 m², Art. 21/22): bis 1 zusätzliche(s) Vollgeschoss(e). AZ-Zuschlag +10 %% für dauernd gewerblich genutzte Geschossflächen (Art. 5 Abs. 2).",
+   "gewerbe": true
+  },
+  "WGS": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 7.5,
+   "firsthoehe": 4.5,
+   "laenge": 30,
+   "ga_k": 5,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 7,
+   "artikel": "Art. 3",
+   "seite": 10,
+   "beleg": "Art. 3 Grundmasse, Spalte WGS: Max. Ausnützungsziffer 40 %; Max. Vollgeschosse 2; Max. Dachgeschosse 1; Max. anrechenbare Untergeschosse 1; Max. Gebäudehöhe in Meter 7.50; Max Gebäudelänge in Meter 30.00; Max. Firsthöhe in Meter 4.50; Min. Grundabstand in Meter 5.00; Mehrlängenzuschlag ¼ der Mehrlänge über der Grundlänge von 15.00 m, max. jedoch bis 7.00 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Mehrlängenzuschlag: 1/4 der Mehrlänge über 15 m Grundlänge, max. 7 m (Art. 3 Abs. 1, Fussnote e bei Näherbau). Grenzbau mit Zustimmung/Anbau erlaubt (Art. 6). Arealüberbauung (ab 4000 m², Art. 21/22): bis 1 zusätzliche(s) Vollgeschoss(e). AZ-Zuschlag +10 %% für dauernd gewerblich genutzte Geschossflächen (Art. 5 Abs. 2). In Vollgeschossen max. 50 % der anrechenbaren Geschossfläche für Wohnen (Fussnote a).",
+   "gewerbe": true
+  },
+  "W3": {
+   "az": 0.6,
+   "vg": 3,
+   "dg": 1,
+   "ug": 1,
+   "gh": 10.5,
+   "firsthoehe": 5.5,
+   "laenge": 40,
+   "ga_k": 5,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 7,
+   "artikel": "Art. 3",
+   "seite": 10,
+   "beleg": "Art. 3 Grundmasse, Spalte W3: Max. Ausnützungsziffer 60 %; Max. Vollgeschosse 3; Max. Dachgeschosse 1; Max. anrechenbare Untergeschosse 1; Max. Gebäudehöhe in Meter 10.50; Max Gebäudelänge in Meter 40.00; Max. Firsthöhe in Meter 5.50; Min. Grundabstand in Meter 5.00; Mehrlängenzuschlag ¼ der Mehrlänge über der Grundlänge von 15.00 m, max. jedoch bis 7.00 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Mehrlängenzuschlag: 1/4 der Mehrlänge über 15 m Grundlänge, max. 7 m (Art. 3 Abs. 1, Fussnote e bei Näherbau). Grenzbau mit Zustimmung/Anbau erlaubt (Art. 6). Arealüberbauung (ab 4000 m², Art. 21/22): bis 2 zusätzliche(s) Vollgeschoss(e). Sonderbauvorschriften Art. 20a (W3/WG3): AZ bis 80 %, 4 Vollgeschosse, Gebäudehöhe 13.50 m bei 25 % ausnützungseffizientem Wohnraum."
+  },
+  "WG3": {
+   "az": 0.6,
+   "vg": 3,
+   "dg": 1,
+   "ug": 1,
+   "gh": 10.5,
+   "firsthoehe": 5.5,
+   "laenge": 40,
+   "ga_k": 5,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 7,
+   "artikel": "Art. 3",
+   "seite": 10,
+   "beleg": "Art. 3 Grundmasse, Spalte WG3: Max. Ausnützungsziffer 60 %; Max. Vollgeschosse 3; Max. Dachgeschosse 1; Max. anrechenbare Untergeschosse 1; Max. Gebäudehöhe in Meter 10.50; Max Gebäudelänge in Meter 40.00; Max. Firsthöhe in Meter 5.50; Min. Grundabstand in Meter 5.00; Mehrlängenzuschlag ¼ der Mehrlänge über der Grundlänge von 15.00 m, max. jedoch bis 7.00 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Mehrlängenzuschlag: 1/4 der Mehrlänge über 15 m Grundlänge, max. 7 m (Art. 3 Abs. 1, Fussnote e bei Näherbau). Grenzbau mit Zustimmung/Anbau erlaubt (Art. 6). Arealüberbauung (ab 4000 m², Art. 21/22): bis 2 zusätzliche(s) Vollgeschoss(e). AZ-Zuschlag +10 %% für dauernd gewerblich genutzte Geschossflächen (Art. 5 Abs. 2). Sonderbauvorschriften Art. 20a: AZ bis 80 %, 4 Vollgeschosse, Gebäudehöhe 13.50 m bei 25 % ausnützungseffizientem Wohnraum.",
+   "gewerbe": true
+  },
+  "WG4": {
+   "az": 0.7,
+   "vg": 4,
+   "dg": 1,
+   "ug": 1,
+   "gh": 13.5,
+   "firsthoehe": 5.5,
+   "laenge": 40,
+   "ga_k": 5,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 7,
+   "artikel": "Art. 3",
+   "seite": 10,
+   "beleg": "Art. 3 Grundmasse, Spalte WG4: Max. Ausnützungsziffer 70 %; Max. Vollgeschosse 4; Max. Dachgeschosse 1; Max. anrechenbare Untergeschosse 1; Max. Gebäudehöhe in Meter 13.50; Max Gebäudelänge in Meter 40.00; Max. Firsthöhe in Meter 5.50; Min. Grundabstand in Meter 5.00; Mehrlängenzuschlag ¼ der Mehrlänge über der Grundlänge von 15.00 m, max. jedoch bis 7.00 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Mehrlängenzuschlag: 1/4 der Mehrlänge über 15 m Grundlänge, max. 7 m (Art. 3 Abs. 1, Fussnote e bei Näherbau). Grenzbau mit Zustimmung/Anbau erlaubt (Art. 6). Arealüberbauung (ab 4000 m², Art. 21/22): bis 1 zusätzliche(s) Vollgeschoss(e). AZ-Zuschlag +10 %% für dauernd gewerblich genutzte Geschossflächen (Art. 5 Abs. 2).",
+   "gewerbe": true
+  },
+  "KA": {
+   "az": 0.8,
+   "vg": 3,
+   "dg": 1,
+   "ug": 1,
+   "gh": 9.0,
+   "firsthoehe": 5.5,
+   "laenge": 40,
+   "ga_k": 5,
+   "artikel": "Art. 13",
+   "seite": 15,
+   "beleg": "Art. 13 Massvorschriften Kernzone A: Vollgeschosse max. 3; Dachgeschosse max. 1; Anrechenbare Untergeschosse max. 1; Gebäudehöhe 9.00 m; Ausnützungsziffer max. 80 %; Gebäudelänge max. 40.00 m; Grenzabstand min. 5.00 m; Firsthöhe max. 5.50 m",
+   "hinweis": "Kernzone: Ersatzbauten bei bezeichneten Gebäuden nur unter Beibehaltung des Profils (Art. 12); Satteldach 35–55° (Art. 15). Kein Mehrlängenzuschlag im Kernzonenartikel geregelt. Gebäudehöhe 9.00 m: geringfügige Erhöhung bei besonderer Topografie bewilligbar."
+  },
+  "KB": {
+   "az": 0.6,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 7.5,
+   "firsthoehe": 5.5,
+   "laenge": 30,
+   "ga_k": 5,
+   "artikel": "Art. 13",
+   "seite": 15,
+   "beleg": "Art. 13 Massvorschriften Kernzone B: Vollgeschosse max. 2; Dachgeschosse max. 1; Anrechenbare Untergeschosse max. 1; Gebäudehöhe 7.50 m; Ausnützungsziffer max. 60 %; Gebäudelänge max. 30.00 m; Grenzabstand min. 5.00 m; Firsthöhe max. 5.50 m",
+   "hinweis": "Kernzone: Ersatzbauten bei bezeichneten Gebäuden nur unter Beibehaltung des Profils (Art. 12); Satteldach 35–55° (Art. 15). Kein Mehrlängenzuschlag im Kernzonenartikel geregelt."
+  },
+  "QEZ": {
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "artikel": "Art. 17c/17e",
+   "seite": 17,
+   "beleg": "Art. 17c Volumetrie ... Geschossigkeit (1 Unter- oder Sockelgeschoss, 2 Vollgeschosse und 1 Dachgeschoss); Art. 17e Es gilt keine Ausnützungsziffer",
+   "hinweis": "Quartiererhaltungszone Perlatti-Siedlung: keine Ausnützungsziffer; Geschossigkeit als strukturbildendes Merkmal (nicht als Maximum formuliert). Kein Grenzabstand im BZO-Text geregelt."
+  },
+  "Z": {
+   "vg": 4,
+   "dg": 1,
+   "ug": 1,
+   "firsthoehe": 5.5,
+   "gh": 13.5,
+   "ga_k": 5,
+   "artikel": "Art. 9a",
+   "seite": 13,
+   "beleg": "Art. 9a Grundmasse Zentrumszone: Vollgeschosse max. 4 anrechenbare Untergeschosse max. 1 anrechenbare Dachgeschosse max. 1 Firsthöhe max. 5.50 m Gebäudehöhe max. 13.50 m Grenzabstand min. 5.00m",
+   "hinweis": "Anstelle des Dachgeschosses ist ein 5. Vollgeschoss mit Flachdach zulässig, Gebäudehöhe dann 16.50 m (Art. 9a Abs. 2). Wohnnutzung max. 2/3 der anrechenbaren Geschossfläche. Keine Ausnützungsziffer im Zonentext."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Z: Kanton führt AZ 100 %, im Zonentext (Art. 9a) steht keine Ausnützungsziffer – nicht geändert, Quelle der 100 % unklar.",
+  "QEZ: Geschosszahlen nur als Beschreibung der Volumetrie (Art. 17c), nicht als Maximalwerte; keine Höhen-/Abstandsmasse im Text.",
+  "Kernzonen: Mehrlängenzuschlag nicht ausdrücklich geregelt (Art. 3 gilt für Wohnzonen); Kernzonenpläne 1984 und Ersatzbauweise (Art. 12) können abweichende Masse bedeuten.",
+  "WG2/WGS und W1: Kantonsdatensatz hat W1 doppelt (zweite Variante FFZ 0.75 = Seeufer-Sonderregel Fussnote d).",
+  "Mehrhöhenzuschlag (PBG) nicht erfasst; Fussnote b: in W3/WG3 anstelle Dachgeschoss ein Vollgeschoss nur mit Sonderbauvorschriften Art. 20a."
+ ]
+}

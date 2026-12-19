@@ -1,0 +1,184 @@
+{
+ "bfs": 136,
+ "name": "Langnau am Albis",
+ "modus": "ergaenzen",
+ "docid": 5501,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=5501",
+ "stand": "Bau- und Zonenordnung 2005, nachgeführt bis 7.12.2023, Inkraftsetzung 16.11.2024 (Erg. 10.6.21, 15.4.23, 2.7.24; in Kraft); altes Recht (Gebäudehöhe/Baumassenziffer, keine IVHB). Teilrevision QUEZ Langenberg (docid 13051, 2021) ist in der BZO-Fassung bereits eingearbeitet.",
+ "artikel": "Ziff. 3.1",
+ "grosser_abstand": "in der Regel gegenüber der gegen Süden orientierten grösseren Gebäudeseite, bei Grenzfällen entscheidet die Baubehörde (Ziff. 11.3.1)",
+ "areal": "Ziff. 10.1: Arealüberbauung min. Arealfläche W/1.5 3000 m², W/1.7 3700 m², W/2.0 4200 m², W/2.5 4800 m², W/3.0 und WG/3.0 6000 m²; Baumassenziffer +1/10; Gebäudelängenbeschränkung gilt nicht; nicht in WG/4.5",
+ "gewerbe_bonus": "WG/3.0: BMZ 3.3 und Gebäudehöhe bis 11.5 m für dauernd gewerblich genutzte Gebäude(teile); WG/4.5: BMZ 5.0 und keine Längenbeschränkung (Ziff. 4.5)",
+ "laufend": "Teilrevision Nutzungsplanung, öffentliche Auflage 6.11.2026–11.1.2027 (docid 17994) – nicht übernommen.",
+ "zonen": {
+  "W/1.5": {
+   "bmz": 1.5,
+   "gh": 4.5,
+   "firsthoehe": 7,
+   "laenge": 25,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.2,
+    12
+   ],
+   "mlz_max": 3,
+   "artikel": "Ziff. 3.1",
+   "seite": 11,
+   "beleg": "Baumassenziffer 1.5; Gebäudehöhe 4.5; Firsthöhe 7; kleiner Grundabstand 4; grosser Grundabstand 8; Gebäudelänge 25; Mehrlängenzuschlag ab 12 m",
+   "hinweis": "Mehrlängenzuschlag ab 12 m Gebäudelänge: 1/5 der Mehrlänge auf der Längsseite, 1/2 auf der Schmalseite, höchstens 3 m (Ziff. 3.2). Grosser Grundabstand in der Regel gegen die südorientierte grössere Gebäudeseite (Ziff. 11.3.1). Gebäudehöhe +0.5 m bei Hangneigung über 10 %, +1.0 m über 20 % (Ziff. 11.4.1)."
+  },
+  "W/1.7": {
+   "bmz": 1.7,
+   "gh": 7.5,
+   "firsthoehe": 7,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.2,
+    12
+   ],
+   "mlz_max": 3,
+   "artikel": "Ziff. 3.1",
+   "seite": 11,
+   "beleg": "Baumassenziffer 1.7; Gebäudehöhe 7.5; Firsthöhe 7; kleiner Grundabstand 4; grosser Grundabstand 8; Gebäudelänge 30; Mehrlängenzuschlag ab 12 m",
+   "hinweis": "Mehrlängenzuschlag ab 12 m Gebäudelänge: 1/5 der Mehrlänge auf der Längsseite, 1/2 auf der Schmalseite, höchstens 3 m (Ziff. 3.2). Grosser Grundabstand in der Regel gegen die südorientierte grössere Gebäudeseite (Ziff. 11.3.1)."
+  },
+  "W/2.0": {
+   "bmz": 2.0,
+   "gh": 7.5,
+   "firsthoehe": 7,
+   "laenge": 40,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.2,
+    12
+   ],
+   "mlz_max": 3,
+   "artikel": "Ziff. 3.1",
+   "seite": 11,
+   "beleg": "Baumassenziffer 2.0; Gebäudehöhe 7.5; Firsthöhe 7; kleiner Grundabstand 4; grosser Grundabstand 8; Gebäudelänge 40; Mehrlängenzuschlag ab 12 m",
+   "hinweis": "Mehrlängenzuschlag ab 12 m Gebäudelänge: 1/5 der Mehrlänge auf der Längsseite, 1/2 auf der Schmalseite, höchstens 3 m (Ziff. 3.2). Grosser Grundabstand in der Regel gegen die südorientierte grössere Gebäudeseite (Ziff. 11.3.1)."
+  },
+  "W/2.5": {
+   "bmz": 2.5,
+   "gh": 7.5,
+   "firsthoehe": 7,
+   "laenge": 40,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.2,
+    12
+   ],
+   "mlz_max": 3,
+   "artikel": "Ziff. 3.1",
+   "seite": 11,
+   "beleg": "Baumassenziffer 2.5; Gebäudehöhe 7.5; Firsthöhe 7; kleiner Grundabstand 4; grosser Grundabstand 8; Gebäudelänge 40; Mehrlängenzuschlag ab 12 m",
+   "hinweis": "Mehrlängenzuschlag ab 12 m Gebäudelänge: 1/5 der Mehrlänge auf der Längsseite, 1/2 auf der Schmalseite, höchstens 3 m (Ziff. 3.2). Grosser Grundabstand in der Regel gegen die südorientierte grössere Gebäudeseite (Ziff. 11.3.1)."
+  },
+  "W/3.0": {
+   "bmz": 3.0,
+   "gh": 10.5,
+   "firsthoehe": 7,
+   "laenge": 50,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.2,
+    12
+   ],
+   "mlz_max": 3,
+   "artikel": "Ziff. 3.1",
+   "seite": 11,
+   "beleg": "Baumassenziffer 3.0; Gebäudehöhe 10.5; Firsthöhe 7; kleiner Grundabstand 5; grosser Grundabstand 10; Gebäudelänge 50; Mehrlängenzuschlag ab 12 m",
+   "hinweis": "Mehrlängenzuschlag ab 12 m Gebäudelänge: 1/5 der Mehrlänge auf der Längsseite, 1/2 auf der Schmalseite, höchstens 3 m (Ziff. 3.2). Grosser Grundabstand in der Regel gegen die südorientierte grössere Gebäudeseite (Ziff. 11.3.1)."
+  },
+  "WG/3.0": {
+   "bmz": 3.0,
+   "gh": 10.5,
+   "firsthoehe": 7,
+   "laenge": 50,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.2,
+    12
+   ],
+   "mlz_max": 3,
+   "gewerbe": true,
+   "artikel": "Ziff. 4.1",
+   "seite": 12,
+   "beleg": "Wohnzonen mit Gewerbeerleichterung Grundmasse WG/3.0 WG/4.5 Baumassenziffer 3.0 Gebäudehöhe 10.5 Firsthöhe 7 kleiner Grundabstand 5 grosser Grundabstand 10 Gebäudelänge 50 Mehrlängenzuschlag ab 12 m",
+   "hinweis": "Mehrlängenzuschlag ab 12 m Gebäudelänge: 1/5 auf der Längsseite, 1/2 auf der Schmalseite, höchstens 3 m (Ziff. 4.2). Für dauernd gewerblich genutzte Gebäude(teile): Baumassenziffer 3.3, Gebäudehöhe bis 11.50 m (Ziff. 4.5)."
+  },
+  "WG/4.5": {
+   "bmz": 4.5,
+   "gh": 14.5,
+   "firsthoehe": 7,
+   "laenge": 50,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.2,
+    12
+   ],
+   "mlz_max": 3,
+   "gewerbe": true,
+   "artikel": "Ziff. 4.1",
+   "seite": 12,
+   "beleg": "Wohnzonen mit Gewerbeerleichterung Grundmasse WG/3.0 WG/4.5 Baumassenziffer 4.5 Gebäudehöhe 14.5 Firsthöhe 7 kleiner Grundabstand 5 grosser Grundabstand 10 Gebäudelänge 50 Mehrlängenzuschlag ab 12 m",
+   "hinweis": "Mehrlängenzuschlag ab 12 m Gebäudelänge: 1/5 auf der Längsseite, 1/2 auf der Schmalseite, höchstens 3 m (Ziff. 4.2). Gestaltungsplanpflicht mit mind. 35 % Gewerbeanteil (Ziff. 4.6). Für dauernd gewerblich genutzte Gebäude(teile): Baumassenziffer 5.0, keine Längenbeschränkung (Ziff. 4.5)."
+  },
+  "KI": {
+   "vg": 3,
+   "dg": 2,
+   "gh": 10.5,
+   "laenge": 50,
+   "ga_k": 5,
+   "ga_g": 10,
+   "artikel": "Ziff. 2.1.1",
+   "seite": 6,
+   "beleg": "Grundmasse für Hauptgebäude Vollgeschosse 3 Dachgeschosse 2 Gebäudehöhe 10.5 zusätzlich anrechenbare Untergeschosse keine Gebäudelänge 50 grosser Grundabstand 10 kleiner Grundabstand 5 Es gelten keine Nutzungsziffern und keine Mehrlängenzuschläge",
+   "hinweis": "Keine Nutzungsziffer und keine Mehrlängenzuschläge. Zusätzlich Gestaltungsvorschriften (Ziff. 2.1.5–2.3.1)."
+  },
+  "KII": {
+   "vg": 3,
+   "dg": 2,
+   "gh": 10.5,
+   "laenge": 50,
+   "ga_k": 5,
+   "ga_g": 10,
+   "artikel": "Ziff. 2.1.1",
+   "seite": 6,
+   "beleg": "Grundmasse für Hauptgebäude Vollgeschosse 3 Dachgeschosse 2 Gebäudehöhe 10.5 zusätzlich anrechenbare Untergeschosse keine Gebäudelänge 50 grosser Grundabstand 10 kleiner Grundabstand 5 Es gelten keine Nutzungsziffern und keine Mehrlängenzuschläge",
+   "hinweis": "Keine Nutzungsziffer und keine Mehrlängenzuschläge. Zusätzlich Gestaltungsvorschriften (Ziff. 2.1.5–2.3.1)."
+  },
+  "Q/3.3": {
+   "bmz": 3.3,
+   "laenge": 50,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.2,
+    12
+   ],
+   "mlz_max": 3,
+   "artikel": "Ziff. 2a.5",
+   "seite": [
+    9,
+    11
+   ],
+   "beleg": "Grundmasse a) Die zulässige Baumassenziffer beträgt 3.3 b) Die zulässige Gebäudelänge beträgt 50 m c) Grenzabstände der Wohnzone W/3.0 einzuhalten (inkl. Mehrlängen- und Mehrhöhenzuschläge)",
+   "hinweis": "Quartiererhaltungszone Langenberg: Baubereiche und max. Gebäudehöhen gemäss Ergänzungsplan. Gegenüber Nachbarzonen gelten die Grenzabstände der W/3.0 (5 / 10 m, inkl. Mehrlängenzuschlag 1/5 ab 12 m, max. 3 m)."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Mehrlängenzuschlag als [1/5, ab 12 m] erfasst (Längsseite); auf der Schmalseite gilt 1/2 – im Hinweis erwähnt.",
+  "Q/3.3: Gebäudehöhe nur gemäss Ergänzungsplan (Baubereiche), nicht im Text; Geschosszahlen der Scheibenhochhäuser ebenfalls dort.",
+  "KI/KII: kein Grenzabstandszuschlag; Kernzonenplan-Vorgaben (Um-/Ersatzbauten KI) können Masse einschränken."
+ ]
+}

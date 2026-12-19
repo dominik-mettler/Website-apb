@@ -4,7 +4,7 @@ Erzeugt von `tools/zonen_stand.py`. Reihenfolge: apb-Orte und Nachbarn, Bezirke 
 
 Status: **geprüft** = Abstände/Längen aus BZO-Text mit Seitenbeleg (`tools/zonen_belege_pruefen.py`) und Stichprobe ok · **erfasst** = Kennwerte aus dem kantonalen Datensatz (Dichte, Geschosse, Höhen; keine Abstände/Längen) · **unsicher** = abweichende Werte im Datensatz oder Stichprobe ohne Treffer · **fehlt** = keine Dichte.
 
-Zählung: erfasst 92, fehlt 4, geprüft 38, unsicher 26
+Zählung: erfasst 86, fehlt 4, geprüft 47, unsicher 23
 
 | Gemeinde | Bezirk | Status | Daten | Wohnzonen mit Dichte | mit Abstand | unsicher | Stichprobe | Quelle | Laufend |
 |---|---|---|---|---|---|---|---|---|---|
@@ -135,20 +135,20 @@ Zählung: erfasst 92, fehlt 4, geprüft 38, unsicher 26
 | Aesch (ZH) | Dietikon | **erfasst** | kt | 6/7 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Aesch (Stand 27.10.2022)](https://oerebdocs.zh.ch/getDoc?docid=11612) |  |
 | Birmensdorf (ZH) | Dietikon | **erfasst** | kt | 7/8 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Birmensdof (Stand 10.10.2008)](https://oerebdocs.zh.ch/getDoc?docid=11617) | oeffentliche_Auflage (1 Flächen) |
 | Geroldswil | Dietikon | **erfasst** | kt | 7/7 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Geroldswil (Stand 20. August 2025)](https://oerebdocs.zh.ch/getDoc?docid=5392) |  |
-| Oberengstringen | Dietikon | **unsicher** | kt | 10/12 | 0 | 1 | 2/2 | [Bauordnung Gemeinde Oberengstringen (Stand 05.11.2022)](https://oerebdocs.zh.ch/getDoc?docid=12152) |  |
+| Oberengstringen | Dietikon | **geprüft** | kt+bzo | 10/12 | 11 | 0 | 2/2 | [Bauordnung Gemeinde Oberengstringen (Stand 05.11.2022)](https://oerebdocs.zh.ch/getDoc?docid=12152) |  |
 | Oetwil an der Limmat | Dietikon | **erfasst** | kt | 7/7 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Oetwil an der Limmat (Stand 09. März 2021)](https://oerebdocs.zh.ch/getDoc?docid=5057) |  |
 | Uitikon | Dietikon | **erfasst** | kt | 8/9 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Uitikon (Stand 28.04.2022)](https://oerebdocs.zh.ch/getDoc?docid=11881) | Kant. Nutzungszonen / Stat. WaG (OeA 10.07. - 08.09.2026) (Vorpruefung / oeffentliche Aufl |
 | Unterengstringen | Dietikon | **erfasst** | kt | 8/8 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Unterengstringen (Stand 28. Oktober 2011)](https://oerebdocs.zh.ch/getDoc?docid=5059) | Gesamtrevision Nutzungsplanung (Genehmigung, 27.10.2026) |
 | Urdorf | Dietikon | **unsicher** | kt | 10/10 | 0 | 3 | 2/2 | [Bauordnung Gemeinde Urdorf (Stand 21. Nov. 2024)](https://oerebdocs.zh.ch/getDoc?docid=4025) | Gesamtrevision Nutzungsplanung (Festsetzung vom 17. Juni 2026) (Festsetzung, 17.6.2026) |
 | Weiningen (ZH) | Dietikon | **erfasst** | kt | 4/5 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Weiningen (Stand 9. Mai 2023)](https://oerebdocs.zh.ch/getDoc?docid=5050) |  |
-| Adliswil | Horgen | **unsicher** | kt | 8/9 | 0 | 2 | 2/2 | [Bauordnung Stadt Adliswil (Stand 1. Juni 2024)](https://oerebdocs.zh.ch/getDoc?docid=7535) | Kantonale Nutzungszonen / Statische Waldgrenzen (Festsetzung, 19.10.2026); Teilrevision BZ |
-| Horgen | Horgen | **erfasst** | kt | 20/24 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Horgen (nachgeführt bis 05.06.2023)](https://oerebdocs.zh.ch/getDoc?docid=1101) | Teilrevision Zufahrt Vorderi Höchi (Festsetzung, 11.9.2025) |
-| Kilchberg (ZH) | Horgen | **unsicher** | kt | 8/9 | 0 | 1 | 2/2 | [Bauordnung Gemeinde Kilchberg vom 18. Februar 2015](https://oerebdocs.zh.ch/getDoc?docid=1184) | Gesamtrevision Nutzungsplanung (Festsetzung) |
-| Langnau am Albis | Horgen | **erfasst** | kt | 8/10 | 0 | 0 | 2/2 | [Bauordnung Langnau a. A. (Stand 18.08.2005) Erg. 10.6.21, 15.04.23, 02.07.24](https://oerebdocs.zh.ch/getDoc?docid=5501) | Teilrevision Nutzungsplanung (öffentliche Auflage vom 06.11.26-11.01.27) (Vorpruefung / oe |
-| Oberrieden | Horgen | **erfasst** | kt | 6/7 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Oberrieden vom 26. Januar 2026](https://oerebdocs.zh.ch/getDoc?docid=1253) | Teilrev. BZO klimaangepasste Siedlungsentw. (öff. Auflage vom 12.12.25-25.02.26) (Vorpruef |
-| Richterswil | Horgen | **erfasst** | kt | 5/6 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Richterswil (Stand 16.07.2015)](https://oerebdocs.zh.ch/getDoc?docid=5515) | Teilrev. NP Erholungszone Burgmoos (öff. Auflage vom 22.05.26-21.06.26) (Vorpruefung / oef |
-| Rüschlikon | Horgen | **erfasst** | kt | 9/11 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Rüschlikon (Stand 10.04.2001)](https://oerebdocs.zh.ch/getDoc?docid=5483) |  |
-| Thalwil | Horgen | **erfasst** | kt | 10/11 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Thalwil](https://oerebdocs.zh.ch/getDoc?docid=1296) | Gesamtrevision BZO 2025 (Festsetzung, 14.6.2026) |
+| Adliswil | Horgen | **geprüft** | kt+bzo | 8/9 | 8 | 2 | 2/2 | [Bauordnung Stadt Adliswil (Stand 1. Juni 2024)](https://oerebdocs.zh.ch/getDoc?docid=7535) | Kantonale Nutzungszonen / Statische Waldgrenzen (Festsetzung, 19.10.2026); Teilrevision BZ |
+| Horgen | Horgen | **geprüft** | kt+bzo | 20/24 | 23 | 1 | 2/2 | [Bauordnung Gemeinde Horgen (nachgeführt bis 05.06.2023)](https://oerebdocs.zh.ch/getDoc?docid=1101) | Teilrevision Zufahrt Vorderi Höchi (Festsetzung, 11.9.2025) |
+| Kilchberg (ZH) | Horgen | **geprüft** | kt+bzo | 8/9 | 9 | 0 | 2/2 | [Bauordnung Gemeinde Kilchberg vom 18. Februar 2015](https://oerebdocs.zh.ch/getDoc?docid=1184) | Gesamtrevision Nutzungsplanung (Festsetzung) |
+| Langnau am Albis | Horgen | **geprüft** | kt+bzo | 8/10 | 10 | 0 | 2/2 | [Bauordnung Langnau a. A. (Stand 18.08.2005) Erg. 10.6.21, 15.04.23, 02.07.24](https://oerebdocs.zh.ch/getDoc?docid=5501) | Teilrevision Nutzungsplanung (öffentliche Auflage vom 06.11.26-11.01.27) (Vorpruefung / oe |
+| Oberrieden | Horgen | **geprüft** | kt+bzo | 6/7 | 7 | 0 | 2/2 | [Bauordnung Gemeinde Oberrieden vom 26. Januar 2026](https://oerebdocs.zh.ch/getDoc?docid=1253) | Teilrev. BZO klimaangepasste Siedlungsentw. (öff. Auflage vom 12.12.25-25.02.26) (Vorpruef |
+| Richterswil | Horgen | **geprüft** | kt+bzo | 5/6 | 6 | 0 | 2/2 | [Bauordnung Gemeinde Richterswil (Stand 16.07.2015)](https://oerebdocs.zh.ch/getDoc?docid=15093) | Teilrev. NP Erholungszone Burgmoos (öff. Auflage vom 22.05.26-21.06.26) (Vorpruefung / oef |
+| Rüschlikon | Horgen | **geprüft** | kt+bzo | 9/11 | 11 | 0 | 2/2 | [Bauordnung Gemeinde Rüschlikon (Stand 10.04.2001)](https://oerebdocs.zh.ch/getDoc?docid=5483) |  |
+| Thalwil | Horgen | **geprüft** | kt+bzo | 10/11 | 10 | 0 | 2/2 | [Bauordnung Gemeinde Thalwil](https://oerebdocs.zh.ch/getDoc?docid=1296) | Gesamtrevision BZO 2025 (Festsetzung, 14.6.2026) |
 | Altikon | Winterthur | **erfasst** | kt | 2/3 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Altikon (Stand 09.08.2016)](https://oerebdocs.zh.ch/getDoc?docid=11879) | Teilrevision Nutzungsplanung (Festsetzung, 5.5.2026) |
 | Brütten | Winterthur | **erfasst** | kt | 6/6 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Brütten (Stand 16.11.2021)](https://oerebdocs.zh.ch/getDoc?docid=11133) |  |
 | Dinhard | Winterthur | **erfasst** | kt | 3/4 | 0 | 0 | 2/2 | [Bauordnung Gemeinde Dinhard (Stand 20.01.2015)](https://oerebdocs.zh.ch/getDoc?docid=12394) | Teilrevision Nutzungsplanung (Festsetzung, 17.11.2025); Kant. Nutzungszonen/Stat. Waldgren |

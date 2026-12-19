@@ -109,6 +109,90 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - KC: Belege ok
 - ZA: Belege ok
 
+## Adliswil (BFS 131)
+
+- W2: Belege ok
+- W3: Belege ok
+- W4: Belege ok
+- WG: Belege ok
+- ZW: Belege ok
+- ZO: Belege ok
+- ZQ: Belege ok
+- QE: Belege ok
+- K: Belege ok
+
+## Kilchberg (ZH) (BFS 135)
+
+- Z: Belege ok
+- W1: Belege ok
+- W2A: Belege ok
+- W2B: Belege ok
+- W3A: Belege ok
+- W3B: Belege ok
+- WG2: Belege ok
+- WG3: Belege ok
+- K: Belege ok
+
+## Langnau am Albis (BFS 136)
+
+- W/1.5: Belege ok
+- W/1.7: Belege ok
+- W/2.0: Belege ok
+- W/2.5: Belege ok
+- W/3.0: Belege ok
+- WG/3.0: Belege ok
+- WG/4.5: Belege ok
+- KI: Belege ok
+- KII: Belege ok
+- Q/3.3: Belege ok
+
+## Oberrieden (BFS 137)
+
+- KA: Belege ok
+- KB: Belege ok
+- W2 25: Belege ok
+- W2 35: Belege ok
+- WG2 30: Belege ok
+- W3 55: Belege ok
+- WG3 50: Belege ok
+
+## Richterswil (BFS 138)
+
+- W2/30: Belege ok
+- WG2/30: Belege ok
+- W3/50: Belege ok
+- WG3/60: Belege ok
+- KA: Belege ok
+- KB/90: Belege ok
+
+## Rüschlikon (BFS 139)
+
+- K3: Belege ok
+- Z3: Belege ok
+- W3: Belege ok
+- W2A: Belege ok
+- W2B: Belege ok
+- W2C: Belege ok
+- W2D: Belege ok
+- W1A: Belege ok
+- W1B: Belege ok
+- W3G: Belege ok
+- W2G: Belege ok
+
+## Thalwil (BFS 141)
+
+- W1: Belege ok
+- W2: Belege ok
+- WG2: Belege ok
+- WGS: Belege ok
+- W3: Belege ok
+- WG3: Belege ok
+- WG4: Belege ok
+- KA: Belege ok
+- KB: Belege ok
+- QEZ: Belege ok
+- Z: Belege ok
+
 ## Erlenbach (ZH) (BFS 151)
 
 - W2A/20: Belege ok
@@ -409,6 +493,21 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - K3: Belege ok
 - QZ: Belege ok
 
+## Oberengstringen (ZH) (BFS 245)
+
+- W/1.1: Belege ok
+- W/1.3: Belege ok
+- W/1.7: Belege ok
+- W/1.9: Belege ok
+- W/2.3: Belege ok
+- W/2.5: Belege ok
+- W/2.8: Belege ok
+- W Stalden: Belege ok
+- WG/3.0: Belege ok
+- Z: Belege ok
+- K: Belege ok
+- Q: Belege ok
+
 ## Schlieren (ZH) (BFS 247)
 
 - W2 0.30: Belege ok
@@ -487,6 +586,33 @@ Erzeugt von `tools/zonen_belege_pruefen.py`.
 - WG3B: Belege ok
 - K I: Belege ok
 - K II: Belege ok
+
+## Horgen (BFS 295)
+
+- W 1.2: Belege ok
+- W 1.6: Belege ok
+- W 1.9: Belege ok
+- W 2.5: Belege ok
+- W 2.7: Belege ok
+- W 3.3: Belege ok
+- WG 1.6: Belege ok
+- WG 2.5: Belege ok
+- WG 4.8: Belege ok
+- Za: Belege ok
+- Zb: Belege ok
+- Zc: Belege ok
+- Ka: Belege ok
+- Kb: Belege ok
+- Q: Belege ok
+- K2A: Belege ok
+- K2B: Belege ok
+- K3A: Belege ok
+- W1: Belege ok
+- W2A: Belege ok
+- W2B: Belege ok
+- W2C: Belege ok
+- W3: Belege ok
+- WG2: Belege ok
 
 ## Illnau-Effretikon (ZH) (BFS 296)
 

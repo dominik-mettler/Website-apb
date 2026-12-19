@@ -1,0 +1,156 @@
+{
+ "bfs": 131,
+ "name": "Adliswil",
+ "modus": "ergaenzen",
+ "docid": 7535,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=7535",
+ "stand": "Bauordnung Stadt Adliswil, Stand 1. Juni 2024 (konsolidiert, in Kraft). Revisionen Rifertstrasse 2025 (W2→W3 Parzelle 6749, BZO unverändert), Sihlmatten 2024, Mehrwertausgleich 2023 ändern die Grundmasse nicht (Rifertstrasse geprüft: «Bau- und Zonenordnung unverändert»).",
+ "artikel": "Art. 28",
+ "grosser_abstand": "gilt gegenüber der längeren Gebäudeseite mit den meisten Wohnräumen (Art. 29 Abs. 1)",
+ "areal": "",
+ "gewerbe_bonus": "",
+ "laufend": "Teilrevision BZO Hochwasserschutz, öffentliche Auflage 29.6.–28.8.2026 (docid 17844); Kantonale Nutzungszonen/Statische Waldgrenzen (Festsetzung, docid 17733) – nicht übernommen.",
+ "zonen": {
+  "W2": {
+   "az": 0.3,
+   "vg": 2,
+   "dg": 1,
+   "gh": 7,
+   "firsthoehe": 4,
+   "ga_k": 5,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 6,
+   "artikel": "Art. 28",
+   "seite": [
+    23,
+    25
+   ],
+   "beleg": "Art. 28 Wohnzone: Ausnützungsziffer 30; Vollgeschosse 2; kleiner Grundabstand 5, grosser 9; Gebäudehöhe 7; Firsthöhe 4. Art. 29 Abs. 3: Gebäudelängen von mehr als 15 m ... 1/4 der Mehrlänge, höchstens um 6 m",
+   "hinweis": "Grosser Grundabstand gegenüber der längeren Gebäudeseite mit den meisten Wohnräumen (Art. 29 Abs. 1); keine Gebäudelängenbeschränkung, Mehrlängenzuschlag 1/4 der Mehrlänge ab 15 m Fassadenlänge, max. 6 m. Dachgeschoss nur bei erreichter Vollgeschosszahl (1)."
+  },
+  "W3": {
+   "az": 0.5,
+   "vg": 3,
+   "gh": 9,
+   "firsthoehe": 3,
+   "ga_k": 5,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 6,
+   "artikel": "Art. 28",
+   "seite": [
+    23,
+    25
+   ],
+   "beleg": "Art. 28 Wohnzone: Ausnützungsziffer 50; Vollgeschosse 3; kleiner Grundabstand 5, grosser 9; Gebäudehöhe 9; Firsthöhe 3. Art. 29 Abs. 3: Gebäudelängen von mehr als 15 m ... 1/4 der Mehrlänge, höchstens um 6 m",
+   "hinweis": "Grosser Grundabstand gegenüber der längeren Gebäudeseite mit den meisten Wohnräumen (Art. 29 Abs. 1); keine Gebäudelängenbeschränkung, Mehrlängenzuschlag 1/4 der Mehrlänge ab 15 m Fassadenlänge, max. 6 m. Kein Dachgeschoss zusätzlich zu den 3 Vollgeschossen."
+  },
+  "W4": {
+   "az": 0.7,
+   "vg": 4,
+   "gh": 12,
+   "firsthoehe": 3,
+   "ga_k": 6,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 6,
+   "artikel": "Art. 28",
+   "seite": [
+    23,
+    25
+   ],
+   "beleg": "Art. 28 Wohnzone: Ausnützungsziffer 70; Vollgeschosse 4; kleiner Grundabstand 6, grosser 10; Gebäudehöhe 12; Firsthöhe 3. Art. 29 Abs. 3: Gebäudelängen von mehr als 15 m ... 1/4 der Mehrlänge, höchstens um 6 m",
+   "hinweis": "Grosser Grundabstand gegenüber der längeren Gebäudeseite mit den meisten Wohnräumen (Art. 29 Abs. 1); keine Gebäudelängenbeschränkung, Mehrlängenzuschlag 1/4 der Mehrlänge ab 15 m Fassadenlänge, max. 6 m. Kein Dachgeschoss zusätzlich zu den 4 Vollgeschossen."
+  },
+  "WG": {
+   "az": 0.7,
+   "vg": 4,
+   "dg": 1,
+   "gh": 14,
+   "firsthoehe": 4,
+   "ga_k": 6,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 6,
+   "artikel": "Art. 28",
+   "seite": [
+    23,
+    25
+   ],
+   "beleg": "Art. 28 Wohnzone WG: Ausnützungsziffer 70; Vollgeschosse 4; kleiner Grundabstand 6, grosser 10; Gebäudehöhe 14; Firsthöhe 4. Art. 29 Abs. 3: Gebäudelängen von mehr als 15 m ... 1/4 der Mehrlänge, höchstens um 6 m",
+   "hinweis": "Grosser Grundabstand gegenüber der längeren Gebäudeseite mit den meisten Wohnräumen (Art. 29 Abs. 1); keine Gebäudelängenbeschränkung, Mehrlängenzuschlag 1/4 der Mehrlänge ab 15 m Fassadenlänge, max. 6 m. WG (Art. 30): mässig störende Betriebe zulässig; Wohnnutzung max. 4/5 der Ausnützung, Gewerbeanteil max. 1/2 der Geschossfläche; für dauernd gewerblich genutzte eingeschossige Gebäudeteile entfällt Mehrlängenzuschlag und grosser Grundabstand (Gebäudehöhe max. 4.0 m, Gesamthöhe max. 5.5 m).",
+   "gewerbe": true
+  },
+  "ZW": {
+   "az": 1.1,
+   "vg": 5,
+   "dg": 1,
+   "gh": 16,
+   "firsthoehe": 4,
+   "ga_k": 6,
+   "artikel": "Art. 25",
+   "seite": 23,
+   "beleg": "Art. 25 Zentrumszone: Zulässige Ausnützungsziffer % 110; Vollgeschosse 5; Grenzabstand in m 6; Gebäudehöhe in m 16; Firsthöhe in m 4",
+   "hinweis": "Einheitlicher Grenzabstand 6 m (kein grosser/kleiner Grundabstand). Keine Gebäudelängenbeschränkung. Zentrum West (Art. 27): im EG strassenseits keine Wohnungen, Wohnanteil mind. 30 %."
+  },
+  "ZO": {
+   "az": 0.85,
+   "vg": 4,
+   "dg": 1,
+   "gh": 14,
+   "firsthoehe": 4,
+   "ga_k": 6,
+   "artikel": "Art. 25",
+   "seite": 23,
+   "beleg": "Art. 25 Zentrumszone: Zulässige Ausnützungsziffer % 85; Vollgeschosse 4; Grenzabstand in m 6; Gebäudehöhe in m 14; Firsthöhe in m 4",
+   "hinweis": "Einheitlicher Grenzabstand 6 m (kein grosser/kleiner Grundabstand). Keine Gebäudelängenbeschränkung. "
+  },
+  "ZQ": {
+   "az": 1.0,
+   "vg": 5,
+   "gh": 16,
+   "firsthoehe": 0,
+   "ga_k": 6,
+   "artikel": "Art. 25",
+   "seite": 23,
+   "beleg": "Art. 25 Zentrumszone: Zulässige Ausnützungsziffer % 100; Vollgeschosse 5; Grenzabstand in m 6; Gebäudehöhe in m 16; Firsthöhe in m 0",
+   "hinweis": "Einheitlicher Grenzabstand 6 m (kein grosser/kleiner Grundabstand). Keine Gebäudelängenbeschränkung. "
+  },
+  "QE": {
+   "ga_g": 7,
+   "artikel": "Art. 24",
+   "seite": 21,
+   "beleg": "Quartiererhaltungszone QE Büni Grundstrasse Vollgeschosse 2 3 Gebäudehöhe 6 m 9 m Firsthöhe 3 m 5 m Gebäudelänge für Hauptgebäude - 12 m Kleiner Grundabstand 5 m 4 m Grosser Grundabstand 7 m 7 m",
+   "hinweis": "Zwei Quartiere mit eigenen Massen: Büni (2 VG, kein DG, GH 6 m, First 3 m, keine Längenangabe, Gebäudebreite 8 m, kleiner Grundabstand 5 m) und Grundstrasse (3 VG, 1 DG, GH 9 m, First 5 m, Gebäudelänge max. 12 m, Gebäudebreite 12 m, kleiner Grundabstand 4 m); grosser Grundabstand in beiden 7 m."
+  },
+  "K": {
+   "artikel": "Art. 11, 15, 19",
+   "seite": [
+    17,
+    19
+   ],
+   "beleg": "Kernzone Kronenstrasse Art. 11: Gebäudehöhe von 7.0 m; Kernzone Sihlau; Kernzone Ober-Leimbach Art. 19 Abs. 3: Überbauungsziffer 20% 25% Vollgeschosse 3 Dachgeschosse 2 Gebäudehöhe 8.5 m Grenzabstand 3.5 m",
+   "hinweis": "Drei Kernzonen mit eigenen Massen: Kronenstrasse (Vollgeschosse gemäss Kernzonenplan, 2 Dachgeschosse, bei 2 VG Gebäudehöhe 7.0 m, Wohnanteil mind. 50 %); Sihlau (nur Ersatzbauten in bisherigen Abmessungen); Ober-Leimbach (ÜZ 20 %/25 % inkl. besondere Gebäude, 3 VG + 2 DG, Gebäudehöhe 8.5 m, Grenzabstand 3.5 m). Bauperimeter und Geschosszahl nach Kernzonenplan."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Code K im Datensatz = drei verschiedene Kernzonen (Kronenstrasse, Sihlau, Ober-Leimbach); Codes nicht unterscheidbar, daher keine Zahlenwerte erfasst (Details im hinweis).",
+  "Code QE = Büni/Grundstrasse mit verschiedenen Massen; nur der gemeinsame grosse Grundabstand 7 m erfasst, Rest im hinweis.",
+  "Kernzonen Kronenstrasse/Sihlau/Ober-Leimbach: Geschosszahl, Bauperimeter und Höchstfläche stehen im Kernzonenplan (nicht im Text).",
+  "Arealüberbauung (Art. 45 ff.) nicht ausgewertet."
+ ]
+}
