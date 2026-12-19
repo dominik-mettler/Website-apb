@@ -66,7 +66,7 @@ def main(ids):
         if ids and p['id'] not in ids: continue
         if not p.get('geoExakt', True) or not p.get('geo'): continue
         lat, lon = p['geo']
-        try: feats = av_gebaeude(lat, lon)
+        try: feats = av_gebaeude(lat, lon, 0.0012 if p['id'] in wahl else 0.0006)
         except Exception as e: print('!', p['id'], e); continue
         if p['id'] in wahl:
             sel = [f for f in feats if f['properties'].get('GWR_EGID') in wahl[p['id']]]

@@ -27,9 +27,11 @@ Gebaute Dateien (`*.html`, `data.js`, `data-en.js`, `01-m.webp`) sind nicht comm
 - alle 12 Seiten bei 375 und 1280 px: Plan geladen, keine Konsolenfehler
 - 292-mlw: Lage passt zur alten Grafik (runder Turm)
 
-## Offen (nicht angefasst)
-- **241-mrn**: Kartenpin (`geo`) und 3D-Gebäude (`volumen.json`: Zürichstrasse 1) liegen falsch. Richtig sind die fünf MFH an der Seefeldstrasse 4a–c und Seestrasse 117/119 in Uster.
-- **304-sth**: Das 3D-Gebäude ist der Bau von 1985 (Eichwisstrasse 55). Richtig ist der Neubau 57a (EGID 210199730), über `content/volumen-auswahl.json` korrigierbar.
-- **281-mzv, 308-mzu**: Die 3D-Ansicht zeigt nur eines der Projektgebäude.
-- Alte Lagegrafiken liegen ungenutzt in `assets/img/projects/` bei Projekten mit `p2/` (318, 319, 321, 324, 325, 326, 327, 329). Sie können gelöscht werden.
-- Auf der Live-Seite erst nach Merge und Build sichtbar, dort noch nicht geprüft.
+## Nachtrag 3D (Freigabe Dominik)
+- `content/geo.json`: 241-mrn → Seefeldstrasse 4a (Mitte der fünf MFH), 304-sth → Eichwisstrasse 57a (GWR-Koordinaten)
+- `content/volumen-auswahl.json`: 241-mrn (5 MFH, 2007), 281-mzv (Zürcherstrasse 12/14a/14b, Tolackerstrasse 8), 304-sth (57a, 2014), 308-mzu (Zentralstrasse 17a/21, Brauereistrasse 3)
+- `tools/projekt_volumen.py`: mit Auswahl grösserer Suchradius (alle Gebäude im Ausschnitt); `content/volumen.json` für diese 4 neu
+- Geprüft lokal in 3D (Modell): alle Projektgebäude orange, keine Konsolenfehler
+
+## Ungenutzte alte Lagegrafiken (nur aufgelistet, nicht gelöscht)
+`assets/img/projects/`: 318-epu/22, 319-sag/13, 321-pbv/18, 324-kbg/15, 325-kjw/13, 326-shu/08, 327-sdu/13, 329-sam/08 (je .jpg, -s.jpg, -s.webp) – diese Projekte zeigen Bilder aus `p2/`.
