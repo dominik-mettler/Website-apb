@@ -1,0 +1,20 @@
+{
+ "bfs": 8, "name": "Maschwanden (ZH)", "modus": "ergaenzen", "docid": 9365,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=9365",
+ "stand": "Bau- und Zonenordnung Maschwanden, Stand 12.6.2025 (in Kraft); Gebäudehöhe/Fassadenhöhe; Revisionen 2023/2024 betreffen Antennen bzw. Mehrwertausgleich, nicht die Grundmasse.",
+ "artikel": "Art. 12",
+ "grosser_abstand": "",
+ "areal": "",
+ "gewerbe_bonus": "",
+ "laufend": "",
+ "zonen": {
+  "K": {
+   "uez": 0.3, "vg": 2, "dg": 2, "ug": 1, "fh": 7.5, "laenge": 30, "ga_k": 5,
+   "artikel": "Art. 12", "seite": 6,
+   "beleg": "Überbauungsziffer max. 30% Vollgeschosse max. 2 Dachgeschosse max. 2 Untergeschosse*** max. 1 Fassadenhöhe ** max. 7.50 m Gesamtlänge* max. 30.00 m Gebäudebreite max. 14.00 m Grundabstand min. 5.00 m",
+   "hinweis": "Grundmasse für Neubauten in der Kernzone (Art. 12). Gebäudebreite max. 14 m. Ersatz herkömmlicher Hauptgebäude (rot/grau bezeichnet): Stellung und Volumetrie weitgehend beibehalten (Art. 7, 10). Fassadenhöhe +0.5 m bei Hanglagen (>15 % Gefälle, Art. 30). Giebelseitig ergibt sich die Fassadenhöhe aus 45° Dachneigung, max. 7 m Erhöhung."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": ["Gesamtlänge inkl. Klein- und Anbauten; kein Mehrlängenzuschlag/grosser Grundabstand in der BZO."]
+}

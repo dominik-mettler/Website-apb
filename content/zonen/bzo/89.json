@@ -1,0 +1,169 @@
+{
+ "bfs": 89,
+ "name": "Niederglatt (ZH)",
+ "modus": "ergaenzen",
+ "docid": 6831,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=6831",
+ "stand": "Bau- und Zonenordnung Niederglatt, in Kraft seit 1.1.2025 (Teilrevision Paket 1, Genehmigung 18.10.2024); neues Recht (Fassadenhöhe).",
+ "artikel": "Art. 13, 18",
+ "grosser_abstand": "gilt vor der Hauptwohnseite, in der Regel längere, nach Süden, Westen oder zur Glatt gerichtete Gebäudeseite (Art. 35)",
+ "areal": "Art. 31: Arealüberbauung in W2/45 und WG2/45 ab 3000 m², in W3/60 und WG3/60 ab 4000 m²; Art. 32: Ausnützungsziffer bis +15 %, wenn statt Dach-/Attikageschoss ein Vollgeschoss erstellt wird",
+ "gewerbe_bonus": "",
+ "laufend": "Teilrevision Nutzungsplanung Paket 2 (docid 17364), Festsetzung 3.6.2026 – nicht übernommen.",
+ "zonen": {
+  "K": {
+   "vg": 2,
+   "dg": 2,
+   "fh": 7.5,
+   "laenge": 40,
+   "ga_k": 4,
+   "ga_g": 8,
+   "artikel": "Art. 5",
+   "seite": [
+    5,
+    6
+   ],
+   "beleg": "Grundmasse für Neubauten: Vollgeschosse max. 2; Dachgeschosse max. 2; Fassadenhöhe max. m 7.5; Giebelseitig erhöht sich das zulässige Mass ... höchstens aber um 7 m; Gebäudelänge max. m 40; Grosser Grundabstand min. m 8; Kleiner Grundabstand min. 4m",
+   "hinweis": "Kernzone: Fassadenhöhe 7.5 m traufseitig, giebelseitig bis 7 m höher (Dachneigung 45°). Kein Mehrlängenzuschlag geregelt (Art. 36). Um-/Ersatzbauten nach Kernzonenplan (Art. 4)."
+  },
+  "QUEZ": {
+   "unsicher": true,
+   "artikel": "Art. 17b–17g",
+   "seite": [
+    9,
+    10
+   ],
+   "beleg": "Quartiererhaltungszone Im Guet: Die Gesamthöhe ist mittels Höhenkoten im Quartiererhaltungszonenplan festgelegt. Die Ausnützungsziffer gemäss Art. 13 ist nicht massgeblich. ... nur innerhalb der ... Baubereiche zulässig. Die Baubereiche gehen den Abstandvorschriften vor. Flachdachpflicht",
+   "hinweis": "Keine Ziffern im BZO: Gesamthöhe und Ausnützung ergeben sich aus den Baubereichen und Höhenkoten im Quartiererhaltungszonenplan «Im Guet»; Baubereiche gehen den Abständen vor; Flachdachpflicht. Sonst gelten die Bestimmungen der W3/60 (Art. 17c)."
+  },
+  "W2/30": {
+   "az": 0.3,
+   "vg": 2,
+   "dg": 1,
+   "attika": 1,
+   "fh": 8.1,
+   "laenge": 20,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 6,
+   "gfz_gruen": 0.3,
+   "artikel": "Art. 13, 36",
+   "seite": [
+    8,
+    9,
+    18
+   ],
+   "hinweis": "Giebelseitig erhöht sich die Fassadenhöhe um die Höhe aus 45° Dachneigung, höchstens um 7 m. Mit Attikageschoss (Flachdach) fassadenbündig bis 3.3 m mehr; Brüstung/Geländer bis 1 m mehr. Grosser Grundabstand vor der Hauptwohnseite (Art. 35). Mehrlängenzuschlag ¼ der Fassadenlänge über 16 m, max. 6 m (Art. 36). In den Gestaltungsplan-Gebieten Rietlen Nord/Süd und Gwyd (Art. 33.1 ff.) darf nur mit Gestaltungsplan gebaut werden.",
+   "beleg": "Art. 13 Grundmasse W2/30 W2/45 W3/60: Vollgeschosse max. 2 2 3; Anrechenbare Dachgeschosse 1 2 2; Anrechenbare Attikageschosse 1 1 1; Fassadenhöhe max. m 8.1 8.1 11.4; Gebäudelänge max. m 20 30 40; Ausnützungsziffer max. % 30 45 60; Grosser Grundabstand min. m 10 10 12; Kleiner Grundabstand min. m 5 5 6; Grünflächenziffer min. % 30 30 30; Art. 36: um einen Viertel der Fassadenmehrlänge über 16 m, jedoch höchstens um 6 m"
+  },
+  "W2/45": {
+   "az": 0.45,
+   "vg": 2,
+   "dg": 2,
+   "attika": 1,
+   "fh": 8.1,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 6,
+   "gfz_gruen": 0.3,
+   "artikel": "Art. 13, 36",
+   "seite": [
+    8,
+    9,
+    18
+   ],
+   "hinweis": "Giebelseitig erhöht sich die Fassadenhöhe um die Höhe aus 45° Dachneigung, höchstens um 7 m. Mit Attikageschoss (Flachdach) fassadenbündig bis 3.3 m mehr; Brüstung/Geländer bis 1 m mehr. Grosser Grundabstand vor der Hauptwohnseite (Art. 35). Mehrlängenzuschlag ¼ der Fassadenlänge über 16 m, max. 6 m (Art. 36). In den Gestaltungsplan-Gebieten Rietlen Nord/Süd und Gwyd (Art. 33.1 ff.) darf nur mit Gestaltungsplan gebaut werden.",
+   "beleg": "Art. 13 Grundmasse W2/30 W2/45 W3/60: Vollgeschosse max. 2 2 3; Anrechenbare Dachgeschosse 1 2 2; Anrechenbare Attikageschosse 1 1 1; Fassadenhöhe max. m 8.1 8.1 11.4; Gebäudelänge max. m 20 30 40; Ausnützungsziffer max. % 30 45 60; Grosser Grundabstand min. m 10 10 12; Kleiner Grundabstand min. m 5 5 6; Grünflächenziffer min. % 30 30 30; Art. 36: um einen Viertel der Fassadenmehrlänge über 16 m, jedoch höchstens um 6 m"
+  },
+  "W3/60": {
+   "az": 0.6,
+   "vg": 3,
+   "dg": 2,
+   "attika": 1,
+   "fh": 11.4,
+   "laenge": 40,
+   "ga_k": 6,
+   "ga_g": 12,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 6,
+   "gfz_gruen": 0.3,
+   "artikel": "Art. 13, 36",
+   "seite": [
+    8,
+    9,
+    18
+   ],
+   "hinweis": "Giebelseitig erhöht sich die Fassadenhöhe um die Höhe aus 45° Dachneigung, höchstens um 7 m. Mit Attikageschoss (Flachdach) fassadenbündig bis 3.3 m mehr; Brüstung/Geländer bis 1 m mehr. Grosser Grundabstand vor der Hauptwohnseite (Art. 35). Mehrlängenzuschlag ¼ der Fassadenlänge über 16 m, max. 6 m (Art. 36). In den Gestaltungsplan-Gebieten Rietlen Nord/Süd und Gwyd (Art. 33.1 ff.) darf nur mit Gestaltungsplan gebaut werden.",
+   "beleg": "Art. 13 Grundmasse W2/30 W2/45 W3/60: Vollgeschosse max. 2 2 3; Anrechenbare Dachgeschosse 1 2 2; Anrechenbare Attikageschosse 1 1 1; Fassadenhöhe max. m 8.1 8.1 11.4; Gebäudelänge max. m 20 30 40; Ausnützungsziffer max. % 30 45 60; Grosser Grundabstand min. m 10 10 12; Kleiner Grundabstand min. m 5 5 6; Grünflächenziffer min. % 30 30 30; Art. 36: um einen Viertel der Fassadenmehrlänge über 16 m, jedoch höchstens um 6 m"
+  },
+  "WG2/45": {
+   "az": 0.45,
+   "vg": 2,
+   "dg": 2,
+   "attika": 1,
+   "fh": 8.1,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 6,
+   "gfz_gruen": 0.3,
+   "artikel": "Art. 18, 36",
+   "seite": [
+    10,
+    11,
+    18
+   ],
+   "hinweis": "Giebelseitig erhöht sich die Fassadenhöhe um die Höhe aus 45° Dachneigung, höchstens um 7 m. Mit Attikageschoss (Flachdach) fassadenbündig bis 3.3 m mehr; Brüstung/Geländer bis 1 m mehr. Grosser Grundabstand vor der Hauptwohnseite (Art. 35). Mehrlängenzuschlag ¼ der Fassadenlänge über 16 m, max. 6 m (Art. 36). In den Gestaltungsplan-Gebieten Rietlen Nord/Süd und Gwyd (Art. 33.1 ff.) darf nur mit Gestaltungsplan gebaut werden. Grünflächenziffer darf um den Gewerbeanteil reduziert werden, mind. 10 %.",
+   "gewerbe": true,
+   "beleg": "Art. 18 Grundmasse WG2/45 WG3/60: Vollgeschosse max. 2 3; Anrechenbare Dachgeschosse 2 2; Anrechenbare Attikageschosse 1 1; Fassadenhöhe max. m 8.1 11.4; Gebäudelänge max. m 30 40; Ausnützungsziffer max. % 45 60; Grosser Grundabstand min. m 10 12; Kleiner Grundabstand min. m 5 6; Grünflächenziffer min. % 30 30; Art. 36: um einen Viertel der Fassadenmehrlänge über 16 m, jedoch höchstens um 6 m"
+  },
+  "WG3/60": {
+   "az": 0.6,
+   "vg": 3,
+   "dg": 2,
+   "attika": 1,
+   "fh": 11.4,
+   "laenge": 40,
+   "ga_k": 6,
+   "ga_g": 12,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 6,
+   "gfz_gruen": 0.3,
+   "artikel": "Art. 18, 36",
+   "seite": [
+    10,
+    11,
+    18
+   ],
+   "hinweis": "Giebelseitig erhöht sich die Fassadenhöhe um die Höhe aus 45° Dachneigung, höchstens um 7 m. Mit Attikageschoss (Flachdach) fassadenbündig bis 3.3 m mehr; Brüstung/Geländer bis 1 m mehr. Grosser Grundabstand vor der Hauptwohnseite (Art. 35). Mehrlängenzuschlag ¼ der Fassadenlänge über 16 m, max. 6 m (Art. 36). In den Gestaltungsplan-Gebieten Rietlen Nord/Süd und Gwyd (Art. 33.1 ff.) darf nur mit Gestaltungsplan gebaut werden. Grünflächenziffer darf um den Gewerbeanteil reduziert werden, mind. 10 %.",
+   "gewerbe": true,
+   "beleg": "Art. 18 Grundmasse WG2/45 WG3/60: Vollgeschosse max. 2 3; Anrechenbare Dachgeschosse 2 2; Anrechenbare Attikageschosse 1 1; Fassadenhöhe max. m 8.1 11.4; Gebäudelänge max. m 30 40; Ausnützungsziffer max. % 45 60; Grosser Grundabstand min. m 10 12; Kleiner Grundabstand min. m 5 6; Grünflächenziffer min. % 30 30; Art. 36: um einen Viertel der Fassadenmehrlänge über 16 m, jedoch höchstens um 6 m"
+  }
+ },
+ "abweichungen_kanton": [
+  "K: BZO Fassadenhöhe 7.5 m traufseitig (giebelseitig +7 m); Kanton führt 14.5 m als fh."
+ ],
+ "unsicher": [
+  "Fassadenhöhen giebelseitig sind im BZO nur als Zuschlag (max. +7 m) angegeben; Absolutwerte stammen vom Kanton.",
+  "Attika: Fassadenhöhe mit Attikageschoss nur als Zuschlag (+3.3 m) geregelt."
+ ]
+}

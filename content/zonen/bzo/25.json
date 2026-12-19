@@ -1,0 +1,90 @@
+{
+ "bfs": 25,
+ "name": "Dachsen (ZH)",
+ "modus": "ergaenzen",
+ "docid": 8935,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=8935",
+ "stand": "Bau- und Zonenordnung Gemeinde Dachsen inkl. Wegleitung, Stand 12.9.2014 (in Kraft); altes Recht (Gebäudehöhe/Firsthöhe), keine Revision in Kraft",
+ "artikel": "Art. 4 / Art. 15",
+ "grosser_abstand": "gilt für die am meisten gegen Süden oder Westen gerichtete längere Gebäudeseite (Art. 16 Abs. 1)",
+ "areal": "Art. 28–30 (Arealüberbauungen, nicht im Detail erfasst)",
+ "gewerbe_bonus": "Art. 4 (Kernzone): BMZ 3.0 m³/m² für Gebäudeteile mit nicht/mässig störendem Gewerbe, 2.5 für Wohnen",
+ "laufend": "Kant. Nutzungszonen / Statische Waldgrenzen (docid 17142, öffentliche Auflage 3.4.–6.6.2025) – betrifft kantonale Zonen/Wald, nicht übernommen",
+ "rechtsstand": "in_kraft",
+ "ivhb": false,
+ "zonen": {
+  "K": {
+   "bmz": 2.5,
+   "gh": 6.5,
+   "firsthoehe": 6,
+   "laenge": 40,
+   "ga_k": 3.5,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "artikel": "Art. 4/5",
+   "seite": 13,
+   "beleg": "Art. 4 Neubauten und Anbauten: Baumassenziffer Wohnen 2.5 m3/m2; Gewerbe 3.0 m3/m2; Gebäudehöhe max. 6.5 m; Firsthöhe max. 6.0 m; Grundabstand allseitig min. 3.5 m; Gesamtlänge max. 40.0 m; Art. 5 Fassaden mit einer Länge über 15.0 m ... 1/4 der Mehrlänge",
+   "hinweis": "Altes Recht (Gebäudehöhe). BMZ 2.5 m³/m² für Wohnen; 3.0 m³/m² für Gebäudeteile mit nicht oder mässig störendem Gewerbe (anteilig). Grundabstand 3.5 m allseitig; Mehrlängenzuschlag 1/4 der Mehrlänge ab 15 m Fassadenlänge (kein Höchstwert genannt), nicht gegenüber Strassengrenze. Gesamtlänge max. 40 m; Fassadenlinien im Kernzonenplan beachten."
+  },
+  "W/1.4": {
+   "bmz": 1.4,
+   "gh": 6.5,
+   "firsthoehe": 5,
+   "laenge": 20,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 15/16",
+   "seite": 25,
+   "beleg": "Wohnzonen Art. 15 W/1.4 W/1.6 W/1.8: Baumassenziffer 1.4; Gebäudehöhe 6.5 m; Gebäudelänge 20.0 m; Gesamtlänge 30.0 m; Grosser Grundabstand 8.0 m; Kleiner Grundabstand 4.0 m; Firsthöhe 5.0 m; Art. 16 Mehrlänge über 15.0 m 1/4, höchstens 5.0 m",
+   "hinweis": "Altes Recht (Gebäudehöhe). Gesamtlänge max. 30 m. Verglaste Balkone/Veranden BMZ +0.1 m³/m² (Energiesparen). Grosser Grundabstand gegen Süden oder Westen (Art. 16 Abs. 1). Mehrlängenzuschlag 1/4 der Mehrlänge ab 15 m Fassadenlänge, max. 5 m."
+  },
+  "W/1.6": {
+   "bmz": 1.6,
+   "gh": 7.5,
+   "firsthoehe": 6,
+   "laenge": 25,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 15/16",
+   "seite": 25,
+   "beleg": "Wohnzonen Art. 15 W/1.4 W/1.6 W/1.8: Baumassenziffer 1.6; Gebäudehöhe 7.5 m; Gebäudelänge 25.0 m; Gesamtlänge 30.0 m; Grosser Grundabstand 8.0 m; Kleiner Grundabstand 4.0 m; Firsthöhe 6.0 m; Art. 16 Mehrlänge über 15.0 m 1/4, höchstens 5.0 m",
+   "hinweis": "Altes Recht (Gebäudehöhe). Gesamtlänge max. 30 m. Verglaste Balkone/Veranden BMZ +0.1 m³/m² (Energiesparen). Grosser Grundabstand gegen Süden oder Westen (Art. 16 Abs. 1). Mehrlängenzuschlag 1/4 der Mehrlänge ab 15 m Fassadenlänge, max. 5 m."
+  },
+  "W/1.8": {
+   "bmz": 1.8,
+   "gh": 7.5,
+   "firsthoehe": 6,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 15/16",
+   "seite": 25,
+   "beleg": "Wohnzonen Art. 15 W/1.4 W/1.6 W/1.8: Baumassenziffer 1.8; Gebäudehöhe 7.5 m; Gebäudelänge 30.0 m; Gesamtlänge 40.0 m; Grosser Grundabstand 8.0 m; Kleiner Grundabstand 4.0 m; Firsthöhe 6.0 m; Art. 16 Mehrlänge über 15.0 m 1/4, höchstens 5.0 m",
+   "hinweis": "Altes Recht (Gebäudehöhe). Gesamtlänge max. 40 m. Verglaste Balkone/Veranden BMZ +0.1 m³/m² (Energiesparen). Grosser Grundabstand gegen Süden oder Westen (Art. 16 Abs. 1). Mehrlängenzuschlag 1/4 der Mehrlänge ab 15 m Fassadenlänge, max. 5 m."
+  }
+ },
+ "abweichungen_kanton": [
+  "K: BMZ BZO 2.5 (Wohnen) / Kanton 3.0 (nur Gewerbeanteil) – BZO Art. 4 gestaffelt nach Nutzung"
+ ],
+ "unsicher": [
+  "Kernzone: BMZ je nach Nutzung 2.5 (Wohnen) bzw. 3.0 (Gewerbe); erfasst 2.5 als Regelwert für Wohnen",
+  "Kein Mehrlängenzuschlag-Höchstwert in der Kernzone (Art. 5)"
+ ]
+}

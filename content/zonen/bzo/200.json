@@ -1,0 +1,218 @@
+{
+ "bfs": 200,
+ "name": "Wangen-Brüttisellen",
+ "modus": "ergaenzen",
+ "docid": 2147,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=2147",
+ "stand": "Bauordnung Gemeinde Wangen-Brüttisellen, rechtskräftige Fassung Stand 9.8.2022 (Dokument-Stand 15.03.2022, in Kraft); Dichtemass Ausnützungsziffer, Gebäudehöhe (altes Recht, keine IVHB). Teilrevision Kernzonenvorschriften 9.8.2022 ist in dieser Fassung enthalten.",
+ "artikel": "Art. 7, 18–21",
+ "grosser_abstand": "Art. 39: Hanglagen W2 30 % talseitige Längsfassade; Kernzone A Brüttisellen strassenabgewandte Längsfassade; sonst die am meisten nach Süden gerichtete Fassade (Wohnrichtung)",
+ "areal": "Art. 32–34: Arealüberbauung in Z4, W2 30 %, W2 50 %, W3 60 %, WG2 50 %, WG3 60 %; Mindestfläche 4000 m² (Z4, W2 30 %, W2 50 %, WG2 50 %), 8000 m² (W3 60 %, WG3 60 %); AZ ausser Z4 höchstens um 1/10 erhöhbar; Gebäudelänge in W2 50 %, W3 60 %, WG2 50 %, WG3 60 % überschreitbar (Art. 34.3)",
+ "gewerbe_bonus": "Art. 25: AZ bis +1/5 der Grundziffer bei mind. 1/3 gewerblicher Nutzung (WG-Zonen); Kernzone B Brüttisellen: Bonus für Gewerbe 10 % (Art. 7)",
+ "laufend": "Teilrevision BZO und IVHB, Festsetzung 17.3.2026 (docid 16093) – nicht übernommen (Genehmigung/Rechtskraft nicht geprüft).",
+ "zonen": {
+  "KA": {
+   "mlz": [
+    0.3333,
+    18
+   ],
+   "mlz_max": 5,
+   "vg": 2,
+   "dg": 2,
+   "firsthoehe": 7.0,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 4,
+   "artikel": "Art. 7, 43",
+   "seite": [
+    6,
+    15
+   ],
+   "beleg": "Art. 43: Fassaden von mehr als 18 m ... 1/3 der Mehrlänge, jedoch höchstens um 5 m. Kernzone A ... Vollgeschoss 2 2 / Dachgeschoss 2 2 / Firsthöhe 7.0 m / Gebäudelänge 30.0 m / Gr. Grundabstand 4.0 m / Kl. Grundabstand 4.0 m",
+   "hinweis": "Zwei Ortsteile mit eigener Spalte: Gebäudehöhe nur in Brüttisellen (8.1 m), in Wangen nicht festgelegt. Gestaltungsvorschriften der Kernzone beachten (Art. 5–17). Grosser Grundabstand Brüttisellen: strassenabgewandte Längsfassade (Art. 39)."
+  },
+  "KB": {
+   "mlz": [
+    0.3333,
+    18
+   ],
+   "mlz_max": 5,
+   "vg": 2,
+   "dg": 2,
+   "gh": 8.1,
+   "firsthoehe": 7.0,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 8,
+   "artikel": "Art. 7, 43",
+   "seite": [
+    6,
+    7,
+    15
+   ],
+   "beleg": "Art. 43: 18 m ... 1/3 ... 5 m. Kernzone B ... Vollgeschoss 2 2 / Dachgeschoss 2 2 / Gebäudehöhe 8.1 m 8.1 m / Firsthöhe 7.0 m / Gebäudelänge 30.0 m / Gr. Grundabstand 8.0 m / Kl. Grundabstand 5.0 m",
+   "hinweis": "Ausnützungsziffer je Ortsteil verschieden (Wangen 45 %, Brüttisellen 50 %, Art. 7); im Werkzeug nicht automatisch unterscheidbar."
+  },
+  "Q": {
+   "mlz": [
+    0.3333,
+    18
+   ],
+   "mlz_max": 5,
+   "az": 0.5,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 8.1,
+   "firsthoehe": 7.0,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 8,
+   "artikel": "Art. 18 i.V.m. Art. 21",
+   "seite": [
+    9,
+    10,
+    15
+   ],
+   "beleg": "Art. 43: 18 m ... 5 m. Q ... gelten die Vorschriften für die Wohnzone W2 50 % gemäss Art. 21 ... Anbauten von max. 12 m Gebäudelänge ... W2 50 % 50 % ... 8.1 m ... 30.0 m",
+   "hinweis": "Es gelten die Masse der W2 50 %, mit Einschränkungen: Freiflächen erhalten, Anbauten höchstens 12 m lang (Art. 18)."
+  },
+  "W2 30%": {
+   "mlz": [
+    0.3333,
+    18
+   ],
+   "mlz_max": 5,
+   "az": 0.3,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 8.1,
+   "firsthoehe": 7.0,
+   "laenge": 26,
+   "ga_k": 4,
+   "ga_g": 8,
+   "artikel": "Art. 21, 43",
+   "seite": [
+    10,
+    15
+   ],
+   "beleg": "Ausnützungsziffer max. 30 % ... Untergeschosszahl 1 ... Vollgeschoss 2 ... Dachgeschoss 2 ... Gebäudehöhe 8.1 m ... Firsthöhe 7.0 m ... Gebäudelänge 26.0 m ... Gr. Grundabstand 8.0 m ... Kl. Grundabstand 4.0 m",
+   "hinweis": "In Hanglagen (Zonenplan) talseitig nur 2 Vollgeschosse sichtbar (Art. 22)."
+  },
+  "W2 50%": {
+   "mlz": [
+    0.3333,
+    18
+   ],
+   "mlz_max": 5,
+   "az": 0.5,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 8.1,
+   "firsthoehe": 7.0,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 8,
+   "artikel": "Art. 21, 43",
+   "seite": [
+    10,
+    15
+   ],
+   "beleg": "Ausnützungsziffer max. 50 % ... Vollgeschoss 2 ... Dachgeschoss 2 ... Gebäudehöhe 8.1 m ... Firsthöhe 7.0 m ... Gebäudelänge 30.0 m ... Gr. Grundabstand 8.0 m ... Kl. Grundabstand 4.0 m"
+  },
+  "W3 60%": {
+   "mlz": [
+    0.3333,
+    18
+   ],
+   "mlz_max": 5,
+   "az": 0.6,
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "gh": 11.4,
+   "firsthoehe": 7.0,
+   "laenge": 40,
+   "ga_k": 4,
+   "ga_g": 8,
+   "artikel": "Art. 21, 43",
+   "seite": [
+    10,
+    15
+   ],
+   "beleg": "Ausnützungsziffer max. 60 % ... Vollgeschoss 3 ... Dachgeschoss 2 ... Gebäudehöhe 11.4 m ... Firsthöhe 7.0 m ... Gebäudelänge 40.0 m ... Gr. Grundabstand 8.0 m ... Kl. Grundabstand 4.0 m"
+  },
+  "WG2 50%": {
+   "mlz": [
+    0.3333,
+    18
+   ],
+   "mlz_max": 5,
+   "az": 0.5,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 8.1,
+   "firsthoehe": 7.0,
+   "laenge": 40,
+   "ga_k": 4,
+   "ga_g": 8,
+   "gewerbe": true,
+   "artikel": "Art. 21, 43",
+   "seite": [
+    10,
+    15
+   ],
+   "beleg": "WG2 ... Ausnützungsziffer 50 % ... Vollgeschoss 2 ... Dachgeschoss 2 ... Gebäudehöhe 8.1 m ... Gebäudelänge 40.0 m ... Gr. Grundabstand 8.0 m ... Kl. Grundabstand 4.0 m",
+   "hinweis": "Gewerbeerleichterung (Art. 25): Ausnützungsziffer bis +1/5 bei mind. 1/3 dauernd gewerblich genutzter Geschossfläche."
+  },
+  "WG3 60%": {
+   "mlz": [
+    0.3333,
+    18
+   ],
+   "mlz_max": 5,
+   "az": 0.6,
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "gh": 11.4,
+   "firsthoehe": 7.0,
+   "laenge": 40,
+   "ga_k": 4,
+   "ga_g": 8,
+   "gewerbe": true,
+   "artikel": "Art. 21, 43",
+   "seite": [
+    10,
+    15
+   ],
+   "beleg": "WG3 ... Ausnützungsziffer 60 % ... Vollgeschoss 3 ... Dachgeschoss 2 ... Gebäudehöhe 11.4 m ... Gebäudelänge 40.0 m ... Gr. Grundabstand 8.0 m ... Kl. Grundabstand 4.0 m",
+   "hinweis": "Gewerbeerleichterung (Art. 25): Ausnützungsziffer bis +1/5 bei mind. 1/3 dauernd gewerblich genutzter Geschossfläche."
+  },
+  "Z4 130%": {
+   "az": 1.3,
+   "vg": 4,
+   "dg": 1,
+   "ug": 1,
+   "gh": 17.5,
+   "firsthoehe": 4.0,
+   "ga_k": 3.5,
+   "artikel": "Art. 19",
+   "seite": 9,
+   "beleg": "Z4 ... Ausnützungsziffer max. 130 % ... Untergeschosszahl 1 ... Vollgeschoss 4 ... Dachgeschoss 1 ... Gebäudehöhe 17.5 m ... Firsthöhe 4.0 m ... Gebäudelänge frei ... Grenzabstand min. 3.5 m",
+   "hinweis": "Gebäudelänge frei; kein Mehrlängenzuschlag in der Zentrumszone (Art. 43)."
+  }
+ },
+ "abweichungen_kanton": [
+  "Z4 130 %: Kanton hat BMZ 7.0, BZO kennt nur AZ 130 % (Art. 19)",
+  "Dachgeschosse/UG ergänzt, wo der Kanton sie nicht hat (WG2: dg 2)"
+ ],
+ "unsicher": [
+  "KA/KB: Wangen und Brüttisellen haben eigene Werte (KB-AZ 45 % / 50 %, KA-Gebäudehöhe nur Brüttisellen); Zonencode im ÖREB gleich, deshalb AZ von KB und Gebäudehöhe von KA weggelassen bzw. nur gemeinsame Werte erfasst",
+  "Mehrlängenzuschlag Art. 43: Ausnahmen (Strassen, gewerbliche EG in WG, Gewerbe-/Zentrumszone) im Werkzeug nicht abgebildet",
+  "Hochhausgebiete (Art. 31bis, Gestaltungsplanpflicht) nicht erfasst"
+ ]
+}

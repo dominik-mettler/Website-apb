@@ -1,0 +1,22 @@
+{
+ "bfs": 61,
+ "name": "Hüntwangen",
+ "modus": "ergaenzen",
+ "docid": 11613,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=11613",
+ "stand": "Bauordnung Hüntwangen, Stand 22.9.2017 (konsolidiert, in Kraft); altes Recht (Gebäudehöhe, Vollgeschosse). Teilrevision 22.9.2017 (docid 7317) ist darin enthalten.",
+ "artikel": "Art. 14",
+ "grosser_abstand": "gilt gegenüber der längeren Hauptwohnseite (Art. 15 Abs. 1)",
+ "areal": "",
+ "gewerbe_bonus": "Art. 18 Abs. 2: Ausnützung in WG2 um 10 % der Grundziffer erhöhbar bei dauernd gewerblich genutzter Mehrfläche; Art. 14: Zuschlag Gebäudehöhe für Gewerbebauten 0.5 m",
+ "laufend": "",
+ "zonen": {
+  "W1e": {"az": 0.2, "vg": 1, "dg": 1, "ug": 1, "gh": 5, "firsthoehe": 5, "laenge": 20, "ga_k": 4, "ga_g": 8, "mlz": [0.25, 16], "artikel": "Art. 14, 15", "seite": 6, "beleg": "W1e W1 W2 WG2 Ausnützungsziffer max. % 20 20 35 Vollgeschosse max. 1 1 2 Gebäudelänge max. m 20 20 25 30 Gesamtlänge bei Zusammenbau max. m 20 25 30 35 Gebäudehöhe max. m 5 5.5 7.5 7.5 Firsthöhe max. m 5 5 7 7 Grosser Grundabstand mind. m 8 8 10 10 Kleiner Grundabstand mind. m 4 4 5 5 Bei Fassadenlängen von mehr als 16 m ist der Grundabstand um ¼ der Mehrlänge heraufzusetzen", "hinweis": "Gesamtlänge bei Zusammenbau max. 20 m. Zusätzlich ein anrechenbares Dach- und Untergeschoss (vorbehältlich Art. 15 Abs. 5)."},
+  "W1": {"az": 0.2, "vg": 1, "dg": 1, "ug": 1, "gh": 5.5, "firsthoehe": 5, "laenge": 20, "ga_k": 4, "ga_g": 8, "mlz": [0.25, 16], "artikel": "Art. 14, 15", "seite": 6, "beleg": "W1e W1 W2 WG2 Ausnützungsziffer max. % 20 20 35 Vollgeschosse max. 1 1 2 Gebäudelänge max. m 20 20 25 30 Gesamtlänge bei Zusammenbau max. m 20 25 30 35 Gebäudehöhe max. m 5 5.5 7.5 7.5 Firsthöhe max. m 5 5 7 7 Grosser Grundabstand mind. m 8 8 10 10 Kleiner Grundabstand mind. m 4 4 5 5 Bei Fassadenlängen von mehr als 16 m ist der Grundabstand um ¼ der Mehrlänge heraufzusetzen", "hinweis": "Gesamtlänge bei Zusammenbau max. 25 m."},
+  "W2": {"az": 0.35, "vg": 2, "dg": 1, "ug": 1, "gh": 7.5, "firsthoehe": 7, "laenge": 25, "ga_k": 5, "ga_g": 10, "mlz": [0.25, 16], "artikel": "Art. 14, 15", "seite": 6, "beleg": "W1e W1 W2 WG2 Ausnützungsziffer max. % 20 20 35 Vollgeschosse max. 1 1 2 Gebäudelänge max. m 20 20 25 30 Gesamtlänge bei Zusammenbau max. m 20 25 30 35 Gebäudehöhe max. m 5 5.5 7.5 7.5 Firsthöhe max. m 5 5 7 7 Grosser Grundabstand mind. m 8 8 10 10 Kleiner Grundabstand mind. m 4 4 5 5 Bei Fassadenlängen von mehr als 16 m ist der Grundabstand um ¼ der Mehrlänge heraufzusetzen", "hinweis": "Gesamtlänge bei Zusammenbau max. 30 m."},
+  "WG2": {"az": 0.35, "vg": 2, "dg": 1, "ug": 1, "gh": 7.5, "firsthoehe": 7, "laenge": 30, "ga_k": 5, "ga_g": 10, "mlz": [0.25, 16], "gewerbe": true, "artikel": "Art. 14, 15, 18", "seite": [6, 7], "beleg": "W1e W1 W2 WG2 Ausnützungsziffer max. % 20 20 35 Vollgeschosse max. 1 1 2 Gebäudelänge max. m 20 20 25 30 Gesamtlänge bei Zusammenbau max. m 20 25 30 35 Gebäudehöhe max. m 5 5.5 7.5 7.5 Zuschlag für Gewerbebauten max. m 0.5 Firsthöhe max. m 5 5 7 7 Grosser Grundabstand mind. m 8 8 10 10 Kleiner Grundabstand mind. m 4 4 5 5 Bei Fassadenlängen von mehr als 16 m ist der Grundabstand um ¼ der Mehrlänge heraufzusetzen", "hinweis": "Gesamtlänge bei Zusammenbau max. 35 m. Ausnützung +10 % der Grundziffer bei dauernd gewerblich genutzter Mehrfläche (Art. 18 Abs. 2); Gebäudehöhe +0.5 m für Gewerbebauten. Für dauernd gewerblich genutzte eingeschossige Gebäudeteile gilt allseitig der kleine Grundabstand ohne Mehrlängenzuschlag (Art. 18 Abs. 3)."},
+  "K": {"uez": 0.3, "vg": 2, "dg": 2, "ug": 1, "gh": 7.5, "laenge": 30, "ga_k": 3.5, "artikel": "Art. 5", "seite": 4, "beleg": "Für andere Bauten gelten folgende Grundmasse: Überbauungsziffer max. 30 % Vollgeschosse max. 2 anrechenbare Dachgeschosse max. 2 anrechenbare Untergeschosse max. 1 Gebäudehöhe max. 7.5 m Gebäudelänge max. 30 m Grenzabstand mind. 3.5 m", "hinweis": "Werte für Neubauten (Art. 5). Zusammenbau über die Grenze bis Gesamtlänge 40 m. Überbauungsziffer mit besonderen Gebäuden bis 35 %. Umbauten bestehender Gebäude richten sich nach Art. 4."}
+ },
+ "abweichungen_kanton": [],
+ "unsicher": ["Kernzone: Mehrlängenzuschlag nicht geregelt; Art. 15 steht unter dem Titel der Wohnzonen."]
+}

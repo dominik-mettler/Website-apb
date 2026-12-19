@@ -1,0 +1,248 @@
+{
+ "bfs": 161,
+ "name": "Zollikon",
+ "modus": "ergaenzen",
+ "docid": 1611,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=1611",
+ "stand": "Bauordnung Gemeinde Zollikon 700.2, Stand 1. November 2026 (in Kraft); altes Recht (Baumassenziffer, Fassadenhöhe)",
+ "artikel": "Art. 15–18 (Wohnzonen), Art. 11–12 (Zentrum), Art. 4 (Kernzone)",
+ "grosser_abstand": "kein grosser Grundabstand; ein einheitlicher Grundabstand (Art. 15)",
+ "areal": "",
+ "gewerbe_bonus": "",
+ "laufend": "Genehmigung 19.8.2024 Teilrevision Erholungszone Tennis (docid 16856) betrifft keine Wohnzonen.",
+ "zonen": {
+  "W 1.25": {
+   "bmz": 1.25,
+   "fh": 8.1,
+   "laenge": 20,
+   "ga_k": 7,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 15, 16, 18",
+   "seite": [
+    8,
+    9
+   ],
+   "beleg": "Baumassenziffer Flachdach; Fassadenhöhe 8.10; Zuschlag giebelseitige Fassadenhöhe 5; Gebäudelänge und Gebäudebreite max.; Grundabstand min.; Art. 18: erhöht sich der Grundabstand um 1/5 der Mehrlänge bis zum max. Zuschlag; Grundlänge; Mehrlängenzuschlag max.",
+   "hinweis": "Baumassenziffer gilt für Flachdach; bei Schrägdach (beidseitig, ein First, min. 22.5°) etwas höher (Art. 15). Ein einziger Grundabstand für alle Seiten. Gebäudelänge in Hanglagen laut Zonenplan in W 1.35/W 1.75: 20 m senkrecht zur Falllinie, 30 m längs (Art. 17). Giebelseitig +5 m Fassadenhöhe (Art. 16, max. 5 m; Kantonswert 13.1 m = 8.1 + 5)."
+  },
+  "W 1.35": {
+   "bmz": 1.35,
+   "fh": 8.1,
+   "laenge": 20,
+   "ga_k": 7,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 15, 16, 18",
+   "seite": [
+    8,
+    9
+   ],
+   "beleg": "Baumassenziffer Flachdach; Fassadenhöhe 8.10; Zuschlag giebelseitige Fassadenhöhe 5; Gebäudelänge und Gebäudebreite max.; Grundabstand min.; Art. 18: erhöht sich der Grundabstand um 1/5 der Mehrlänge bis zum max. Zuschlag; Grundlänge; Mehrlängenzuschlag max.",
+   "hinweis": "Baumassenziffer gilt für Flachdach; bei Schrägdach (beidseitig, ein First, min. 22.5°) etwas höher (Art. 15). Ein einziger Grundabstand für alle Seiten. Gebäudelänge in Hanglagen laut Zonenplan in W 1.35/W 1.75: 20 m senkrecht zur Falllinie, 30 m längs (Art. 17). Giebelseitig +5 m Fassadenhöhe (Art. 16, max. 5 m; Kantonswert 13.1 m = 8.1 + 5)."
+  },
+  "W 1.60": {
+   "bmz": 1.6,
+   "fh": 8.1,
+   "laenge": 25,
+   "ga_k": 7,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 15, 16, 18",
+   "seite": [
+    8,
+    9
+   ],
+   "beleg": "Baumassenziffer Flachdach; Fassadenhöhe 8.10; Zuschlag giebelseitige Fassadenhöhe 5; Gebäudelänge und Gebäudebreite max.; Grundabstand min.; Art. 18: erhöht sich der Grundabstand um 1/5 der Mehrlänge bis zum max. Zuschlag; Grundlänge; Mehrlängenzuschlag max.",
+   "hinweis": "Baumassenziffer gilt für Flachdach; bei Schrägdach (beidseitig, ein First, min. 22.5°) etwas höher (Art. 15). Ein einziger Grundabstand für alle Seiten. Gebäudelänge in Hanglagen laut Zonenplan in W 1.35/W 1.75: 20 m senkrecht zur Falllinie, 30 m längs (Art. 17). Giebelseitig +5 m Fassadenhöhe (Art. 16, max. 5 m; Kantonswert 13.1 m = 8.1 + 5)."
+  },
+  "W 1.75": {
+   "bmz": 1.75,
+   "fh": 8.1,
+   "laenge": 25,
+   "ga_k": 6,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 15, 16, 18",
+   "seite": [
+    8,
+    9
+   ],
+   "beleg": "Baumassenziffer Flachdach; Fassadenhöhe 8.10; Zuschlag giebelseitige Fassadenhöhe 5; Gebäudelänge und Gebäudebreite max.; Grundabstand min.; Art. 18: erhöht sich der Grundabstand um 1/5 der Mehrlänge bis zum max. Zuschlag; Grundlänge; Mehrlängenzuschlag max.",
+   "hinweis": "Baumassenziffer gilt für Flachdach; bei Schrägdach (beidseitig, ein First, min. 22.5°) etwas höher (Art. 15). Ein einziger Grundabstand für alle Seiten. Gebäudelänge in Hanglagen laut Zonenplan in W 1.35/W 1.75: 20 m senkrecht zur Falllinie, 30 m längs (Art. 17). Giebelseitig +5 m Fassadenhöhe (Art. 16, max. 5 m; Kantonswert 13.1 m = 8.1 + 5)."
+  },
+  "W 2.10": {
+   "bmz": 2.1,
+   "fh": 8.1,
+   "laenge": 30,
+   "ga_k": 6,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 15, 16, 18",
+   "seite": [
+    8,
+    9
+   ],
+   "beleg": "Baumassenziffer Flachdach; Fassadenhöhe 8.10; Zuschlag giebelseitige Fassadenhöhe 5; Gebäudelänge und Gebäudebreite max.; Grundabstand min.; Art. 18: erhöht sich der Grundabstand um 1/5 der Mehrlänge bis zum max. Zuschlag; Grundlänge; Mehrlängenzuschlag max.",
+   "hinweis": "Baumassenziffer gilt für Flachdach; bei Schrägdach (beidseitig, ein First, min. 22.5°) etwas höher (Art. 15). Ein einziger Grundabstand für alle Seiten. Gebäudelänge in Hanglagen laut Zonenplan in W 1.35/W 1.75: 20 m senkrecht zur Falllinie, 30 m längs (Art. 17). In im Zonenplan bezeichneten Gebieten Fassadenhöhe max. 11.80 m (Kantonsdaten: separate Fläche). Giebelseitig +5 m Fassadenhöhe (Art. 16, max. 5 m; Kantonswert 13.1 m = 8.1 + 5)."
+  },
+  "W 2.20": {
+   "bmz": 2.2,
+   "fh": 8.1,
+   "laenge": 30,
+   "ga_k": 6,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 15, 16, 18",
+   "seite": [
+    8,
+    9
+   ],
+   "beleg": "Baumassenziffer Flachdach; Fassadenhöhe 8.10; Zuschlag giebelseitige Fassadenhöhe 5; Gebäudelänge und Gebäudebreite max.; Grundabstand min.; Art. 18: erhöht sich der Grundabstand um 1/5 der Mehrlänge bis zum max. Zuschlag; Grundlänge; Mehrlängenzuschlag max.",
+   "hinweis": "Baumassenziffer gilt für Flachdach; bei Schrägdach (beidseitig, ein First, min. 22.5°) etwas höher (Art. 15). Ein einziger Grundabstand für alle Seiten. Gebäudelänge in Hanglagen laut Zonenplan in W 1.35/W 1.75: 20 m senkrecht zur Falllinie, 30 m längs (Art. 17). Giebelseitiger Zuschlag: Tabelle nennt 5 m, Art. 16 listet W 2.20 aber nicht auf – unklar. In im Zonenplan bezeichneten Gebieten Fassadenhöhe max. 11.80 m (Kantonsdaten: separate Fläche).",
+   "fh_giebel": null
+  },
+  "W 2.40": {
+   "bmz": 2.4,
+   "fh": 11.8,
+   "laenge": 35,
+   "ga_k": 6,
+   "mlz": [
+    0.2,
+    12
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 15, 16, 18",
+   "seite": [
+    8,
+    9
+   ],
+   "beleg": "Baumassenziffer Flachdach; Fassadenhöhe 11.80; Zuschlag giebelseitige Fassadenhöhe –; Gebäudelänge und Gebäudebreite max.; Grundabstand min. 6; Grundlänge 12 m; Mehrlängenzuschlag max. 5 m",
+   "hinweis": "Baumassenziffer gilt für Flachdach; bei Schrägdach etwas höher (Art. 15). Ein einziger Grundabstand für alle Seiten. Kein Zuschlag für giebelseitige Fassadenhöhe."
+  },
+  "W 2.60": {
+   "bmz": 2.6,
+   "fh": 11.8,
+   "laenge": 40,
+   "ga_k": 6,
+   "mlz": [
+    0.2,
+    12
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 15, 16, 18",
+   "seite": [
+    8,
+    9
+   ],
+   "beleg": "Baumassenziffer Flachdach; Fassadenhöhe 11.80; Zuschlag giebelseitige Fassadenhöhe –; Gebäudelänge und Gebäudebreite max.; Grundabstand min. 6; Grundlänge 12 m; Mehrlängenzuschlag max. 5 m",
+   "hinweis": "Baumassenziffer gilt für Flachdach; bei Schrägdach etwas höher (Art. 15). Ein einziger Grundabstand für alle Seiten. Kein Zuschlag für giebelseitige Fassadenhöhe."
+  },
+  "WG 2.60": {
+   "bmz": 2.6,
+   "fh": 11.8,
+   "laenge": 40,
+   "ga_k": 6,
+   "mlz": [
+    0.2,
+    12
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 15, 16, 18",
+   "seite": [
+    8,
+    9
+   ],
+   "beleg": "Baumassenziffer Flachdach; Fassadenhöhe 11.80; Zuschlag giebelseitige Fassadenhöhe –; Gebäudelänge und Gebäudebreite max.; Grundabstand min. 6; Grundlänge 12 m; Mehrlängenzuschlag max. 5 m",
+   "hinweis": "Baumassenziffer gilt für Flachdach; bei Schrägdach etwas höher (Art. 15). Ein einziger Grundabstand für alle Seiten. Kein Zuschlag für giebelseitige Fassadenhöhe.",
+   "gewerbe": true
+  },
+  "WG 2.70": {
+   "bmz": 2.7,
+   "fh": 11.8,
+   "laenge": 40,
+   "ga_k": 6,
+   "mlz": [
+    0.2,
+    12
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 15, 16, 18",
+   "seite": [
+    8,
+    9
+   ],
+   "beleg": "Baumassenziffer Flachdach; Fassadenhöhe 11.80; Zuschlag giebelseitige Fassadenhöhe –; Gebäudelänge und Gebäudebreite max.; Grundabstand min. 6; Grundlänge 12 m; Mehrlängenzuschlag max. 5 m",
+   "hinweis": "Baumassenziffer gilt für Flachdach; bei Schrägdach etwas höher (Art. 15). Ein einziger Grundabstand für alle Seiten. Kein Zuschlag für giebelseitige Fassadenhöhe.",
+   "gewerbe": true
+  },
+  "WG 2.90": {
+   "bmz": 2.9,
+   "fh": 11.8,
+   "laenge": 40,
+   "ga_k": 6,
+   "mlz": [
+    0.2,
+    12
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 15, 16, 18",
+   "seite": [
+    8,
+    9
+   ],
+   "beleg": "Baumassenziffer Flachdach; Fassadenhöhe 11.80; Zuschlag giebelseitige Fassadenhöhe –; Gebäudelänge und Gebäudebreite max.; Grundabstand min. 6; Grundlänge 12 m; Mehrlängenzuschlag max. 5 m",
+   "hinweis": "Baumassenziffer gilt für Flachdach; bei Schrägdach etwas höher (Art. 15). Ein einziger Grundabstand für alle Seiten. Kein Zuschlag für giebelseitige Fassadenhöhe.",
+   "gewerbe": true
+  },
+  "Z": {
+   "bmz": 2.7,
+   "fh": 13.5,
+   "ga_k": 6,
+   "mlz": [
+    0.2,
+    12
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 11, 12",
+   "seite": 7,
+   "beleg": "Baumassenziffer Hauptgebäude mit Flachdach max. 2.70; Fassadenhöhe max. 13.50 m; Grundabstand min. 6 m; Gebäudelängen von mehr als 12 m ... 1/5 der Mehrlänge, jedoch höchstens um 5 m",
+   "hinweis": "Zentrumszone: BMZ 2.70 Flachdach, 2.80 Schrägdach. Gewerbeanteil min. 20 % nur in der Zentrumszone Spital Zollikerberg (Art. 14)."
+  },
+  "K": {
+   "vg": 2,
+   "dg": 2,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "artikel": "Art. 4",
+   "seite": 6,
+   "beleg": "Vollgeschosse max. 2; Anrechenbare Dachgeschosse bei erreichter Vollgeschosszahl max. 2; Gebäudelänge max. 30 m; Gebäudebreite max. 14 m; Grenzabstand min. 3.50 m",
+   "hinweis": "Neubauten und nicht schwarz gekennzeichnete Gebäude; schwarz gekennzeichnete Gebäude nur im bisherigen Profil (Art. 3). Gebäudebreite max. 14 m. Gebäudehöhe nicht beziffert."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "W 2.20: giebelseitiger Fassadenhöhen-Zuschlag widersprüchlich (Tabelle 5 m, Art. 16 ohne W 2.20); fh_giebel auf null gesetzt.",
+  "W 2.10/W 2.20: Flächen mit Fassadenhöhe 11.80 m laut Zonenplan; im Datensatz nur ein Schlüssel pro Code, hier 8.10 erfasst.",
+  "Zentrumszone: Kantonsdaten enthalten zwei Z-Varianten; BZO regelt eine Zone (Z) plus Gewerbeanteil Spital Zollikerberg.",
+  "BZO-Stand 1.11.2026 liegt nach Datum des kantonalen Datensatzes; Abgleich siehe Prüfausgabe."
+ ]
+}

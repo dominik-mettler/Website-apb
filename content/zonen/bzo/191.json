@@ -1,0 +1,238 @@
+{
+ "bfs": 191,
+ "name": "Dübendorf",
+ "modus": "ergaenzen",
+ "docid": 99,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=99",
+ "stand": "Bauordnung Stadt Dübendorf (Stand 27.01.2024, in Kraft); Genehmigungen Teilrevision MWA 13.6.2023 und Schwimmbad Oberdorf 31.10.2023 betreffen die Grundmasse nicht; altes Recht (AZ, Vollgeschosse)",
+ "artikel": "Art. 11–16, 19–21, 27–29, 33",
+ "grosser_abstand": "Art. 31: grosser Grenzabstand an der Hauptwohnseite (Wortlaut nicht gelesen)",
+ "areal": "Art. 27/28: ab 3000 m² Bauzonenfläche in Z1, Z2 und Wohnzonen; keine Gebäudelängenbeschränkung; zusätzliches Vollgeschoss (nicht W2a, W2b, Flugfeldquartier Innenbereich W4); AZ-Bonus 10 % (MINERGIE) bzw. 20 % (MINERGIE-P), nicht kumulierbar",
+ "gewerbe_bonus": "Art. 21: Gewerbeerleichterung gemäss Zonenplan: Gewerbeanteil max. 40 %, Freiflächenziffer min. 20 %, gewerbliche Erdgeschossbauten bis 4.0 m Grenzabstand 3.5 m",
+ "laufend": "Gesamtrevision BZO (Festsetzung 31.3.2026, docid 15000): nicht übernommen, noch nicht in Kraft",
+ "zonen": {
+  "W2a": {
+   "az": 0.3,
+   "vg": 2,
+   "dg": 1,
+   "laenge": 30,
+   "ga_k": 4.5,
+   "ga_g": 10,
+   "ga_max": 16,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "artikel": "Art. 19, 33",
+   "seite": [
+    31,
+    47
+   ],
+   "beleg": "Ausnützungsziffer max. 30 % ... Vollgeschosse max. 2 ... Gebäudelänge max. 30m ... kleiner min. ... grosser min. 10 ... grosser max. erforderl. 16; Art. 33: mehr als 20 m Länge, ein Fünftel der Mehrlänge",
+   "hinweis": "Grundabstand klein 4.5 m / gross 10 m; Zuschlag 1/5 der Mehrlänge ab 20 m Fassadenlänge, Höchstmass (erforderlich) klein 8 m / gross 16 m (ga_max = grosser Abstand). Arealüberbauung: zusätzliches Vollgeschoss, keine Gebäudelängenbeschränkung. Gebäudehöhe max. 7.5 m (Tabellenzeile Art. 19 lit. f; nur eine Spalte besetzt, Zuordnung zu W2a vom Kanton bestätigt). In Hanglagen W2a/W2b keine Abgrabungen (Art. 22).",
+   "gh": 7.5
+  },
+  "W2b": {
+   "az": 0.3,
+   "vg": 2,
+   "dg": 1,
+   "laenge": 30,
+   "ga_k": 4.5,
+   "ga_g": 10,
+   "ga_max": 16,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "artikel": "Art. 19, 33",
+   "seite": [
+    31,
+    47
+   ],
+   "beleg": "Ausnützungsziffer max. 30 % ... Vollgeschosse max. 2 ... Gebäudelänge max. 30m ... kleiner min. ... grosser min. 10 ... grosser max. erforderl. 16; Art. 33: mehr als 20 m Länge, ein Fünftel der Mehrlänge",
+   "hinweis": "Grundabstand klein 4.5 m / gross 10 m; Zuschlag 1/5 der Mehrlänge ab 20 m Fassadenlänge, Höchstmass (erforderlich) klein 8 m / gross 16 m (ga_max = grosser Abstand). Arealüberbauung: zusätzliches Vollgeschoss, keine Gebäudelängenbeschränkung. Nur Wohnnutzung (Art. 20). In Hanglagen keine Abgrabungen (Art. 22)."
+  },
+  "W2c": {
+   "az": 0.45,
+   "vg": 2,
+   "dg": 1,
+   "laenge": 30,
+   "ga_k": 4.5,
+   "ga_g": 10,
+   "ga_max": 16,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "artikel": "Art. 19, 33",
+   "seite": [
+    31,
+    47
+   ],
+   "beleg": "Ausnützungsziffer max. 45 % ... Vollgeschosse max. 2 ... Gebäudelänge max. 30m ... kleiner min. ... grosser min. 10 ... grosser max. erforderl. 16; Art. 33: mehr als 20 m Länge, ein Fünftel der Mehrlänge",
+   "hinweis": "Grundabstand klein 4.5 m / gross 10 m; Zuschlag 1/5 der Mehrlänge ab 20 m Fassadenlänge, Höchstmass (erforderlich) klein 8 m / gross 16 m (ga_max = grosser Abstand). Arealüberbauung: zusätzliches Vollgeschoss, keine Gebäudelängenbeschränkung. Gewerbeerleichterung gebietsweise gemäss Zonenplan (Art. 21): Freiflächenziffer 20 %, gewerbliche Erdgeschossbauten bis 4.0 m mit Grenzabstand 3.5 m."
+  },
+  "W3": {
+   "az": 0.65,
+   "vg": 3,
+   "dg": 1,
+   "laenge": 45,
+   "ga_k": 5,
+   "ga_g": 12,
+   "ga_max": 18,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "artikel": "Art. 19, 33",
+   "seite": [
+    31,
+    47
+   ],
+   "beleg": "Ausnützungsziffer max. 65 % ... Vollgeschosse max. 3 ... Gebäudelänge max. 45m ... kleiner min. ... grosser min. 12 ... grosser max. erforderl. 18; Art. 33: mehr als 20 m Länge, ein Fünftel der Mehrlänge",
+   "hinweis": "Grundabstand klein 5 m / gross 12 m; Zuschlag 1/5 der Mehrlänge ab 20 m Fassadenlänge, Höchstmass (erforderlich) klein 10 m / gross 18 m (ga_max = grosser Abstand). Arealüberbauung: zusätzliches Vollgeschoss, keine Gebäudelängenbeschränkung. Gewerbeerleichterung gebietsweise gemäss Zonenplan (Art. 21): Freiflächenziffer 20 %, gewerbliche Erdgeschossbauten bis 4.0 m mit Grenzabstand 3.5 m."
+  },
+  "W4": {
+   "az": 0.8,
+   "vg": 4,
+   "dg": 1,
+   "laenge": 45,
+   "ga_k": 6,
+   "ga_g": 15,
+   "ga_max": 22,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "artikel": "Art. 19, 33",
+   "seite": [
+    31,
+    47
+   ],
+   "beleg": "Ausnützungsziffer max. 80 % ... Vollgeschosse max. 4 ... Gebäudelänge max. 45m ... kleiner min. ... grosser min. 15 ... grosser max. erforderl. 22; Art. 33: mehr als 20 m Länge, ein Fünftel der Mehrlänge",
+   "hinweis": "Grundabstand klein 6 m / gross 15 m; Zuschlag 1/5 der Mehrlänge ab 20 m Fassadenlänge, Höchstmass (erforderlich) klein 12 m / gross 22 m (ga_max = grosser Abstand). Arealüberbauung: zusätzliches Vollgeschoss, keine Gebäudelängenbeschränkung. Gewerbeerleichterung gebietsweise gemäss Zonenplan (Art. 21): Freiflächenziffer 20 %, gewerbliche Erdgeschossbauten bis 4.0 m mit Grenzabstand 3.5 m."
+  },
+  "K1": {
+   "vg": 3,
+   "dg": 2,
+   "laenge": 30,
+   "artikel": "Art. 11",
+   "seite": 19,
+   "beleg": "Kernzone Bahnhofstrasse K1 ... Vollgeschosse max. 3 ... Dachgeschosse bei erreichter Vollgeschosszahl max. 2 ... Gebäudelänge max. 30.00 m",
+   "hinweis": "Gebäudetiefe max. 16 m. Grenzabstand: BZO legt keinen fest, kantonaler Mindestabstand nach § 270 PBG (3.5 m)."
+  },
+  "K2": {
+   "vg": 2,
+   "dg": 2,
+   "laenge": 30,
+   "ga_k": 4.5,
+   "ga_g": 10,
+   "ga_max": 16,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "artikel": "Art. 12, 19, 33",
+   "seite": [
+    19,
+    31,
+    47
+   ],
+   "beleg": "Kernzone Wallisellenstrasse K2 ... Vollgeschosse max. 2 ... Gebäudelänge max. 30 m ... Grenzabstände wie Zone W2 (BO Art. 19, 33)",
+   "hinweis": "Gebäudetiefe max. 15 m. Grenzabstände wie Wohnzone W2 (Art. 19: 4.5 m klein, 10 m gross, Mehrlängenzuschlag ab 20 m, max. 8/16 m)."
+  },
+  "K3": {
+   "vg": 2,
+   "dg": 2,
+   "laenge": 24,
+   "artikel": "Art. 14",
+   "seite": 21,
+   "beleg": "Kernzonen Oberdorf, Wil, Gfenn ... K3 ... Vollgeschosse max. 2 ... Dachgeschosse ... max. 2 ... Gebäudelänge max. 24m",
+   "hinweis": "Gebäudetiefe max. 14 m. Grenzabstand: BZO legt keinen fest, kantonaler Mindestabstand nach § 270 PBG (3.5 m)."
+  },
+  "Z1": {
+   "az": 0.6,
+   "vg": 3,
+   "dg": 1,
+   "laenge": 45,
+   "ga_k": 5,
+   "ga_g": 12,
+   "ga_max": 18,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "hinweis": "Grenzabstand klein 5 m (max. 10 m) / gross 12 m (max. 18 m); Mehrlängenzuschlag 1/5 ab 20 m. Wohnanteil min. 60 % südlich, 30 % nördlich der Bahnlinie (Fussnoten 1/, 2/).",
+   "artikel": "Art. 16, 33",
+   "seite": [
+    23,
+    47
+   ],
+   "beleg": "Zentrumszonen Z1 Z2 Z3a Z3b Z4 Ausnützungsziffer max. Vollgeschosse max. Dachgeschosse Gebäudehöhe max. Gesamthöhe max. Gebäudelänge max. Grenzabstand kleiner min. grosser min."
+  },
+  "Z2": {
+   "az": 1.1,
+   "vg": 3,
+   "dg": 1,
+   "laenge": 80,
+   "ga_k": 3.5,
+   "ga_g": 6,
+   "ga_max": 13,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "wohnanteil_min": 0.3,
+   "hinweis": "Grenzabstand klein 3.5 m (max. 3.5 m) / gross 6 m (max. 13 m); Mehrlängenzuschlag 1/5 ab 20 m.",
+   "artikel": "Art. 16, 33",
+   "seite": [
+    23,
+    47
+   ],
+   "beleg": "Zentrumszonen Z1 Z2 Z3a Z3b Z4 Ausnützungsziffer max. Vollgeschosse max. Dachgeschosse Gebäudehöhe max. Gesamthöhe max. Gebäudelänge max. Grenzabstand kleiner min. grosser min."
+  },
+  "Z3a": {
+   "dg": 1,
+   "gh": 17,
+   "gfz_gruen": 0.2,
+   "ga_k": 6,
+   "hinweis": "AZ 140 %; Vollgeschosse frei; Gebäudelänge unbeschränkt; Freiflächenziffer 20 %; Wohnnutzung nur bei Nachweis der Integration (Art. 16a). Gesamtrevision 'Giessen Nord' 2021 in Kraft.",
+   "az": 1.4,
+   "artikel": "Art. 16",
+   "seite": 23,
+   "beleg": "Zentrumszonen Z1 Z2 Z3a Z3b Z4 Ausnützungsziffer max. Vollgeschosse max. Dachgeschosse Gebäudehöhe max. Gesamthöhe max. Gebäudelänge max. Grenzabstand kleiner min. grosser min."
+  },
+  "Z3b": {
+   "dg": 1,
+   "gh": 17,
+   "gfz_gruen": 0.2,
+   "laenge": 80,
+   "ga_k": 6,
+   "hinweis": "AZ 140 %; Vollgeschosse frei; Freiflächenziffer 20 %; Wohnanteil min. 30 % (zwischen Überlandstrasse und Bahn keiner), max. 70 % (Fussnote 5/).",
+   "az": 1.4,
+   "artikel": "Art. 16",
+   "seite": 23,
+   "beleg": "Zentrumszonen Z1 Z2 Z3a Z3b Z4 Ausnützungsziffer max. Vollgeschosse max. Dachgeschosse Gebäudehöhe max. Gesamthöhe max. Gebäudelänge max. Grenzabstand kleiner min. grosser min."
+  },
+  "Z4": {
+   "bmz": 7,
+   "dg": 0,
+   "gesamthoehe": 25,
+   "ga_k": 3.5,
+   "hinweis": "Baumassenziffer 7 m³/m²; Zentrumszone Hochbord: Ergänzungsplan (Art. 16b) mit Wohnanteilen und Anbaupflicht beachten; Freiflächenziffer 20 %/40 %.",
+   "artikel": "Art. 16",
+   "seite": 23,
+   "beleg": "Zentrumszonen Z1 Z2 Z3a Z3b Z4 Ausnützungsziffer max. Vollgeschosse max. Dachgeschosse Gebäudehöhe max. Gesamthöhe max. Gebäudelänge max. Grenzabstand kleiner min. grosser min."
+  }
+ },
+ "abweichungen_kanton": [
+  "Kanton setzt W4 als Gewerbezone; BZO Art. 20 erlaubt nicht störendes Gewerbe bis 20 % der Nutzfläche (Gewerbeerleichterung nur gebietsweise, Art. 21) – 'gewerbe' nicht gesetzt."
+ ],
+ "unsicher": [
+  "Z4: Kanton hat gh 20 m, dg 1, ug 1; BZO Art. 16 nennt Gesamthöhe 25 m, DG 0 – BZO-Text übernommen, Abweichung beim Kanton klären.",
+  "Besondere Sonderbauvorschriften (z. B. Flugfeldquartier Art. 26, AZ 100 %/5 VG) nicht erfasst.",
+  "Z1/Z3b Wohnanteil gebietsabhängig, nicht als Zahl gesetzt.",
+  "Mehrlängenzuschlag: ga_max = grosser Höchstabstand (klein-max. im Hinweis); Art. 31 (Lage grosser Abstand) nicht gelesen.",
+  "Gewerbeerleichterung gilt nur in bezeichneten Gebieten des Zonenplans."
+ ]
+}

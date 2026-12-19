@@ -1,0 +1,149 @@
+{
+ "bfs": 7,
+ "name": "Knonau (ZH)",
+ "modus": "ergaenzen",
+ "docid": 9938,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=9938",
+ "stand": "Bauordnung Gemeinde Knonau, GV 11.9.2012, Stand 25.02.2013 (in Kraft); altes Recht (Gebäudehöhe, Ausnützungs-/Überbauungsziffer)",
+ "artikel": "Art. 17",
+ "grosser_abstand": "gilt wahlweise für die am stärksten gegen Süden oder Westen gerichtete Längsseite (Art. 29)",
+ "areal": "Art. 26/27: in allen Wohnzonen; min. Arealfläche 3000 m² (W1/20, W2/35), 4000 m² (W2/40); AZ höchstens +1/10; in W2/40 Schlossmatt-Grund 3 Vollgeschosse, Gebäudehöhe max. 10 m",
+ "gewerbe_bonus": "",
+ "laufend": "Teilrevision BZO IVHB, Genehmigung 4.11.2026 (docid 17122; Stand Genehmigung, nicht als in Kraft verifiziert) – nicht übernommen.",
+ "zonen": {
+  "KW": {
+   "uez": 0.3,
+   "vg": 2,
+   "dg": 2,
+   "gh": 7.5,
+   "laenge": 30,
+   "ga_g": 8,
+   "ga_k": 4,
+   "mlz": [
+    0.3333,
+    18
+   ],
+   "artikel": "Art. 6",
+   "seite": [
+    6,
+    13
+   ],
+   "beleg": "Überbauungsziffer Hauptgebäude 30% Vollgeschosszahl max. 2 Dachgeschosszahl max. 2 Gebäudehöhe max. 7.5 m Gebäudelänge max. 30.0 m Grosser Grundabstand mind. 8.0 m Kleiner Grundabstand mind. 4.0 m | Art. 30 bei Fassaden von mehr als 18 m Länge die betreffenden Grundabstände um 1/3 der Mehrlänge heraufzusetzen",
+   "hinweis": "Kernzone Weiler. Überbauungsziffer 30 % für Hauptgebäude (besondere Gebäude 5 %); gilt nicht für Ersatzbauten nach Art. 5 Abs. 1/2. Mehrlängenzuschlag 1/3 der Mehrlänge ab 18 m Fassadenlänge (Art. 30). Grundabstand je weggelassenem Vollgeschoss um 1 m reduzierbar, mind. 3.5 m (Art. 31)."
+  },
+  "KD": {
+   "uez": 0.3,
+   "vg": 3,
+   "dg": 2,
+   "gh": 10.0,
+   "laenge": 30,
+   "ga_g": 8,
+   "ga_k": 4,
+   "mlz": [
+    0.3333,
+    18
+   ],
+   "artikel": "Art. 6",
+   "seite": [
+    6,
+    13
+   ],
+   "beleg": "Überbauungsziffer Hauptgebäude 30% Vollgeschosszahl max. 2 3 Dachgeschosszahl max. 2 Gebäudehöhe max. 7.5 m 10.0 m Gebäudelänge max. 30.0 m 30.0 m Grosser Grundabstand mind. 8.0 m 8.0 m Kleiner Grundabstand mind. 4.0 m 4.0 m | Art. 30 bei Fassaden von mehr als 18 m Länge die betreffenden Grundabstände um 1/3 der Mehrlänge heraufzusetzen",
+   "hinweis": "Kernzone Dorf. Überbauungsziffer 30 % (besondere Gebäude 5 %), mit Bonus höchstens +1/10 bei besonderer Gestaltungsqualität (Art. 6 Abs. 2). Mehrlängenzuschlag 1/3 der Mehrlänge ab 18 m (Art. 30)."
+  },
+  "W1/20": {
+   "az": 0.2,
+   "vg": 1,
+   "dg": 1,
+   "ug": 1,
+   "gh": 6.0,
+   "laenge": 25,
+   "ga_g": 8,
+   "ga_k": 4,
+   "mlz": [
+    0.3333,
+    18
+   ],
+   "artikel": "Art. 17",
+   "seite": [
+    9,
+    13
+   ],
+   "hinweis": "Grosser Grundabstand wahlweise vor der am stärksten gegen Süden oder Westen gerichteten Längsseite (Art. 29). Mehrlängenzuschlag 1/3 der Mehrlänge ab 18 m Fassadenlänge (Art. 30). Arealüberbauung: AZ höchstens +1/10 (Art. 27). ",
+   "firsthoehe": 7.0,
+   "beleg": "Ausnützungsziffer max. 20% Vollgeschosszahl max. 1 Dachgeschosse max. 1 Untergeschoss max. 1 Gebäudehöhe max. 6.00 m Firsthöhe max. 7.00 m Gebäudelänge max. 25 m Grosser Grundabstand mind. 8m Kleiner Grundabstand mind. 4m | Art. 30 bei Fassaden von mehr als 18 m Länge die betreffenden Grundabstände um 1/3 der Mehrlänge heraufzusetzen"
+  },
+  "W2/35": {
+   "az": 0.35,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 7.5,
+   "laenge": 30,
+   "ga_g": 8,
+   "ga_k": 4,
+   "mlz": [
+    0.3333,
+    18
+   ],
+   "artikel": "Art. 17",
+   "seite": [
+    9,
+    13
+   ],
+   "hinweis": "Grosser Grundabstand wahlweise vor der am stärksten gegen Süden oder Westen gerichteten Längsseite (Art. 29). Mehrlängenzuschlag 1/3 der Mehrlänge ab 18 m Fassadenlänge (Art. 30). Arealüberbauung: AZ höchstens +1/10 (Art. 27). ",
+   "firsthoehe": 5.5,
+   "beleg": "Ausnützungsziffer max. 20% 35% 40% 60% Vollgeschosszahl max. 1 2 2 3 Gebäudehöhe max. 6.00 m 7.50 m 7.50 m 10.00 m Gebäudelänge max. 25 m 30 m 30 m 30 m Grosser Grundabstand mind. 8m 8m 10 m 8m Kleiner Grundabstand mind. 4m 4m 5m 5m | Art. 30 bei Fassaden von mehr als 18 m Länge die betreffenden Grundabstände um 1/3 der Mehrlänge heraufzusetzen"
+  },
+  "W2/40": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 7.5,
+   "laenge": 30,
+   "ga_g": 10,
+   "ga_k": 5,
+   "mlz": [
+    0.3333,
+    18
+   ],
+   "artikel": "Art. 17",
+   "seite": [
+    9,
+    13
+   ],
+   "hinweis": "Grosser Grundabstand wahlweise vor der am stärksten gegen Süden oder Westen gerichteten Längsseite (Art. 29). Mehrlängenzuschlag 1/3 der Mehrlänge ab 18 m Fassadenlänge (Art. 30). Arealüberbauung: AZ höchstens +1/10 (Art. 27). Firsthöhe je nach Gebiet: Schlossmatt/Grund 6.50 m, Usserdorf/Eschfeld 5.50 m, Dachneigung 25–40° a.T.; Schrägdachpflicht in Schlossmatt/Grund (Art. 20). In Arealüberbauung Schlossmatt-Grund 3 Vollgeschosse, Gebäudehöhe max. 10 m (Art. 27 Abs. 2).",
+   "beleg": "Ausnützungsziffer max. 20% 35% 40% 60% Vollgeschosszahl max. 1 2 2 3 Dachgeschosse max. 1 1 2 1 Gebäudehöhe max. 6.00 m 7.50 m 7.50 m 10.00 m Gebäudelänge max. 25 m 30 m 30 m 30 m Grosser Grundabstand mind. 8m 8m 10 m 8m Kleiner Grundabstand mind. 4m 4m 5m 5m Firsthöhe 6.50 m 5.50 m | Art. 30 bei Fassaden von mehr als 18 m Länge die betreffenden Grundabstände um 1/3 der Mehrlänge heraufzusetzen"
+  },
+  "WG3/60": {
+   "az": 0.6,
+   "vg": 3,
+   "dg": 1,
+   "ug": 1,
+   "gh": 10.0,
+   "laenge": 30,
+   "ga_g": 8,
+   "ga_k": 5,
+   "mlz": [
+    0.3333,
+    18
+   ],
+   "artikel": "Art. 17",
+   "seite": [
+    9,
+    13
+   ],
+   "hinweis": "Grosser Grundabstand wahlweise vor der am stärksten gegen Süden oder Westen gerichteten Längsseite (Art. 29). Mehrlängenzuschlag 1/3 der Mehrlänge ab 18 m Fassadenlänge (Art. 30). Arealüberbauung: AZ höchstens +1/10 (Art. 27). Mässig störende Betriebe zulässig (Art. 18); Gestaltungsplanpflicht in bezeichneten Bereichen (Art. 17 Abs. 2).",
+   "firsthoehe": 5.5,
+   "gewerbe": true,
+   "beleg": "Ausnützungsziffer max. 20% 35% 40% 60% Vollgeschosszahl max. 1 2 2 3 Gebäudehöhe max. 10.00 m Firsthöhe max. 5.50 m Gebäudelänge max. 30 m Grosser Grundabstand mind. 8m Kleiner Grundabstand mind. 5m | Art. 30 bei Fassaden von mehr als 18 m Länge die betreffenden Grundabstände um 1/3 der Mehrlänge heraufzusetzen"
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Genehmigte Teilrevision IVHB (Genehmigung 4.11.2026, docid 17122) könnte Grundmasse ändern: Inkrafttreten prüfen.",
+  "W2/40: Firsthöhe je nach Gebiet 5.5 m bzw. 6.5 m – nicht erfasst, im hinweis genannt.",
+  "Mehrlängenzuschlag als 1/3 (0.3333) ab 18 m erfasst, kein Höchstzuschlag im Text."
+ ]
+}

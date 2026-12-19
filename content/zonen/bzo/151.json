@@ -1,0 +1,224 @@
+{
+ "bfs": 151,
+ "name": "Erlenbach (ZH)",
+ "modus": "ergaenzen",
+ "docid": 7864,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=7864",
+ "stand": "Bau- und Zonenordnung Gemeinde Erlenbach, Stand 15.4.2015 (in Kraft); altes Recht (Gebäudehöhe, Ausnützungsziffer)",
+ "artikel": "Art. 15",
+ "grosser_abstand": "W2A/20, W2B/20, W2/25: auf zwei Seiten (See und Süden); übrige Zonen: auf der see- oder südseitigen Längsfassade (Art. 28)",
+ "areal": "Arealüberbauung Art. 46 ff. – nicht erfasst",
+ "gewerbe_bonus": "",
+ "laufend": "Teilrevision BZO IVHB, Festsetzung 16.6.2025 (noch nicht in Kraft) und Teilrevision NP/Aufhebung öff. GP Bahnhofstrasse, Festsetzung 30.8.2024 – nicht übernommen",
+ "zonen": {
+  "W2A/20": {
+   "az": 0.2,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "attika": 1,
+   "gh": 6.5,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 15",
+   "seite": 10,
+   "beleg": "Art. 15 Grundmasse W2A/20: Ausnützungsziffer 20%; Vollgeschosse 2; Dachgeschosse 2; Gebäudelänge 25 m; Gebäudehöhe 6.5 m; grosser Grundabstand 9 m; kleiner Grundabstand 5 m; Mehrlängenzuschlag 1/4 der Mehrlänge über 16 m, max. 4 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Grosser Grundabstand (Art. 28): gegen See und Süden (zwei Seiten). Attikageschoss zulässig (Art. 38). 2. Dachgeschoss nur giebelseitig nutzbar (Art. 34), UG-Nutzung nur bei natürlichem Anfall (Art. 16 Abs. 4)."
+  },
+  "W2B/20": {
+   "az": 0.2,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "attika": 1,
+   "gh": 7.5,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 15",
+   "seite": 10,
+   "beleg": "Art. 15 Grundmasse W2B/20: Ausnützungsziffer 20%; Vollgeschosse 2; Dachgeschosse 2; Gebäudelänge 25 m; Gebäudehöhe 7.5 m; grosser Grundabstand 9 m; kleiner Grundabstand 5 m; Mehrlängenzuschlag 1/4 der Mehrlänge über 16 m, max. 4 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Grosser Grundabstand (Art. 28): gegen See und Süden (zwei Seiten). Attikageschoss zulässig (Art. 38). 2. Dachgeschoss nur giebelseitig nutzbar (Art. 34), UG-Nutzung nur bei natürlichem Anfall (Art. 16 Abs. 4)."
+  },
+  "W2/25": {
+   "az": 0.25,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "attika": 1,
+   "gh": 7.5,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 15",
+   "seite": 10,
+   "beleg": "Art. 15 Grundmasse W2/25: Ausnützungsziffer 25%; Vollgeschosse 2; Dachgeschosse 2; Gebäudelänge 25 m; Gebäudehöhe 7.5 m; grosser Grundabstand 9 m; kleiner Grundabstand 5 m; Mehrlängenzuschlag 1/4 der Mehrlänge über 16 m, max. 4 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Grosser Grundabstand (Art. 28): gegen See und Süden (zwei Seiten). Attikageschoss zulässig (Art. 38). 2. Dachgeschoss nur giebelseitig nutzbar (Art. 34), UG-Nutzung nur bei natürlichem Anfall (Art. 16 Abs. 4)."
+  },
+  "W2/30": {
+   "az": 0.3,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "attika": 1,
+   "gh": 7.5,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 15",
+   "seite": 10,
+   "beleg": "Art. 15 Grundmasse W2/30: Ausnützungsziffer 30%; Vollgeschosse 2; Dachgeschosse 2; Gebäudelänge 25 m; Gebäudehöhe 7.5 m; grosser Grundabstand 8 m; kleiner Grundabstand 5 m; Mehrlängenzuschlag 1/4 der Mehrlänge über 16 m, max. 4 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Grosser Grundabstand (Art. 28): auf der see- oder südseitigen Längsfassade. Attikageschoss zulässig (Art. 38). 2. Dachgeschoss nur giebelseitig nutzbar (Art. 34), UG-Nutzung nur bei natürlichem Anfall (Art. 16 Abs. 4)."
+  },
+  "W2/35": {
+   "az": 0.35,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "attika": 1,
+   "gh": 8.0,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 15",
+   "seite": 10,
+   "beleg": "Art. 15 Grundmasse W2/35: Ausnützungsziffer 35%; Vollgeschosse 2; Dachgeschosse 2; Gebäudelänge 30 m; Gebäudehöhe 8.0 m; grosser Grundabstand 8 m; kleiner Grundabstand 5 m; Mehrlängenzuschlag 1/4 der Mehrlänge über 16 m, max. 4 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Grosser Grundabstand (Art. 28): auf der see- oder südseitigen Längsfassade. Attikageschoss zulässig (Art. 38). 2. Dachgeschoss nur giebelseitig nutzbar (Art. 34), UG-Nutzung nur bei natürlichem Anfall (Art. 16 Abs. 4)."
+  },
+  "W3/60": {
+   "az": 0.6,
+   "vg": 3,
+   "dg": 1,
+   "ug": 1,
+   "attika": 1,
+   "gh": 10.5,
+   "laenge": 35,
+   "ga_k": 5,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 15",
+   "seite": 10,
+   "beleg": "Art. 15 Grundmasse W3/60: Ausnützungsziffer 60%; Vollgeschosse 3; Dachgeschosse 1; Gebäudelänge 35 m; Gebäudehöhe 10.5 m; grosser Grundabstand 9 m; kleiner Grundabstand 5 m; Mehrlängenzuschlag 1/4 der Mehrlänge über 16 m, max. 4 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Grosser Grundabstand (Art. 28): auf der see- oder südseitigen Längsfassade. Attikageschoss zulässig (Art. 38). 2. Dachgeschoss nur giebelseitig nutzbar (Art. 34), UG-Nutzung nur bei natürlichem Anfall (Art. 16 Abs. 4)."
+  },
+  "WG2/35": {
+   "az": 0.35,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "attika": 1,
+   "gh": 8.0,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "ga_g": 5,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 4,
+   "gewerbe": true,
+   "artikel": "Art. 17",
+   "seite": 11,
+   "beleg": "Art. 17 Grundmasse WG2/35: Ausnützungsziffer 35%; Freiflächenziffer 15%; Vollgeschosse 2; Gebäudelänge 30 m; Gebäudehöhe 8.0 m; grosser Grundabstand 5 m; kleiner Grundabstand 3.5 m; Mehrlängenzuschlag 1/4 der Mehrlänge über 16 m, max. 4 m",
+   "hinweis": "Wohnzone mit Gewerbeerleichterung: mind. 30 %% der Gesamtnutzfläche Wohnen (Art. 18). Gebäudehöhe (altes Recht). Grosser Grundabstand auf der see- oder südseitigen Längsfassade (Art. 28). Attikageschoss zulässig (Art. 38)."
+  },
+  "WG3/60": {
+   "az": 0.6,
+   "vg": 3,
+   "dg": 1,
+   "ug": 1,
+   "attika": 1,
+   "gh": 11.4,
+   "laenge": 35,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 4,
+   "gewerbe": true,
+   "artikel": "Art. 17",
+   "seite": 11,
+   "beleg": "Art. 17 Grundmasse WG3/60: Ausnützungsziffer 60%; Freiflächenziffer 15%; Vollgeschosse 3; Gebäudelänge 35 m; Gebäudehöhe 11.4 m; grosser Grundabstand 8 m; kleiner Grundabstand 4 m; Mehrlängenzuschlag 1/4 der Mehrlänge über 16 m, max. 4 m",
+   "hinweis": "Wohnzone mit Gewerbeerleichterung: mind. 30 %% der Gesamtnutzfläche Wohnen (Art. 18). Gebäudehöhe (altes Recht). Grosser Grundabstand auf der see- oder südseitigen Längsfassade (Art. 28). Attikageschoss zulässig (Art. 38)."
+  },
+  "WG4/70": {
+   "az": 0.7,
+   "vg": 4,
+   "dg": 1,
+   "ug": 1,
+   "attika": 1,
+   "gh": 14.0,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 4,
+   "gewerbe": true,
+   "artikel": "Art. 17",
+   "seite": 11,
+   "beleg": "Art. 17 Grundmasse WG4/70: Ausnützungsziffer 70%; Freiflächenziffer 15%; Vollgeschosse 4; Gebäudelänge 40 m; Gebäudehöhe 14.0 m; grosser Grundabstand 9 m; kleiner Grundabstand 5 m; Mehrlängenzuschlag 1/4 der Mehrlänge über 16 m, max. 4 m",
+   "hinweis": "Wohnzone mit Gewerbeerleichterung: mind. 30 %% der Gesamtnutzfläche Wohnen (Art. 18). Gebäudehöhe (altes Recht). Grosser Grundabstand auf der see- oder südseitigen Längsfassade (Art. 28). Attikageschoss zulässig (Art. 38)."
+  },
+  "K": {
+   "uez": 0.25,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 8.5,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "ga_g": 6,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 3.5,
+   "artikel": "Art. 5",
+   "seite": 6,
+   "beleg": "Art. 5 Grundmasse für Neubauten: Überbauungsziffer Hauptgebäude 25%; Vollgeschosse max. 2; Dachgeschosse max. 2; Untergeschosse max. 1; Gebäudehöhe max. 8.50 m; Gebäudelänge max. 30.00 m; Gebäudebreite max. 14.00 m; Grosser Grundabstand min. 6.00 m; Kleiner Grundabstand min. 3.50 m; Mehrlängenzuschlag 1/4 der Mehrlänge über 16.00 m max. 3.50 m",
+   "hinweis": "Kernzone: Überbauungsziffer 25 % (Hauptgebäude), Gebäudebreite max. 14 m. Kein Attikageschoss (Art. 38). Gebäude von besonderer Bedeutung: Art. 6; zusätzlich Kernzonenplan."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Revision IVHB 2025 (Festsetzung) kann Grundmasse ändern – Rechtskraft vor Verwendung prüfen",
+  "Kernzone: Gebäude von besonderer Bedeutung (Art. 6) und Kernzonenplan nicht erfasst",
+  "Gewerbezone, Zone öffentliche Bauten nicht erfasst",
+  "Terrassenhäuser, Arealüberbauung, Aussichtsschutz nicht erfasst"
+ ]
+}

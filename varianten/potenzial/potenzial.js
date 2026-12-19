@@ -32,8 +32,7 @@
   var R_MIN = ["az", "bmz", "uez", "vg", "dg", "laenge", "tiefe_max"], R_MAX = ["ga_k", "ga_g", "vorzone", "laenge_min", "tiefe_min", "wohnanteil_min", "gfz_gruen", "areal_min"],
     R_BONUS = ["attika", "az_bonus", "gewerbe_bonus_rel", "eg_bonus_bmz", "areal_vg_plus", "areal_fh_plus", "kleinbauten_bmz", "dachaufbauten"],
     R_HOEHE = ["fh", "fh_flach", "fh_giebel", "fh_attika", "gh", "gesamthoehe"];
-  var REVFN = { az: "AZ", bmz: "BMZ", uez: "ÜZ", vg: "VG", dg: "DG", attika: "Attika", laenge: t("Gebäudelänge", "length"), ga_k: t("Grenzabstand klein", "small distance"), ga_g: t("Grenzabstand gross", "large distance"), ga_max: t("Grenzabstand max.", "max. distance"), mlz: t("Mehrlängenzuschlag", "length surcharge"), fh: "FH", fh_flach: t("FH Flachdach", "FH flat roof"), fh_giebel: t("FH giebelseitig", "FH gable"), gh: t("Gebäudehöhe", "building height"), gesamthoehe: t("Gesamthöhe", "total height"), az_bonus: t("AZ-Bonus", "FAR bonus"), gewerbe_bonus_rel: t("Gewerbebonus", "commercial bonus"), eg_bonus_bmz: t("BMZ-Bonus hohes EG", "volume bonus high ground floor"), areal_fh_plus: t("Areal: Mehrhöhe", "estate: extra height"), areal_vg_plus: t("Areal: Mehrgeschosse", "estate: extra storeys"), areal_min: t("Arealfläche min.", "min. estate area"), kleinbauten_bmz: t("BMZ Kleinbauten", "volume small buildings"), dachaufbauten: t("Dachaufbauten", "dormers"), gfz_gruen: t("Grünflächenziffer", "green space ratio"), vorzone: t("Strassenabstand", "street setback"), wohnanteil_min: t("Wohnanteil min.", "min. housing share") };
-  function ohneZiffer(z) { return z.gf_modus === "baufeld" || !z.az && !z.bmz && !z.uez && /bzo/.test(z.q || "") && !!(z.vg || z.fh || z.gh); }   // BZO-Text geprüft (q kt+bzo) und ohne Ziffer: Dichte nur über Grundmasse
+  var REVFN = { az: "AZ", bmz: "BMZ", uez: "ÜZ", vg: "VG", dg: "DG", attika: "Attika", laenge: t("Gebäudelänge", "length"), ga_k: t("Grenzabstand klein", "small distance"), ga_g: t("Grenzabstand gross", "large distance"), ga_max: t("Grenzabstand max.", "max. distance"), mlz: t("Mehrlängenzuschlag", "length surcharge"), fh: "FH", fh_flach: t("FH Flachdach", "FH flat roof"), fh_giebel: t("FH giebelseitig", "FH gable"), gh: t("Gebäudehöhe", "building height"), gesamthoehe: t("Gesamthöhe", "total height"), az_bonus: t("AZ-Bonus", "FAR bonus"), gewerbe_bonus_rel: t("Gewerbebonus", "commercial bonus"), eg_bonus_bmz: t("BMZ-Bonus hohes EG", "volume bonus high ground floor"), areal_fh_plus: t("Areal: Mehrhöhe", "estate: extra height"), areal_vg_plus: t("Areal: Mehrgeschosse", "estate: extra storeys"), areal_min: t("Arealfläche min.", "min. estate area"), kleinbauten_bmz: t("BMZ Kleinbauten", "volume small buildings"), dachaufbauten: t("Dachaufbauten", "dormers") };
   function strenger(gem, z, key) {
     if (!gem || !z || z.wohnen === false && !z.az && !z.bmz) return z;
     var gk = Object.keys(BZO || {}).filter(function (k) { return BZO[k] === gem; })[0], L = gk && LAUF[gk];
@@ -42,12 +41,10 @@
     Object.keys(L.zonen).forEach(function (c) { if (n(c) === n(key)) zr = L.zonen[c]; });
     var e = Object.assign({}, z), tab = [], nv = [], gl = function (x, y) { return Math.abs(x - y) < 0.005; }, b = function (f) { return z[f] != null ? z[f] : gem[f]; };
     var vers = L.verfahren || L.stand || t("Revision", "revision");
-    var voll = L.rechtsstand === "festgesetzt";   // vollständige Erfassung (bzo_daten.L); sonst nur geänderte Zonen aus dem kantonalen Layer
-    if (!zr && !voll || zr && !voll && !/^festgesetzt/.test(zr.stand || "")) return z;
     if (!zr) { e.rev = { name: vers, tab: [], nv: [t("Zone in der Revision nicht erfasst – Revision mit dem Bauamt prüfen", "Zone not found in the revision – check with the authority")] }; return e; }
     function nimm(f, wert) { var g0 = b(f), m = g0 != null && (wert === g0 || gl(wert, g0)) ? (zr[f] === g0 || gl(zr[f], g0) ? "beide" : "geltend") : "revision"; e[f] = m === "revision" ? wert : g0; tab.push([f, g0, zr[f], m]); }
     R_MIN.concat(R_BONUS).forEach(function (f) { if (zr[f] == null) return; if (b(f) != null) nimm(f, Math.min(b(f), zr[f])); else if (R_MIN.indexOf(f) >= 0) nimm(f, zr[f]); else tab.push([f, null, zr[f], "kein"]); });
-    R_MAX.forEach(function (f) { if (zr[f] == null || b(f) == null && (f === "vorzone" || !(zr[f] > 0))) return; nimm(f, b(f) != null ? Math.max(b(f), zr[f]) : zr[f]); });
+    R_MAX.forEach(function (f) { if (zr[f] == null) return; nimm(f, b(f) != null ? Math.max(b(f), zr[f]) : zr[f]); });
     if (zr.ga_max != null && b("ga_max") != null) nimm("ga_max", Math.max(b("ga_max"), zr.ga_max));
     if (zr.mlz) { var m0 = b("mlz"), m1 = zr.mlz, sf = m0 && gl(m0[0], m1[0]), mm = m0 ? [sf ? m0[0] : Math.max(m0[0], m1[0]), Math.min(m0[1], m1[1])] : m1; e.mlz = mm; tab.push(["mlz", m0, m1, !m0 || !gl(mm[0], m0[0]) || mm[1] !== m0[1] ? "revision" : (sf && m1[1] === m0[1] ? "beide" : "geltend")]); }
     var sysG = ivhb(gem, z), sysR = zr.ivhb != null ? !!zr.ivhb : L.ivhb != null ? !!L.ivhb : !!(zr.fh || zr.fh_giebel);
@@ -211,15 +208,15 @@
     if (z.az) { k.gf = z.az * A; k.dichte = "AZ " + Math.round(z.az * 100) + " %"; }
     else if (z.bmz) { k.bm = z.bmz * A; k.gf = k.bm / GH; k.dichte = "BMZ " + z.bmz + " m³/m²"; }
     else if (z.uez && k.geschosse) { k.gf = z.uez * A * k.geschosse; k.dichte = "ÜZ " + Math.round(z.uez * 100) + " %"; }
-    else if (ohneZiffer(z) && k.bfA && k.geschosse) {     // Kernzonen: keine Dichteziffer – Baufeld × Geschosse als Obergrenze
-      k.gf = k.bfA * k.geschosse; k.baufeldModus = true; k.baufeldAuto = z.gf_modus !== "baufeld"; k.dichte = t("keine Ziffer – Grundmasse", "no ratio – basic dimensions");
+    else if (z.gf_modus === "baufeld" && k.bfA && k.geschosse) {     // Kernzonen: keine Dichteziffer – Baufeld × Geschosse als Obergrenze
+      k.gf = k.bfA * k.geschosse; k.baufeldModus = true; k.dichte = t("keine Ziffer – Grundmasse", "no ratio – basic dimensions");
     }
     // Parzelle in mehreren Zonen: Geschossfläche je Zone nach Flächenanteil (Nichtbauzonen zählen 0)
     if (a.teilzonen && a.teilzonen.length > 1 && k.gf) {
       var summe = 0, teile2 = [];
       a.teilzonen.forEach(function (tz) {
         var zz = tz.zone, gfT = 0;
-        if (zz && zz.wohnen !== false) gfT = zz.az ? zz.az * tz.anteil : zz.bmz ? zz.bmz * tz.anteil / GH : (ohneZiffer(zz) && k.bfA ? k.bfA * (tz.anteil / A) * (zz.vg || k.geschosse || 1) : 0);
+        if (zz && zz.wohnen !== false) gfT = zz.az ? zz.az * tz.anteil : zz.bmz ? zz.bmz * tz.anteil / GH : (zz.gf_modus === "baufeld" && k.bfA ? k.bfA * (tz.anteil / A) * (zz.vg || k.geschosse || 1) : 0);
         summe += gfT; teile2.push({ code: tz.key || tz.code, anteil: tz.anteil, gf: gfT, erfasst: !!zz });
       });
       k.gf = summe; k.teilzonen = teile2; k.dichte = t("anteilig aus ", "weighted from ") + teile2.length + t(" Zonen", " zones");
@@ -294,7 +291,7 @@
     if (k.gf) {
       var f = z.az ? zahl(A) + " m² × AZ " + Math.round(z.az * 100) + " % = " + zahl(k.gf) + " m²"
         : z.bmz ? zahl(A) + " m² × BMZ " + z.bmz + " = " + zahl(k.bm) + " m³ ÷ " + GH + " m = " + zahl(k.gf) + " m²"
-        : k.baufeldModus ? t("Baufeld ", "Envelope ") + zahl(k.bfA) + " m² × " + k.geschosse + " VG = " + zahl(k.gf) + " m² (" + t("Zone ohne Ziffer", "zone without ratio") + ")"
+        : k.baufeldModus ? t("Baufeld ", "Envelope ") + zahl(k.bfA) + " m² × " + k.geschosse + " VG = " + zahl(k.gf) + " m² (" + t("Kernzone ohne Ziffer", "core zone without ratio") + ")"
         : zahl(A) + " m² × ÜZ " + Math.round(z.uez * 100) + " % × " + k.geschosse + " " + t("Geschosse", "storeys") + " = " + zahl(k.gf) + " m²";
       if (k.teilzonen) f = k.teilzonen.map(function (x) { return x.code + ": " + zahl(x.gf) + " m²"; }).join(" + ") + " = " + zahl(k.gf) + " m²";
       rows.push([t("Geschossfläche max.", "Max. floor area"), f, "calc", (k.teilzonen ? t("anteilig nach Zonenflächen (ÖREB); ", "weighted by zone areas; ") : "") + t("ohne Boni (Arealüberbauung, Gewerbe)", "without bonuses")]);
@@ -390,7 +387,7 @@
       werte += zeile(t("Wohnungen", "Apartments"), k.whg ? "ca. " + k.whg : "", k.whg ? t("Ø ", "avg ") + zahl(k.schnitt) + " m² NWF · " + t("Ausbaustandard ", "standard ") + standard + " · HNF ≈ " + Math.round(EFF * 100) + " % GF" : "", INFO.whg, "ann");
       if (k.teilzonen) werte += '<p class="pz-hint warn">' + t("Die Parzelle liegt in mehreren Zonen: ", "The plot lies in several zones: ") + k.teilzonen.map(function (x) { return esc(x.code) + " " + zahl(x.anteil) + " m²" + (x.erfasst ? " → " + zahl(x.gf) + " m² GF" : t(" (nicht erfasst / keine Bauzone: 0)", " (not covered: 0)")); }).join(" · ") + t(". Geschossfläche anteilig gerechnet; Höhe, Geschosse und Abstände nach der Hauptzone ", ". Floor area weighted; height and distances per main zone ") + esc(a.zoneKey || "") + ".</p>";
       if (z.hinweis) werte += '<p class="pz-hint' + (z.wohnen === false ? " warn" : "") + '">' + esc(z.hinweis) + "</p>";
-      if (k.baufeldModus) werte += '<p class="pz-hint">' + (k.baufeldAuto ? t("Die BZO setzt für diese Zone keine Dichteziffer (BZO-Text geprüft). ", "The code sets no density ratio for this zone. ") : "") + t("Ohne Dichteziffer rechnet das Tool die Kapazität aus Baufeld × zulässige Vollgeschosse – eine Obergrenze. Die tatsächlich bewilligbare Fläche hängt besonders in Kern- und Zentrumszonen stark von Gestaltung, Kernzonenplan und Ermessen der Baubehörde ab.", "Without a density ratio the tool uses envelope × storeys; in core zones the authority's discretion matters.") + "</p>";
+      if (k.baufeldModus) werte += '<p class="pz-hint">' + t("Ohne Dichteziffer rechnet das Tool die Kapazität aus Baufeld × zulässige Vollgeschosse. Die tatsächlich bewilligbare Fläche hängt in der Kernzone stark von Gestaltung, Kernzonenplan und Ermessen der Baubehörde ab.", "Without a density ratio the tool uses envelope × storeys; in core zones the authority's discretion matters.") + "</p>";
       if (z.az_bonus && g.gewerbe_bonus) werte += '<p class="pz-hint">' + esc(g.gewerbe_bonus) + "</p>";
       if (g.areal && (re.LandRegistryArea >= 2500 || a.eintraege.some(function (e) { return /Arealüberbauung zulässig/i.test(e.legende); }))) werte += '<p class="pz-hint">' + t("Arealüberbauung: ", "Special development: ") + esc(g.areal) + iKnopf(INFO.areal) + "</p>";
       if (rsText(g, z.rev)) werte += '<p class="pz-hint warn">' + rsText(g, z.rev) + "</p>";
@@ -1753,12 +1750,6 @@
       if (bfZ && R) { bfZ.innerHTML = "ca. " + zahl(R.flaeche) + " m² " + marke("calc"); if (bfS) bfS.textContent = t("nach Grenz-, Strassen- und Nachbarabständen, Baulinien und Zonengrenze", "after boundary, street and neighbour distances, building lines and zone limits"); }
       if (window.APB_DEBUG) window.APB_DEBUG.R = R;
       if (letzteParzelle) zeichneParzelle(a, k);          // mit Strassenseite neu zeichnen
-      if (!k.gf && R && R.flaeche && k.geschosse && a.zone && ohneZiffer(a.zone) && !k.teilzonen) {   // Zone ohne Ziffer: Baufeld erst nach dem Raster bekannt
-        k.bfA = R.flaeche; k.gf = k.bfA * k.geschosse; k.baufeldModus = true; k.baufeldAuto = a.zone.gf_modus !== "baufeld"; k.dichte = t("keine Ziffer – Grundmasse", "no ratio – basic dimensions");
-        var wb = root.querySelector(".pz-werte h4");
-        if (wb) wb.insertAdjacentHTML("afterend", zeile(t("Dichte", "Density"), esc(k.dichte), "", INFO.gf, "bzo") + zeile(t("Geschossfläche max.", "Max. floor area"), "ca. " + zahl(k.gf) + " m²", t("Baufeld × Vollgeschosse (Obergrenze)", "envelope × storeys (upper bound)"), INFO.gf, "calc") + '<p class="pz-hint">' + t("Die BZO setzt für diese Zone keine Dichteziffer. Das Tool rechnet die Kapazität aus Baufeld × zulässige Vollgeschosse – eine Obergrenze. Die bewilligbare Fläche hängt besonders in Kern- und Zentrumszonen stark von Gestaltung, Kernzonenplan und Ermessen der Baubehörde ab.", "No density ratio in the code: envelope × storeys as upper bound.") + "</p>");
-        rwAktualisieren(null);
-      }
       var vs = generieren(a, k, R), bestand = bestandListe(k, umg); aktuellBestand = bestand;
       // BZO-Hebel: Grenzabstand kleiner je weggelassenes Vollgeschoss (z. B. Uster Art. 45, Greifensee Art. 27) bzw. je 3 m weniger Höhe
       var z0 = a.zone || {}, red = feld(a, "abstand_red_vg") || feld(a, "abstand_red_3m"), vgZ0 = z0.vg || k.geschosse;
@@ -1855,7 +1846,7 @@
       var plz = (String(treffer.label || "").match(/\b(8\d{3})\b/) || [])[1];   // Ortsteil-Werte der BZO (z. B. Volketswil KII: AZ nach Ortsteil)
       function nachPlz(zz) { return plz && zz && zz.az_plz && zz.az_plz[plz] != null ? Object.assign({}, zz, { az: zz.az_plz[plz] }) : zz; }
       a.zone = strenger(a.gem, nachPlz(a.zone), a.zoneKey); (a.teilzonen || []).forEach(function (tz) { tz.zone = strenger(a.gem, nachPlz(tz.zone), tz.key); }); a.plz = plz;
-      a.k = kennwerte(a); if (window.APB_DEBUG) window.APB_DEBUG.a = a; render(a, a.k);
+      a.k = kennwerte(a); render(a, a.k);
     }).catch(function (e) {
       meldung(t("Für diesen Ort konnte kein ÖREB-Auszug geladen werden (nur Kanton Zürich). ", "No PLR extract for this location (Canton of Zurich only). ") + "(" + e.message + ")", true);
     });

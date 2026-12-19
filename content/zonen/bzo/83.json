@@ -1,0 +1,166 @@
+{
+ "bfs": 83,
+ "name": "Buchs (ZH)",
+ "modus": "ergaenzen",
+ "docid": 8897,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=8897",
+ "stand": "Bau- und Zonenordnung Buchs (ZH) 2020, Stand 18.8.2021 (in Kraft); neues Recht (Fassadenhöhe)",
+ "artikel": "Art. 16",
+ "grosser_abstand": "gilt gegenüber der längeren Hauptwohnseite (Art. 39)",
+ "areal": "Art. 27: neue Arealüberbauungen nicht zulässig; Sonderbauvorschriften nur in bezeichneten W3-Gebieten (Art. 28–29)",
+ "gewerbe_bonus": "WG3: AZ +1/5 bei mind. 1/3 gewerblicher Nutzung (Art. 17 Abs. 2)",
+ "laufend": "Teilrevision Nutzungsplanung, öffentliche Auflage 13.2.–13.4.2026 (docid 17688) – nicht übernommen",
+ "zonen": {
+  "W2A": {
+   "az": 0.27,
+   "vg": 2,
+   "dg": 1,
+   "attika": 1,
+   "fh": 8.1,
+   "fh_giebel": 12.0,
+   "gfz_gruen": 0.3,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 9,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "ga_max": 9,
+   "artikel": "Art. 16, Art. 40",
+   "seite": [
+    26,
+    50
+   ],
+   "beleg": "Ausnützungsziffer max. 27 % 35 % 50 % Grünflächenziffer mind. 30 % 30 % 40 % Fassadenhöhe (generelles Mass) max. 8,1 m 8,1 m 11,4 m giebelseitig gemessen max. 12,0 m 12,0 m 18,0 m Gebäudelänge max. 25,0 m 30,0 m 50,0 m grosser Grundabstand mind. 9,0 m 9,0 m 11,0 m kleiner Grundabstand mind. 5,0 m 5,0 m 6,0 m",
+   "hinweis": "Mehrlängenzuschlag (Art. 40): 1/3 der Mehrlänge bei Fassaden über 12 m, höchstens bis zum grossen Grundabstand. Attikageschoss: Fassadenhöhe +3,3 m (zugleich Gesamthöhe), Geländer +1,0 m (Art. 16 Abs. 2). Untergeschoss darf über dem gestalteten Boden nicht in Erscheinung treten (Art. 16 Fn. 1)."
+  },
+  "W2B": {
+   "az": 0.35,
+   "vg": 2,
+   "dg": 2,
+   "attika": 1,
+   "fh": 8.1,
+   "fh_giebel": 12.0,
+   "gfz_gruen": 0.3,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 9,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "ga_max": 9,
+   "artikel": "Art. 16, Art. 40",
+   "seite": [
+    26,
+    50
+   ],
+   "beleg": "Ausnützungsziffer max. 27 % 35 % 50 % Grünflächenziffer mind. 30 % 30 % 40 % Fassadenhöhe (generelles Mass) max. 8,1 m 8,1 m 11,4 m giebelseitig gemessen max. 12,0 m 12,0 m 18,0 m Gebäudelänge max. 25,0 m 30,0 m 50,0 m grosser Grundabstand mind. 9,0 m 9,0 m 11,0 m kleiner Grundabstand mind. 5,0 m 5,0 m 6,0 m",
+   "hinweis": "Mehrlängenzuschlag (Art. 40): 1/3 der Mehrlänge bei Fassaden über 12 m, höchstens bis zum grossen Grundabstand. Attikageschoss: Fassadenhöhe +3,3 m (zugleich Gesamthöhe), Geländer +1,0 m (Art. 16 Abs. 2)."
+  },
+  "W3": {
+   "az": 0.5,
+   "vg": 3,
+   "dg": 2,
+   "attika": 1,
+   "fh": 11.4,
+   "fh_giebel": 18.0,
+   "gfz_gruen": 0.4,
+   "laenge": 50,
+   "ga_k": 6,
+   "ga_g": 11,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "ga_max": 11,
+   "artikel": "Art. 16, Art. 40",
+   "seite": [
+    26,
+    50
+   ],
+   "beleg": "Ausnützungsziffer max. 27 % 35 % 50 % Grünflächenziffer mind. 30 % 30 % 40 % Fassadenhöhe (generelles Mass) max. 8,1 m 8,1 m 11,4 m giebelseitig gemessen max. 12,0 m 12,0 m 18,0 m Gebäudelänge max. 25,0 m 30,0 m 50,0 m grosser Grundabstand mind. 9,0 m 9,0 m 11,0 m kleiner Grundabstand mind. 5,0 m 5,0 m 6,0 m",
+   "hinweis": "Mehrlängenzuschlag (Art. 40): 1/3 der Mehrlänge bei Fassaden über 12 m, höchstens bis zum grossen Grundabstand. Attikageschoss: Fassadenhöhe +3,3 m (zugleich Gesamthöhe), Geländer +1,0 m (Art. 16 Abs. 2). In den im Zonenplan bezeichneten Gebieten gelten Sonderbauvorschriften (Art. 28–29: AZ bis 85 %/100 %, höher)."
+  },
+  "WG3": {
+   "az": 0.5,
+   "vg": 3,
+   "dg": 2,
+   "attika": 1,
+   "fh": 11.4,
+   "fh_giebel": 18.0,
+   "gfz_gruen": 0.4,
+   "laenge": 50,
+   "ga_k": 6,
+   "ga_g": 11,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "ga_max": 11,
+   "artikel": "Art. 16, Art. 40",
+   "seite": [
+    26,
+    50
+   ],
+   "beleg": "Ausnützungsziffer max. 27 % 35 % 50 % Grünflächenziffer mind. 30 % 30 % 40 % Fassadenhöhe (generelles Mass) max. 8,1 m 8,1 m 11,4 m giebelseitig gemessen max. 12,0 m 12,0 m 18,0 m Gebäudelänge max. 25,0 m 30,0 m 50,0 m grosser Grundabstand mind. 9,0 m 9,0 m 11,0 m kleiner Grundabstand mind. 5,0 m 5,0 m 6,0 m",
+   "gewerbe": true,
+   "hinweis": "Mehrlängenzuschlag (Art. 40): 1/3 der Mehrlänge bei Fassaden über 12 m, höchstens bis zum grossen Grundabstand. Attikageschoss: Fassadenhöhe +3,3 m (zugleich Gesamthöhe), Geländer +1,0 m (Art. 16 Abs. 2). In den bezeichneten WG3-Gebieten AZ +1/5, wenn mind. 1/3 der Geschossfläche dauernd gewerblich genutzt wird (Art. 17 Abs. 2)."
+  },
+  "K": {
+   "vg": 2,
+   "dg": 2,
+   "fh": 7.5,
+   "fh_giebel": 14.5,
+   "laenge": 30,
+   "ga_k": 5,
+   "artikel": "Art. 7",
+   "seite": 16,
+   "beleg": "Vollgeschosse max. 2 Dachgeschosse max. 2 Fassadenhöhe (generelles Mass) max. 7,5 m Fassadenhöhe (giebelseitig unter Beachtung der Dachneigung max. 14,5 m Grenzabstand mind. 5,0 m Gebäudelänge max. 30,0 m",
+   "hinweis": "Grenzbau gestattet (Art. 7). Mehrlängenzuschlag gilt nur in den Wohnzonen (Art. 40)."
+  },
+  "WGA": {
+   "bmz": 6.0,
+   "fh": 16.5,
+   "gesamthoehe": 16.5,
+   "gfz_gruen": 0.3,
+   "wohnanteil_min": 0.25,
+   "gewerbeanteil_min": 0.25,
+   "gewerbe": true,
+   "ga_k": 5,
+   "artikel": "Art. 19",
+   "seite": 30,
+   "beleg": "Baumassenziffer (vgl. Ziff. 2) max. 6,0 m3/m2 4,5 m3/m2 Wohnanteil (vgl. Ziff. 2) mind. 25 % 25 % Gewerbeanteil (vgl. Ziff. 2) mind. 25 % 25 % Grünflächenziffer bei Neubauten mind. 30 % 30 % Gesamthöhe max. 16,5 m 13,5 m Grenzabstand mind. 5,0 m 5,0 m",
+   "hinweis": "BMZ sinkt mit höherem Wohnanteil (Art. 19 Abs. 2): WGA 6,0 bis 4,0, WGB 4,5 bis 3,0 m³/m² (Wohnanteil 25 % bis 75 %). Wohn- und Gewerbeanteil je mind. 25 %."
+  },
+  "WGB": {
+   "bmz": 4.5,
+   "fh": 13.5,
+   "gesamthoehe": 13.5,
+   "gfz_gruen": 0.3,
+   "wohnanteil_min": 0.25,
+   "gewerbeanteil_min": 0.25,
+   "gewerbe": true,
+   "ga_k": 5,
+   "artikel": "Art. 19",
+   "seite": 30,
+   "beleg": "Baumassenziffer (vgl. Ziff. 2) max. 6,0 m3/m2 4,5 m3/m2 Wohnanteil (vgl. Ziff. 2) mind. 25 % 25 % Gewerbeanteil (vgl. Ziff. 2) mind. 25 % 25 % Grünflächenziffer bei Neubauten mind. 30 % 30 % Gesamthöhe max. 16,5 m 13,5 m Grenzabstand mind. 5,0 m 5,0 m",
+   "hinweis": "BMZ sinkt mit höherem Wohnanteil (Art. 19 Abs. 2): WGA 6,0 bis 4,0, WGB 4,5 bis 3,0 m³/m² (Wohnanteil 25 % bis 75 %). Wohn- und Gewerbeanteil je mind. 25 %."
+  },
+  "Z": {
+   "vg": 4,
+   "dg": 1,
+   "ug": 1,
+   "attika": 1,
+   "fh": 14.7,
+   "gfz_gruen": 0.3,
+   "artikel": "Art. 15",
+   "seite": 24,
+   "beleg": "Fassadenhöhe (generelles Mass) max. 14,7 m Grünflächenziffer mind. 30 % Vollgeschosse max. 4 Dachgeschosse max. 1 Attikageschosse max. 1 Anrechenbares Untergeschoss max. 1",
+   "hinweis": "Im Übrigen kantonale Massvorschriften (Art. 15 Abs. 2 lit. g); Grenzbau gestattet; Erdgeschoss nicht zu Wohnzwecken. Schrägdach: Fassadenhöhe giebelseitig +5,0 m, Attika +3,3 m."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": []
+}

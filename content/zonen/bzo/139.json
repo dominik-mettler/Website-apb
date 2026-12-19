@@ -1,0 +1,216 @@
+{
+ "bfs": 139,
+ "name": "Rüschlikon",
+ "modus": "ergaenzen",
+ "docid": 5483,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=5483",
+ "stand": "Bauordnung Gemeinde Rüschlikon, Stand 10.04.2001 (in Kraft); altes Recht (Gebäudehöhe, Überbauungsziffer, Freiflächenziffer). Keine Revisionen im ÖREB-Dokumentenverzeichnis.",
+ "artikel": "Art. 18",
+ "grosser_abstand": "kein grosser Grundabstand; ein einziger Grundabstand je Zone (Art. 16, 18)",
+ "areal": "Art. 47/48: Mindestarealfläche 5000 m² in W2A, W2B, W3, W2G, W3G; ÜZ-Erhöhung auf 27 % (W2A, W3, W2G, W3G) bzw. 22 % (W2B); in übrigen Zonen unzulässig",
+ "gewerbe_bonus": "Art. 18 Abs. 4: ÜZ W3G/W2G bis max. 30 % bei dauernder gewerblicher Nutzung (W3G: mind. ein Vollgeschoss; W2G: zwei Drittel eines Vollgeschosses). Art. 18 Abs. 3: bei Verzicht auf ein Vollgeschoss und 3 m weniger Gebäudehöhe ÜZ +5 (W3) bzw. +7.5 (W2A–W2D)",
+ "laufend": "",
+ "zonen": {
+  "K3": {
+   "vg": 3,
+   "dg": 2,
+   "laenge": 40,
+   "ga_k": 3.5,
+   "gh": 9.0,
+   "artikel": "Art. 7",
+   "seite": 5,
+   "beleg": "Grundmasse: Vollgeschosse max. 3 Dachgeschosse max. 2 Gebäudelänge bzw. Gesamtlänge max. m 40.00 Grundabstand und Strassenabstand min. m 3.50 Gebäudehöhe max. m 9.00",
+   "hinweis": "Kernzone: Neubauten nur mit Satteldach 30–45°, Gestaltungsvorschriften Art. 6–11. Kein Mehrlängenzuschlag (Art. 31 gilt nicht für K3). Brennbare Aussenwände: Abstandsverschärfung entfällt (Art. 7 Abs. 2)."
+  },
+  "Z3": {
+   "dg": 2,
+   "laenge": 50,
+   "gh": 13.5,
+   "ga_k": 6,
+   "ffz": 0.2,
+   "artikel": "Art. 16",
+   "seite": 8,
+   "beleg": "Zentrumszone Z3 Art. 16 Grundmasse Dachgeschosse max. 2 Gebäudelänge bzw. Gesamtlänge max. m 50.00 Gebäudehöhe max. m 13.50 Grundabstand min. m 6.00 Freiflächenziffer min. % 20",
+   "hinweis": "Kein Vollgeschoss-Maximum im BZO-Text. Kein Mehrlängenzuschlag (Art. 31 gilt nicht für Z3). Gewerblich genutzte Erdgeschossbauten bis 4.80 m: Grenzabstand 3.50 m (Art. 37)."
+  },
+  "W3": {
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "gh": 10.5,
+   "laenge": 40,
+   "uez": 0.25,
+   "ffz": 0.25,
+   "ga_k": 7,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 18",
+   "seite": 8,
+   "beleg": "Art. 18 Grundmasse, Spalte W3: Vollgeschosse 3, Dachgeschosse 2, anrechenbare Untergeschosse 1, Gebäudehöhe 10.50, Gebäudelänge 40.00, Überbauungsziffer Hauptgebäude 25, Freiflächenziffer 25, Grundabstand 7.00",
+   "hinweis": "Überbauungsziffer (nicht Ausnützungsziffer): max. 25 % für Hauptgebäude, zusätzlich besondere Gebäude. Mehrlängenzuschlag: 1/5 der Mehrlänge über 20 m, max. 4 m (Art. 31). Bei Verzicht auf ein Vollgeschoss: Grundabstand 6 m (Art. 18 Abs. 2)."
+  },
+  "W2A": {
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 8.1,
+   "laenge": 30,
+   "uez": 0.25,
+   "ffz": 0.25,
+   "ga_k": 6,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 18",
+   "seite": 8,
+   "beleg": "Art. 18 Grundmasse, Spalte W2A: Vollgeschosse 2, Dachgeschosse 2, anrechenbare Untergeschosse 1, Gebäudehöhe 8.10, Gebäudelänge 30.00, Überbauungsziffer Hauptgebäude 25, Freiflächenziffer 25, Grundabstand 6.00",
+   "hinweis": "Überbauungsziffer (nicht Ausnützungsziffer): max. 25 % für Hauptgebäude, zusätzlich besondere Gebäude. Mehrlängenzuschlag: 1/5 der Mehrlänge über 20 m, max. 4 m (Art. 31)."
+  },
+  "W2B": {
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 8.1,
+   "laenge": 30,
+   "uez": 0.2,
+   "ffz": 0.3,
+   "ga_k": 6,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 18",
+   "seite": 8,
+   "beleg": "Art. 18 Grundmasse, Spalte W2B: Vollgeschosse 2, Dachgeschosse 2, anrechenbare Untergeschosse 1, Gebäudehöhe 8.10, Gebäudelänge 30.00, Überbauungsziffer Hauptgebäude 20, Freiflächenziffer 30, Grundabstand 6.00",
+   "hinweis": "Überbauungsziffer (nicht Ausnützungsziffer): max. 20 % für Hauptgebäude, zusätzlich besondere Gebäude. Mehrlängenzuschlag: 1/5 der Mehrlänge über 20 m, max. 4 m (Art. 31)."
+  },
+  "W2C": {
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 8.1,
+   "laenge": 30,
+   "uez": 0.17,
+   "ffz": 0.3,
+   "ga_k": 6,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 18",
+   "seite": 8,
+   "beleg": "Art. 18 Grundmasse, Spalte W2C: Vollgeschosse 2, Dachgeschosse 2, anrechenbare Untergeschosse 1, Gebäudehöhe 8.10, Gebäudelänge 30.00, Überbauungsziffer Hauptgebäude 17, Freiflächenziffer 30, Grundabstand 6.00",
+   "hinweis": "Überbauungsziffer (nicht Ausnützungsziffer): max. 17 % für Hauptgebäude, zusätzlich besondere Gebäude. Mehrlängenzuschlag: 1/5 der Mehrlänge über 20 m, max. 4 m (Art. 31)."
+  },
+  "W2D": {
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 7.5,
+   "laenge": 20,
+   "uez": 0.17,
+   "ffz": 0.3,
+   "ga_k": 6,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 18",
+   "seite": 8,
+   "beleg": "Art. 18 Grundmasse, Spalte W2D: Vollgeschosse 2, Dachgeschosse 2, anrechenbare Untergeschosse 1, Gebäudehöhe 7.50, Gebäudelänge 20.00, Überbauungsziffer Hauptgebäude 17, Freiflächenziffer 30, Grundabstand 6.00",
+   "hinweis": "Überbauungsziffer (nicht Ausnützungsziffer): max. 17 % für Hauptgebäude, zusätzlich besondere Gebäude. Mehrlängenzuschlag: 1/5 der Mehrlänge über 20 m, max. 4 m (Art. 31). Bei geschlossener Überbauung erhöhte Gesamtlänge max. 25 m (Art. 19 Abs. 4)."
+  },
+  "W1A": {
+   "vg": 1,
+   "dg": 2,
+   "ug": 1,
+   "gh": 6.0,
+   "laenge": 20,
+   "uez": 0.17,
+   "ffz": 0.3,
+   "ga_k": 6,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 18",
+   "seite": 8,
+   "beleg": "Art. 18 Grundmasse, Spalte W1A: Vollgeschosse 1, Dachgeschosse 2, anrechenbare Untergeschosse 1, Gebäudehöhe 6.00, Gebäudelänge 20.00, Überbauungsziffer Hauptgebäude 17, Freiflächenziffer 30, Grundabstand 6.00",
+   "hinweis": "Überbauungsziffer (nicht Ausnützungsziffer): max. 17 % für Hauptgebäude, zusätzlich besondere Gebäude. Mehrlängenzuschlag: 1/5 der Mehrlänge über 20 m, max. 4 m (Art. 31). Bei geschlossener Überbauung erhöhte Gesamtlänge max. 25 m (Art. 19 Abs. 4)."
+  },
+  "W1B": {
+   "vg": 1,
+   "dg": 2,
+   "ug": 1,
+   "gh": 4.8,
+   "laenge": 20,
+   "uez": 0.15,
+   "ffz": 0.3,
+   "ga_k": 6,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 18",
+   "seite": 8,
+   "beleg": "Art. 18 Grundmasse, Spalte W1B: Vollgeschosse 1, Dachgeschosse 2, anrechenbare Untergeschosse 1, Gebäudehöhe 4.80, Gebäudelänge 20.00, Überbauungsziffer Hauptgebäude 15, Freiflächenziffer 30, Grundabstand 6.00",
+   "hinweis": "Überbauungsziffer (nicht Ausnützungsziffer): max. 15 % für Hauptgebäude, zusätzlich besondere Gebäude. Mehrlängenzuschlag: 1/5 der Mehrlänge über 20 m, max. 4 m (Art. 31). Bei geschlossener Überbauung erhöhte Gesamtlänge max. 25 m (Art. 19 Abs. 4)."
+  },
+  "W3G": {
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "gh": 11.4,
+   "laenge": 50,
+   "uez": 0.25,
+   "ffz": 0.2,
+   "ga_k": 7,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 18",
+   "seite": 8,
+   "beleg": "Art. 18 Grundmasse, Spalte W3G: Vollgeschosse 3, Dachgeschosse 2, anrechenbare Untergeschosse 1, Gebäudehöhe 11.40, Gebäudelänge 50.00, Überbauungsziffer Hauptgebäude 25, Freiflächenziffer 20, Grundabstand 7.00",
+   "hinweis": "Überbauungsziffer (nicht Ausnützungsziffer): max. 25 % für Hauptgebäude, zusätzlich besondere Gebäude. Mehrlängenzuschlag: 1/5 der Mehrlänge über 20 m, max. 4 m (Art. 31). ÜZ bis 30 %% bei dauernder gewerblicher Nutzung (Art. 18 Abs. 4); kein Mehrlängenzuschlag für gewerbliche Erdgeschosse (Art. 31/37).",
+   "gewerbe": true
+  },
+  "W2G": {
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 8.1,
+   "laenge": 40,
+   "uez": 0.25,
+   "ffz": 0.25,
+   "ga_k": 6,
+   "mlz": [
+    0.2,
+    20
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 18",
+   "seite": 8,
+   "beleg": "Art. 18 Grundmasse, Spalte W2G: Vollgeschosse 2, Dachgeschosse 2, anrechenbare Untergeschosse 1, Gebäudehöhe 8.10, Gebäudelänge 40.00, Überbauungsziffer Hauptgebäude 25, Freiflächenziffer 25, Grundabstand 6.00",
+   "hinweis": "Überbauungsziffer (nicht Ausnützungsziffer): max. 25 % für Hauptgebäude, zusätzlich besondere Gebäude. Mehrlängenzuschlag: 1/5 der Mehrlänge über 20 m, max. 4 m (Art. 31). ÜZ bis 30 %% bei dauernder gewerblicher Nutzung (Art. 18 Abs. 4); kein Mehrlängenzuschlag für gewerbliche Erdgeschosse (Art. 31/37).",
+   "gewerbe": true
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Z3: BZO nennt kein Vollgeschoss-Maximum (nur Dachgeschosse 2); Kanton führt 'Z3, 3 Geschosse' ohne vg.",
+  "Zusätzlich zu Hauptgebäuden sind besondere Gebäude mit eigener ÜZ (5 %, W3G/W2G 7 %) zulässig; nicht als Feld erfasst.",
+  "Mehrhöhenzuschlag (PBG) nicht erfasst."
+ ]
+}

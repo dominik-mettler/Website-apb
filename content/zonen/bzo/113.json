@@ -1,0 +1,193 @@
+{
+ "bfs": 113,
+ "name": "Dürnten",
+ "modus": "ergaenzen",
+ "docid": 6387,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=6387",
+ "stand": "BZO Dürnten, von der Gemeindeversammlung festgesetzt 3.6.2021; Baudirektion-Genehmigung 25.1.2022 (docid 12412, in Kraft). IVHB-Begriffe (Fassadenhöhe).",
+ "artikel": "Ziff. 3.1",
+ "grosser_abstand": "Grosser und kleiner Grundabstand fix je Zone (Ziff. 3.1); keine Himmelsrichtung genannt",
+ "areal": "Ziff. 7.1: Arealüberbauung ausser in K und W/1.5; Mindestarealfläche 2000 m² (W/1.9, W/2.3, WG/2.3), 3000 m² (W/2.9, W/3.2, WG/2.9, WG/3.2); BMZ-Zuschlag +0.2 (W/1.9, 2.3, WG/2.3) bzw. +0.4 m³/m² (W/2.9, 3.2, WG/2.9, WG/3.2); Gebäudelänge nicht beschränkt (Ziff. 7.1 Abs. 7)",
+ "gewerbe_bonus": "Ziff. 3.6 Abs. 2: BMZ für dauernd gewerblich genutzte Gebäudeteile +1/5 der zonengemässen Ziffer (WG)",
+ "laufend": "Teilrevision Nutzungsplanung, öffentliche Auflage 9.10.–8.12.2026 (docid 17968) – nicht übernommen; Nichtgenehmigung Einzonungen 27.6.2022 (docid 15450).",
+ "zonen": {
+  "W 1.5": {
+   "bmz": 1.5,
+   "gfz_gruen": 0.3,
+   "fh": 6.5,
+   "ga_k": 5,
+   "ga_g": 7,
+   "mlz": [
+    0.3333,
+    25
+   ],
+   "mlz_max": 3,
+   "artikel": "Ziff. 3.1, 3.2",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "W/ 1.5 Baumassenziffer 1.5 Grünflächenziffer 30% Grosser Grundabstand 7m Kleiner Grundabstand 5m Gebäudelänge *) Fassadenhöhe 6.5m",
+   "hinweis": "Gebäudelänge: Gebiet Chilchberg max. 15 m, Gebiet Breitenmatt max. 20 m (Ziff. 3.3 Abs. 2); nur offene Überbauung. Grünflächenziffer min. 30 %. Mehrlängenzuschlag: 1/3 der Mehrlänge bei Fassaden über 25 m, max. 3 m (Ziff. 3.2). Fassadenhöhe: giebelseitig plus Dachhöhe bei 45°, max. 7 m; bei Attikageschoss auf fassadenbündigen Seiten plus max. 3.3 m (Flachdach). Keine Arealüberbauung in W/1.5."
+  },
+  "W 1.9": {
+   "bmz": 1.9,
+   "gfz_gruen": 0.3,
+   "fh": 7.5,
+   "ga_k": 5,
+   "ga_g": 7,
+   "laenge": 25,
+   "mlz": [
+    0.3333,
+    25
+   ],
+   "mlz_max": 3,
+   "artikel": "Ziff. 3.1, 3.2",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "1.9 30% 7m 5m 25m 7.5m",
+   "hinweis": "Grünflächenziffer min. 30 %. Mehrlängenzuschlag: 1/3 der Mehrlänge bei Fassaden über 25 m, max. 3 m (Ziff. 3.2). Fassadenhöhe: giebelseitig plus Dachhöhe bei 45°, max. 7 m; bei Attikageschoss auf fassadenbündigen Seiten plus max. 3.3 m (Flachdach)."
+  },
+  "W 2.3": {
+   "bmz": 2.3,
+   "gfz_gruen": 0.3,
+   "fh": 7.5,
+   "ga_k": 5,
+   "ga_g": 7,
+   "laenge": 30,
+   "mlz": [
+    0.3333,
+    25
+   ],
+   "mlz_max": 3,
+   "artikel": "Ziff. 3.1, 3.2",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "2.3 30% 7m 5m 30m 7.5m",
+   "hinweis": "Grünflächenziffer min. 30 %. Mehrlängenzuschlag: 1/3 der Mehrlänge bei Fassaden über 25 m, max. 3 m (Ziff. 3.2). Fassadenhöhe: giebelseitig plus Dachhöhe bei 45°, max. 7 m; bei Attikageschoss auf fassadenbündigen Seiten plus max. 3.3 m (Flachdach)."
+  },
+  "W 2.9": {
+   "bmz": 2.9,
+   "gfz_gruen": 0.3,
+   "fh": 10.5,
+   "ga_k": 5,
+   "ga_g": 10,
+   "laenge": 35,
+   "mlz": [
+    0.3333,
+    25
+   ],
+   "mlz_max": 3,
+   "artikel": "Ziff. 3.1, 3.2",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "2.9 30% 10m 5m 35m 10.5m",
+   "hinweis": "Grünflächenziffer min. 30 %. Mehrlängenzuschlag: 1/3 der Mehrlänge bei Fassaden über 25 m, max. 3 m (Ziff. 3.2). Fassadenhöhe: giebelseitig plus Dachhöhe bei 45°, max. 7 m; bei Attikageschoss auf fassadenbündigen Seiten plus max. 3.3 m (Flachdach)."
+  },
+  "W/3.2": {
+   "bmz": 3.2,
+   "gfz_gruen": 0.3,
+   "fh": 13.5,
+   "ga_k": 5,
+   "ga_g": 10,
+   "laenge": 40,
+   "mlz": [
+    0.3333,
+    25
+   ],
+   "mlz_max": 3,
+   "artikel": "Ziff. 3.1, 3.2",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "3.2 30% 10m 5m 40m 13.5m",
+   "hinweis": "Grünflächenziffer min. 30 %. Mehrlängenzuschlag: 1/3 der Mehrlänge bei Fassaden über 25 m, max. 3 m (Ziff. 3.2). Fassadenhöhe: giebelseitig plus Dachhöhe bei 45°, max. 7 m; bei Attikageschoss auf fassadenbündigen Seiten plus max. 3.3 m (Flachdach)."
+  },
+  "WG 2.3": {
+   "bmz": 2.3,
+   "gfz_gruen": 0.3,
+   "fh": 7.5,
+   "ga_k": 5,
+   "ga_g": 10,
+   "laenge": 30,
+   "mlz": [
+    0.3333,
+    25
+   ],
+   "mlz_max": 3,
+   "gewerbe": true,
+   "artikel": "Ziff. 3.1, 3.2",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "WG/ 2.3 2.9 3.2 Grosser Grundabstand 10m Kleiner Grundabstand 5m Gebäudelänge 30m 35m 40m Fassadenhöhe 7.5m",
+   "hinweis": "Grosser Grundabstand 10 m (anders als W/2.3). Mehrlängenzuschlag: 1/3 der Mehrlänge bei Fassaden über 25 m, max. 3 m (Ziff. 3.2). Gewerbeerleichterung: für dauernd gewerblich genutzte Gebäudeteile BMZ plus 1/5, Grundabstand im EG bis kantonales Mindestmass (Ziff. 3.6). Grünflächenziffer um Gewerbeanteil reduzierbar. Fassadenhöhe: giebelseitig plus Dachhöhe bei 45°, max. 7 m; bei Attikageschoss auf fassadenbündigen Seiten plus max. 3.3 m (Flachdach)."
+  },
+  "WG 2.9": {
+   "bmz": 2.9,
+   "gfz_gruen": 0.3,
+   "fh": 10.5,
+   "ga_k": 5,
+   "ga_g": 10,
+   "laenge": 35,
+   "mlz": [
+    0.3333,
+    25
+   ],
+   "mlz_max": 3,
+   "gewerbe": true,
+   "artikel": "Ziff. 3.1, 3.2",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "2.9 10m 5m 35m 10.5m",
+   "hinweis": "Grosser Grundabstand 10 m. Mehrlängenzuschlag: 1/3 der Mehrlänge bei Fassaden über 25 m, max. 3 m (Ziff. 3.2). Gewerbeerleichterung: für dauernd gewerblich genutzte Gebäudeteile BMZ plus 1/5, Grundabstand im EG bis kantonales Mindestmass (Ziff. 3.6). Grünflächenziffer um Gewerbeanteil reduzierbar. Fassadenhöhe: giebelseitig plus Dachhöhe bei 45°, max. 7 m; bei Attikageschoss auf fassadenbündigen Seiten plus max. 3.3 m (Flachdach)."
+  },
+  "WG/3.2": {
+   "bmz": 3.2,
+   "gfz_gruen": 0.3,
+   "fh": 13.5,
+   "ga_k": 5,
+   "ga_g": 10,
+   "laenge": 40,
+   "mlz": [
+    0.3333,
+    25
+   ],
+   "mlz_max": 3,
+   "gewerbe": true,
+   "artikel": "Ziff. 3.1, 3.2",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "3.2 10m 5m 40m 13.5m",
+   "hinweis": "Grosser Grundabstand 10 m. Mehrlängenzuschlag: 1/3 der Mehrlänge bei Fassaden über 25 m, max. 3 m (Ziff. 3.2). Gewerbeerleichterung: für dauernd gewerblich genutzte Gebäudeteile BMZ plus 1/5, Grundabstand im EG bis kantonales Mindestmass (Ziff. 3.6). Grünflächenziffer um Gewerbeanteil reduzierbar. Fassadenhöhe: giebelseitig plus Dachhöhe bei 45°, max. 7 m; bei Attikageschoss auf fassadenbündigen Seiten plus max. 3.3 m (Flachdach)."
+  },
+  "K": {
+   "fh": 7.5,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "ga_g": 7,
+   "artikel": "Ziff. 2.3",
+   "seite": 7,
+   "beleg": "Grosser Grundabstand min. 7.0 m Kleiner Grundabstand min. 3.5 m Gebäudelänge max. 30.0 m Fassadenhöhe max. 7.5 m",
+   "hinweis": "Nur für Neubauten und entsprechende Umbauten. Für im Zonenplan eingetragene (schwarze/graue) Gebäude gelten Ersatzbau-Beschränkungen (Ziff. 2.2). Giebelseitig Fassadenhöhe plus Dachhöhe bei 45°, max. 7 m. Geschlossene Bauweise bis max. Gebäudelänge bei Anbau oder Zustimmung des Nachbarn; Gebäude unter 5 m Abstand zählen als ein Gebäude (Ziff. 2.3 Abs. 4/5). Zusätzlich Gestaltungsvorschriften."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Kernzone: Kantonsdatensatz nennt Firsthöhe 7.0 m; im BZO-Text (Ziff. 2.3) steht keine Firsthöhe – nicht übernommen.",
+  "W/1.5: Gebäudelänge je Gebiet (15/20 m), nicht pauschal erfasst; Gebietszuordnung nur über Zonenplan.",
+  "Mehrlängenzuschlag als 1/3 (0.3333) erfasst; Fassadenhöhen-Zuschläge (Giebel, Attika) nur im Hinweis, nicht als Zahlenfelder."
+ ]
+}

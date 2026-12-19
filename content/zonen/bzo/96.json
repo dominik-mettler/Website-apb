@@ -1,0 +1,265 @@
+{
+ "bfs": 96,
+ "name": "Regensdorf",
+ "modus": "ergaenzen",
+ "docid": 950,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=950",
+ "stand": "Bauordnung Gemeinde Regensdorf, nachgeführt bis Juni 2021 (in Kraft); altes Recht (Gebäudehöhe, Baumassenziffer); Teilrevision Kernzonenplan Oberdorf 2019 betrifft nur den Plan",
+ "artikel": "Art. 2 (Kernzone), 3 (QE), 4 (Zentrum), 5 (Wohnzonen), 11a (Bahnhof Nord)",
+ "grosser_abstand": "grosser Grundabstand vor der Hauptfassade (Art. 5.2 Abs. 1)",
+ "areal": "Art. 9.1 (Seite 24): in allen Wohn- und Zentrumszonen ausser W0.8, W1.0, Z-BN A/B ab 4000 m²; Ausnützungszuschlag W1.2 0.1, W1.5/W1.8 0.2, W2.2/W2.5/WG2.5 0.3, Z3.5/W3.5/Z5.0 0.4 m³/m²; in W1.8–W3.5 Gebäudehöhe +2.5 m; Gebäudelänge darf überschritten werden",
+ "gewerbe_bonus": "Art. 5.5: WG2.5 Ausnützungsbonus 1/5 der Grundausnützung bei dauernd gewerblicher Nutzung; Kernzone Regensdorf Baumasse +1/5 (Art. 2.5 Abs. 3)",
+ "laufend": "Revision Nutzungsplanung, öffentliche Auflage 22.8.–21.10.2025 (docid 17269) – nicht übernommen",
+ "zonen": {
+  "W0.8": {
+   "bmz": 0.8,
+   "ga_k": 5,
+   "ga_g": 9,
+   "laenge": 25,
+   "gh": 4.5,
+   "firsthoehe": 4.5,
+   "mlz": [
+    0.25,
+    12
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 5.1, 5.2, 5.6",
+   "seite": [
+    18,
+    19
+   ],
+   "beleg": "Baumassenziffer 0.8; Kleiner Grundabstand 5; Grosser Grundabstand 9; Gebäudelänge 25; Gebäudehöhe 4.5; Firsthöhe 4.5; Art. 5.2: Fassaden von mehr als 12.0 m Länge ... Viertel der Mehrlänge ... höchstens um 5.0 m",
+   "wohnanteil_min": 0.75,
+   "hinweis": "Baumassenziffer (m³/m²); Baumassenbonus 0.1 bei Sattel-/Walmdach 30°–60° (Art. 5.1 Abs. 3). Grosser Grundabstand vor der Hauptfassade; Mehrlängenzuschlag ¼ der Mehrlänge ab 12 m Fassadenlänge, max. 5 m (Art. 5.2). Im Gebiet Steinächer Gestaltungsplanpflicht (Art. 5.8). Keine geschlossene Bauweise (Art. 5.3)."
+  },
+  "W1.0": {
+   "bmz": 1,
+   "ga_k": 5,
+   "ga_g": 9,
+   "laenge": 25,
+   "gh": 4.5,
+   "firsthoehe": 7,
+   "mlz": [
+    0.25,
+    12
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 5.1, 5.2, 5.6",
+   "seite": [
+    18,
+    19
+   ],
+   "beleg": "Baumassenziffer 1; Kleiner Grundabstand 5; Grosser Grundabstand 9; Gebäudelänge 25; Gebäudehöhe 4.5; Firsthöhe 7; Art. 5.2: Fassaden von mehr als 12.0 m Länge ... Viertel der Mehrlänge ... höchstens um 5.0 m",
+   "wohnanteil_min": 0.75,
+   "hinweis": "Baumassenziffer (m³/m²); Baumassenbonus 0.1 bei Sattel-/Walmdach 30°–60° (Art. 5.1 Abs. 3). Grosser Grundabstand vor der Hauptfassade; Mehrlängenzuschlag ¼ der Mehrlänge ab 12 m Fassadenlänge, max. 5 m (Art. 5.2). Gesamtlänge bei geschlossener Bauweise max. 25 m (sonst frei)."
+  },
+  "W1.2": {
+   "bmz": 1.2,
+   "ga_k": 5,
+   "ga_g": 9,
+   "laenge": 25,
+   "gh": 7.5,
+   "firsthoehe": 7,
+   "mlz": [
+    0.25,
+    12
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 5.1, 5.2, 5.6",
+   "seite": [
+    18,
+    19
+   ],
+   "beleg": "Baumassenziffer 1.2; Kleiner Grundabstand 5; Grosser Grundabstand 9; Gebäudelänge 25; Gebäudehöhe 7.5; Firsthöhe 7; Art. 5.2: Fassaden von mehr als 12.0 m Länge ... Viertel der Mehrlänge ... höchstens um 5.0 m",
+   "wohnanteil_min": 0.75,
+   "hinweis": "Baumassenziffer (m³/m²); Baumassenbonus 0.1 bei Sattel-/Walmdach 30°–60° (Art. 5.1 Abs. 3). Grosser Grundabstand vor der Hauptfassade; Mehrlängenzuschlag ¼ der Mehrlänge ab 12 m Fassadenlänge, max. 5 m (Art. 5.2)."
+  },
+  "W1.5": {
+   "bmz": 1.5,
+   "ga_k": 5,
+   "ga_g": 9,
+   "laenge": 25,
+   "gh": 7.5,
+   "firsthoehe": 7,
+   "mlz": [
+    0.25,
+    12
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 5.1, 5.2, 5.6",
+   "seite": [
+    18,
+    19
+   ],
+   "beleg": "Baumassenziffer 1.5; Kleiner Grundabstand 5; Grosser Grundabstand 9; Gebäudelänge 25; Gebäudehöhe 7.5; Firsthöhe 7; Art. 5.2: Fassaden von mehr als 12.0 m Länge ... Viertel der Mehrlänge ... höchstens um 5.0 m",
+   "wohnanteil_min": 0.75,
+   "hinweis": "Baumassenziffer (m³/m²); Baumassenbonus 0.1 bei Sattel-/Walmdach 30°–60° (Art. 5.1 Abs. 3). Grosser Grundabstand vor der Hauptfassade; Mehrlängenzuschlag ¼ der Mehrlänge ab 12 m Fassadenlänge, max. 5 m (Art. 5.2)."
+  },
+  "W1.8": {
+   "bmz": 1.8,
+   "ga_k": 5,
+   "ga_g": 9,
+   "laenge": 40,
+   "gh": 7.5,
+   "firsthoehe": 7,
+   "mlz": [
+    0.25,
+    12
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 5.1, 5.2, 5.6",
+   "seite": [
+    18,
+    19
+   ],
+   "beleg": "Baumassenziffer 1.8; Kleiner Grundabstand 5; Grosser Grundabstand 9; Gebäudelänge 40; Gebäudehöhe 7.5; Firsthöhe 7; Art. 5.2: Fassaden von mehr als 12.0 m Länge ... Viertel der Mehrlänge ... höchstens um 5.0 m",
+   "wohnanteil_min": 0.75,
+   "hinweis": "Baumassenziffer (m³/m²); Baumassenbonus 0.1 bei Sattel-/Walmdach 30°–60° (Art. 5.1 Abs. 3). Grosser Grundabstand vor der Hauptfassade; Mehrlängenzuschlag ¼ der Mehrlänge ab 12 m Fassadenlänge, max. 5 m (Art. 5.2)."
+  },
+  "W2.2": {
+   "bmz": 2.2,
+   "ga_k": 5,
+   "ga_g": 9,
+   "laenge": 50,
+   "gh": 7.5,
+   "firsthoehe": 7,
+   "mlz": [
+    0.25,
+    12
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 5.1, 5.2, 5.6",
+   "seite": [
+    18,
+    19
+   ],
+   "beleg": "Baumassenziffer 2.2; Kleiner Grundabstand 5; Grosser Grundabstand 9; Gebäudelänge 50; Gebäudehöhe 7.5; Firsthöhe 7; Art. 5.2: Fassaden von mehr als 12.0 m Länge ... Viertel der Mehrlänge ... höchstens um 5.0 m",
+   "wohnanteil_min": 0.75,
+   "hinweis": "Baumassenziffer (m³/m²); Baumassenbonus 0.1 bei Sattel-/Walmdach 30°–60° (Art. 5.1 Abs. 3). Grosser Grundabstand vor der Hauptfassade; Mehrlängenzuschlag ¼ der Mehrlänge ab 12 m Fassadenlänge, max. 5 m (Art. 5.2). Im Gebiet Oberdorf Gestaltungsplanpflicht (Art. 5.9)."
+  },
+  "W2.5": {
+   "bmz": 2.5,
+   "ga_k": 6,
+   "ga_g": 11,
+   "laenge": 50,
+   "gh": 10.5,
+   "firsthoehe": 7,
+   "mlz": [
+    0.25,
+    12
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 5.1, 5.2, 5.6",
+   "seite": [
+    18,
+    19
+   ],
+   "beleg": "Baumassenziffer 2.5; Kleiner Grundabstand 6; Grosser Grundabstand 11; Gebäudelänge 50; Gebäudehöhe 10.5; Firsthöhe 7; Art. 5.2: Fassaden von mehr als 12.0 m Länge ... Viertel der Mehrlänge ... höchstens um 5.0 m",
+   "wohnanteil_min": 0.75,
+   "hinweis": "Baumassenziffer (m³/m²); Baumassenbonus 0.1 bei Sattel-/Walmdach 30°–60° (Art. 5.1 Abs. 3). Grosser Grundabstand vor der Hauptfassade; Mehrlängenzuschlag ¼ der Mehrlänge ab 12 m Fassadenlänge, max. 5 m (Art. 5.2)."
+  },
+  "WG2.5": {
+   "bmz": 2.5,
+   "ga_k": 6,
+   "ga_g": 11,
+   "laenge": 50,
+   "gh": 11.4,
+   "firsthoehe": 7,
+   "mlz": [
+    0.25,
+    12
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 5.1, 5.2, 5.6",
+   "seite": [
+    18,
+    19
+   ],
+   "beleg": "Baumassenziffer 2.5; Kleiner Grundabstand 6; Grosser Grundabstand 11; Gebäudelänge 50; Gebäudehöhe 11.4; Firsthöhe 7; Art. 5.2: Fassaden von mehr als 12.0 m Länge ... Viertel der Mehrlänge ... höchstens um 5.0 m",
+   "gewerbe": true,
+   "hinweis": "Baumassenziffer (m³/m²); Baumassenbonus 0.1 bei Sattel-/Walmdach 30°–60° (Art. 5.1 Abs. 3). Grosser Grundabstand vor der Hauptfassade; Mehrlängenzuschlag ¼ der Mehrlänge ab 12 m Fassadenlänge, max. 5 m (Art. 5.2). Gewerbeerleichterung: für dauernd gewerblich genutzte Gebäude(teile) Ausnützungsbonus 1/5, Grenzabstand für Gebäudeteile bis 4.0 m Höhe min. 3.5 m (Art. 5.5). Kein Wohnanteil vorgeschrieben."
+  },
+  "W3.5": {
+   "bmz": 3.5,
+   "ga_k": 6,
+   "ga_g": 11,
+   "laenge": 50,
+   "gh": 13.5,
+   "firsthoehe": 7,
+   "mlz": [
+    0.25,
+    12
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 5.1, 5.2, 5.6",
+   "seite": [
+    18,
+    19
+   ],
+   "beleg": "Baumassenziffer 3.5; Kleiner Grundabstand 6; Grosser Grundabstand 11; Gebäudelänge 50; Gebäudehöhe 13.5; Firsthöhe 7; Art. 5.2: Fassaden von mehr als 12.0 m Länge ... Viertel der Mehrlänge ... höchstens um 5.0 m",
+   "wohnanteil_min": 0.75,
+   "hinweis": "Baumassenziffer (m³/m²); Baumassenbonus 0.1 bei Sattel-/Walmdach 30°–60° (Art. 5.1 Abs. 3). Grosser Grundabstand vor der Hauptfassade; Mehrlängenzuschlag ¼ der Mehrlänge ab 12 m Fassadenlänge, max. 5 m (Art. 5.2). Nur mit Gestaltungsplan «Uf Stocken» (Art. 5.7).",
+   "unsicher": true
+  },
+  "K": {
+   "vg": 2,
+   "dg": 2,
+   "gh": 7.5,
+   "wohnanteil_min": 0.5,
+   "artikel": "Art. 2.2 Abs. 6, 2.5 Abs. 2",
+   "seite": [
+    9,
+    12
+   ],
+   "beleg": "zwei Vollgeschosse und zwei Dachgeschosse zulässig. Dabei gilt eine Gebäudehöhe von maximal 7.5 m; Mindestens die Hälfte der Geschossflächen ... für Wohnzwecke",
+   "hinweis": "Werte gelten für die Kernzonen ausser den im Kernzonenplan speziell bezeichneten Baubereichen der Kernzone Regensdorf: dort gelten Bezeichnung A (7.0 m, 2 VG, 2 DG), B (8.0 m, 3 VG, 1 DG), C (9.0 m ab Trottoir Affolternstrasse, 3 VG, 2 DG) (Art. 2.2 Abs. 7), und die maximale Baumasse steht im Kernzonenplan (+1/5 Gewerbebonus, Art. 2.5 Abs. 3). Lage und Abstände nach den Mantellinien des Kernzonenplans; Gebäudegrundfläche max. 80 % der Mantellinienfläche (ausser Regensdorf). In der Kernzone Altburg max. Höhenkote 455 m ü.M. Im Kernzonenplan gekreuzt schraffierte Gebäude nur im Ausmass des Altbaus."
+  },
+  "QE": {
+   "artikel": "Art. 3.1, 3.2",
+   "seite": [
+    14,
+    15
+   ],
+   "unsicher": true,
+   "beleg": "Art. 3.1b: Eingeschossige Anbauten, deren grösste Höhe 5.0 m nicht übersteigt, sind bis zu einer Gebäudegrundfläche von 50 m2 erlaubt ... Art. 3.2c: Es gilt keine Nutzungsziffer.",
+   "hinweis": "Zwei verschiedene Quartiererhaltungszonen unter demselben Code: Ringstrasse/Nelkenstrasse (Wohnanteil min. 3/4; Bestandsschutz, Umbau oder Ersatz in gleichen Abmessungen und Lage; eingeschossige Anbauten bis 5.0 m Höhe und 50 m² mit 2.5 m Grenzabstand) und Sonnhalde (keine Nutzungsziffer, Abbruch/Ersatz nur mit Inventarentlassung, zusätzlicher Wohnraum ausserhalb des Gestaltungsplan-Perimeters nicht zulässig; Quartierzentrum nur mit Gestaltungsplan, Gebäudehöhe max. 466 m ü.M.). Keine Geschosse oder Höhen geregelt."
+  },
+  "Z5.0": {
+   "bmz": 5.0,
+   "gh": 21.5,
+   "firsthoehe": 7.0,
+   "ga_k": 5,
+   "wohnanteil_min": 0.33,
+   "gewerbeanteil_min": 0.33,
+   "artikel": "Art. 4.1, 4.4",
+   "seite": [
+    17
+   ],
+   "beleg": "Z5.0 Baumassenziffer max. 5.0 m3/m2; Grenzabstand min. 5.0 m; Gebäudehöhe max. 21.5 m; Firsthöhe max. 7.0 m; Art. 4.4: mindestens je einem Drittel auf Wohnnutzung und übrige Nutzungen",
+   "hinweis": "Allseitiger Grenzabstand 5 m. Mindestens je ein Drittel Wohnen und übrige Nutzungen; im Erdgeschoss kein Wohnen (Art. 4.4). Südlich des Bahnhofs Gestaltungsplanpflicht (Art. 4.5)."
+  },
+  "Z-BN A": {
+   "gesamthoehe": 25.0,
+   "ga_k": 5,
+   "artikel": "Art. 11a.1",
+   "seite": 29,
+   "unsicher": true,
+   "beleg": "Z-BN A und Z-BN B ... Baumasse max. gemäss Ergänzungsplan Zentrumszone Bahnhof Nord; Gesamthöhe max. 25.0 m; Allseitiger Grundabstand min. 5.0 m",
+   "hinweis": "Nur mit Gestaltungsplan (Gebiet Bahnhof Nord, Art. 11a.1 Abs. 3). Baumasse laut Ergänzungsplan; vom Grenzabstand kann abgewichen werden, Hochhäuser zulässig."
+  },
+  "Z-BN B": {
+   "gesamthoehe": 25.0,
+   "ga_k": 5,
+   "artikel": "Art. 11a.1",
+   "seite": 29,
+   "unsicher": true,
+   "beleg": "Z-BN A und Z-BN B ... Baumasse max. gemäss Ergänzungsplan Zentrumszone Bahnhof Nord; Gesamthöhe max. 25.0 m; Allseitiger Grundabstand min. 5.0 m",
+   "hinweis": "Nur mit Gestaltungsplan (Gebiet Bahnhof Nord, Art. 11a.1 Abs. 3). Baumasse laut Ergänzungsplan; vom Grenzabstand kann abgewichen werden, Hochhäuser zulässig."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Z3.5 und weitere Zonen (G, I, OeB) nicht im Auftrag.",
+  "Kernzone: Höhen/Geschosse für Sondergebiete A/B/C und Baumasse nur im Kernzonenplan; QE ohne Masse."
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "bfs": 155,
+ "name": "Männedorf",
+ "modus": "ergaenzen",
+ "docid": 5391,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=5391",
+ "stand": "Bauordnung Gemeinde Männedorf, Stand 01.01.2023 (in Kraft); altes Recht (Baumassenziffer, Gebäudehöhe/Gesamthöhe). Teilrevision MWA 26.07.2022 betrifft Mehrwertausgleich, nicht die Grundmasse.",
+ "artikel": "Ziff. 3.4, 3.5, 4, 5, 6",
+ "grosser_abstand": "gilt für die am meisten gegen Süden gerichtete Fassade (Ziff. 11.1.1); besondere Gebäude allseitig 3,5 m (11.1.2)",
+ "areal": "Ziff. 12.1: Arealüberbauung in allen Wohnzonen; min. 4000 m²; BMZ-Zuschlag +0.1 (W 1.0–W 1.7) bzw. +0.2 (W 2.2, W 2.5, WG a, WG b); Gebäudelängenbeschränkung entfällt",
+ "gewerbe_bonus": "Ziff. 6.3: WG a/WG b BMZ +0.5 für dauernd gewerblich genutzte Gebäudeteile; Gebäudehöhe 11,4 m; Ziff. 3.5.2: Kernzone K2 BMZ +0.4 bei dauernd gewerblicher Nutzung",
+ "laufend": "Umzonung Areal Bolderen (docid 17382, Festsetzung 15.06.2026) – noch nicht in Kraft, nicht übernommen.",
+ "zonen": {
+  "W 1.0": {
+   "bmz": 1.0,
+   "gh": 7.5,
+   "gesamthoehe": 9.0,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 10,
+   "artikel": "Ziff. 6.1.1",
+   "seite": 35,
+   "beleg": "Zone W 1.0 W 1.4 W 1.7 W 2.2 W 2.5 WG a WG b; Baumassenziffer Hauptgebäude 1.0 1.4 1.7 2.2 2.5 2.5 2.7; Gebäudehöhe max. 7.5 m 7.5 m 7.5 m 10.5 m 10.5 m 10.5 m 10.5 m; Gesamthöhe max. 9.0 m 10.5 m 10.5 m 13.5 m 13.5 m 14.5 m 14.5 m; Kleiner Grundabstand 5 m; Grosser Grundabstand 10 m 10 m 10 m 10 m 10 m 7 m 7 m; Gebäudelänge max. 30 m 30 m 40 m 40 m 50 m 50 m 50 m",
+   "hinweis": "Baumassenziffer +0.1 bei Schrägdach 22,5°–60° (Ziff. 6.1.2). Geschosszahl nicht beschränkt: Aufteilung auf Voll-, Dach- und Untergeschosse frei innerhalb Gebäude- und Gesamthöhe (Ziff. 6.1.4). Kein Mehrlängenzuschlag in der BZO. Grosser Grundabstand gilt für die am meisten gegen Süden gerichtete Fassade (Ziff. 11.1.1)."
+  },
+  "W 1.4": {
+   "bmz": 1.4,
+   "gh": 7.5,
+   "gesamthoehe": 10.5,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 10,
+   "artikel": "Ziff. 6.1.1",
+   "seite": 35,
+   "beleg": "Zone W 1.0 W 1.4 W 1.7 W 2.2 W 2.5 WG a WG b; Baumassenziffer Hauptgebäude 1.0 1.4 1.7 2.2 2.5 2.5 2.7; Gebäudehöhe max. 7.5 m 7.5 m 7.5 m 10.5 m 10.5 m 10.5 m 10.5 m; Gesamthöhe max. 9.0 m 10.5 m 10.5 m 13.5 m 13.5 m 14.5 m 14.5 m; Kleiner Grundabstand 5 m; Grosser Grundabstand 10 m 10 m 10 m 10 m 10 m 7 m 7 m; Gebäudelänge max. 30 m 30 m 40 m 40 m 50 m 50 m 50 m",
+   "hinweis": "Baumassenziffer +0.1 bei Schrägdach 22,5°–60° (Ziff. 6.1.2). Geschosszahl nicht beschränkt: Aufteilung auf Voll-, Dach- und Untergeschosse frei innerhalb Gebäude- und Gesamthöhe (Ziff. 6.1.4). Kein Mehrlängenzuschlag in der BZO. Grosser Grundabstand gilt für die am meisten gegen Süden gerichtete Fassade (Ziff. 11.1.1)."
+  },
+  "W 1.7": {
+   "bmz": 1.7,
+   "gh": 7.5,
+   "gesamthoehe": 10.5,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 10,
+   "artikel": "Ziff. 6.1.1",
+   "seite": 35,
+   "beleg": "Zone W 1.0 W 1.4 W 1.7 W 2.2 W 2.5 WG a WG b; Baumassenziffer Hauptgebäude 1.0 1.4 1.7 2.2 2.5 2.5 2.7; Gebäudehöhe max. 7.5 m 7.5 m 7.5 m 10.5 m 10.5 m 10.5 m 10.5 m; Gesamthöhe max. 9.0 m 10.5 m 10.5 m 13.5 m 13.5 m 14.5 m 14.5 m; Kleiner Grundabstand 5 m; Grosser Grundabstand 10 m 10 m 10 m 10 m 10 m 7 m 7 m; Gebäudelänge max. 30 m 30 m 40 m 40 m 50 m 50 m 50 m",
+   "hinweis": "Baumassenziffer +0.1 bei Schrägdach 22,5°–60° (Ziff. 6.1.2). Geschosszahl nicht beschränkt: Aufteilung auf Voll-, Dach- und Untergeschosse frei innerhalb Gebäude- und Gesamthöhe (Ziff. 6.1.4). Kein Mehrlängenzuschlag in der BZO. Grosser Grundabstand gilt für die am meisten gegen Süden gerichtete Fassade (Ziff. 11.1.1)."
+  },
+  "W 2.2": {
+   "bmz": 2.2,
+   "gh": 10.5,
+   "gesamthoehe": 13.5,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 10,
+   "artikel": "Ziff. 6.1.1",
+   "seite": 35,
+   "beleg": "Zone W 1.0 W 1.4 W 1.7 W 2.2 W 2.5 WG a WG b; Baumassenziffer Hauptgebäude 1.0 1.4 1.7 2.2 2.5 2.5 2.7; Gebäudehöhe max. 7.5 m 7.5 m 7.5 m 10.5 m 10.5 m 10.5 m 10.5 m; Gesamthöhe max. 9.0 m 10.5 m 10.5 m 13.5 m 13.5 m 14.5 m 14.5 m; Kleiner Grundabstand 5 m; Grosser Grundabstand 10 m 10 m 10 m 10 m 10 m 7 m 7 m; Gebäudelänge max. 30 m 30 m 40 m 40 m 50 m 50 m 50 m",
+   "hinweis": "Baumassenziffer +0.1 bei Schrägdach 22,5°–60° (Ziff. 6.1.2). Geschosszahl nicht beschränkt: Aufteilung auf Voll-, Dach- und Untergeschosse frei innerhalb Gebäude- und Gesamthöhe (Ziff. 6.1.4). Kein Mehrlängenzuschlag in der BZO. Grosser Grundabstand gilt für die am meisten gegen Süden gerichtete Fassade (Ziff. 11.1.1)."
+  },
+  "W 2.5": {
+   "bmz": 2.5,
+   "gh": 10.5,
+   "gesamthoehe": 13.5,
+   "laenge": 50,
+   "ga_k": 5,
+   "ga_g": 10,
+   "artikel": "Ziff. 6.1.1",
+   "seite": 35,
+   "beleg": "Zone W 1.0 W 1.4 W 1.7 W 2.2 W 2.5 WG a WG b; Baumassenziffer Hauptgebäude 1.0 1.4 1.7 2.2 2.5 2.5 2.7; Gebäudehöhe max. 7.5 m 7.5 m 7.5 m 10.5 m 10.5 m 10.5 m 10.5 m; Gesamthöhe max. 9.0 m 10.5 m 10.5 m 13.5 m 13.5 m 14.5 m 14.5 m; Kleiner Grundabstand 5 m; Grosser Grundabstand 10 m 10 m 10 m 10 m 10 m 7 m 7 m; Gebäudelänge max. 30 m 30 m 40 m 40 m 50 m 50 m 50 m",
+   "hinweis": "Baumassenziffer +0.1 bei Schrägdach 22,5°–60° (Ziff. 6.1.2). Geschosszahl nicht beschränkt: Aufteilung auf Voll-, Dach- und Untergeschosse frei innerhalb Gebäude- und Gesamthöhe (Ziff. 6.1.4). Kein Mehrlängenzuschlag in der BZO. Grosser Grundabstand gilt für die am meisten gegen Süden gerichtete Fassade (Ziff. 11.1.1)."
+  },
+  "WG a": {
+   "bmz": 2.5,
+   "gh": 10.5,
+   "gesamthoehe": 14.5,
+   "laenge": 50,
+   "ga_k": 5,
+   "ga_g": 7,
+   "artikel": "Ziff. 6.1.1",
+   "seite": 35,
+   "beleg": "Zone W 1.0 W 1.4 W 1.7 W 2.2 W 2.5 WG a WG b; Baumassenziffer Hauptgebäude 1.0 1.4 1.7 2.2 2.5 2.5 2.7; Gebäudehöhe max. 7.5 m 7.5 m 7.5 m 10.5 m 10.5 m 10.5 m 10.5 m; Gesamthöhe max. 9.0 m 10.5 m 10.5 m 13.5 m 13.5 m 14.5 m 14.5 m; Kleiner Grundabstand 5 m; Grosser Grundabstand 10 m 10 m 10 m 10 m 10 m 7 m 7 m; Gebäudelänge max. 30 m 30 m 40 m 40 m 50 m 50 m 50 m",
+   "hinweis": "Baumassenziffer +0.1 bei Schrägdach 22,5°–60° (Ziff. 6.1.2). Geschosszahl nicht beschränkt: Aufteilung auf Voll-, Dach- und Untergeschosse frei innerhalb Gebäude- und Gesamthöhe (Ziff. 6.1.4). Kein Mehrlängenzuschlag in der BZO. Grosser Grundabstand gilt für die am meisten gegen Süden gerichtete Fassade (Ziff. 11.1.1). Gewerbeerleichterung (Ziff. 6.3): für dauernd gewerblich genutzte Gebäudeteile BMZ +0.5, Grenzabstand allseitig 3,5 m, Gebäudehöhe bis 11,4 m.",
+   "gewerbe": true
+  },
+  "WG b": {
+   "bmz": 2.7,
+   "gh": 10.5,
+   "gesamthoehe": 14.5,
+   "laenge": 50,
+   "ga_k": 5,
+   "ga_g": 7,
+   "artikel": "Ziff. 6.1.1",
+   "seite": 35,
+   "beleg": "Zone W 1.0 W 1.4 W 1.7 W 2.2 W 2.5 WG a WG b; Baumassenziffer Hauptgebäude 1.0 1.4 1.7 2.2 2.5 2.5 2.7; Gebäudehöhe max. 7.5 m 7.5 m 7.5 m 10.5 m 10.5 m 10.5 m 10.5 m; Gesamthöhe max. 9.0 m 10.5 m 10.5 m 13.5 m 13.5 m 14.5 m 14.5 m; Kleiner Grundabstand 5 m; Grosser Grundabstand 10 m 10 m 10 m 10 m 10 m 7 m 7 m; Gebäudelänge max. 30 m 30 m 40 m 40 m 50 m 50 m 50 m",
+   "hinweis": "Baumassenziffer +0.1 bei Schrägdach 22,5°–60° (Ziff. 6.1.2). Geschosszahl nicht beschränkt: Aufteilung auf Voll-, Dach- und Untergeschosse frei innerhalb Gebäude- und Gesamthöhe (Ziff. 6.1.4). Kein Mehrlängenzuschlag in der BZO. Grosser Grundabstand gilt für die am meisten gegen Süden gerichtete Fassade (Ziff. 11.1.1). Gewerbeerleichterung (Ziff. 6.3): für dauernd gewerblich genutzte Gebäudeteile BMZ +0.5, Grenzabstand allseitig 3,5 m, Gebäudehöhe bis 11,4 m.",
+   "gewerbe": true
+  },
+  "Z 4.0": {
+   "bmz": 4.0,
+   "gh": 12.5,
+   "gesamthoehe": 14.5,
+   "laenge": 50,
+   "ga_k": 4,
+   "artikel": "Ziff. 5.1.1",
+   "seite": 31,
+   "beleg": "Baumassenziffer Hauptgebäude max. 4.0 m3/m2; Gebäudehöhe max. 12.5 m; Gesamthöhe max. 14.5 m; allseitiger Grundabstand mind. 4.0 m; Gebäudelänge Erdgeschoss unbeschränkt; Obergeschosse max. 50.0 m",
+   "hinweis": "Allseitiger Grundabstand 4,0 m. Gebäudelänge im Erdgeschoss unbeschränkt, in den Obergeschossen max. 50 m. Innerhalb 20 m entlang der Brunngasse nur 8,1 m Gebäudehöhe / 12,1 m Gesamthöhe."
+  },
+  "K1": {
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 7.5,
+   "gesamthoehe": 12.5,
+   "ga_k": 3.5,
+   "artikel": "Ziff. 3.4.1",
+   "seite": 17,
+   "beleg": "anrechenbares Dachgeschoss max. 1; Vollgeschosse max. 2*; anrechenbares Untergeschoss max. 1**; Grenzabstand min. 3.5 m; Gebäudehöhe max. 7.5 m; Gesamthöhe max. 12.5 m; Gebäudelänge 30.0 m 22.0 m",
+   "hinweis": "Gebäudelänge je nach Kernzone 22 m oder 30 m (Ziff. 3.4.1), deshalb nicht erfasst. In den im Kernzonenplan Dorf bezeichneten Bereichen bis 3 Vollgeschosse, Gebäudehöhe 10,5 m, Gesamthöhe 15,5 m. Keine Baumassenziffer für Hauptgebäude; Bestandsbauten nach Ziff. 3.3 ausserhalb der Grundmasse. Untergeschoss nur bei natürlichem Anfall."
+  },
+  "K2": {
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 7.5,
+   "gesamthoehe": 12.5,
+   "ga_k": 3.5,
+   "artikel": "Ziff. 3.5.1",
+   "seite": 19,
+   "beleg": "Baumassenziffer Hauptgebäude Kernzone Allenberg 2.0 Hofen 2.0 Schellen 2.0 Auf Dorf 2.2; Vollgeschosse max. 2; Dachgeschoss max. 1; anrechenbares Untergeschoss max. 1; Grenzabstand 3.5 m; Gebäudehöhe max. 7.5 m; Gesamthöhe max. 12.5 m; Gebäudelänge 27.0 m 22.0 m",
+   "hinweis": "Baumassenziffer 2,0 (Allenberg, Hasenacker, Hofen, Schellen) bzw. 2,2 (Auf Dorf); Gebäudelänge 27 m bzw. 22 m (Hofen, Schellen): je nach Kernzone, deshalb nicht erfasst. Gewerblich genutzte Mehrvolumen: BMZ bis +0.4 (Ziff. 3.5.2)."
+  },
+  "Q": {
+   "ga_k": 5,
+   "ga_g": 7,
+   "artikel": "Ziff. 4.2",
+   "seite": 29,
+   "beleg": "Quartierplanerhaltungszone «Höfli»: kleiner Grundabstand min. 5.0 m; grosser Grundabstand min. 7.0 m; bestehende Bauvolumen um-, aus- oder wiederaufbaubar, Volumenverbesserung um höchstens 50 % (Stand 1947)",
+   "hinweis": "Bestehende Bauvolumen dürfen um-, aus- oder wiederaufgebaut werden; Vergrösserung höchstens 50 % des Volumens von 1947 (Ziff. 4.1). Keine Baumassenziffer."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "K1/K2: Gebäudelänge und (K2) Baumassenziffer je nach Kernzone unterschiedlich (22–30 m; BMZ 2.0/2.2); im ÖREB gleicher Code, deshalb nicht erfasst bzw. Kantonswert belassen.",
+  "K1/K2: Text nennt beim Grenzabstand «max.» (K2) bzw. «min.» (K1) 3,5 m; als Mindestabstand gelesen.",
+  "Mehrlängenzuschlag: BZO kennt keinen (Stichwortverzeichnis «--»); PBG-Regelung nicht erfasst.",
+  "Gewerbezone G, Industriezone I, Quartiererhaltung nur Abstände; keine Vollgeschosszahlen für Wohn-/Zentrumszonen (Geschosse frei)."
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "bfs": 95,
+ "name": "Regensberg",
+ "modus": "ergaenzen",
+ "docid": 6835,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=6835",
+ "stand": "Bau- und Zonenordnung Gemeinde Regensberg, Stand 26. Juli 1995 (Genehmigung RR-Beschluss; Inkrafttreten im Datensatz nicht angegeben); altes Recht; PDF ohne Textlayer, Seiten am Bild geprüft ; Rechtsstand: in Kraft laut ÖREB-Dokumentenverzeichnis (6835 inKraft) und WFS rechtskräftig (Genehmigung RR 26.7.1995; Zonen 2026 betreffen nur kantonale Freihalte-/Landwirtschaftszone, docid 17293), Abruf 19.12.2026",
+ "rechtsstand": "in_kraft",
+ "artikel": "Art. 4–5 (K I), Art. 11–13 (K II)",
+ "grosser_abstand": "gilt für die am meisten gegen Süden gerichtete Längsfassade (Art. 13)",
+ "areal": "",
+ "gewerbe_bonus": "",
+ "laufend": "",
+ "zonen": {
+  "K I": {
+   "artikel": "Art. 4–5",
+   "seite": [
+    2,
+    3
+   ],
+   "beleg_bild": "Seite 2–3 (gedruckt 1–2) am Bild gelesen: Art. 4/5 enthalten keine Ziffern, Geschosszahlen, Höhen oder Abstände (nur Einfügung in Baufluchten, Wohnanteil zwei Drittel der bewohnbaren Geschossflächen)",
+   "wohnanteil_min": 0.67,
+   "unsicher": true,
+   "hinweis": "Kernzone I (Oberburg): keine Grundmasse in der BZO. Neubauten in Lücken müssen sich an Baufluchten, Kubatur, Fassadengliederung und Dachgestaltung der historischen Bauweise halten; Um- und Ersatzbauten wie Altbau (Art. 4). Zwei Drittel der bewohnbaren Geschossfläche für Wohnen (Art. 5)."
+  },
+  "K II": {
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "ga_g": 9,
+   "ga_k": 3.5,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "artikel": "Art. 11–13",
+   "seite": 4,
+   "beleg_bild": "Seite 4 (gedruckt 3) am Bild gelesen: Art. 11 Grundmasse Vollgeschosse 2, Dachgeschosse 2, Anrechenbare Untergeschosse 1, Grosser Grenzabstand 9,00 m, Kleiner Grenzabstand 3,50 m; Art. 13: kleiner Grenzabstand erhöht sich für Fassaden von mehr als 12 m Länge um einen Drittel der Mehrlänge, höchstens bis auf das Mass des grossen Grenzabstandes",
+   "unsicher": true,
+   "hinweis": "Im landschaftlich empfindlichen Bereich nur ein Dachgeschoss, kein zusätzliches anrechenbares Untergeschoss und AZ 30 % (Art. 11). Der Mehrlängenzuschlag (1/3 ab 12 m Fassadenlänge) gilt für den kleinen Grenzabstand, höchstens bis zum grossen Abstand von 9 m (Art. 13). Keine Höhen-, Längen- oder Ausnützungsangaben für die übrige Zone; Dachform nur Satteldach ≥ 40° (Art. 16). Gebäude im Zonenplan schwarz: Profil beibehalten (Art. 10)."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "BZO von 1995, PDF nur als Scan; keine Gebäudelänge, keine Höhenmasse, keine Ziffer in K I/K II ausser AZ 30 % im landschaftlich empfindlichen Bereich der K II.",
+  "Datensatz-Inkraftsetzung leer; Reservezone laut Fussnote in K2 mit Gestaltungsplanpflicht umgezont (RRB 2235 vom 26.7.95)."
+ ]
+}

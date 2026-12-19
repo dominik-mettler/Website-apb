@@ -1,0 +1,98 @@
+{
+ "bfs": 1,
+ "name": "Aeugst am Albis",
+ "modus": "ergaenzen",
+ "docid": 10087,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=10087",
+ "stand": "Bau- und Zonenordnung Aeugst am Albis 2025, in Kraft gesetzt auf den 14.02.2026 (IVHB-Teilrevision, Genehmigung 5.12.2025, docid 16638, ist darin enthalten); Fassadenhöhe/Gesamthöhe.",
+ "artikel": "Art. 4.11, 10.1",
+ "grosser_abstand": "gilt wahlweise für die am meisten gegen Süden oder Westen gerichtete längere Fassade (Art. 14.1)",
+ "areal": "",
+ "gewerbe_bonus": "",
+ "laufend": "Teilrevision BZO MWA (Mehrwertausgleich), Festsetzung 9.6.2026 (docid 17571) – nicht übernommen.",
+ "zonen": {
+  "K2A": {
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "fh": 7.3,
+   "laenge": 25,
+   "ga_k": 3.5,
+   "ga_g": 3.5,
+   "mlz": [
+    0.3333,
+    20
+   ],
+   "artikel": "Art. 4.11",
+   "seite": 7,
+   "beleg": "Neubauten gelten folgende Grundmasse K2A K2B Vollgeschosse 2 2 Dachgeschosse 2 2 Fassadenhöhe 7.30 m Gebäudelänge 25 m Grosser Grundabstand 3.50 m Kleiner Grundabstand 3.50 m Mehrlängenzuschlag ab Grundlänge 20 m 1/3 der Mehrlänge",
+   "hinweis": "Ausnützungsziffer in K2A je nach Gebiet: Dorf 45 %, GP Oberdorf 30 %, Weiler 40 % (hier nicht angegeben). Mit Anbauten bis 30 m Gebäudelänge. Gebäudehöhe als Fassadenhöhe 7.30 m."
+  },
+  "K2B": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "fh": 7.3,
+   "laenge": 25,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.3333,
+    20
+   ],
+   "artikel": "Art. 4.11",
+   "seite": 7,
+   "beleg": "Fassadenhöhe 7.30 m 7.30 m Gebäudelänge 25 m 25 m Grosser Grundabstand 3.50 m 8.00 m Kleiner Grundabstand 3.50 m 4.00 m Mehrlängenzuschlag ab Grundlänge 20 m 20 m",
+   "hinweis": "Mit Anbauten bis 30 m Gebäudelänge. Gebäudehöhe als Fassadenhöhe 7.30 m."
+  },
+  "WA": {
+   "az": 0.4,
+   "vg": 2,
+   "ug": 1,
+   "gesamthoehe": 7.8,
+   "fh": 6.3,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 9,
+   "mlz": [
+    0.3333,
+    20
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 10.1",
+   "seite": 11,
+   "beleg": "Vollgeschosse 2 2 Gesamthöhe 7.80 m 10.30 m Fassadenhöhe 6.30 m 6.30 m Gebäudelänge 30 m 30 m mit Anbauten 35 m Grosser Grundabstand 9.00 m 9.00 m Kleiner Grundabstand 5.00 m 5.00 m Mehrlängenzuschlag ab Grundlänge 20 m 20 m Ausnützungsziffer 40 %",
+   "hinweis": "Kein Dachgeschoss vorgesehen. Gebäudelänge mit Anbauten bis 35 m. Grosser Grundabstand gegen Süden/Westen (Art. 14.1)."
+  },
+  "WB": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gesamthoehe": 10.3,
+   "fh": 6.3,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 9,
+   "mlz": [
+    0.3333,
+    20
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 10.1",
+   "seite": 11,
+   "beleg": "Vollgeschosse 2 2 Dachgeschosse 1 DG oder Anrechenbare Untergeschosse 1 UG Gesamthöhe 10.30 m Fassadenhöhe 6.30 m Gebäudelänge 30 m mit Anbauten 35 m Grosser Grundabstand 9.00 m Kleiner Grundabstand 5.00 m",
+   "hinweis": "Entweder ein Dachgeschoss oder ein anrechenbares Untergeschoss. Gebäudelänge mit Anbauten bis 35 m. Grosser Grundabstand gegen Süden/Westen (Art. 14.1)."
+  }
+ },
+ "abweichungen_kanton": [
+  "Kanton führt Gebäudehöhe 6.5 m und Firsthöhe (WA 1.5 / WB 4.0): altes Recht; BZO 2025 (IVHB) kennt Fassadenhöhe 6.30 m und Gesamthöhe 7.80/10.30 m.",
+  "K2A/K2B: Kanton Gebäudehöhe 7.5 m, BZO 2025 Fassadenhöhe 7.30 m.",
+  "WB: Kanton dg 1 und ug 1 – BZO: entweder DG oder UG."
+ ],
+ "unsicher": [
+  "Mehrlängenzuschlag bei WA/WB: «beim kleinen Grundabstand max. 5 m» – ob 5 m Höchstzuschlag für beide Abstände gilt, ist im Text nicht eindeutig; mlz_max 5 als Höchstzuschlag übernommen.",
+  "K2A: Ausnützungsziffer je nach Teilgebiet (45/30/40 %) – nicht pro Zone zuordenbar, daher weggelassen."
+ ]
+}

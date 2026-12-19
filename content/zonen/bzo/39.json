@@ -1,0 +1,108 @@
+{
+ "bfs": 39,
+ "name": "Thalheim an der Thur",
+ "modus": "ergaenzen",
+ "docid": 12144,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=12144",
+ "stand": "Bauordnung Thalheim an der Thur, Stand 2.7.2016 (in Kraft); Teilrevision 19.4.2016 (docid 4912) darin enthalten; altes Recht (Gebäudehöhe)",
+ "artikel": "Art. 6, 19",
+ "grosser_abstand": "kein grosser/kleiner Grundabstand im Text",
+ "areal": "Art. 26–27: Arealüberbauung in Wohnzonen ab 3000 m²; Ausnützungsziffer + max. 1/10",
+ "gewerbe_bonus": "",
+ "laufend": "Teilrevision Nutzungsplanung (docid 16724), Genehmigung 5.10.2026 – Inhalt/Inkraftsetzung nicht übernommen",
+ "ivhb": false,
+ "rechtsstand": "pruefen",
+ "zonen": {
+  "KA": {
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 8.1,
+   "laenge": 40,
+   "ga_k": 4,
+   "artikel": "Art. 6",
+   "seite": 5,
+   "beleg": "Grundmasse für Neubauten a) Vollgeschosse max. 2 b) Dachgeschosse max. 2 c) Untergeschosse max. 1 d) Gebäudehöhe max. 8.1 m e) Gebäudelänge max. 40 m f) Grenzabstand min. 4 m",
+   "hinweis": "Kein Mehrlängenzuschlag in den Kernzonen (Art. 31); Gestaltungsvorschriften Art. 5–18 beachten."
+  },
+  "KB": {
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 8.1,
+   "laenge": 40,
+   "ga_k": 4,
+   "artikel": "Art. 6",
+   "seite": 5,
+   "beleg": "Grundmasse für Neubauten a) Vollgeschosse max. 2 b) Dachgeschosse max. 2 c) Untergeschosse max. 1 d) Gebäudehöhe max. 8.1 m e) Gebäudelänge max. 40 m f) Grenzabstand min. 4 m",
+   "hinweis": "Kein Mehrlängenzuschlag in den Kernzonen (Art. 31); Gestaltungsvorschriften Art. 5–18 beachten."
+  },
+  "W1": {
+   "az": 0.22,
+   "vg": 1,
+   "dg": 1,
+   "ug": 1,
+   "laenge": 25,
+   "ga_k": 5,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "ga_max": 8,
+   "artikel": "Art. 19, 31",
+   "seite": [
+    9,
+    12
+   ],
+   "beleg": "Grundmasse Zone W1 W2 a) Ausnützungsziffer max. % 22 35 b) Vollgeschosse max. 1 2 c) anrechenbare Dachgeschosse max. 1 1 d) anrechenbare Untergeschosse max. 1 1 e) Gebäudelänge max. (Meter) 25 30 f) Grundabstand min. (Meter) 5 5 Mehrlängenzuschlag 1/4 1/4 Höchstmass max. (Meter) 8 8; Art. 31 Mehrlänge der Fassade über 16 m",
+   "hinweis": "Grenzabstand = Grundabstand 5 m + 1/4 der Fassadenmehrlänge über 16 m, max. 8 m (Art. 19, 31)."
+  },
+  "W2": {
+   "az": 0.35,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "laenge": 30,
+   "ga_k": 5,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "ga_max": 8,
+   "artikel": "Art. 19, 31",
+   "seite": [
+    9,
+    12
+   ],
+   "beleg": "Grundmasse Zone W1 W2 a) Ausnützungsziffer max. % 22 35 b) Vollgeschosse max. 1 2 c) anrechenbare Dachgeschosse max. 1 1 d) anrechenbare Untergeschosse max. 1 1 e) Gebäudelänge max. (Meter) 25 30 f) Grundabstand min. (Meter) 5 5 Mehrlängenzuschlag 1/4 1/4 Höchstmass max. (Meter) 8 8; Art. 31 Mehrlänge der Fassade über 16 m",
+   "hinweis": "Grenzabstand = Grundabstand 5 m + 1/4 der Fassadenmehrlänge über 16 m, max. 8 m (Art. 19, 31)."
+  },
+  "WG2": {
+   "az": 0.35,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "laenge": 30,
+   "ga_k": 5,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "ga_max": 8,
+   "artikel": "Art. 19, 31",
+   "seite": [
+    9,
+    12
+   ],
+   "beleg": "Grundmasse Zone W1 W2 a) Ausnützungsziffer max. % 22 35 b) Vollgeschosse max. 1 2 c) anrechenbare Dachgeschosse max. 1 1 d) anrechenbare Untergeschosse max. 1 1 e) Gebäudelänge max. (Meter) 25 30 f) Grundabstand min. (Meter) 5 5 Mehrlängenzuschlag 1/4 1/4 Höchstmass max. (Meter) 8 8; Art. 31 Mehrlänge der Fassade über 16 m",
+   "hinweis": "Wohnzone mit Gewerbeerleichterung (Art. 20; Lage laut Zonenplan): Masse wie W2; zusätzlich mässig störende Betriebe zulässig. Grenzabstand = Grundabstand 5 m + 1/4 der Fassadenmehrlänge über 16 m, max. 8 m.",
+   "gewerbe": true,
+   "unsicher": true
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Rechtsstand prüfen: Teilrevision Nutzungsplanung vom 5.10.2026 genehmigt (docid 16724), Wirkung auf Grundmasse nicht geprüft",
+  "WG2: BZO kennt keine Zone WG2; Gewerbeerleichterung gemäss Art. 20 'wo der Zonenplan vorsieht' – Masse von W2 übernommen"
+ ]
+}

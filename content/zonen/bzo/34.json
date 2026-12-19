@@ -1,0 +1,115 @@
+{
+ "bfs": 34,
+ "name": "Laufen-Uhwiesen",
+ "modus": "ergaenzen",
+ "docid": 11132,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=11132",
+ "stand": "Bau- und Zonenordnung Laufen-Uhwiesen vom 22.10.2024, Stand 10.03.2025 (in Kraft, inkl. Teilrevision docid 16753); neues Recht (Fassadenhöhe)",
+ "rechtsstand": "in_kraft",
+ "ivhb": true,
+ "artikel": "Art. 13",
+ "grosser_abstand": "kein grosser/kleiner Grundabstand: einziger Grundabstand (Art. 13)",
+ "areal": "Art. 19: Arealüberbauung in allen Wohnzonen ab 3000 m² anrechenbarer Grundstücksfläche; Ausnützungsziffer + max. 1/5; Gebäudelänge frei",
+ "gewerbe_bonus": "",
+ "laufend": "",
+ "zonen": {
+  "K": {
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "fh": 7.5,
+   "ga_k": 3.5,
+   "artikel": "Art. 6",
+   "seite": 6,
+   "beleg": "Grundabstand min. m 3.5; Vollgeschosse max. 2; Anrechenbare Dachgeschosse max. 2; Anrechenbare Untergeschosse max. 1; Fassadenhöhe max. m 7.5; Giebelseitig erhöht sich das zulässige Mass der Fassadenhöhe um die sich aus der Dachneigung von 45° ergebende Höhe, höchstens aber um 7 m",
+   "hinweis": "Neues Recht (Fassadenhöhe). Giebelseitig erhöht sich die Fassadenhöhe um die Höhe aus 45° Dachneigung, höchstens um 7 m (also bis 14.5 m). Anrechenbares Untergeschoss nur an Hanglagen (>10 % Gefälle) im Ortsteil Uhwiesen, wenn natürlich anfallend. Bauen bis auf die Strassengrenze möglich, wenn dies dem Ortsbild dient. Keine Gebäudelänge und kein Mehrlängenzuschlag im BZO-Text; geringere Fassadenhöhe kann angeordnet werden."
+  },
+  "W1/20": {
+   "az": 0.2,
+   "vg": 1,
+   "dg": 1,
+   "attika": 1,
+   "fh": 4.8,
+   "fh_giebel": 9.8,
+   "fh_flach": 8.1,
+   "laenge": 20,
+   "ga_k": 4.0,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "gfz_gruen": 0.4,
+   "artikel": "Art. 13, Art. 14",
+   "seite": 11,
+   "ug": 1,
+   "beleg": "Art. 13 W1/20: Ausnützungsziffer 20; Grundabstand 4.0; Vollgeschosse 1; Dachgeschosse 1; Attikageschosse 1; Anrechenbare Untergeschosse 1; Gebäudelänge 20; Fassadenhöhe traufseitig 4.8; giebelseitig 9.8; fassadenbündige Seiten bei Attikageschossen 8.1; Grünflächenziffer 40; Art. 14: Fassaden, deren Länge 20 m überschreitet, ein Viertel der Mehrlänge",
+   "hinweis": "Neues Recht (Fassadenhöhe). Es gilt ein einziger Grundabstand (kein grosser/kleiner). Mehrlängenzuschlag: Fassaden über 20 m, Grundabstand + 1/4 der Mehrlänge (kein Höchstmass). Bei Flachdach mit Brüstung/Geländer, die nicht nach § 278 Abs. 2 PBG zurückversetzt ist, +1.00 m traufseitig. Fassadenhöhe fassadenbündige Seiten bei Attikageschossen: 8.1 m."
+  },
+  "W2/30": {
+   "az": 0.3,
+   "vg": 2,
+   "dg": 1,
+   "attika": 1,
+   "fh": 7.5,
+   "fh_giebel": 12.5,
+   "fh_flach": 10.8,
+   "laenge": 30,
+   "ga_k": 5.0,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "gfz_gruen": 0.4,
+   "artikel": "Art. 13, Art. 14",
+   "seite": 11,
+   "beleg": "Art. 13 W2/30: Ausnützungsziffer 30; Grundabstand 5.0; Vollgeschosse 2; Dachgeschosse 1; Attikageschosse 1; Gebäudelänge 30; Fassadenhöhe traufseitig 7.5; giebelseitig 12.5; fassadenbündige Seiten bei Attikageschossen 10.8; Grünflächenziffer 40; Art. 14: Fassaden, deren Länge 20 m überschreitet, ein Viertel der Mehrlänge",
+   "hinweis": "Neues Recht (Fassadenhöhe). Es gilt ein einziger Grundabstand (kein grosser/kleiner). Mehrlängenzuschlag: Fassaden über 20 m, Grundabstand + 1/4 der Mehrlänge (kein Höchstmass). Bei Flachdach mit Brüstung/Geländer, die nicht nach § 278 Abs. 2 PBG zurückversetzt ist, +1.00 m traufseitig. Fassadenhöhe fassadenbündige Seiten bei Attikageschossen: 10.8 m."
+  },
+  "W2/40": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 2,
+   "attika": 1,
+   "fh": 7.5,
+   "fh_giebel": 14.5,
+   "fh_flach": 10.8,
+   "laenge": 40,
+   "ga_k": 5.0,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "gfz_gruen": 0.4,
+   "artikel": "Art. 13, Art. 14",
+   "seite": 11,
+   "beleg": "Art. 13 W2/40: Ausnützungsziffer 40; Grundabstand 5.0; Vollgeschosse 2; Dachgeschosse 2; Attikageschosse 1; Gebäudelänge 40; Fassadenhöhe traufseitig 7.5; giebelseitig 14.5; fassadenbündige Seiten bei Attikageschossen 10.8; Grünflächenziffer 40; Art. 14: Fassaden, deren Länge 20 m überschreitet, ein Viertel der Mehrlänge",
+   "hinweis": "Neues Recht (Fassadenhöhe). Es gilt ein einziger Grundabstand (kein grosser/kleiner). Mehrlängenzuschlag: Fassaden über 20 m, Grundabstand + 1/4 der Mehrlänge (kein Höchstmass). Bei Flachdach mit Brüstung/Geländer, die nicht nach § 278 Abs. 2 PBG zurückversetzt ist, +1.00 m traufseitig. Fassadenhöhe fassadenbündige Seiten bei Attikageschossen: 10.8 m. Zweites Dachgeschoss nur ausbaubar, soweit die Belichtung über die Giebelfassade möglich ist (Art. 15 Abs. 2)."
+  },
+  "WG2/40": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 2,
+   "attika": 1,
+   "fh": 7.5,
+   "fh_giebel": 14.5,
+   "fh_flach": 10.8,
+   "laenge": 40,
+   "ga_k": 5.0,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "gfz_gruen": 0.4,
+   "artikel": "Art. 13, Art. 14",
+   "seite": 11,
+   "beleg": "Art. 13 WG2/40: Ausnützungsziffer 40; Grundabstand 5.0; Vollgeschosse 2; Dachgeschosse 2; Attikageschosse 1; Gebäudelänge 40; Fassadenhöhe traufseitig 7.5; giebelseitig 14.5; fassadenbündige Seiten bei Attikageschossen 10.8; Grünflächenziffer 40; Art. 14: Fassaden, deren Länge 20 m überschreitet, ein Viertel der Mehrlänge",
+   "hinweis": "Neues Recht (Fassadenhöhe). Es gilt ein einziger Grundabstand (kein grosser/kleiner). Mehrlängenzuschlag: Fassaden über 20 m, Grundabstand + 1/4 der Mehrlänge (kein Höchstmass). Bei Flachdach mit Brüstung/Geländer, die nicht nach § 278 Abs. 2 PBG zurückversetzt ist, +1.00 m traufseitig. Fassadenhöhe fassadenbündige Seiten bei Attikageschossen: 10.8 m. Zweites Dachgeschoss nur ausbaubar, soweit die Belichtung über die Giebelfassade möglich ist (Art. 15 Abs. 2).",
+   "gewerbe": true
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Kernzone: keine Gebäudelänge, keine Grundabstände ausser 3.5 m und kein Mehrlängenzuschlag im BZO-Text.",
+  "Gestaltungsplanpflicht in im Zonenplan bezeichneten Gebieten (Art. 20, z. B. Hofacker) – dort gelten Gestaltungsplan-Regeln, nicht flächendeckend erfasst."
+ ]
+}

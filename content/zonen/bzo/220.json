@@ -1,0 +1,22 @@
+{
+ "bfs": 220,
+ "name": "Hagenbuch",
+ "modus": "ergaenzen",
+ "docid": 12840,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=12840",
+ "stand": "Bau- und Zonenordnung Hagenbuch (Stand 16.09.2026, in Kraft seit 30.4.2026, Gesamtrevision Nutzungsplanung); Fassadenhöhe (neues Recht). Kein Mehrlängenzuschlag in der BZO.",
+ "artikel": "Art. 4, 18, 22",
+ "grosser_abstand": "gilt für die am stärksten gegen Süden gerichtete Längsseite (Art. 19)",
+ "areal": "",
+ "gewerbe_bonus": "",
+ "laufend": "",
+ "zonen": {
+  "K l": {"vg": 2, "dg": 2, "fh": 7.5, "laenge": 30, "ga_k": 3.5, "ga_g": 3.5, "artikel": "Art. 4", "seite": 4, "beleg": "Vollgeschosse max. 2; Dachgeschosse bei erreichter Vollgeschosszahl max. 2; Fassadenhöhe (traufseitig) max. 7.5 m; Gebäudelänge max. 30 m; Gebäudebreite max. 14 m; Allseitiger Grenzabstand min. 3.5 m", "hinweis": "Gilt für Neubauten; Um- und Ersatzbauten nur mit Beibehaltung von Gebäudeprofil und Erscheinungsbild (Art. 3). Gebäudebreite max. 14 m."},
+  "K ll": {"vg": 2, "dg": 2, "fh": 7.5, "laenge": 30, "ga_k": 3.5, "ga_g": 3.5, "artikel": "Art. 4, 16", "seite": [4, 7], "beleg": "Vollgeschosse max. 2; Dachgeschosse bei erreichter Vollgeschosszahl max. 2; Fassadenhöhe (traufseitig) max. 7.5 m; Gebäudelänge max. 30 m; Allseitiger Grenzabstand min. 3.5 m", "hinweis": "Kernzone II: Neu- und Erweiterungsbauten nur für landwirtschaftliche Wohn- und Ökonomiegebäude sowie Nebenräume (Art. 16); max. 2 Geschosse für Wohnen/Gewerbe (Art. 17)."},
+  "W1/20": {"az": 0.2, "vg": 1, "dg": 1, "ug": 1, "fh": 4.8, "laenge": 25, "ga_k": 5, "ga_g": 10, "artikel": "Art. 18", "seite": 8, "beleg": "Ausnützungsziffer max. 20 % 35 %; Vollgeschosse max. 1 2; Dachgeschosse bei erreichter Vollgeschosszahl max. 1 1; Untergeschosse bei erreichter Vollgeschosszahl max. 1 -; Fassadenhöhe max. 4.8 m 8.1 m; Gebäudelänge max. 25.0 m 40.0 m; kleiner Grundabstand min. 5.0 m 5.0 m; grosser Grundabstand min. 10.0 m 10.0 m", "hinweis": "Grosser Grundabstand gegen Süden (Art. 19)."},
+  "W2/35": {"az": 0.35, "vg": 2, "dg": 1, "fh": 8.1, "laenge": 40, "ga_k": 5, "ga_g": 10, "artikel": "Art. 18", "seite": 8, "beleg": "Ausnützungsziffer max. 20 % 35 %; Vollgeschosse max. 1 2; Dachgeschosse bei erreichter Vollgeschosszahl max. 1 1; Fassadenhöhe max. 4.8 m 8.1 m; Gebäudelänge max. 25.0 m 40.0 m; kleiner Grundabstand min. 5.0 m 5.0 m; grosser Grundabstand min. 10.0 m 10.0 m", "hinweis": "Grosser Grundabstand gegen Süden (Art. 19)."},
+  "WG2.5": {"bmz": 2.5, "vg": 2, "fh": 7.5, "gesamthoehe": 12.5, "laenge": 30, "ga_k": 4, "ga_g": 4, "gewerbe": true, "unsicher": true, "artikel": "Art. 22", "seite": 10, "beleg": "Baumassenziffer max. 2.5; Vollgeschosse max. 2; Fassadenhöhe max. 7.5 m; Gesamthöhe max. 12.5 m; Gebäudelänge max. 30.0 m; Grundabstand min. 4.0 m (kleiner und grosser)", "hinweis": "In dieser Zone gilt eine Gestaltungsplanpflicht (Lärmschutz). Wohnnutzung nur in einem Geschoss, nicht im Erdgeschoss (Art. 24)."}
+ },
+ "abweichungen_kanton": [],
+ "unsicher": ["WG2.5: Gestaltungsplanpflicht, Werte gelten nur bedingt."]
+}

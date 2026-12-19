@@ -1,0 +1,230 @@
+{
+ "bfs": 291,
+ "name": "Andelfingen",
+ "modus": "ergaenzen",
+ "docid": 8931,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=8931",
+ "stand": "Fusionsgemeinde (2023): drei Bauordnungen gelten weiter, je für ihr früheres Gemeindegebiet: Andelfingen (BZO Stand 21.9.2013, docid 8931, altes Recht/Gebäudehöhe), Adlikon (Teilrevision genehmigt 11.12.2018, docid 8948, neues Recht/Fassadenhöhe), Humlikon (BZO 2009, docid 9305, altes Recht). Teilrevision Mehrwertausgleich (in Kraft 31.3.2025, docid 16710) ändert die Grundmasse nicht.",
+ "rechtsstand": "in_kraft",
+ "artikel": "Art. 22 (Andelfingen), Art. 16 (Adlikon), Ziff. 3.1 (Humlikon)",
+ "grosser_abstand": "Andelfingen: vor der Hauptwohnseite, in der Regel längere, am meisten nach Süden gerichtete Gebäudeseite (Art. 36); Adlikon: vor der Hauptwohnseite (Art. 21); Humlikon: längere, am meisten gegen Süden gerichtete Gebäudeseite (Ziff. 7.1.1)",
+ "areal": "Andelfingen Art. 30–33: Arealüberbauung in W2A, W2B, W3, WG3; min. 2500 m² Bauzonenfläche; BMZ in W2A/W2B bis +20 %; Gebäudelängenbeschränkung gilt nicht; MINERGIE-Standard",
+ "gewerbe_bonus": "Andelfingen Art. 25: WG2 BMZ 2.2, WG3 BMZ 2.7 bei Gewerbeanteil von mind. 1/3 der Geschossflächen",
+ "laufend": "Gesamtrevision Nutzungsplanung (docid 17167), Festsetzung 27.5.2026 – noch nicht in Kraft, nicht übernommen; kant. Nutzungszonen/Waldgrenzen (docid 16944) – nicht übernommen.",
+ "zonen": {
+  "KA": {
+   "vg": 2,
+   "dg": 2,
+   "gh": 8.1,
+   "ga_k": 3.5,
+   "artikel": "Art. 7",
+   "seite": 9,
+   "ivhb": false,
+   "beleg": "Grundmasse für Neubauten: Vollgeschosse max. 2; Dachgeschosse bei erreichter Vollgeschosszahl max. 2; Gebäudehöhe max. 8.10 m; Grundabstand min. 3.50 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Kein Mehrlängenzuschlag und keine Gebäudelängenzahl im BZO (nur «ortsübliches Mass»). Gestaltungsvorschriften Kernzonenplan beachten."
+  },
+  "KB": {
+   "vg": 2,
+   "dg": 2,
+   "gh": 8.1,
+   "ga_k": 3.5,
+   "artikel": "Art. 7",
+   "seite": 9,
+   "ivhb": false,
+   "beleg": "Grundmasse für Neubauten: Vollgeschosse max. 2; Dachgeschosse bei erreichter Vollgeschosszahl max. 2; Gebäudehöhe max. 8.10 m; Grundabstand min. 3.50 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Kein Mehrlängenzuschlag und keine Gebäudelängenzahl im BZO (nur «ortsübliches Mass»). Gestaltungsvorschriften Kernzonenplan beachten."
+  },
+  "W2A": {
+   "bmz": 1.4,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 7.5,
+   "firsthoehe": 5.0,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 7,
+   "artikel": "Art. 22",
+   "seite": [
+    14,
+    15
+   ],
+   "ivhb": false,
+   "beleg": "Grundmasse W2A: Baumassenziffer 1,4; Vollgeschosse 2; Dachgeschosse 1; Untergeschosse 1; Gebäudelänge 30 m; Grundabstände kleiner 4 m, grosser 7 m; Gebäudehöhe 7.5 m; Firsthöhe 5.0 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Kein Mehrlängenzuschlag im BZO. Besondere Gebäude zählen nicht zur Gebäudelänge (Art. 39)."
+  },
+  "W2B": {
+   "bmz": 1.8,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 8.1,
+   "firsthoehe": 7.0,
+   "laenge": 35,
+   "ga_k": 5,
+   "ga_g": 8,
+   "artikel": "Art. 22",
+   "seite": [
+    14,
+    15
+   ],
+   "ivhb": false,
+   "beleg": "Grundmasse W2B/WG2: Baumassenziffer 1,8; Vollgeschosse 2; Dachgeschosse 2; Untergeschosse 1; Gebäudelänge 35 m; Grundabstände 5 m / 8 m; Gebäudehöhe 8.1 m; Firsthöhe 7.0 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Kein Mehrlängenzuschlag im BZO."
+  },
+  "WG2": {
+   "bmz": 1.8,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 8.1,
+   "firsthoehe": 7.0,
+   "laenge": 35,
+   "ga_k": 5,
+   "ga_g": 8,
+   "artikel": "Art. 22, 25",
+   "seite": [
+    14,
+    15
+   ],
+   "ivhb": false,
+   "beleg": "Grundmasse W2B/WG2: Baumassenziffer 1,8; Vollgeschosse 2; Dachgeschosse 2; Untergeschosse 1; Gebäudelänge 35 m; Grundabstände 5 m / 8 m; Gebäudehöhe 8.1 m; Firsthöhe 7.0 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Grundmasse wie W2B (BMZ 1.8); bei Gewerbeanteil von mind. 1/3 der Geschossflächen BMZ max. 2.2 (Art. 25). Kein Mehrlängenzuschlag im BZO.",
+   "gewerbe": true
+  },
+  "W3": {
+   "bmz": 2.5,
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "gh": 11.4,
+   "laenge": 45,
+   "ga_k": 5,
+   "ga_g": 10,
+   "artikel": "Art. 22",
+   "seite": [
+    14,
+    15
+   ],
+   "ivhb": false,
+   "beleg": "Grundmasse W3/WG3: Baumassenziffer 2,5; Vollgeschosse 3; Dachgeschosse 2; Untergeschosse 1; Gebäudelänge 45 m; Grundabstände 5 m / 10 m; Gebäudehöhe 11.4 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Keine Firsthöhe festgelegt. Kein Mehrlängenzuschlag im BZO."
+  },
+  "WG3": {
+   "bmz": 2.5,
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "gh": 11.4,
+   "laenge": 45,
+   "ga_k": 5,
+   "ga_g": 10,
+   "artikel": "Art. 22, 25",
+   "seite": [
+    14,
+    15
+   ],
+   "ivhb": false,
+   "beleg": "Grundmasse W3/WG3: Baumassenziffer 2,5; Vollgeschosse 3; Dachgeschosse 2; Untergeschosse 1; Gebäudelänge 45 m; Grundabstände 5 m / 10 m; Gebäudehöhe 11.4 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Grundmasse wie W3 (BMZ 2.5); bei Gewerbeanteil von mind. 1/3 der Geschossflächen BMZ max. 2.7 (Art. 25). Kein Mehrlängenzuschlag im BZO.",
+   "gewerbe": true
+  },
+  "W1": {
+   "bmz": 1.2,
+   "gfz_gruen": 0.6,
+   "vg": 1,
+   "dg": 1,
+   "ug": 1,
+   "fh": 4.8,
+   "gesamthoehe": 10,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 6,
+   "docid": 8948,
+   "artikel": "Art. 16, 22 (Adlikon)",
+   "seite": [
+    10,
+    12
+   ],
+   "beleg_bild": true,
+   "ivhb": true,
+   "beleg": "Art. 16 Grundmasse W1: Baumassenziffer 1.2; Grünflächenziffer 60 %; Vollgeschosse 1; Dachgeschosse 1; UG 1; Gesamthöhe 10; Fassadenhöhe 4.8; Gebäudelänge 25; Grundabstände 5 / 8. Art. 22: Fassadenfluchten > 16 m: 1/4 der Mehrlänge, höchstens 6 m",
+   "hinweis": "Gebiet Adlikon (neues Recht: Fassaden-/Gesamthöhe). Bei Hangneigung > 15 % talseitige Fassadenhöhe max. 5.4 m. Unterschreitet ein Gebäude den kantonalen Gebäudeabstand von 7.0 m, zählt die Summe der Fassadenlängen für den Mehrlängenzuschlag (Art. 22 Abs. 2)."
+  },
+  "W2": {
+   "bmz": 1.8,
+   "gfz_gruen": 0.5,
+   "vg": 2,
+   "dg": 2,
+   "fh": 7.5,
+   "gesamthoehe": 14.5,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 6,
+   "docid": 8948,
+   "artikel": "Art. 16, 22 (Adlikon)",
+   "seite": [
+    10,
+    12
+   ],
+   "beleg_bild": true,
+   "ivhb": true,
+   "beleg": "Art. 16 Grundmasse W2: Baumassenziffer 1.8; Grünflächenziffer 50 %; Vollgeschosse 2; Dachgeschosse 2; Gesamthöhe 14.5; Fassadenhöhe 7.5; Gebäudelänge 25; Grundabstände 5 / 8. Art. 22: > 16 m: 1/4 der Mehrlänge, höchstens 6 m",
+   "hinweis": "Gebiet Adlikon (neues Recht). 2. Dachgeschoss nur soweit Belichtung nach BZO Art. 19 möglich. Bei Hangneigung > 15 % talseitige Fassadenhöhe max. 8.1 m."
+  },
+  "W1/20": {
+   "az": 0.2,
+   "vg": 1,
+   "dg": 1,
+   "ug": 1,
+   "gh": 5.5,
+   "laenge": 20,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 4,
+   "docid": 9305,
+   "artikel": "Ziff. 3.1 (Humlikon)",
+   "seite": 7,
+   "beleg_bild": true,
+   "ivhb": false,
+   "beleg": "Wohnzone W1/20: Ausnützung 20 %; Vollgeschosse 1; Dachgeschosse 1; Untergeschosse 1; Gebäudelänge 20 m; kleiner Grenzabstand 4 m; grosser 8 m; Mehrlängenzuschlag 1/4 der Mehrlänge über 16 m, max. 4 m; Gebäudehöhe 5.50 m",
+   "hinweis": "Gebiet Humlikon (altes Recht, Gebäudehöhe). Gebäudebreite max. 16 m."
+  },
+  "K": {
+   "vg": 2,
+   "dg": 2,
+   "ga_k": 3.5,
+   "docid": 8948,
+   "artikel": "Art. 6 (Adlikon); Ziff. 2.3.1 (Humlikon)",
+   "seite": 7,
+   "beleg_bild": true,
+   "unsicher": true,
+   "beleg": "Adlikon Art. 6 Kernzone: Vollgeschosse max. 2; Dachgeschosse 2; kleiner Grundabstand min. 3.5 m. Humlikon Ziff. 2.3.1: Vollgeschosse 2; Dachgeschoss 2; kleiner Grenzabstand 3.50 m",
+   "hinweis": "Code K gilt in zwei früheren Gemeinden mit verschiedenen Massen; nur gemeinsame Werte eingetragen. Adlikon (neues Recht): Fassadenhöhe 7.5 m, Gesamthöhe 14.5 m, Gebäudelänge 25 m (landw. Bauten 50 m), grosser Grundabstand 7.0 m, 1 anrechenbares UG. Humlikon (altes Recht): Überbauungsziffer 30 %, Gebäudehöhe 7.5 m, Gebäudelänge 30 m, Gebäudebreite 16 m, grosser Grenzabstand 6.0 m, Mehrlängenzuschlag 1/4 über 16 m, max. 3.5 m. Bei Bauvorhaben das Gebiet prüfen."
+  }
+ },
+ "abweichungen_kanton": [
+  "WG2: BZO-Grundwert BMZ 1.8, Kanton 2.2 (= Gewerbebonus bei ≥ 1/3 Gewerbeanteil, Art. 25); WG3: BZO 2.5, Kanton 2.7 (ebenso)",
+  "K: Kantonsdatensatz hat zwei Varianten (Adlikon: Fassadenhöhe/Gesamthöhe; Humlikon: AZ 0.3, Gebäudehöhe 7.5) – im BZO-Eintrag nur gemeinsame Werte",
+  "W1/20: Kanton nur Gebäudehöhe 5.5 / AZ 0.2 – BZO bestätigt"
+ ],
+ "unsicher": [
+  "Fusionsgemeinde: Welches Recht gilt, hängt vom früheren Gemeindegebiet ab (Andelfingen, Adlikon, Humlikon); im ÖREB prüfen.",
+  "Zone W 2/30 (Humlikon, Gebäudehöhe 7 m) kommt im Kantonsdatensatz nicht vor – nicht erfasst.",
+  "Andelfingen-BZO nennt keine Mehrlängenzuschläge und keine Kantonsmasse für Kernzonen-Länge."
+ ]
+}

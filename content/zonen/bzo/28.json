@@ -1,0 +1,100 @@
+{
+ "bfs": 28,
+ "name": "Flaach",
+ "modus": "ergaenzen",
+ "docid": 12814,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=12814",
+ "stand": "Bau- und Zonenordnung Flaach, Genehmigung Baudirektion 22.11.2017 (in Kraft); altes Recht (Gebäudehöhe, Überbauungsziffer), keine IVHB",
+ "artikel": "Art. 27",
+ "ivhb": false,
+ "rechtsstand": "in_kraft",
+ "grosser_abstand": "gilt vor der Hauptwohnseite, in der Regel vor der am meisten nach Süden gerichteten längeren Gebäudeseite (Art. 39)",
+ "areal": "",
+ "gewerbe_bonus": "Art. 29 Abs. 2: WG2, Gebäude mit Gewerbeanteil von mind. 1/3 der Geschossflächen: Überbauungsziffer max. 30 %. Kein Mehrlängenzuschlag für dauernd gewerblich genutzte Erdgeschosse in WG2 (Art. 40 Abs. 1)",
+ "laufend": "",
+ "zonen": {
+  "K": {
+   "vg": 2,
+   "dg": 1,
+   "gh": 7.5,
+   "laenge": 40,
+   "ga_k": 4,
+   "artikel": "Art. 6",
+   "seite": 6,
+   "beleg": "Vollgeschosse max. 2 Anrechenbare Dachgeschosse 1 Gebäudelänge max. 40 m Gebäudehöhe max. 7.5 m Grundabstand allseitig min. 4.0 m",
+   "hinweis": "Ein zweites anrechenbares Dachgeschoss ist zulässig, soweit die Belichtung ab der Giebelseite bzw. nach Art. 10 Abs. 5 erfolgen kann. Grundabstand allseitig 4.0 m; Mehrlängenzuschlag gilt nach Art. 40 nur in Wohnzonen."
+  },
+  "W1": {
+   "uez": 0.23,
+   "ug": 1,
+   "gh": 4.8,
+   "firsthoehe": 6,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 6,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 6,
+   "artikel": "Art. 27, 39, 40",
+   "seite": [
+    11,
+    15
+   ],
+   "beleg": "Überbauungsziffer max. in % 23 Anrechenbare Untergeschosse max. 1 Gebäudelänge max. in m 30 Gebäudehöhe max. in m 4.80 Firsthöhe max. in m 6.00 kleiner Grundabstand min. in m 4 grosser Grundabstand min. in m 6",
+   "hinweis": "Gebäudehöhe (altes Recht). Bei durchschnittlicher Hangneigung ab 10 % talseitig 5.50 m. Mehrlängenzuschlag: 1/4 der Mehrlänge ab 16 m Fassadenlänge, max. 6 m, auf beide Grundabstände (Art. 40).",
+   "beleg_bild": "Seitenbild S. 11 geprüft: Gebäudehöhe 4.80 / 7.50 / 7.50 mit Fussnote 2 (Textlayer liefert 4.802/7.502)"
+  },
+  "W2": {
+   "uez": 0.25,
+   "ug": 1,
+   "gh": 7.5,
+   "firsthoehe": 6,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 6,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 6,
+   "artikel": "Art. 27, 39, 40",
+   "seite": [
+    11,
+    15
+   ],
+   "beleg": "Überbauungsziffer max. in % 23 25 28 Anrechenbare Untergeschosse max. 1 1 1 Gebäudelänge max. in m 30 30 40 Gebäudehöhe max. in m 7.50 Firsthöhe max. in m 6.00 kleiner Grundabstand min. in m 4 4 4 grosser Grundabstand min. in m 6 6 6",
+   "hinweis": "Gebäudehöhe (altes Recht). Bei durchschnittlicher Hangneigung ab 10 % talseitig 8.1 m. Mehrlängenzuschlag: 1/4 der Mehrlänge ab 16 m Fassadenlänge, max. 6 m, auf beide Grundabstände (Art. 40).",
+   "beleg_bild": "Seitenbild S. 11 geprüft: Gebäudehöhe 4.80 / 7.50 / 7.50 mit Fussnote 2 (Textlayer liefert 4.802/7.502)"
+  },
+  "WG2": {
+   "uez": 0.28,
+   "ug": 1,
+   "gh": 7.5,
+   "firsthoehe": 6,
+   "laenge": 40,
+   "ga_k": 4,
+   "ga_g": 6,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 6,
+   "gewerbe": true,
+   "artikel": "Art. 27, 29, 39, 40",
+   "seite": [
+    11,
+    15
+   ],
+   "beleg": "Überbauungsziffer max. in % 23 25 28 Gebäudelänge max. in m 30 30 40 Gebäudehöhe max. in m 7.50 Firsthöhe max. in m 6.00 kleiner Grundabstand min. in m 4 4 4 grosser Grundabstand min. in m 6 6 6",
+   "hinweis": "Gebäudehöhe (altes Recht). Mit Gewerbeanteil ab 1/3 der Geschossfläche Überbauungsziffer 30 % (Art. 29). Bei Hangneigung ab 10 % talseitig 8.1 m. Mehrlängenzuschlag 1/4 ab 16 m, max. 6 m; nicht für dauernd gewerblich genutzte Erdgeschosse.",
+   "beleg_bild": "Seitenbild S. 11 geprüft: Gebäudehöhe 4.80 / 7.50 / 7.50 mit Fussnote 2 (Textlayer liefert 4.802/7.502)"
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Fussnote 1 zu «anrechenbare Untergeschosse»: Bedingung in Art. 31 (Abgrabungen max. 1.50 m, höchstens die Hälfte des Gebäudeumfangs); Wert 1 übernommen.",
+  "Gestaltungsplanpflichtgebiete (Art. 37): Werte dort nur mit Gestaltungsplan. Revision docid 8236 (22.11.2017) ist die Genehmigung der vorliegenden BZO."
+ ]
+}

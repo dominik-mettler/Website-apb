@@ -1,0 +1,57 @@
+{
+ "bfs": 24,
+ "name": "Buch am Irchel (ZH)",
+ "modus": "ergaenzen",
+ "docid": 12134,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=12134",
+ "stand": "Bau- und Zonenordnung Buch am Irchel, festgesetzt 18.6.2024, genehmigt 3.12.2024, Rechtskraft publiziert 28.2.2025 (in Kraft); neues Recht (Fassadenhöhe)",
+ "artikel": "Ziff. 2.3.1 / 3.1",
+ "grosser_abstand": "",
+ "areal": "",
+ "gewerbe_bonus": "",
+ "laufend": "Kant. Nutzungszonen / Statische Waldgrenzen (docid 17804, öffentliche Auflage 22.5.–21.7.2026) – betrifft kantonale Zonen/Wald, nicht übernommen",
+ "rechtsstand": "in_kraft",
+ "ivhb": true,
+ "zonen": {
+  "KI": {
+   "vg": 2,
+   "dg": 1,
+   "fh": 7.5,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "artikel": "Ziff. 2.3.1",
+   "seite": 5,
+   "beleg": "Zone KI KII/40 ... Vollgeschosse max. 2 ... Dachgeschosse max. 1 ... Fassadenhöhe max. 7.5 m ... Gebäudelänge max. 30.0 m ... Gebäudebreite max. 15.0 m ... Grundabstand min. 3.5 m",
+   "hinweis": "Keine Ausnützungsziffer. Gebäudebreite max. 15 m. Kernzonenplan (rot bezeichnete Bauten, Fassadenlinien) und Gestaltungsvorschriften Ziff. 2.2–2.10 beachten. Satteldach 30–45° vorgeschrieben."
+  },
+  "KII/40": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 1,
+   "fh": 7.5,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "artikel": "Ziff. 2.3.1",
+   "seite": 5,
+   "beleg": "Zone KI KII/40 ... Ausnützungsziffer max. - 40 % ... Vollgeschosse max. 2 ... Dachgeschosse max. 1 ... Fassadenhöhe max. 7.5 m ... Gebäudelänge max. 30.0 m ... Grundabstand min. 3.5 m",
+   "hinweis": "Gebäudebreite max. 15 m. Gestaltungsvorschriften Kernzonen Ziff. 2.2–2.10 beachten."
+  },
+  "W2/40": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 2,
+   "fh": 7.5,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "artikel": "Ziff. 3.1",
+   "seite": 10,
+   "beleg": "Wohnzone 2 Grundmasse: Ausnützungsziffer max. 40 % ... Vollgeschosse max. 2 ... Dachgeschosse max. 2* ... Fassadenhöhe max. 7.5 m ... Gebäudelänge max. 30.0 m ... Grundabstand min. 3.5 m",
+   "hinweis": "Zweites Dachgeschoss nur als Galeriegeschoss zu Wohnungen im ersten Dachgeschoss. Nur Satteldächer auf Hauptbauten."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Kein Mehrlängenzuschlag und kein grosser Grundabstand in der BZO; Grundabstand 3.5 m min. (kein Verweis auf § 270 PBG)",
+  "Bei KI/KII/40: Dachgeschosse 1 (W2/40: 2, zweites nur Galerie)"
+ ]
+}

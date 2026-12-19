@@ -1,0 +1,113 @@
+{
+ "bfs": 100,
+ "name": "Stadel (ZH)",
+ "modus": "ergaenzen",
+ "docid": 8934,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=8934",
+ "stand": "Bauordnung Gemeinde Stadel, Stand 16.4.2011 (in Kraft); altes Recht (Gebäudehöhe). Genehmigung 2.5.2017 (docid 6852, Teilrevision Zonen-/Kernzonenpläne) betrifft keine Grundmasse.",
+ "artikel": "Ziff. 2–4, 9.1",
+ "grosser_abstand": "gilt vor der Hauptwohnseite, in der Regel der am meisten nach Süden gerichteten Längsseite (Ziff. 9.1.1)",
+ "areal": "",
+ "gewerbe_bonus": "",
+ "laufend": "Gesamtrevision Nutzungsplanung, Festsetzung 10.12.2025 (docid 16921) – nicht übernommen.",
+ "zonen": {
+  "K": {
+   "vg": 2,
+   "dg": 1,
+   "gh": 7.0,
+   "firsthoehe": 5.0,
+   "laenge": 25.0,
+   "ga_k": 3.5,
+   "ga_g": 5.0,
+   "artikel": "Ziff. 2.2",
+   "seite": 6,
+   "beleg": "2.2 Grundmasse für Neubauten ... Vollgeschosse max. 2 Anrechenbare Dachgeschosse max. 1 Gebäudehöhe max. m 7.0 Firsthöhe max. m 5.0 Gebäudelänge bei offener Überbauung max. m 25.0 Gesamtlänge bei geschlossener Überbauung 30.0 Kleiner Grundabstand min. m 3.5 Grosser Grundabstand min. m 5.0",
+   "hinweis": "Neubauten nur innerhalb der rot schraffierten Bereiche der Kernzonenpläne (Ziff. 2.2 Abs. 2); Umbauten bestehender Gebäude nach Ziff. 2.1. Gesamtlänge bei geschlossener Überbauung max. 30 m."
+  },
+  "W 1.2": {
+   "bmz": 1.2,
+   "gh": 6.5,
+   "firsthoehe": 5.0,
+   "laenge": 25.0,
+   "ga_k": 4.0,
+   "ga_g": 8.0,
+   "artikel": "Ziff. 3.1",
+   "seite": [
+    10,
+    13
+   ],
+   "beleg": "3.1 Grundmasse Zone W 1.5 W 1.2 W 2.5 Baumassenziffer 1.5 1.2 2.5 Gebäudehöhe 6.5 6.5 7.5 Firsthöhe 5.0 Gebäudelänge bei offener Überbauung 25.0 25.0 30.0 Gesamtlänge 30.0 30.0 35.0 Kleiner Grundabstand 4.0 Grosser Grundabstand 8.0 | 9.1.2 Der Grundabstand erhöht sich in den Wohnzonen W 1.2 und W 1.5 um 1/3 der Gebäudelänge über 16.00 m, jedoch um höchstens 6.00 m | 3.3 Wohnanteil mindestens die Hälfte",
+   "hinweis": "Gesamtlänge bei geschlossener Überbauung max. 30 m. Grosser Grundabstand vor der Hauptwohnseite, in der Regel der am meisten nach Süden gerichteten Längsseite (Ziff. 9.1.1). Mehrlängenzuschlag 1/3 der Gebäudelänge über 16 m, max. 6 m (Ziff. 9.1.2). Wohnanteil mind. die Hälfte der Nutzfläche.",
+   "mlz": [
+    0.3333,
+    16.0
+   ],
+   "mlz_max": 6.0,
+   "wohnanteil_min": 0.5
+  },
+  "W 1.5": {
+   "bmz": 1.5,
+   "gh": 6.5,
+   "firsthoehe": 5.0,
+   "laenge": 25.0,
+   "ga_k": 4.0,
+   "ga_g": 8.0,
+   "artikel": "Ziff. 3.1",
+   "seite": [
+    10,
+    13
+   ],
+   "beleg": "3.1 Grundmasse Zone W 1.5 W 1.2 W 2.5 Baumassenziffer 1.5 1.2 2.5 Gebäudehöhe 6.5 6.5 7.5 Firsthöhe 5.0 Gebäudelänge bei offener Überbauung 25.0 25.0 30.0 Gesamtlänge 30.0 30.0 35.0 Kleiner Grundabstand 4.0 Grosser Grundabstand 8.0 | 9.1.2 Der Grundabstand erhöht sich in den Wohnzonen W 1.2 und W 1.5 um 1/3 der Gebäudelänge über 16.00 m, jedoch um höchstens 6.00 m | 3.3 Wohnanteil mindestens die Hälfte",
+   "hinweis": "Gesamtlänge bei geschlossener Überbauung max. 30 m. Grosser Grundabstand vor der Hauptwohnseite, in der Regel der am meisten nach Süden gerichteten Längsseite (Ziff. 9.1.1). Mehrlängenzuschlag 1/3 der Gebäudelänge über 16 m, max. 6 m (Ziff. 9.1.2). Wohnanteil mind. die Hälfte der Nutzfläche.",
+   "mlz": [
+    0.3333,
+    16.0
+   ],
+   "mlz_max": 6.0,
+   "wohnanteil_min": 0.5
+  },
+  "W 2.5": {
+   "bmz": 2.5,
+   "gh": 7.5,
+   "firsthoehe": 5.0,
+   "laenge": 30.0,
+   "ga_k": 4.0,
+   "ga_g": 8.0,
+   "artikel": "Ziff. 3.1",
+   "seite": 10,
+   "beleg": "3.1 Grundmasse Zone W 1.5 W 1.2 W 2.5 Baumassenziffer 1.5 1.2 2.5 Gebäudehöhe 6.5 6.5 7.5 Firsthöhe 5.0 Gebäudelänge bei offener Überbauung 25.0 25.0 30.0 Gesamtlänge 30.0 30.0 35.0 Kleiner Grundabstand 4.0 Grosser Grundabstand 8.0",
+   "hinweis": "Gesamtlänge bei geschlossener Überbauung max. 35 m. Grosser Grundabstand vor der Hauptwohnseite, in der Regel der am meisten nach Süden gerichteten Längsseite (Ziff. 9.1.1)."
+  },
+  "WG 2.5a": {
+   "bmz": 2.5,
+   "gh": 7.5,
+   "firsthoehe": 5.0,
+   "laenge": 30.0,
+   "ga_k": 4.0,
+   "ga_g": 8.0,
+   "gewerbe": true,
+   "artikel": "Ziff. 4.1",
+   "seite": 11,
+   "beleg": "4.1 Grundmasse WG 2.5 a Baumassenziffer 2.5 Gebäudehöhe 7.5 Firsthöhe 5.0 Gebäudelänge bei offener Überbauung 30.0 Gesamtlänge bei geschlossener Überbauung 35.0 Kleiner Grundabstand 4.0 Grosser Grundabstand 8.0",
+   "hinweis": "Gesamtlänge bei geschlossener Überbauung max. 35 m. Zwischen Kaiserstuhlerstrasse und Raaterstrasse (Bereich im Zonenplan): höchste Höhe max. 4.0 m über der Niveaulinie der Kaiserstuhlerstrasse (Ziff. 4.1 Abs. 2)."
+  },
+  "WG 2.5b": {
+   "bmz": 2.5,
+   "gh": 9.0,
+   "firsthoehe": 4.0,
+   "laenge": 40.0,
+   "ga_k": 5.0,
+   "ga_g": 5.0,
+   "gewerbe": true,
+   "artikel": "Ziff. 4.1",
+   "seite": 11,
+   "beleg": "4.1 Grundmasse WG 2.5 b Baumassenziffer 2.5 Gebäudehöhe 9.0 Firsthöhe 4.0 Gebäudelänge bzw. Gesamtlänge 40.0 Grundabstand allseitig 5.0",
+   "hinweis": "Grundabstand allseitig 5 m. Mind. zwei Drittel der Baumasse gewerblich zu nutzen (Ziff. 4.2)."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Mehrlängenzuschlag nur in W 1.2/W 1.5 geregelt (Ziff. 9.1.2); für W 2.5, WG und K im BZO nicht genannt.",
+  "Arealüberbauung/Gestaltungsplan-Regeln nicht erfasst."
+ ]
+}

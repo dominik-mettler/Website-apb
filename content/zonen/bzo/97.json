@@ -1,0 +1,174 @@
+{
+ "bfs": 97,
+ "name": "Rümlang",
+ "modus": "ergaenzen",
+ "docid": 120,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=120",
+ "stand": "Bau- und Zonenordnung Gemeinde Rümlang, Stand 1. Januar 2023 (in Kraft, inkl. Teilrevisionen 2019 und 2022); altes Recht (Gebäudehöhe, keine IVHB)",
+ "artikel": "Art. 2.5 / 3.1 / 4.1 / 5.1 / 11.3",
+ "grosser_abstand": "vor der Hauptwohnseite, in der Regel längere, am meisten gegen Süden gerichtete Längsfassade (Art. 2.6, 11.1)",
+ "areal": "Art. 10 (Arealüberbauungen) – nicht erfasst",
+ "gewerbe_bonus": "WG: BMZ-Gewerbe +0.3 (WG2.0: 2.3, WG2.5: 2.8), nur wenn mind. 1/3 des Gebäudevolumens dauernd gewerblich genutzt (Art. 5.1/5.2)",
+ "laufend": "Teilrevision Nutzungsplanung (docid 17314, Festsetzung) und Teilrev. Parkplatzverordnung (docid 15561, Auflage 2022/23) – nicht übernommen.",
+ "zonen": {
+  "K I": {
+   "gh": 8.1,
+   "ga_k": 4.0,
+   "artikel": "Art. 2.5",
+   "seite": 10,
+   "beleg": "Gebäudehöhe max. m 8.1 8.1 8.1; Kleiner Grundabstand min. m 4.0 4.0 5.0",
+   "hinweis": "Gebäudehöhe nach altem Recht. Nur kleiner Grundabstand angegeben; keine Ziffer, keine Gebäudelänge. Ersatzbauten in der K I nur mit bisheriger Stellung und Gestaltung (Art. 2.4)."
+  },
+  "K II A": {
+   "gh": 8.1,
+   "laenge": 30.0,
+   "ga_k": 4.0,
+   "ga_g": 7.0,
+   "artikel": "Art. 2.5",
+   "seite": 10,
+   "beleg": "Gebäudelänge bzw. Gesamt- max. m – 30.0 30.0; Grosser Grundabstand min. m – 7.0 7.0; Kleiner Grundabstand min. m 4.0 4.0 5.0",
+   "hinweis": "Gebäudehöhe nach altem Recht. Gebäudetiefe max. 14 m. Grosser Grundabstand vor der Hauptwohnseite (Art. 2.6)."
+  },
+  "K II B": {
+   "bmz": 2.5,
+   "gh": 8.1,
+   "laenge": 30.0,
+   "ga_k": 5.0,
+   "ga_g": 7.0,
+   "artikel": "Art. 2.5",
+   "seite": 10,
+   "beleg": "Baumassenziffer für Haupt- gebäude max. m3/m2 – – 2.5; Gebäudehöhe max. m 8.1 8.1 8.1; Gebäudelänge bzw. Gesamt- max. m – 30.0 30.0; Kleiner Grundabstand min. m 4.0 4.0 5.0",
+   "hinweis": "Gebäudehöhe nach altem Recht. Gebäudetiefe max. 14 m (Erdgeschoss frei). Besondere Gebäude zusätzlich BMZ 0.5."
+  },
+  "W1.2": {
+   "bmz": 1.2,
+   "gh": 6.5,
+   "firsthoehe": 4.0,
+   "laenge": 25.0,
+   "ga_k": 5.0,
+   "ga_g": 7.0,
+   "mlz": [
+    0.3333,
+    15.0
+   ],
+   "mlz_max": 6.0,
+   "artikel": "Art. 4.1 / 11.3",
+   "seite": [
+    15,
+    22
+   ],
+   "beleg": "Baumassenziffer für Hauptgebäude max. m3/m2 1.2 1.5 2.0 2.5; Gebäudehöhe max. m 6.5 8.1 8.1 11.4; Gebäudelänge bzw. Gesamtlänge max. m 25.0 25.0 30.0 40.0; Firsthöhe max. m 4.0 4.0 7.0 7.0; Grosser Grundabstand min. m 7.0 7.0 7.0 10.0; Kleiner Grundabstand min. m 5.0 5.0 5.0 6.0",
+   "hinweis": "Gebäudehöhe nach altem Recht. Mehrlängenzuschlag: 1/3 der Mehrlänge bei Fassaden über 15 m, max. 6 m (Art. 11.3). Grosser Grundabstand vor der Hauptwohnseite, meist Südseite (Art. 2.6/11.1). Bei geschlossener Bauweise Gebäudelänge +1/5 (Art. 11.8)."
+  },
+  "W1.5": {
+   "bmz": 1.5,
+   "gh": 8.1,
+   "firsthoehe": 4.0,
+   "laenge": 25.0,
+   "ga_k": 5.0,
+   "ga_g": 7.0,
+   "mlz": [
+    0.3333,
+    15.0
+   ],
+   "mlz_max": 6.0,
+   "artikel": "Art. 4.1 / 11.3",
+   "seite": [
+    15,
+    22
+   ],
+   "beleg": "Baumassenziffer für Hauptgebäude max. m3/m2 1.2 1.5 2.0 2.5; Gebäudehöhe max. m 6.5 8.1 8.1 11.4; Gebäudelänge bzw. Gesamtlänge max. m 25.0 25.0 30.0 40.0; Firsthöhe max. m 4.0 4.0 7.0 7.0; Grosser Grundabstand min. m 7.0 7.0 7.0 10.0; Kleiner Grundabstand min. m 5.0 5.0 5.0 6.0",
+   "hinweis": "Gebäudehöhe nach altem Recht. Mehrlängenzuschlag: 1/3 der Mehrlänge bei Fassaden über 15 m, max. 6 m (Art. 11.3). Grosser Grundabstand vor der Hauptwohnseite, meist Südseite (Art. 2.6/11.1). Bei geschlossener Bauweise Gebäudelänge +1/5 (Art. 11.8)."
+  },
+  "W2.0": {
+   "bmz": 2.0,
+   "gh": 8.1,
+   "firsthoehe": 7.0,
+   "laenge": 30.0,
+   "ga_k": 5.0,
+   "ga_g": 7.0,
+   "mlz": [
+    0.3333,
+    18.0
+   ],
+   "mlz_max": 6.0,
+   "artikel": "Art. 4.1 / 11.3",
+   "seite": [
+    15,
+    22
+   ],
+   "beleg": "Baumassenziffer für Hauptgebäude max. m3/m2 1.2 1.5 2.0 2.5; Gebäudehöhe max. m 6.5 8.1 8.1 11.4; Gebäudelänge bzw. Gesamtlänge max. m 25.0 25.0 30.0 40.0; Firsthöhe max. m 4.0 4.0 7.0 7.0; Grosser Grundabstand min. m 7.0 7.0 7.0 10.0; Kleiner Grundabstand min. m 5.0 5.0 5.0 6.0",
+   "hinweis": "Gebäudehöhe nach altem Recht. Mehrlängenzuschlag: 1/3 der Mehrlänge bei Fassaden über 18 m, max. 6 m (Art. 11.3). Grosser Grundabstand vor der Hauptwohnseite, meist Südseite (Art. 2.6/11.1). Bei geschlossener Bauweise Gebäudelänge +1/5 (Art. 11.8)."
+  },
+  "W2.5": {
+   "bmz": 2.5,
+   "gh": 11.4,
+   "firsthoehe": 7.0,
+   "laenge": 40.0,
+   "ga_k": 6.0,
+   "ga_g": 10.0,
+   "mlz": [
+    0.3333,
+    18.0
+   ],
+   "mlz_max": 6.0,
+   "artikel": "Art. 4.1 / 11.3",
+   "seite": [
+    15,
+    22
+   ],
+   "beleg": "Baumassenziffer für Hauptgebäude max. m3/m2 1.2 1.5 2.0 2.5; Gebäudehöhe max. m 6.5 8.1 8.1 11.4; Gebäudelänge bzw. Gesamtlänge max. m 25.0 25.0 30.0 40.0; Firsthöhe max. m 4.0 4.0 7.0 7.0; Grosser Grundabstand min. m 7.0 7.0 7.0 10.0; Kleiner Grundabstand min. m 5.0 5.0 5.0 6.0",
+   "hinweis": "Gebäudehöhe nach altem Recht. Mehrlängenzuschlag: 1/3 der Mehrlänge bei Fassaden über 18 m, max. 6 m (Art. 11.3). Grosser Grundabstand vor der Hauptwohnseite, meist Südseite (Art. 2.6/11.1). Bei geschlossener Bauweise Gebäudelänge +1/5 (Art. 11.8)."
+  },
+  "WG2.0": {
+   "bmz": 2.0,
+   "gh": 8.1,
+   "laenge": 30.0,
+   "ga_k": 5.0,
+   "ga_g": 7.0,
+   "gewerbe": true,
+   "unsicher": true,
+   "artikel": "Art. 5.1",
+   "seite": [
+    16,
+    22
+   ],
+   "beleg": "Baumassenziffer für Wohngebäude und -gebäudeteile max. m3/m2 2.0 2.5; Anrechenbare Gebäudehöhe max. m 8.1 11.4; Gebäudelänge bzw. Gesamtlänge max. m 30.0 40.0; Grosser Grundabstand min. m 7.0 10.0; Kleiner Grundabstand min. m 5.0 6.0",
+   "hinweis": "Gebäudehöhe nach altem Recht. BMZ 2.0 für Wohnen, 2.3 für dauernd gewerblich genutzte Gebäude(teile) (mind. 1/3 des Volumens gewerblich, Art. 5.2). Mehrlängenzuschlag für WG 2.0 im BZO nicht ausdrücklich geregelt (Art. 11.3 nennt «WG 1.5» und WG 2.5)."
+  },
+  "WG2.5": {
+   "bmz": 2.5,
+   "gh": 11.4,
+   "laenge": 40.0,
+   "ga_k": 6.0,
+   "ga_g": 10.0,
+   "mlz": [
+    0.3333,
+    18.0
+   ],
+   "mlz_max": 6.0,
+   "gewerbe": true,
+   "artikel": "Art. 5.1 / 11.3",
+   "seite": [
+    16,
+    22
+   ],
+   "beleg": "Baumassenziffer für Wohngebäude und -gebäudeteile max. m3/m2 2.0 2.5; Anrechenbare Gebäudehöhe max. m 8.1 11.4; Gebäudelänge bzw. Gesamtlänge max. m 30.0 40.0; Grosser Grundabstand min. m 7.0 10.0; Kleiner Grundabstand min. m 5.0 6.0",
+   "hinweis": "Gebäudehöhe nach altem Recht. BMZ 2.5 für Wohnen, 2.8 für dauernd gewerblich genutzte Gebäude(teile) (mind. 1/3 des Volumens gewerblich, Art. 5.2). Mehrlängenzuschlag 1/3 der Mehrlänge bei Fassaden über 18 m, max. 6 m."
+  },
+  "Z": {
+   "gh": 16.0,
+   "ga_k": 4.0,
+   "ga_g": 6.0,
+   "artikel": "Art. 3.1",
+   "seite": 14,
+   "beleg": "Gebäudehöhe max. m 16.0; Grosser Grundabstand min. m 6.0; Kleiner Grundabstand min. m 4.0",
+   "hinweis": "Gebäudehöhe nach altem Recht. Keine Ziffer. Gebäudelänge im Text «min. 40 m für Obergeschosse» (Druckfehler?) – nicht übernommen."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Art. 11.3 Abs. 2 nennt «WG 1.5» (Zone existiert nicht): Mehrlängenzuschlag für WG2.0 nicht eindeutig.",
+  "Zentrumszone: «Gebäudelänge min. 40 m für Obergeschosse» – Sinn unklar, nicht übernommen."
+ ]
+}

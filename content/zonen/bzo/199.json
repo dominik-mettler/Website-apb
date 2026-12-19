@@ -1,0 +1,285 @@
+{
+ "bfs": 199,
+ "name": "Volketswil",
+ "modus": "ergaenzen",
+ "docid": 2045,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=2045",
+ "stand": "Bauordnung Gemeinde Volketswil, Stand 28.3.2024 (in Kraft; inkl. Teilrevision BZO IVHB, genehmigt 19.3.2024, docid 15179)",
+ "artikel": "Art. 18",
+ "grosser_abstand": "Wohnzonen/Zentrumszone: Messweise nach Art. 12 Abs. 2 (Kernzone II: Südost bis Südwest gerichtete Hauptwohnseite)",
+ "areal": "Abschnitt III.B (S. 19): W2/35 und WG2/45 nur in bezeichneten Gebieten, Z, W2/45, W3/55, WG3/55 überall; Arealfläche 4000 m² (W2/35, W2/45, WG2/45) bzw. 5000 m² (Z, W3/55, WG3/55); AZ +1/10; Gebäudelängen bis 38/42/50/60 m; Vollgeschosse W2/45 3 (11.0 m), WG2/45 3 (11.4 m), W3/55 4 (14.0 m), WG3/55 4 (14.7 m), Z 6 (22.5 m)",
+ "gewerbe_bonus": "",
+ "laufend": "",
+ "zonen": {
+  "W1/30": {
+   "az": 0.3,
+   "vg": 1,
+   "dg": 1,
+   "ug": 1,
+   "attika": 1,
+   "fh": 5.0,
+   "laenge": 20,
+   "ga_k": 4.0,
+   "ga_g": 8.0,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "mlz_max": 5.0,
+   "unsicher": true,
+   "hinweis": "Fassadenhöhe 5.0 m; 5.5 m nur «in speziellen Lagen in Gutenswil gemäss Planbezeichnung» (Zonenplan/ÖREB der Parzelle prüfen). Gebäudelänge 20 m, bei Versatz der Fassaden (Art. 19 Abs. 3) 25 m.",
+   "artikel": "Art. 18",
+   "seite": 13,
+   "beleg": "W1/30 ... 1 ... 1 ... 1 ... 1 ... 30% ... 4,0 m ... 8,0 m ... 20,0 m ... 5,0 m ... 5,5 m*** ... ¼ der Mehrlänge, höchstens 5,0 m ... 20,0 m"
+  },
+  "W2/30": {
+   "az": 0.3,
+   "vg": 2,
+   "dg": 1,
+   "attika": 1,
+   "fh": 7.5,
+   "laenge": 20,
+   "ga_k": 4.0,
+   "ga_g": 8.0,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "mlz_max": 5.0,
+   "unsicher": true,
+   "hinweis": "Fassadenhöhe 7.5 m; 8.1 m nur am Huzlenhang gemäss Planbezeichnung (ÖREB prüfen). In Hanglagen > 10° ist das 2. Vollgeschoss nur als anrechenbares Untergeschoss zulässig (Art. 19 Abs. 2). Gebäudelänge 20 m, bei Fassadenversatz 25 m (Art. 19 Abs. 3).",
+   "artikel": "Art. 18",
+   "seite": 13,
+   "beleg": "W2/30 ... 2* ... 1 ... 1 ... 30% ... 4,0 m ... 8,0 m ... 20,0 m ... 7,5 m ... 8,1 m**** ... ¼ der Mehrlänge, höchstens 5,0 m ... 20,0 m"
+  },
+  "W2/35": {
+   "az": 0.35,
+   "vg": 2,
+   "dg": 1,
+   "attika": 1,
+   "fh": 7.5,
+   "laenge": 32,
+   "ga_k": 4.5,
+   "ga_g": 9.0,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "mlz_max": 5.0,
+   "hinweis": "Anrechenbares Untergeschoss zulässig, höchstens zu 1/3 für Wohn- und Arbeitszwecke (Art. 19 Abs. 2).",
+   "artikel": "Art. 18",
+   "seite": 13,
+   "beleg": "W2/35 ... 2 ... 1 ... 1 ... 35% ... 4,5 m ... 9,0 m ... 32,0 m ... 7,5 m ... ¼ der Mehrlänge, höchstens 5,0 m ... 20,0 m"
+  },
+  "W2/45": {
+   "az": 0.45,
+   "vg": 2,
+   "dg": 2,
+   "attika": 1,
+   "fh": 7.8,
+   "laenge": 35,
+   "ga_k": 5.0,
+   "ga_g": 10.0,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "mlz_max": 5.0,
+   "hinweis": "Anrechenbares Untergeschoss nur bei Verzicht auf ein Vollgeschoss (Art. 19 Abs. 2).",
+   "artikel": "Art. 18",
+   "seite": 13,
+   "beleg": "W2/45 ... 2 ... 2 ... 1 ... 45% ... 5,0 m ... 10,0 m ... 35,0 m ... 7,8 m ... ¼ der Mehrlänge, höchstens 5,0 m ... 18,0 m"
+  },
+  "W3/55": {
+   "az": 0.55,
+   "vg": 3,
+   "dg": 2,
+   "attika": 1,
+   "fh": 11.0,
+   "laenge": 40,
+   "ga_k": 6.0,
+   "ga_g": 12.0,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 5.0,
+   "hinweis": "Anrechenbares Untergeschoss nur bei Verzicht auf ein Vollgeschoss (Art. 19 Abs. 2).",
+   "artikel": "Art. 18",
+   "seite": 13,
+   "beleg": "W3/55 ... 3 ... 2 ... 1 ... 55% ... 6,0 m ... 12,0 m ... 40,0 m ... 11,0 m ... ¼ der Mehrlänge, höchstens 5,0 m ... 16,0 m"
+  },
+  "WG2/45": {
+   "az": 0.45,
+   "vg": 2,
+   "dg": 2,
+   "attika": 1,
+   "ug": 1,
+   "fh": 8.1,
+   "laenge": 28,
+   "ga_k": 4.5,
+   "ga_g": 9.0,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "mlz_max": 5.0,
+   "gewerbe": true,
+   "hinweis": "Gebäudelänge 28 m (nur Bauten mit Wohnungen), für Bauten mit gewerblicher Nutzung 40 m. Untergeschoss nur für gewerbliche Nutzung anrechenbar.",
+   "artikel": "Art. 21",
+   "seite": 15,
+   "beleg": "WG2/45 ... 2 ... 2 ... 1 ... 45% ... 4,5 m ... 9,0 m ... 28,0 m ... 40,0 m ... 8,1 m ... ¼ der Mehrlänge, höchstens 5,0 m ... 20,0 m"
+  },
+  "WG3/55": {
+   "az": 0.55,
+   "vg": 3,
+   "dg": 2,
+   "attika": 1,
+   "ug": 1,
+   "fh": 11.4,
+   "laenge": 35,
+   "ga_k": 5.0,
+   "ga_g": 10.0,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "mlz_max": 5.0,
+   "gewerbe": true,
+   "hinweis": "Gebäudelänge 35 m (nur Bauten mit Wohnungen), für Bauten mit gewerblicher Nutzung 50 m. Untergeschoss nur für gewerbliche Nutzung anrechenbar.",
+   "artikel": "Art. 21",
+   "seite": 15,
+   "beleg": "WG3/55 ... 3 ... 2 ... 1 ... 55% ... 5,0 m ... 10,0 m ... 35,0 m ... 50,0 m ... 11,4 m ... ¼ der Mehrlänge, höchstens 5,0 m ... 18,0 m"
+  },
+  "Z": {
+   "az": 0.9,
+   "vg": 4,
+   "dg": 1,
+   "ug": 1,
+   "fh": 16.0,
+   "laenge": 50,
+   "ga_k": 4.5,
+   "ga_g": 9.0,
+   "mlz": [
+    0.2,
+    18
+   ],
+   "mlz_max": 5.5,
+   "gfz_gruen": 0.25,
+   "hinweis": "Im unüberbauten Teil sind reine Wohnnutzungen nicht gestattet: mindestens 1/3 der anrechenbaren Fläche in Vollgeschossen gewerblich (Art. 16). Grosser Grundabstand nur für Bauten mit Wohnungen, Untergeschoss nur gewerblich. Gebäudebreite max. 28 m. Gegenüber der Zone Oe auf 20 m Tiefe Fassadenhöhe max. 11.4 m (Art. 17).",
+   "artikel": "Art. 15",
+   "seite": 12,
+   "beleg": "Z ... 4 ... 1 ... 1* ... 90% ... 25% ... klein 4,5 m ... gross 9,0 m ... 50,0 m ... 16,0 m ... allseits 1/5 der Mehrlänge max. 5,5 m ... 18,0 m"
+  },
+  "KI": {
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "fh": 7.5,
+   "laenge": 28,
+   "ga_k": 3.5,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 5.0,
+   "gfz_gruen": 0.2,
+   "hinweis": "Kernzone I: Detailpläne (rot/blau/grau bezeichnete Bauten) und Gestaltungsvorschriften beachten; keine Ziffer, nur Grundmasse. Grundabstand min. 3.5 m (kein grosser Abstand). Gebäudebreite max. 14 m; Anrechenbares UG nur bei gewerblicher Nutzung; neue eingeschossige Hauptgebäude nicht zulässig.",
+   "artikel": "Art. 9 Abs. 6",
+   "seite": 8,
+   "beleg": "Vollgeschosse max. 2 ... 2 ... max. 1* ... min. 20% ... min. 3,5 m ... max. 28,0 m ... 7,5 m ... 14,0 m ... ¼ der Mehrlänge, max. 5,0 m ... max. 16,0 m"
+  },
+  "KII": {
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "fh": 7.5,
+   "laenge": 32,
+   "ga_k": 3.5,
+   "ga_g": 7.0,
+   "mlz": [
+    0.25,
+    22
+   ],
+   "mlz_max": 5.0,
+   "gfz_gruen": 0.3,
+   "hinweis": "Kernzone II: Ausnützungsziffer 60 % in Volketswil und Hegnau, 50 % in Gutenswil (Art. 12). Grosser Grundabstand gilt für die am meisten nach Südost bis Südwest gerichtete Hauptwohnseite. Gebäudebreite max. 14 m; Untergeschoss nur bei gewerblicher Nutzung.",
+   "artikel": "Art. 12 Abs. 1",
+   "seite": 10,
+   "beleg": "Vollgeschosse max. 2 ... 2 ... max. 1* ... 60% ... 50% ... min. 30% ... klein min. 3,5 m ... gross min. 7,0 m ... 32,0 m ... 7,5 m ... 14,0 m ... ¼ der Mehrlänge, max. 5,0 m ... 22,0 m"
+  },
+  "QI": {
+   "vg": 2,
+   "dg": 1,
+   "attika": 1,
+   "fh": 7.5,
+   "laenge": 32,
+   "ga_k": 4.5,
+   "ga_g": 9.0,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "mlz_max": 5.0,
+   "artikel": "Art. 14bis Abs. 3",
+   "seite": [
+    11,
+    13
+   ],
+   "beleg": "W2/35 (für Q I), W2/45 (für Q II) und W3/55 (für Q III) ... 2 ... 1 ... 1 ... 35% ... 4,5 m ... 9,0 m ... 32,0 m ... 7,5 m ... ¼ der Mehrlänge, höchstens 5,0 m ... 20,0 m",
+   "hinweis": "Quartiererhaltungszone: Geschosszahl, Fassadenhöhe, Länge und Abstände wie Zone W2/35 inkl. Erleichterungen für Arealüberbauungen. Bestehende Bauvolumen (Stand 1.11.1997) dürfen um max. 20 % vergrössert werden, darüber hinaus Gestaltungsplan (Art. 14bis Abs. 4)."
+  },
+  "QII": {
+   "vg": 2,
+   "dg": 2,
+   "attika": 1,
+   "fh": 7.8,
+   "laenge": 35,
+   "ga_k": 5.0,
+   "ga_g": 10.0,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "mlz_max": 5.0,
+   "artikel": "Art. 14bis Abs. 3",
+   "seite": [
+    11,
+    13
+   ],
+   "beleg": "Zonen W2/45 ... 2 ... 2 ... 1 ... 45% ... 5,0 m ... 10,0 m ... 35,0 m ... 7,8 m ... ¼ der Mehrlänge, höchstens 5,0 m ... 18,0 m",
+   "hinweis": "Quartiererhaltungszone: Geschosszahl, Fassadenhöhe, Länge und Abstände wie Zone W2/45 inkl. Erleichterungen für Arealüberbauungen. Bestehende Bauvolumen (Stand 1.11.1997) dürfen um max. 20 % vergrössert werden, darüber hinaus Gestaltungsplan (Art. 14bis Abs. 4)."
+  },
+  "QIII": {
+   "vg": 3,
+   "dg": 2,
+   "attika": 1,
+   "fh": 11.0,
+   "laenge": 40,
+   "ga_k": 6.0,
+   "ga_g": 12.0,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "mlz_max": 5.0,
+   "artikel": "Art. 14bis Abs. 3",
+   "seite": [
+    11,
+    13
+   ],
+   "beleg": "Zonen W3/55 ... 3 ... 2 ... 1 ... 55% ... 6,0 m ... 12,0 m ... 40,0 m ... 11,0 m ... ¼ der Mehrlänge, höchstens 5,0 m ... 16,0 m",
+   "hinweis": "Quartiererhaltungszone: Geschosszahl, Fassadenhöhe, Länge und Abstände wie Zone W3/55 inkl. Erleichterungen für Arealüberbauungen. Bestehende Bauvolumen (Stand 1.11.1997) dürfen um max. 20 % vergrössert werden, darüber hinaus Gestaltungsplan (Art. 14bis Abs. 4)."
+  }
+ },
+ "abweichungen_kanton": [
+  "W1/30: BZO 5.0 m, Kanton 5.5 m an 5 Flächen: 5.5 m gilt «in speziellen Lagen in Gutenswil gemäss Planbezeichnung», sonst 5.0 m",
+  "W2/30: BZO 7.5 m, Kanton 8.1 m an 1 Fläche: 8.1 m gilt am Huzlenhang gemäss Planbezeichnung",
+  "KII: AZ 60 % (Volketswil, Hegnau) bzw. 50 % (Gutenswil) – zwei Varianten im Kanton, im BZO-Text bestätigt"
+ ],
+ "unsicher": [
+  "Handerfassung 'W1/30 fh 5.0' ist damit belegt (Regelwert); 5.5 m ist Sonderfall – Parzelle im ÖREB prüfen",
+  "Artikelnummern Z (Art. 15), W (Art. 18), WG (Art. 21) aus Querverweisen im Text abgeleitet (Artikelzahlen stehen im PDF nur am Rand)",
+  "Hinweis: fh der WG/W-Zonen bei Arealüberbauung höher (siehe 'areal'); Gebäudelänge-Erhöhung bei Fassadenversatz (Art. 19 Abs. 3)"
+ ]
+}

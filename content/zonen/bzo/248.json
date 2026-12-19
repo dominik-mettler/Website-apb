@@ -1,0 +1,226 @@
+{
+ "bfs": 248,
+ "name": "Uitikon (ZH)",
+ "modus": "ergaenzen",
+ "docid": 11881,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=11881",
+ "stand": "Bau- und Zonenordnung Uitikon, Fassung 2021 (Datensatz: Stand 28.4.2022, in Kraft); neues Recht (Fassadenhöhe)",
+ "artikel": "Art. 11/16/18",
+ "grosser_abstand": "",
+ "areal": "",
+ "gewerbe_bonus": "WG2 (Art. 18 Abs. 2): AZ 46 % bei dauernd gewerblicher Nutzung der Mehrfläche",
+ "laufend": "Kantonale Nutzungszonen / Statisches Waldareal (docid 17846), öffentliche Auflage 10.7.–8.9.2026 – nicht übernommen",
+ "zonen": {
+  "KII": {
+   "az": 0.46,
+   "gfz_gruen": 0.3,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "fh": 7.5,
+   "fh_giebel": 13.5,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 6,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "mlz_g": [
+    0.25,
+    22
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 11",
+   "seite": 11,
+   "beleg": "Art. 11 KII KIII KIV Ausnützungsziffer max. 46 % Grünflächenziffer min. 30 % Vollgeschosse max. 2 Dachgeschosse max. 2 Untergeschoss max. 1 Traufseitige Fassadenhöhe max. 7,5 m Giebelseitige Fassadenhöhe 13.5 m kleiner Grundabstand zuschlagsfreie Fassadenlänge 18 m grosser Grundabstand 6 m zuschlagsfreie Fassadenlänge 22 m Gebäudelänge max. 30 m 35 m 25 m; Mehrlängenzuschlag 1/4 der Mehrlänge höchstens 5 m",
+   "hinweis": "Zweites Dachgeschoss nur mit rein giebelseitiger Belichtung bewohnbar; Untergeschoss nicht zum Wohnen. Mehrlängenzuschlag 1/4 der Mehrlänge, höchstens 5 m."
+  },
+  "KIII": {
+   "az": 0.46,
+   "gfz_gruen": 0.3,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "fh": 7.5,
+   "fh_giebel": 13.5,
+   "laenge": 35,
+   "ga_k": 3.5,
+   "ga_g": 6,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "mlz_g": [
+    0.25,
+    22
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 11",
+   "seite": 11,
+   "beleg": "Art. 11 KII KIII KIV Ausnützungsziffer max. 46 % Grünflächenziffer min. 30 % Vollgeschosse max. 2 Dachgeschosse max. 2 Untergeschoss max. 1 Traufseitige Fassadenhöhe max. 7,5 m Giebelseitige Fassadenhöhe 13.5 m kleiner Grundabstand zuschlagsfreie Fassadenlänge 18 m grosser Grundabstand 6 m zuschlagsfreie Fassadenlänge 22 m Gebäudelänge max. 30 m 35 m 25 m; Mehrlängenzuschlag 1/4 der Mehrlänge höchstens 5 m",
+   "hinweis": "Zweites Dachgeschoss nur mit rein giebelseitiger Belichtung bewohnbar; Untergeschoss nicht zum Wohnen. Mehrlängenzuschlag 1/4 der Mehrlänge, höchstens 5 m."
+  },
+  "KIV": {
+   "az": 0.46,
+   "gfz_gruen": 0.3,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "fh": 7.5,
+   "fh_giebel": 13.5,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 6,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "mlz_g": [
+    0.25,
+    22
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 11",
+   "seite": 11,
+   "beleg": "Art. 11 KII KIII KIV Ausnützungsziffer max. 46 % Grünflächenziffer min. 30 % Vollgeschosse max. 2 Dachgeschosse max. 2 Untergeschoss max. 1 Traufseitige Fassadenhöhe max. 7,5 m Giebelseitige Fassadenhöhe 13.5 m kleiner Grundabstand zuschlagsfreie Fassadenlänge 18 m grosser Grundabstand 6 m zuschlagsfreie Fassadenlänge 22 m Gebäudelänge max. 30 m 35 m 25 m; Mehrlängenzuschlag 1/4 der Mehrlänge höchstens 5 m",
+   "hinweis": "Zweites Dachgeschoss nur mit rein giebelseitiger Belichtung bewohnbar; Untergeschoss nicht zum Wohnen. Mehrlängenzuschlag 1/4 der Mehrlänge, höchstens 5 m."
+  },
+  "KI": {
+   "vg": 2,
+   "dg": 2,
+   "fh": 7.5,
+   "fh_giebel": 13.5,
+   "artikel": "Art. 7",
+   "seite": 8,
+   "beleg": "Art. 7 Kernzone I ... 2 Vollgeschosse und 2 Dachgeschosse bei einer maximalen Fassadenhöhe von 7,5 m gestattet. Giebelseitig erhöht sich die Fassadenhöhe auf maximal 13.5 m",
+   "hinweis": "Gilt für die im Detailplan 1:500 eingetragenen Gebäude (nicht rot); Höchstfläche und Abstände nach Detailplan (Umgrenzungslinien ±3 m), rot eingetragene Gebäude: bisherige Grundfläche, Höhe und Geschosszahl verbindlich; bei speziell bezeichneten Gebäuden nur 1 Vollgeschoss, 1 Dachgeschoss, Fassadenhöhe 5 m (giebelseitig 9.5 m). Keine Ziffern; Grenzabstände nicht pauschal geregelt."
+  },
+  "W2a": {
+   "az": 0.3,
+   "gfz_gruen": 0.4,
+   "vg": 2,
+   "ug": 1,
+   "fh": 7.8,
+   "fh_giebel": 11.8,
+   "ga_k": 6,
+   "ga_g": 7,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "mlz_g": [
+    0.25,
+    22
+   ],
+   "mlz_max": 5,
+   "dg": 1,
+   "artikel": "Art. 16",
+   "seite": 13,
+   "beleg": "Art. 16 W2a W2b W2c Ausnützungsziffer max. 30 % 40 % 46 % Grünflächenziffer min. 40 % Vollgeschosse max. 2 Dachgeschoss max. 1 Untergeschoss max. 1 Traufseitige Fassadenhöhe max. 7,8 m 7,8 m 8,1 m Giebelseitige Fassadenhöhe max. 11.8 m 9.8 m 13.1 m kleiner Grundabstand 6 m 6 m 5 m zuschlagsfreie Fassadenlänge 18 m grosser Grundabstand 7 m zuschlagsfreie Fassadenlänge 22 m Gebäudelänge frei; Mehrlängenzuschlag 1/4 der Mehrlänge höchstens 5 m",
+   "hinweis": "Gebäudelänge frei. Mehrlängenzuschlag 1/4 der Mehrlänge, höchstens 5 m (nur gegenüber Baugrundstücken). Gebäudeteile mit 1 Vollgeschoss und max. 4,8 m Fassadenhöhe: grosser Grundabstand 6 m, kleiner 5 m (Art. 16 Abs. 6). AZ 40 %, wenn auf das Dachgeschoss verzichtet wird und die giebelseitige Fassadenhöhe max. 9,8 m beträgt (Abs. 2)."
+  },
+  "W2b": {
+   "az": 0.4,
+   "gfz_gruen": 0.4,
+   "vg": 2,
+   "ug": 1,
+   "fh": 7.8,
+   "fh_giebel": 9.8,
+   "ga_k": 6,
+   "ga_g": 7,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "mlz_g": [
+    0.25,
+    22
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 16",
+   "seite": 13,
+   "beleg": "Art. 16 W2a W2b W2c Ausnützungsziffer max. 30 % 40 % 46 % Grünflächenziffer min. 40 % Vollgeschosse max. 2 Dachgeschoss max. 1 Untergeschoss max. 1 Traufseitige Fassadenhöhe max. 7,8 m 7,8 m 8,1 m Giebelseitige Fassadenhöhe max. 11.8 m 9.8 m 13.1 m kleiner Grundabstand 6 m 6 m 5 m zuschlagsfreie Fassadenlänge 18 m grosser Grundabstand 7 m zuschlagsfreie Fassadenlänge 22 m Gebäudelänge frei; Mehrlängenzuschlag 1/4 der Mehrlänge höchstens 5 m",
+   "hinweis": "Gebäudelänge frei. Mehrlängenzuschlag 1/4 der Mehrlänge, höchstens 5 m (nur gegenüber Baugrundstücken). Gebäudeteile mit 1 Vollgeschoss und max. 4,8 m Fassadenhöhe: grosser Grundabstand 6 m, kleiner 5 m (Art. 16 Abs. 6). Kein Dachgeschoss."
+  },
+  "W2c": {
+   "az": 0.46,
+   "gfz_gruen": 0.4,
+   "vg": 2,
+   "ug": 1,
+   "fh": 8.1,
+   "fh_giebel": 13.1,
+   "ga_k": 5,
+   "ga_g": 7,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "mlz_g": [
+    0.25,
+    22
+   ],
+   "mlz_max": 5,
+   "dg": 1,
+   "artikel": "Art. 16",
+   "seite": 13,
+   "beleg": "Art. 16 W2a W2b W2c Ausnützungsziffer max. 30 % 40 % 46 % Grünflächenziffer min. 40 % Vollgeschosse max. 2 Dachgeschoss max. 1 Untergeschoss max. 1 Traufseitige Fassadenhöhe max. 7,8 m 7,8 m 8,1 m Giebelseitige Fassadenhöhe max. 11.8 m 9.8 m 13.1 m kleiner Grundabstand 6 m 6 m 5 m zuschlagsfreie Fassadenlänge 18 m grosser Grundabstand 7 m zuschlagsfreie Fassadenlänge 22 m Gebäudelänge frei; Mehrlängenzuschlag 1/4 der Mehrlänge höchstens 5 m",
+   "hinweis": "Gebäudelänge frei. Mehrlängenzuschlag 1/4 der Mehrlänge, höchstens 5 m (nur gegenüber Baugrundstücken). Gebäudeteile mit 1 Vollgeschoss und max. 4,8 m Fassadenhöhe: grosser Grundabstand 6 m, kleiner 5 m (Art. 16 Abs. 6)."
+  },
+  "WG2": {
+   "az": 0.4,
+   "gfz_gruen": 0.35,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "fh": 8.1,
+   "fh_giebel": 13.1,
+   "ga_k": 5,
+   "ga_g": 7,
+   "mlz": [
+    0.25,
+    14
+   ],
+   "mlz_g": [
+    0.25,
+    22
+   ],
+   "mlz_max": 5,
+   "gewerbe": true,
+   "artikel": "Art. 18",
+   "seite": 14,
+   "beleg": "Art. 18 WG2 WG3 Ausnützungsziffer max. 40 % 54 % Grünflächenziffer min. 35 % Vollgeschosse max. 2 3 Dachgeschoss max. 1 Untergeschoss max. 1 Traufseitige Fassadenhöhe max. 8,1 m 11,4 m Giebelseitige Fassadenhöhe max. 13,1 m 17m kleiner Grundabstand 5 m zuschlagsfreie Fassadenlänge 14 m grosser Grundabstand 7 m zuschlagsfreie Fassadenlänge 22 m Gebäudelänge frei",
+   "hinweis": "Gebäudelänge frei. Mehrlängenzuschlag 1/4 der Mehrlänge, höchstens 5 m (Art. 18 Abs. 5). Höchstens mässig störende Betriebe (Art. 19). Gebäudeteile mit 1 Vollgeschoss und max. 4,8 m Fassadenhöhe: grosser Grundabstand 6 m. AZ 46 %, wenn die Mehrfläche dauernd gewerblich genutzt wird (Abs. 2)."
+  },
+  "WG3": {
+   "az": 0.54,
+   "gfz_gruen": 0.35,
+   "vg": 3,
+   "dg": 1,
+   "ug": 1,
+   "fh": 11.4,
+   "fh_giebel": 17,
+   "ga_k": 5,
+   "ga_g": 7,
+   "mlz": [
+    0.25,
+    14
+   ],
+   "mlz_g": [
+    0.25,
+    22
+   ],
+   "mlz_max": 5,
+   "gewerbe": true,
+   "artikel": "Art. 18",
+   "seite": 14,
+   "beleg": "Art. 18 WG2 WG3 Ausnützungsziffer max. 40 % 54 % Grünflächenziffer min. 35 % Vollgeschosse max. 2 3 Dachgeschoss max. 1 Untergeschoss max. 1 Traufseitige Fassadenhöhe max. 8,1 m 11,4 m Giebelseitige Fassadenhöhe max. 13,1 m 17m kleiner Grundabstand 5 m zuschlagsfreie Fassadenlänge 14 m grosser Grundabstand 7 m zuschlagsfreie Fassadenlänge 22 m Gebäudelänge frei",
+   "hinweis": "Gebäudelänge frei. Mehrlängenzuschlag 1/4 der Mehrlänge, höchstens 5 m (Art. 18 Abs. 5). Höchstens mässig störende Betriebe (Art. 19). Gebäudeteile mit 1 Vollgeschoss und max. 4,8 m Fassadenhöhe: grosser Grundabstand 6 m. Zone vollständig vom öffentlichen Gestaltungsplan Leuen-Waldegg überlagert – dessen Vorschriften gehen vor."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "KI: Detailplan 1:500 nicht ausgewertet (Abstände/Bautiefe dort geregelt)",
+  "Grosser Grundabstand-Seite für Uitikon nicht geprüft (Art. 11–18 nennen nur Mindestwerte)"
+ ]
+}

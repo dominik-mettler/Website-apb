@@ -1,0 +1,172 @@
+{
+ "bfs": 228,
+ "name": "Turbenthal",
+ "modus": "ergaenzen",
+ "docid": 12822,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=12822",
+ "stand": "Bau- und Zonenordnung Gemeinde Turbenthal, Stand 25.01.2020 (in Kraft); altes Recht (Gebäudehöhe, keine IVHB). Revisionen 2016/2019 in Kraft betreffen Zonenplan/Ergänzungspläne, nicht die Grundmasse.",
+ "artikel": "Art. 9, 12, 14",
+ "grosser_abstand": "gilt für die am meisten gegen Süden oder Westen gerichtete Hauptfassade (Art. 14 Abs. 2)",
+ "areal": "Art. 24/25: W2A ab 3000 m², W2B/WG2 ab 4000 m², W3/WG3 ab 5000 m²; AZ +10 %; Gebäudelänge W2A 28 m, W2B/WG2 35 m, W3/WG3 45 m; arealinterne Abstände bis kantonales Minimum",
+ "gewerbe_bonus": "Art. 18 Abs. 2: WG-Zonen AZ +1/5 der Grundziffer bei dauernd gewerblicher Nutzung der Mehrfläche",
+ "laufend": "Teilrevision Nutzungsplanung, öffentliche Auflage 22.8.–21.10.2025 (docid 17330) – nicht übernommen.",
+ "zonen": {
+  "K": {
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 7.5,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "mlz": [
+    0.2,
+    14
+   ],
+   "mlz_max": 4.5,
+   "artikel": "Art. 9",
+   "seite": 6,
+   "beleg": "Für Neubauten gelten folgende Grundmasse: Vollgeschosse max. 2, Dachgeschosse zusätzlich max. 2, Untergeschoss max. 1, Grundabstände min. 3.5 m, Gebäudehöhe max. 7.5 m, Gebäudelänge max. 30 m; Fassadenlängen von mehr als 14 m: ein Fünftel der Mehrlänge, höchstens 4,5 m",
+   "hinweis": "Rot eingetragene Gebäude in den Kernzonenplänen dürfen nur unter Beibehaltung von Lage, Grundfläche und Gestaltung umgebaut/ersetzt werden (Art. 8). Mehrlängenzuschlag 1/5 der Mehrlänge ab 14 m Fassadenlänge, max. 4.5 m."
+  },
+  "W2A": {
+   "az": 0.35,
+   "vg": 2,
+   "dg": 1,
+   "ug": 0,
+   "gh": 7.5,
+   "laenge": 24,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    22
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 14/15",
+   "seite": 9,
+   "beleg": "Wohnzonen W2A: Vollgeschosse 2, Dachgeschosse 1, Ausnützungsziffer 35%, Gebäudehöhe 7.5 m, kleiner Grundabstand 4 m, grosser 8 m, Gebäudelänge 24 m; Fassadenlängen mehr als 22 m (ein- und zweigeschossig) Viertel der Mehrlänge, höchstens 5 m",
+   "hinweis": "Grosser Grundabstand gegen Süden/Westen (Art. 14 Abs. 2). Mehrlängenzuschlag ab 22 m (1–2 Geschosse), max. 5 m. Arealüberbauung ab 3000 m²: AZ +10 %, Länge bis 28 m (Art. 24/25). Untergeschosse: in Art. 14 «–» (keine anrechenbaren), am Seitenbild geprüft 19.12.2026."
+  },
+  "W2B": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 1,
+   "ug": 0,
+   "gh": 7.8,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    22
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 14/15",
+   "seite": 9,
+   "beleg": "W2B: Vollgeschosse 2, Dachgeschosse 1, Ausnützungsziffer 40%, Gebäudehöhe 7.8 m, kleiner Grundabstand 5 m, grosser 10 m, Gebäudelänge 30 m; mehr als 22 m",
+   "hinweis": "Grosser Grundabstand gegen Süden/Westen. Mehrlängenzuschlag ab 22 m, max. 5 m. Bei Verzicht auf ein Vollgeschoss ist ein anrechenbares Untergeschoss zulässig (Art. 17). Arealüberbauung ab 4000 m²: AZ +10 %, Länge bis 35 m. Untergeschosse: in Art. 14 «–» (keine anrechenbaren), am Seitenbild geprüft 19.12.2026."
+  },
+  "W3": {
+   "az": 0.55,
+   "vg": 3,
+   "dg": 1,
+   "ug": 0,
+   "gh": 11.0,
+   "laenge": 40,
+   "ga_k": 6,
+   "ga_g": 12,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 14/15",
+   "seite": 9,
+   "beleg": "W3: Vollgeschosse 3, Dachgeschosse 1, Ausnützungsziffer 55%, Gebäudehöhe 11 m, kleiner Grundabstand 6 m, grosser 12 m, Gebäudelänge 40 m; mehr als 18 m (bei dreigeschossigen Bauten)",
+   "hinweis": "Grosser Grundabstand gegen Süden/Westen. Mehrlängenzuschlag ab 18 m (3 Geschosse), max. 5 m. Bei Verzicht auf ein Vollgeschoss ist ein anrechenbares Untergeschoss zulässig (Art. 17). Arealüberbauung ab 5000 m²: AZ +10 %, Länge bis 45 m. Untergeschosse: in Art. 14 «–» (keine anrechenbaren), am Seitenbild geprüft 19.12.2026."
+  },
+  "WG2": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 8.1,
+   "laenge": 30,
+   "ga_k": 4.5,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    22
+   ],
+   "mlz_max": 5,
+   "gewerbe": true,
+   "artikel": "Art. 14/15/18",
+   "seite": 9,
+   "beleg": "WG2: Vollgeschosse 2, Ausnützungsziffer 40%, Gebäudehöhe 8.1 m, kleiner Grundabstand 4.5 m, grosser 9 m, Gebäudelänge 30 m; mehr als 22 m",
+   "hinweis": "AZ erhöht sich um einen Fünftel der Grundziffer bei dauernd gewerblicher Nutzung der Mehrfläche (Art. 18 Abs. 2). Für Bauten ohne Wohnungen gilt allseits der kleine Grenzabstand. Untergeschosse für Betriebe voll nutzbar (Art. 18 Abs. 4)."
+  },
+  "WG3": {
+   "az": 0.55,
+   "vg": 3,
+   "dg": 1,
+   "gh": 11.4,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "mlz_max": 5,
+   "gewerbe": true,
+   "artikel": "Art. 14/15/18",
+   "seite": 9,
+   "beleg": "WG3: Vollgeschosse 3, Ausnützungsziffer 55%, Gebäudehöhe 11,4 m, kleiner Grundabstand 5 m, grosser 10 m, Gebäudelänge 40 m; mehr als 18 m",
+   "hinweis": "AZ erhöht sich um einen Fünftel der Grundziffer bei dauernd gewerblicher Nutzung der Mehrfläche (Art. 18 Abs. 2). Für Bauten ohne Wohnungen gilt allseits der kleine Grenzabstand."
+  },
+  "WG3 Spezial": {
+   "az": 0.45,
+   "vg": 3,
+   "dg": 1,
+   "laenge": 30,
+   "ga_k": 4.5,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "mlz_max": 5,
+   "gewerbe": true,
+   "artikel": "Art. 14/15/18",
+   "seite": [
+    9,
+    11
+   ],
+   "beleg": "WG3 Spezial: Vollgeschosse 3, Ausnützungsziffer 45%, Gebäudehöhe im Bereich Chäppeliweg 9.7 m, Einmündung Chatzenbach/Töss 9.0 m (Zwischenwerte interpolieren), kleiner Grundabstand 4.5 m, grosser 9 m, Gebäudelänge 30 m",
+   "unsicher": true,
+   "hinweis": "Gebäudehöhe nicht pauschal: 9.7 m (Chäppeliweg) bis 9.0 m (Chatzenbach/Töss), dazwischen interpoliert (Anhang), daher nicht erfasst. Unterstes Vollgeschoss nur zu 60 % Wohnen/Arbeiten (Art. 14). Besondere Gewässerschutzvorbehalte (Art. 18 Abs. 5)."
+  },
+  "Z": {
+   "az": 0.65,
+   "vg": 3,
+   "dg": 1,
+   "ug": 1,
+   "gh": 13.5,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 10,
+   "artikel": "Art. 12",
+   "seite": 8,
+   "beleg": "Zentrumszone Grundmasse: Vollgeschosse max. 3, Dachgeschosse max. 1, Untergeschoss max. 1, Ausnützungsziffer max. 65%, Gebäudehöhe max. 13.5 m, kleiner Grundabstand min. 5 m, grosser 10 m, Gebäudelänge max. 40 m",
+   "hinweis": "Kein Mehrlängenzuschlag (Art. 12 Abs. 2). Grosser Grundabstand gegen Süden/Westen. Geschlossene Bauweise unbeschränkt zulässig. Wohnanteil in der 1. Bautiefe an Tösstal-/Bahnhofstrasse beschränkt (Art. 13).",
+   "beleg_bild": "Seite 8 am Bild geprüft: AZ max. 65%"
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "WG3 Spezial: Gebäudehöhe 9.0–9.7 m interpoliert nach Lage, nicht erfasst",
+  "Tabelle Art. 14 im PDF mit fehlerhafter Texterkennung; Spaltenzuordnung nach Spaltenreihenfolge W2A/W2B/W3/WG2/WG3/WG3 Spezial"
+ ],
+ "ivhb": false,
+ "rechtsstand": "in_kraft"
+}

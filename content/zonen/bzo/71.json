@@ -1,0 +1,91 @@
+{
+ "bfs": 71,
+ "name": "Wil (ZH)",
+ "modus": "ergaenzen",
+ "docid": 11607,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=11607",
+ "stand": "Bau- und Zonenordnung Gemeinde Wil ZH (docid 11607, Stand 18.04.2017, enthält Art. 1a Mehrwertabgabe aus Teilrevision MWA, in Kraft 9.2.2024); altes Recht (Gebäudehöhe). Teilrevision 2024 (docid 16011) betrifft nur Mehrwertabgabe, nicht die Grundmasse.",
+ "artikel": "Art. 21",
+ "grosser_abstand": "gilt gegenüber der am stärksten gegen Süden gerichteten, längeren Gebäudeseite (Art. 36)",
+ "areal": "",
+ "gewerbe_bonus": "",
+ "laufend": "",
+ "zonen": {
+  "Ka": {
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 7.5,
+   "firsthoehe": 7,
+   "laenge": 35,
+   "artikel": "Art. 10",
+   "seite": 8,
+   "beleg": "Art. 10 Grundmasse in Baubereichen Ka Vollgeschosse 2 Anrechenbare Dachgeschosse 2 Anrechenbare Untergeschosse 1 Gebäudehöhe 7.5 m Firsthöhe 7 m Gebäudelänge 35 m",
+   "hinweis": "Neu- und Ersatzbauten nur in den im Kernzonenplan bezeichneten Baubereichen/Gebäuden (Art. 9); bezeichnete Gebäude nur mit Beibehaltung des Gebäudeprofils. Grundabstände nennt die BZO für Ka nicht."
+  },
+  "Kb": {
+   "az": 0.5,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 7.5,
+   "firsthoehe": 7,
+   "laenge": 35,
+   "ga_k": 4,
+   "ga_g": 8,
+   "artikel": "Art. 18",
+   "seite": 10,
+   "beleg": "Art. 18 Grundmasse Kb Ausnützungsziffer 50 % Vollgeschosse 2 Anrechenbare Dachgeschosse 2 Anrechenbare Untergeschosse 1 Gebäudehöhe 7.5 m Firsthöhe 7 m Gebäudelänge 35 m Grosser Grundabstand 8 m Kleiner Grundabstand 4 m",
+   "hinweis": "Grosser Grundabstand gegen Süden gerichtete, längere Gebäudeseite (Art. 36)."
+  },
+  "W1": {
+   "az": 0.2,
+   "vg": 1,
+   "dg": 1,
+   "ug": 1,
+   "gh": 5,
+   "firsthoehe": 4,
+   "laenge": 20,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "artikel": "Art. 21",
+   "seite": [
+    10,
+    11
+   ],
+   "beleg": "Art. 21 Grundmasse W1 W2 Ausnützungsziffer 20% 40% Vollgeschosse 1 2 Anrechenbare Dachgeschosse 1 1 Anrechenbare Untergeschosse 1 1 Gebäudehöhe 5 m 7.5 m Firsthöhe 4 m 6 m Gebäudelänge 20 m 30 m Grosser Grundabstand 8 m 8 m Kleiner Grundabstand 4 m 5 m Art. 24 Mehrlängenzuschlag Fassaden von mehr als 20 m Länge Grundabstände um ¼ der Mehrlänge heraufzusetzen",
+   "hinweis": "Grosser Grundabstand vor der am stärksten gegen Süden gerichteten, längeren Gebäudeseite (Art. 36). Mehrlängenzuschlag: Grundabstände +1/4 der Mehrlänge bei Fassaden über 20 m (Art. 24); Besondere Gebäude zählen nicht mit (Art. 39)."
+  },
+  "W2": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 7.5,
+   "firsthoehe": 6,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "artikel": "Art. 21",
+   "seite": [
+    10,
+    11
+   ],
+   "beleg": "Art. 21 Grundmasse W1 W2 Ausnützungsziffer 20% 40% Vollgeschosse 1 2 Anrechenbare Dachgeschosse 1 1 Anrechenbare Untergeschosse 1 1 Gebäudehöhe 5 m 7.5 m Firsthöhe 4 m 6 m Gebäudelänge 20 m 30 m Grosser Grundabstand 8 m 8 m Kleiner Grundabstand 4 m 5 m Art. 24 Mehrlängenzuschlag Fassaden von mehr als 20 m Länge Grundabstände um ¼ der Mehrlänge heraufzusetzen",
+   "hinweis": "Grosser Grundabstand vor der am stärksten gegen Süden gerichteten, längeren Gebäudeseite (Art. 36). Mehrlängenzuschlag: Grundabstände +1/4 der Mehrlänge bei Fassaden über 20 m (Art. 24); Besondere Gebäude zählen nicht mit (Art. 39)."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Mehrlängenzuschlag (Art. 24) steht im Abschnitt Wohnzonen; für Kb (Kernzone) nicht erfasst.",
+  "Kein Höchstmass für den Mehrlängenzuschlag in der BZO."
+ ]
+}

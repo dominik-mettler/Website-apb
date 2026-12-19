@@ -1,0 +1,7969 @@
+{
+ "1": {
+  "name": "Aeugst am Albis",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "K2A",
+    "egrid": "CH592077770161",
+    "punkt": [
+     2679347,
+     1235701
+    ],
+    "gemeinde_oereb": "Aeugst am Albis",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone K2A (K2A)",
+      "code": "K2A",
+      "treffer": "K2A",
+      "anteil": 1826,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "WB",
+    "egrid": "CH207701872085",
+    "punkt": [
+     2679441,
+     1235801
+    ],
+    "gemeinde_oereb": "Aeugst am Albis",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone K2A (K2A)",
+      "code": "K2A",
+      "treffer": "K2A",
+      "anteil": 184,
+      "status": "inForce"
+     },
+     {
+      "legende": "Wohnzone B (WB)",
+      "code": "WB",
+      "treffer": "WB",
+      "anteil": 1827,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "2": {
+  "name": "Affoltern am Albis",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "WG4",
+    "egrid": "CH327794288933",
+    "punkt": [
+     2676751,
+     1237204
+    ],
+    "gemeinde_oereb": "Affoltern am Albis",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Viergeschossige Wohnzone mit Gewerbeerleichterung (WG4)",
+      "code": "WG4",
+      "treffer": "WG4",
+      "anteil": 605,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "K",
+    "egrid": "CH257928778923",
+    "punkt": [
+     2676765,
+     1236941
+    ],
+    "gemeinde_oereb": "Affoltern am Albis",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone (K)",
+      "code": "K",
+      "treffer": "K",
+      "anteil": 1764,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "3": {
+  "name": "Bonstetten",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2/30",
+    "egrid": "CH227775439491",
+    "punkt": [
+     2678289,
+     1240953
+    ],
+    "gemeinde_oereb": "Bonstetten",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone (W2/30)",
+      "code": "W2/30",
+      "treffer": "W2/30",
+      "anteil": 2694,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "KD",
+    "egrid": "CH667743948467",
+    "punkt": [
+     2677872,
+     1240812
+    ],
+    "gemeinde_oereb": "Bonstetten",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone (KD)",
+      "code": "KD",
+      "treffer": "KD",
+      "anteil": 1739,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "4": {
+  "name": "Hausen am Albis",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "KW",
+    "egrid": "CH594077703392",
+    "punkt": [
+     2684532,
+     1231914
+    ],
+    "gemeinde_oereb": "Hausen am Albis",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone Weiler (KW)",
+      "code": "KW",
+      "treffer": "KW",
+      "anteil": 2777,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kantonale Landwirtschaftszone (Lk)",
+      "code": "Lk",
+      "treffer": "Lk",
+      "anteil": 60130,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W/1.4",
+    "egrid": "CH907733864027",
+    "punkt": [
+     2684339,
+     1230991
+    ],
+    "gemeinde_oereb": "Hausen am Albis",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone (W/1.4)",
+      "code": "W/1.4",
+      "treffer": "W/1.4",
+      "anteil": 3772,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "5": {
+  "name": "Hedingen",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W 2.0",
+    "egrid": "CH707756846266",
+    "punkt": [
+     2676282,
+     1238786
+    ],
+    "gemeinde_oereb": "Hedingen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone (W 2.0)",
+      "code": "W 2.0",
+      "treffer": "W 2.0",
+      "anteil": 1495,
+      "status": "inForce"
+     },
+     {
+      "legende": "Wohnzone (W 2.0)",
+      "code": "W 2.0",
+      "treffer": "W 2.0",
+      "anteil": 262,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "WG 2.9",
+    "egrid": "CH945662778984",
+    "punkt": [
+     2676092,
+     1239128
+    ],
+    "gemeinde_oereb": "Hedingen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone mässig störendes Gewerbe zulässig (WG 2.9)",
+      "code": "WG 2.9",
+      "treffer": "WG 2.9",
+      "anteil": 949,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "6": {
+  "name": "Kappel am Albis",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "KB",
+    "egrid": "CH414174667763",
+    "punkt": [
+     2680122,
+     1231678
+    ],
+    "gemeinde_oereb": "Kappel am Albis",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kantonale Landwirtschaftszone (Lk)",
+      "code": "Lk",
+      "treffer": "Lk",
+      "anteil": 1648,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kernzone B (KB) (KB)",
+      "code": "KB",
+      "treffer": "KB",
+      "anteil": 1441,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kernzone B (KB) (KB)",
+      "code": "KB",
+      "treffer": "KB",
+      "anteil": 556,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "KA",
+    "egrid": "CH814174667724",
+    "punkt": [
+     2682199,
+     1231306
+    ],
+    "gemeinde_oereb": "Kappel am Albis",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone A (KA) (KA)",
+      "code": "KA",
+      "treffer": "KA",
+      "anteil": 2136,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "7": {
+  "name": "Knonau",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "KW",
+    "egrid": "CH807746797725",
+    "punkt": [
+     2676724,
+     1231822
+    ],
+    "gemeinde_oereb": "Knonau",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone Weiler (KW)",
+      "code": "KW",
+      "treffer": "KW",
+      "anteil": 739,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2/35",
+    "egrid": "CH867777468728",
+    "punkt": [
+     2677184,
+     1230997
+    ],
+    "gemeinde_oereb": "Knonau",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "zweigeschossige Wohnzone (W2/35)",
+      "code": "W2/35",
+      "treffer": "W2/35",
+      "anteil": 404,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "8": {
+  "name": "Maschwanden",
+  "ok": 1,
+  "von": 1,
+  "proben": [
+   {
+    "zone_wfs": "K",
+    "egrid": "CH715577197785",
+    "punkt": [
+     2674918,
+     1231928
+    ],
+    "gemeinde_oereb": "Maschwanden",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone (K)",
+      "code": "K",
+      "treffer": "K",
+      "anteil": 1983,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "9": {
+  "name": "Mettmenstetten",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "KB",
+    "egrid": "CH770277929616",
+    "punkt": [
+     2678906,
+     1231333
+    ],
+    "gemeinde_oereb": "Mettmenstetten",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kantonale Landwirtschaftszone (Lk)",
+      "code": "Lk",
+      "treffer": "Lk",
+      "anteil": 774,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kernzone B (KB)",
+      "code": "KB",
+      "treffer": "KB",
+      "anteil": 7123,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2b",
+    "egrid": "CH510281967756",
+    "punkt": [
+     2677479,
+     1232845
+    ],
+    "gemeinde_oereb": "Mettmenstetten",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone A (KA)",
+      "code": "KA",
+      "treffer": "KA",
+      "anteil": 129,
+      "status": "inForce"
+     },
+     {
+      "legende": "zweigeschossige Wohnzone (W2b)",
+      "code": "W2b",
+      "treffer": "W2b",
+      "anteil": 50,
+      "status": "inForce"
+     },
+     {
+      "legende": "zweigeschossige Wohnzone (W2b)",
+      "code": "W2b",
+      "treffer": "W2b",
+      "anteil": 24,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "10": {
+  "name": "Obfelden",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2/23",
+    "egrid": "CH289016137786",
+    "punkt": [
+     2673647,
+     1235000
+    ],
+    "gemeinde_oereb": "Obfelden",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone 2-geschossig (W2/23)",
+      "code": "W2/23",
+      "treffer": "W2/23",
+      "anteil": 2078,
+      "status": "inForce"
+     },
+     {
+      "legende": "Wohnzone 2-geschossig (W2/23)",
+      "code": "W2/23",
+      "treffer": "W2/23",
+      "anteil": 512,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "K2/36",
+    "egrid": "CH427784161307",
+    "punkt": [
+     2674858,
+     1235123
+    ],
+    "gemeinde_oereb": "Obfelden",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone Dorf (K2/36)",
+      "code": "K2/36",
+      "treffer": "K2/36",
+      "anteil": 411,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "11": {
+  "name": "Ottenbach",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2b",
+    "egrid": "CH867790908077",
+    "punkt": [
+     2673178,
+     1236686
+    ],
+    "gemeinde_oereb": "Ottenbach",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "zweigeschossige Wohnzone, b (W2b)",
+      "code": "W2b",
+      "treffer": "W2b",
+      "anteil": 2629,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W3",
+    "egrid": "CH179077809020",
+    "punkt": [
+     2673292,
+     1237276
+    ],
+    "gemeinde_oereb": "Ottenbach",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "dreigeschossige Wohnzone (W3)",
+      "code": "W3",
+      "treffer": "W3",
+      "anteil": 4579,
+      "status": "inForce"
+     },
+     {
+      "legende": "dreigeschossige Wohnzone (W3)",
+      "code": "W3",
+      "treffer": "W3",
+      "anteil": 2134,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "12": {
+  "name": "Rifferswil",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "K",
+    "egrid": "CH119077037771",
+    "punkt": [
+     2680068,
+     1232844
+    ],
+    "gemeinde_oereb": "Rifferswil",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone (K)",
+      "code": "K",
+      "treffer": "K",
+      "anteil": 722,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W",
+    "egrid": "CH949003777205",
+    "punkt": [
+     2680398,
+     1232870
+    ],
+    "gemeinde_oereb": "Rifferswil",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone (W)",
+      "code": "W",
+      "treffer": "W",
+      "anteil": 752,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "13": {
+  "name": "Stallikon",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "KA",
+    "egrid": "CH807746840582",
+    "punkt": [
+     2678777,
+     1244147
+    ],
+    "gemeinde_oereb": "Stallikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone A (Stallikon, Sellenbüren) (KA)",
+      "code": "KA",
+      "treffer": "KA",
+      "anteil": 3243,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kantonale Landwirtschaftszone (Lk)",
+      "code": "Lk",
+      "treffer": "Lk",
+      "anteil": 1806,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W1/15",
+    "egrid": "CH567705468702",
+    "punkt": [
+     2679676,
+     1241959
+    ],
+    "gemeinde_oereb": "Stallikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kantonale Landwirtschaftszone (Lk)",
+      "code": "Lk",
+      "treffer": "Lk",
+      "anteil": 17,
+      "status": "inForce"
+     },
+     {
+      "legende": "Zweigeschossige Wohnzone (W2/35)",
+      "code": "W2/35",
+      "treffer": "W2/35",
+      "anteil": 3395,
+      "status": "inForce"
+     },
+     {
+      "legende": "Eingeschossige Wohnzone mit niedriger Ausnützung (W1/15)",
+      "code": "W1/15",
+      "treffer": "W1/15",
+      "anteil": 2832,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "14": {
+  "name": "Wettswil am Albis",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2b",
+    "egrid": "CH907711701903",
+    "punkt": [
+     2677784,
+     1244273
+    ],
+    "gemeinde_oereb": "Wettswil am Albis",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Zweigeschossige Wohnzone (W2b)",
+      "code": "W2b",
+      "treffer": "W2b",
+      "anteil": 1004,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W3",
+    "egrid": "CH641119778249",
+    "punkt": [
+     2678431,
+     1243374
+    ],
+    "gemeinde_oereb": "Wettswil am Albis",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Freihaltezone (F)",
+      "code": "F",
+      "treffer": "F",
+      "anteil": 3877,
+      "status": "inForce"
+     },
+     {
+      "legende": "Dreigeschossige Wohnzone (W3)",
+      "code": "W3",
+      "treffer": "W3",
+      "anteil": 19261,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "22": {
+  "name": "Benken (ZH)",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W/1.3",
+    "egrid": "CH845312777086",
+    "punkt": [
+     2691212,
+     1278942
+    ],
+    "gemeinde_oereb": "Benken (ZH)",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone W/1.3 (W/1.3)",
+      "code": "W/1.3",
+      "treffer": "W/1.3",
+      "anteil": 1039,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "KA",
+    "egrid": "CH807753721248",
+    "punkt": [
+     2691084,
+     1278801
+    ],
+    "gemeinde_oereb": "Benken (ZH)",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone A (KA)",
+      "code": "KA",
+      "treffer": "KA",
+      "anteil": 966,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kernzone A (KA)",
+      "code": "KA",
+      "treffer": "KA",
+      "anteil": 113,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "23": {
+  "name": "Berg am Irchel",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "K2",
+    "egrid": "CH610674897795",
+    "punkt": [
+     2687789,
+     1268059
+    ],
+    "gemeinde_oereb": "Berg am Irchel",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone 2 (K2)",
+      "code": "K2",
+      "treffer": "K2",
+      "anteil": 373,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W",
+    "egrid": "CH107706738947",
+    "punkt": [
+     2688081,
+     1268080
+    ],
+    "gemeinde_oereb": "Berg am Irchel",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone (W)",
+      "code": "W",
+      "treffer": "W",
+      "anteil": 1349,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "24": {
+  "name": "Buch am Irchel",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "KI",
+    "egrid": "CH558918772596",
+    "punkt": [
+     2690719,
+     1267531
+    ],
+    "gemeinde_oereb": "Buch am Irchel",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone I (KI)",
+      "code": "KI",
+      "treffer": "KI",
+      "anteil": 386,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "KII/40",
+    "egrid": "CH372577711860",
+    "punkt": [
+     2688893,
+     1267613
+    ],
+    "gemeinde_oereb": "Buch am Irchel",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone II (KII/40)",
+      "code": "KII/40",
+      "treffer": "KII/40",
+      "anteil": 189,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "25": {
+  "name": "Dachsen",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "K",
+    "egrid": "CH142590778869",
+    "punkt": [
+     2688658,
+     1279937
+    ],
+    "gemeinde_oereb": "Dachsen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone (K)",
+      "code": "K",
+      "treffer": "K",
+      "anteil": 1659,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W/1.8",
+    "egrid": "CH557090772558",
+    "punkt": [
+     2688175,
+     1280524
+    ],
+    "gemeinde_oereb": "Dachsen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone (W/1.8)",
+      "code": "W/1.8",
+      "treffer": "W/1.8",
+      "anteil": 2075,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "26": {
+  "name": "Dorf",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "KI",
+    "egrid": "CH498177776929",
+    "punkt": [
+     2691129,
+     1269836
+    ],
+    "gemeinde_oereb": "Dorf",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone (KI)",
+      "code": "KI",
+      "treffer": "KI",
+      "anteil": 11,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kernzone (KI)",
+      "code": "KI",
+      "treffer": "KI",
+      "anteil": 911,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "Wa20",
+    "egrid": "CH957781776961",
+    "punkt": [
+     2690764,
+     1269570
+    ],
+    "gemeinde_oereb": "Dorf",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone Wa (Wa20)",
+      "code": "Wa20",
+      "treffer": "Wa20",
+      "anteil": 453,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "27": {
+  "name": "Feuerthalen",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W 1.6",
+    "egrid": "CH927773175189",
+    "punkt": [
+     2691375,
+     1282344
+    ],
+    "gemeinde_oereb": "Feuerthalen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone (W 1.6)",
+      "code": "W 1.6",
+      "treffer": "W 1.6",
+      "anteil": 537,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W 2.0",
+    "egrid": "CH245117777701",
+    "punkt": [
+     2691263,
+     1282500
+    ],
+    "gemeinde_oereb": "Feuerthalen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone (W 2.5)",
+      "code": "W 2.5",
+      "treffer": "W 2.5",
+      "anteil": 1113,
+      "status": "inForce"
+     },
+     {
+      "legende": "Reservezone (R)",
+      "code": "R",
+      "treffer": "R",
+      "anteil": 2,
+      "status": "inForce"
+     },
+     {
+      "legende": "Wohnzone (W 2.0)",
+      "code": "W 2.0",
+      "treffer": "W 2.0",
+      "anteil": 263,
+      "status": "inForce"
+     },
+     {
+      "legende": "Wohnzone (W 1.6)",
+      "code": "W 1.6",
+      "treffer": "W 1.6",
+      "anteil": 1167,
+      "status": "inForce"
+     },
+     {
+      "legende": "Wohnzone (W 2.5)",
+      "code": "W 2.5",
+      "treffer": "W 2.5",
+      "anteil": 515,
+      "status": "inForce"
+     },
+     {
+      "legende": "Wohnzone (W 1.6)",
+      "code": "W 1.6",
+      "treffer": "W 1.6",
+      "anteil": 1394,
+      "status": "inForce"
+     },
+     {
+      "legende": "Wohnzone (W 1.6)",
+      "code": "W 1.6",
+      "treffer": "W 1.6",
+      "anteil": 283,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "28": {
+  "name": "Flaach",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2",
+    "egrid": "CH593277723608",
+    "punkt": [
+     2687446,
+     1269729
+    ],
+    "gemeinde_oereb": "Flaach",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone (W2)",
+      "code": "W2",
+      "treffer": "W2",
+      "anteil": 7095,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W1",
+    "egrid": "CH867732367686",
+    "punkt": [
+     2688676,
+     1269962
+    ],
+    "gemeinde_oereb": "Flaach",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone (W1)",
+      "code": "W1",
+      "treffer": "W1",
+      "anteil": 531,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kantonale Landwirtschaftszone (Lk)",
+      "code": "Lk",
+      "treffer": "Lk",
+      "anteil": 363,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "29": {
+  "name": "Flurlingen",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W / 1.2",
+    "egrid": "CH541696777241",
+    "punkt": [
+     2689369,
+     1282661
+    ],
+    "gemeinde_oereb": "Flurlingen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone 1.2 (W / 1.2)",
+      "code": "W / 1.2",
+      "treffer": "W / 1.2",
+      "anteil": 594,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W / 2.0",
+    "egrid": "CH199677741679",
+    "punkt": [
+     2689242,
+     1282649
+    ],
+    "gemeinde_oereb": "Flurlingen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone 2.0 (W / 2.0)",
+      "code": "W / 2.0",
+      "treffer": "W / 2.0",
+      "anteil": 1365,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "31": {
+  "name": "Henggart",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2A",
+    "egrid": "CH348516777431",
+    "punkt": [
+     2693633,
+     1269200
+    ],
+    "gemeinde_oereb": "Henggart",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone, 2 Geschosse (W2A)",
+      "code": "W2A",
+      "treffer": "W2A",
+      "anteil": 460,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W1A",
+    "egrid": "CH331677857939",
+    "punkt": [
+     2693430,
+     1268884
+    ],
+    "gemeinde_oereb": "Henggart",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone, 1 Geschoss (W1A)",
+      "code": "W1A",
+      "treffer": "W1A",
+      "anteil": 510,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "33": {
+  "name": "Kleinandelfingen",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "KB",
+    "egrid": "CH127786093887",
+    "punkt": [
+     2690965,
+     1272630
+    ],
+    "gemeinde_oereb": "Kleinandelfingen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone B (KB)",
+      "code": "KB",
+      "treffer": "KB",
+      "anteil": 319,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2/25",
+    "egrid": "CH743809778255",
+    "punkt": [
+     2693323,
+     1272777
+    ],
+    "gemeinde_oereb": "Kleinandelfingen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "zweigeschossige Wohnzohne (W2/25)",
+      "code": "W2/25",
+      "treffer": "W2/25",
+      "anteil": 836,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "34": {
+  "name": "Laufen-Uhwiesen",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2/30",
+    "egrid": "CH932077847030",
+    "punkt": [
+     2690351,
+     1280687
+    ],
+    "gemeinde_oereb": "Laufen-Uhwiesen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "zweigeschossige Wohnzone (W2/30)",
+      "code": "W2/30",
+      "treffer": "W2/30",
+      "anteil": 439,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "K",
+    "egrid": "CH507784762045",
+    "punkt": [
+     2689777,
+     1280676
+    ],
+    "gemeinde_oereb": "Laufen-Uhwiesen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone (K)",
+      "code": "K",
+      "treffer": "K",
+      "anteil": 206,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "35": {
+  "name": "Marthalen",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "K",
+    "egrid": "CH633577298670",
+    "punkt": [
+     2687175,
+     1273364
+    ],
+    "gemeinde_oereb": "Marthalen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone (K)",
+      "code": "K",
+      "treffer": "K",
+      "anteil": 1266,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W 2.2",
+    "egrid": "CH257635772904",
+    "punkt": [
+     2691156,
+     1276047
+    ],
+    "gemeinde_oereb": "Marthalen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone 2.2 (W 2.2)",
+      "code": "W 2.2",
+      "treffer": "W 2.2",
+      "anteil": 589,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kantonale Landwirtschaftszone (Lk)",
+      "code": "Lk",
+      "treffer": "Lk",
+      "anteil": 222,
+      "status": "inForce"
+     },
+     {
+      "legende": "Wohnzone 2.2 (W 2.2)",
+      "code": "W 2.2",
+      "treffer": "W 2.2",
+      "anteil": 166,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "37": {
+  "name": "Ossingen",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "WG2/40",
+    "egrid": "CH873577872253",
+    "punkt": [
+     2697143,
+     1274464
+    ],
+    "gemeinde_oereb": "Ossingen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "zweigeschossige Wohnzone , mässig störendes Gewerbe zulässig (WG2/40)",
+      "code": "WG2/40",
+      "treffer": "WG2/40",
+      "anteil": 412,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "K2",
+    "egrid": "CH327783223510",
+    "punkt": [
+     2697126,
+     1274207
+    ],
+    "gemeinde_oereb": "Ossingen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone: kommunal schutzwürdiges Ortsbild (K2)",
+      "code": "K2",
+      "treffer": "K2",
+      "anteil": 1027,
+      "status": "inForce"
+     },
+     {
+      "legende": "Gewerbezone (G)",
+      "code": "G",
+      "treffer": "G",
+      "anteil": 398,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "38": {
+  "name": "Rheinau",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "K2",
+    "egrid": "CH727778451267",
+    "punkt": [
+     2688064,
+     1277831
+    ],
+    "gemeinde_oereb": "Rheinau",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone 2 (K2)",
+      "code": "K2",
+      "treffer": "K2",
+      "anteil": 720,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kernzone 2 (K2)",
+      "code": "K2",
+      "treffer": "K2",
+      "anteil": 965,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kantonale Landwirtschaftszone (Lk)",
+      "code": "Lk",
+      "treffer": "Lk",
+      "anteil": 320,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "K3",
+    "egrid": "CH371277704596",
+    "punkt": [
+     2687295,
+     1277466
+    ],
+    "gemeinde_oereb": "Rheinau",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone 3 (K3)",
+      "code": "K3",
+      "treffer": "K3",
+      "anteil": 12218,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "39": {
+  "name": "Thalheim an der Thur",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "KB",
+    "egrid": "CH487423027732",
+    "punkt": [
+     2698465,
+     1270932
+    ],
+    "gemeinde_oereb": "Thalheim an der Thur",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzonenplan B (KB)",
+      "code": "KB",
+      "treffer": "KB",
+      "anteil": 476,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2",
+    "egrid": "CH867723027576",
+    "punkt": [
+     2699119,
+     1270250
+    ],
+    "gemeinde_oereb": "Thalheim an der Thur",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "zweigeschossige Wohnzone (W2)",
+      "code": "W2",
+      "treffer": "W2",
+      "anteil": 340,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "40": {
+  "name": "Trüllikon",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "K1",
+    "egrid": "CH976977805955",
+    "punkt": [
+     2692811,
+     1277372
+    ],
+    "gemeinde_oereb": "Trüllikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone I (K1)",
+      "code": "K1",
+      "treffer": "K1",
+      "anteil": 1520,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "WG2",
+    "egrid": "CH546959777705",
+    "punkt": [
+     2694599,
+     1277046
+    ],
+    "gemeinde_oereb": "Trüllikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohn- und Gewerbezone 2-geschossig (WG2)",
+      "code": "WG2",
+      "treffer": "WG2",
+      "anteil": 3646,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "41": {
+  "name": "Truttikon",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "KI",
+    "egrid": "CH757286779004",
+    "punkt": [
+     2696731,
+     1276082
+    ],
+    "gemeinde_oereb": "Truttikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kantonale Landwirtschaftszone (Lk)",
+      "code": "Lk",
+      "treffer": "Lk",
+      "anteil": 583,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kernzone I (KI)",
+      "code": "KI",
+      "treffer": "KI",
+      "anteil": 772,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kernzone I (KI)",
+      "code": "KI",
+      "treffer": "KI",
+      "anteil": 430,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W1",
+    "egrid": "CH649086777833",
+    "punkt": [
+     2696813,
+     1276413
+    ],
+    "gemeinde_oereb": "Truttikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kantonale Landwirtschaftszone (Lk)",
+      "code": "Lk",
+      "treffer": "Lk",
+      "anteil": 1,
+      "status": "inForce"
+     },
+     {
+      "legende": "Wohnzone 1, 1-geschossig (W1)",
+      "code": "W1",
+      "treffer": "W1",
+      "anteil": 713,
+      "status": "inForce"
+     },
+     {
+      "legende": "Wohnzone 1, 1-geschossig (W1)",
+      "code": "W1",
+      "treffer": "W1",
+      "anteil": 56,
+      "status": "inForce"
+     },
+     {
+      "legende": "Zone für öffentliche Bauten (Oe)",
+      "code": "Oe",
+      "treffer": "Oe",
+      "anteil": 333,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "43": {
+  "name": "Volken",
+  "ok": 1,
+  "von": 1,
+  "proben": [
+   {
+    "zone_wfs": "K",
+    "egrid": "CH957158771103",
+    "punkt": [
+     2689548,
+     1269934
+    ],
+    "gemeinde_oereb": "Volken",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzonen (K)",
+      "code": "K",
+      "treffer": "K",
+      "anteil": 374,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "51": {
+  "name": "Bachenbülach",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W 2/30",
+    "egrid": "CH731077318824",
+    "punkt": [
+     2683944,
+     1262009
+    ],
+    "gemeinde_oereb": "Bachenbülach",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone, 2 Geschosse (W 2/30)",
+      "code": "W 2/30",
+      "treffer": "W 2/30",
+      "anteil": 471,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W 2/40",
+    "egrid": "CH943110777775",
+    "punkt": [
+     2683256,
+     1261905
+    ],
+    "gemeinde_oereb": "Bachenbülach",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kantonale Landwirtschaftszone (Lk)",
+      "code": "Lk",
+      "treffer": "Lk",
+      "anteil": 57,
+      "status": "inForce"
+     },
+     {
+      "legende": "Wohnzone, 2 Geschosse (W 2/40)",
+      "code": "W 2/40",
+      "treffer": "W 2/40",
+      "anteil": 952,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "52": {
+  "name": "Bassersdorf",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2D 1.9",
+    "egrid": "CH378677769171",
+    "punkt": [
+     2690721,
+     1253887
+    ],
+    "gemeinde_oereb": "Bassersdorf",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "2-geschossige Wohnzone, dicht (W2D 1.9)",
+      "code": "W2D 1.9",
+      "treffer": "W2D 1.9",
+      "anteil": 1906,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2L 1.5",
+    "egrid": "CH239177869665",
+    "punkt": [
+     2690949,
+     1253940
+    ],
+    "gemeinde_oereb": "Bassersdorf",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "2-geschossige Wohnzone, locker (W2L 1.5)",
+      "code": "W2L 1.5",
+      "treffer": "W2L 1.5",
+      "anteil": 135,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "53": {
+  "name": "Bülach",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W 3.0",
+    "egrid": "CH887349997777",
+    "punkt": [
+     2682168,
+     1263272
+    ],
+    "gemeinde_oereb": "Bülach",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone W 3.0 (W 3.0)",
+      "code": "W 3.0",
+      "treffer": "W 3.0",
+      "anteil": 1038,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "WG 3.0A",
+    "egrid": "CH834977999881",
+    "punkt": [
+     2683229,
+     1263878
+    ],
+    "gemeinde_oereb": "Bülach",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohn- und Gewerbezone WG 3.0A (WG 3.0A)",
+      "code": "WG 3.0A",
+      "treffer": "WG 3.0A",
+      "anteil": 5201,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "54": {
+  "name": "Dietlikon",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W3 2.3",
+    "egrid": "CH958898774424",
+    "punkt": [
+     2689179,
+     1252394
+    ],
+    "gemeinde_oereb": "Dietlikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "3-geschossige Wohnzone (W3 2.3)",
+      "code": "W3 2.3",
+      "treffer": "W3 2.3",
+      "anteil": 494,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W4 2.8",
+    "egrid": "CH539877448112",
+    "punkt": [
+     2689395,
+     1252762
+    ],
+    "gemeinde_oereb": "Dietlikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "4-geschossige Wohnzone (W4 2.8)",
+      "code": "W4 2.8",
+      "treffer": "W4 2.8",
+      "anteil": 2787,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "55": {
+  "name": "Eglisau",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "WG2.7",
+    "egrid": "CH439977318059",
+    "punkt": [
+     2681029,
+     1269800
+    ],
+    "gemeinde_oereb": "Eglisau",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohn- und Gewerbezone WG2.4 (WG2.7)",
+      "code": "WG2.7",
+      "treffer": "WG2.7",
+      "anteil": 4810,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2.0b",
+    "egrid": "CH443199778914",
+    "punkt": [
+     2681414,
+     1269835
+    ],
+    "gemeinde_oereb": "Eglisau",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone W2.0b (W2.0b)",
+      "code": "W2.0b",
+      "treffer": "W2.0b",
+      "anteil": 776,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "56": {
+  "name": "Embrach",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2B",
+    "egrid": "CH559148773850",
+    "punkt": [
+     2686367,
+     1264040
+    ],
+    "gemeinde_oereb": "Embrach",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone 2 B (W2B)",
+      "code": "W2B",
+      "treffer": "W2B",
+      "anteil": 415,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2A2",
+    "egrid": "CH173877884884",
+    "punkt": [
+     2686818,
+     1261714
+    ],
+    "gemeinde_oereb": "Embrach",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone 2 A2 (W2A2)",
+      "code": "W2A2",
+      "treffer": "W2A2",
+      "anteil": 795,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "57": {
+  "name": "Freienstein-Teufen",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W1.5",
+    "egrid": "CH831677957438",
+    "punkt": [
+     2684928,
+     1267183
+    ],
+    "gemeinde_oereb": "Freienstein-Teufen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone 1.5 (W1.5)",
+      "code": "W1.5",
+      "treffer": "W1.5",
+      "anteil": 665,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "K",
+    "egrid": "CH419572167734",
+    "punkt": [
+     2686263,
+     1265077
+    ],
+    "gemeinde_oereb": "Freienstein-Teufen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzonen (K)",
+      "code": "K",
+      "treffer": "K",
+      "anteil": 3378,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "58": {
+  "name": "Glattfelden",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2.3a",
+    "egrid": "CH815188687710",
+    "punkt": [
+     2680216,
+     1267543
+    ],
+    "gemeinde_oereb": "Glattfelden",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone 2.3a (W2.3a)",
+      "code": "W2.3a",
+      "treffer": "W2.3a",
+      "anteil": 977,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kommunale Freihaltezone (kF)",
+      "code": "kF",
+      "treffer": "kF",
+      "anteil": 191,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "K",
+    "egrid": "CH545168777227",
+    "punkt": [
+     2679806,
+     1268110
+    ],
+    "gemeinde_oereb": "Glattfelden",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone (K)",
+      "code": "K",
+      "treffer": "K",
+      "anteil": 1448,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "59": {
+  "name": "Hochfelden",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W 1",
+    "egrid": "CH427779843223",
+    "punkt": [
+     2681074,
+     1263610
+    ],
+    "gemeinde_oereb": "Hochfelden",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Eingeschossige Wohnzone (W 1)",
+      "code": "W 1",
+      "treffer": "W 1",
+      "anteil": 1012,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "K",
+    "egrid": "CH773277788436",
+    "punkt": [
+     2680998,
+     1264197
+    ],
+    "gemeinde_oereb": "Hochfelden",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone (K)",
+      "code": "K",
+      "treffer": "K",
+      "anteil": 1059,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "60": {
+  "name": "Höri",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W 3",
+    "egrid": "CH711677587751",
+    "punkt": [
+     2680922,
+     1262484
+    ],
+    "gemeinde_oereb": "Höri",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone, 3 Geschosse (W 3)",
+      "code": "W 3",
+      "treffer": "W 3",
+      "anteil": 2320,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W 2",
+    "egrid": "CH787458167758",
+    "punkt": [
+     2681258,
+     1262690
+    ],
+    "gemeinde_oereb": "Höri",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone, 2 Geschosse (W 2)",
+      "code": "W 2",
+      "treffer": "W 2",
+      "anteil": 3732,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kantonale Landwirtschaftszone (Lk)",
+      "code": "Lk",
+      "treffer": "Lk",
+      "anteil": 1323,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "61": {
+  "name": "Hüntwangen",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2",
+    "egrid": "CH575277736583",
+    "punkt": [
+     2679178,
+     1272063
+    ],
+    "gemeinde_oereb": "Hüntwangen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Zweigeschossige Wohnzone (W2)",
+      "code": "W2",
+      "treffer": "W2",
+      "anteil": 2650,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "K",
+    "egrid": "CH467765527671",
+    "punkt": [
+     2679145,
+     1272169
+    ],
+    "gemeinde_oereb": "Hüntwangen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone (K)",
+      "code": "K",
+      "treffer": "K",
+      "anteil": 2340,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "62": {
+  "name": "Kloten",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "Q",
+    "egrid": "CH707705980852",
+    "punkt": [
+     2686334,
+     1257052
+    ],
+    "gemeinde_oereb": "Kloten",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Quartiererhaltungszone (Q)",
+      "code": "Q",
+      "treffer": "Q",
+      "anteil": 1748,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2a",
+    "egrid": "CH159908770572",
+    "punkt": [
+     2687095,
+     1256706
+    ],
+    "gemeinde_oereb": "Kloten",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone, 2-geschossig (W2a)",
+      "code": "W2a",
+      "treffer": "W2a",
+      "anteil": 3066,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "63": {
+  "name": "Lufingen",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2 45%",
+    "egrid": "CH693577706267",
+    "punkt": [
+     2687185,
+     1260256
+    ],
+    "gemeinde_oereb": "Lufingen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone, 2-geschossig, AZ 45% (W2 45%)",
+      "code": "W2 45%",
+      "treffer": "W2 45%",
+      "anteil": 2487,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "K2",
+    "egrid": "CH716276357751",
+    "punkt": [
+     2687774,
+     1258705
+    ],
+    "gemeinde_oereb": "Lufingen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone (K2)",
+      "code": "K2",
+      "treffer": "K2",
+      "anteil": 1065,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "64": {
+  "name": "Nürensdorf",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "K",
+    "egrid": "CH327798152897",
+    "punkt": [
+     2690185,
+     1256590
+    ],
+    "gemeinde_oereb": "Nürensdorf",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone (K)",
+      "code": "K",
+      "treffer": "K",
+      "anteil": 3538,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W1",
+    "egrid": "CH912888157777",
+    "punkt": [
+     2691549,
+     1255996
+    ],
+    "gemeinde_oereb": "Nürensdorf",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "eingeschossige Wohnzone (W1)",
+      "code": "W1",
+      "treffer": "W1",
+      "anteil": 1272,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "65": {
+  "name": "Oberembrach",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "KB",
+    "egrid": "CH572577766329",
+    "punkt": [
+     2689647,
+     1261066
+    ],
+    "gemeinde_oereb": "Oberembrach",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone B Weiler (KB)",
+      "code": "KB",
+      "treffer": "KB",
+      "anteil": 719,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kantonale Landwirtschaftszone (Lk)",
+      "code": "Lk",
+      "treffer": "Lk",
+      "anteil": 2854,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W 2.4",
+    "egrid": "CH596377742549",
+    "punkt": [
+     2689060,
+     1260061
+    ],
+    "gemeinde_oereb": "Oberembrach",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone W2.4 (W 2.4)",
+      "code": "W 2.4",
+      "treffer": "W 2.4",
+      "anteil": 5599,
+      "status": "inForce"
+     },
+     {
+      "legende": "Wohnzone W2.4 (W 2.4)",
+      "code": "W 2.4",
+      "treffer": "W 2.4",
+      "anteil": 2289,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "66": {
+  "name": "Opfikon",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W3",
+    "egrid": "CH292677823747",
+    "punkt": [
+     2685039,
+     1254693
+    ],
+    "gemeinde_oereb": "Opfikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone, 4-geschossig (W4)",
+      "code": "W4",
+      "treffer": "W4",
+      "anteil": 778,
+      "status": "inForce"
+     },
+     {
+      "legende": "Wohnzone, 3-geschossig (W3)",
+      "code": "W3",
+      "treffer": "W3",
+      "anteil": 1175,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2D",
+    "egrid": "CH532677377048",
+    "punkt": [
+     2685527,
+     1254584
+    ],
+    "gemeinde_oereb": "Opfikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kantonale Landwirtschaftszone (Lk)",
+      "code": "Lk",
+      "treffer": "Lk",
+      "anteil": 7675,
+      "status": "inForce"
+     },
+     {
+      "legende": "Wohnzone, 2-geschossig, dicht (W2D)",
+      "code": "W2D",
+      "treffer": "W2D",
+      "anteil": 4123,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "67": {
+  "name": "Rafz",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W3",
+    "egrid": "CH144512779728",
+    "punkt": [
+     2682356,
+     1273733
+    ],
+    "gemeinde_oereb": "Rafz",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone, 3 Geschosse (W3)",
+      "code": "W3",
+      "treffer": "W3",
+      "anteil": 552,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W1",
+    "egrid": "CH331277458567",
+    "punkt": [
+     2682792,
+     1274304
+    ],
+    "gemeinde_oereb": "Rafz",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone 1 Geschoss (W1)",
+      "code": "W1",
+      "treffer": "W1",
+      "anteil": 911,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "68": {
+  "name": "Rorbas",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2.0",
+    "egrid": "CH746160777549",
+    "punkt": [
+     2685478,
+     1265298
+    ],
+    "gemeinde_oereb": "Rorbas",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone BZ 2.0 (W2.0)",
+      "code": "W2.0",
+      "treffer": "W2.0",
+      "anteil": 1061,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "K",
+    "egrid": "CH536077617820",
+    "punkt": [
+     2685423,
+     1265182
+    ],
+    "gemeinde_oereb": "Rorbas",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone (K)",
+      "code": "K",
+      "treffer": "K",
+      "anteil": 381,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "69": {
+  "name": "Wallisellen",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2.4",
+    "egrid": "CH919888857714",
+    "punkt": [
+     2687505,
+     1253002
+    ],
+    "gemeinde_oereb": "Wallisellen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone 2.4 Baumassenziffer (W2.4)",
+      "code": "W2.4",
+      "treffer": "W2.4",
+      "anteil": 8628,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2.7",
+    "egrid": "CH407798798573",
+    "punkt": [
+     2688114,
+     1251577
+    ],
+    "gemeinde_oereb": "Wallisellen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone 2.7 Baumassenziffer (W2.7)",
+      "code": "W2.7",
+      "treffer": "W2.7",
+      "anteil": 8402,
+      "status": "inForce"
+     },
+     {
+      "legende": "Wohnzone 2.7 Baumassenziffer (W2.7)",
+      "code": "W2.7",
+      "treffer": "W2.7",
+      "anteil": 4431,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "70": {
+  "name": "Wasterkingen",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "K/B",
+    "egrid": "CH990477885378",
+    "punkt": [
+     2677793,
+     1271353
+    ],
+    "gemeinde_oereb": "Wasterkingen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone B (K/B)",
+      "code": "K/B",
+      "treffer": "K/B",
+      "anteil": 2222,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "K/A",
+    "egrid": "CH190477765395",
+    "punkt": [
+     2677851,
+     1271594
+    ],
+    "gemeinde_oereb": "Wasterkingen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone A (K/A)",
+      "code": "K/A",
+      "treffer": "K/A",
+      "anteil": 245,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "71": {
+  "name": "Wil (ZH)",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2",
+    "egrid": "CH871477744851",
+    "punkt": [
+     2680670,
+     1273536
+    ],
+    "gemeinde_oereb": "Wil (ZH)",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "2-geschossige Wohnzone (W2)",
+      "code": "W2",
+      "treffer": "W2",
+      "anteil": 2673,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kantonale Landwirtschaftszone (Lk)",
+      "code": "Lk",
+      "treffer": "Lk",
+      "anteil": 32,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W1",
+    "egrid": "CH767748147543",
+    "punkt": [
+     2679772,
+     1273451
+    ],
+    "gemeinde_oereb": "Wil (ZH)",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "1-geschossige Wohnzone (W1)",
+      "code": "W1",
+      "treffer": "W1",
+      "anteil": 3147,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "72": {
+  "name": "Winkel",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W III",
+    "egrid": "CH892377781555",
+    "punkt": [
+     2683811,
+     1260915
+    ],
+    "gemeinde_oereb": "Winkel",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone W III (W III)",
+      "code": "W III",
+      "treffer": "W III",
+      "anteil": 1300,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W I",
+    "egrid": "CH971577722321",
+    "punkt": [
+     2684448,
+     1260118
+    ],
+    "gemeinde_oereb": "Winkel",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone W I (W I)",
+      "code": "W I",
+      "treffer": "W I",
+      "anteil": 3046,
+      "status": "inForce"
+     },
+     {
+      "legende": "Wald ()",
+      "code": "",
+      "treffer": null,
+      "anteil": 8203,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "81": {
+  "name": "Bachs",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "K",
+    "egrid": "CH992977772942",
+    "punkt": [
+     2675386,
+     1264177
+    ],
+    "gemeinde_oereb": "Bachs",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Die Kernzone bezweckt die Erhaltung und zeigemässe Erneuerung des bestehenden Dorfbildes von Alt- und Neubachs. Zulässige Nutzweisen sind Wohnen, Büros, Ateliers, Praxen, Läden und mässig störendes Gewerbe. (K)",
+      "code": "K",
+      "treffer": "K",
+      "anteil": 616,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "WG2",
+    "egrid": "CH992977732954",
+    "punkt": [
+     2675375,
+     1264459
+    ],
+    "gemeinde_oereb": "Bachs",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "In der Zone WG2 sind Wohnnutzungen sowie nicht störendes und mässig störendes Gewerbe zulässig. (WG2)",
+      "code": "WG2",
+      "treffer": "WG2",
+      "anteil": 807,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "82": {
+  "name": "Boppelsen",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2/30",
+    "egrid": "CH118378907787",
+    "punkt": [
+     2672479,
+     1258501
+    ],
+    "gemeinde_oereb": "Boppelsen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Die Zone W2 ist für EFH, REFH, MFH bestimmt. (W2/30)",
+      "code": "W2/30",
+      "treffer": "W2/30",
+      "anteil": 1202,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "K2",
+    "egrid": "CH867790837011",
+    "punkt": [
+     2672465,
+     1258127
+    ],
+    "gemeinde_oereb": "Boppelsen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Zweck ist die Erhaltung von Eigenart und Einheit des erweiterten Ortskernes. (K2)",
+      "code": "K2",
+      "treffer": "K2",
+      "anteil": 3005,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "83": {
+  "name": "Buchs (ZH)",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "WG3",
+    "egrid": "CH487599107773",
+    "punkt": [
+     2675690,
+     1256532
+    ],
+    "gemeinde_oereb": "Buchs (ZH)",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Die Wohnzone mit Gewerbeerleichterung WG3 ist für Wohnungen bestimmt. Nicht und mässig störende Betriebe sind zulässig. (WG3)",
+      "code": "WG3",
+      "treffer": "WG3",
+      "anteil": 293,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "WGB",
+    "egrid": "CH567799108146",
+    "punkt": [
+     2675497,
+     1256259
+    ],
+    "gemeinde_oereb": "Buchs (ZH)",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "In der Wohn- und Gewerbezone sind mässig störende Betriebe gestattet. Der Wohn- und Gewerbeanteil müssen je mindestens 25 % betragen. (WGB)",
+      "code": "WGB",
+      "treffer": "WGB",
+      "anteil": 6267,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "84": {
+  "name": "Dällikon",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2/35",
+    "egrid": "CH735577507328",
+    "punkt": [
+     2675665,
+     1254418
+    ],
+    "gemeinde_oereb": "Dällikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Zweigeschossige Wohnzone mit Ausnützungsziffer von 35% (W2/35)",
+      "code": "W2/35",
+      "treffer": "W2/35",
+      "anteil": 2345,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W3/60",
+    "egrid": "CH895577775032",
+    "punkt": [
+     2675236,
+     1254727
+    ],
+    "gemeinde_oereb": "Dällikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Dreigeschossige Wohnzone mit Ausnützungsziffer von 60% (W3/60)",
+      "code": "W3/60",
+      "treffer": "W3/60",
+      "anteil": 1861,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "85": {
+  "name": "Dänikon",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "WG 2.0",
+    "egrid": "CH707790703523",
+    "punkt": [
+     2672705,
+     1255535
+    ],
+    "gemeinde_oereb": "Dänikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohn- und Gewerbezone WG 2.0 (WG 2.0)",
+      "code": "WG 2.0",
+      "treffer": "WG 2.0",
+      "anteil": 2379,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W 2.2",
+    "egrid": "CH879077743549",
+    "punkt": [
+     2673116,
+     1255526
+    ],
+    "gemeinde_oereb": "Dänikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone W 2.2 (W 2.2)",
+      "code": "W 2.2",
+      "treffer": "W 2.2",
+      "anteil": 1560,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "86": {
+  "name": "Dielsdorf",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W3/4",
+    "egrid": "CH927778678554",
+    "punkt": [
+     2676356,
+     1259480
+    ],
+    "gemeinde_oereb": "Dielsdorf",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Die Zone W3/4 dient der Wohnnutzung, nicht störende Betriebe sind zulässig. (W3/4)",
+      "code": "W3/4",
+      "treffer": "W3/4",
+      "anteil": 2832,
+      "status": "inForce"
+     },
+     {
+      "legende": "Die Zone Oe ist für Anlagen und Bauten die der Allgemeinheit dienen bestimmt. (Oe)",
+      "code": "Oe",
+      "treffer": "Oe",
+      "anteil": 132,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2/3",
+    "egrid": "CH667767857977",
+    "punkt": [
+     2676522,
+     1259825
+    ],
+    "gemeinde_oereb": "Dielsdorf",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Die Zone W2/3 dient der Wohnnutzung, nicht störende Betriebe sind zulässig. (W2/3)",
+      "code": "W2/3",
+      "treffer": "W2/3",
+      "anteil": 502,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "87": {
+  "name": "Hüttikon",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "WG",
+    "egrid": "CH907790727209",
+    "punkt": [
+     2671353,
+     1255388
+    ],
+    "gemeinde_oereb": "Hüttikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohn- und Gewerbezone (WG)",
+      "code": "WG",
+      "treffer": "WG",
+      "anteil": 231,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W1.5",
+    "egrid": "CH487972907765",
+    "punkt": [
+     2671404,
+     1255258
+    ],
+    "gemeinde_oereb": "Hüttikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone / Baumasse 1.5 (W1.5)",
+      "code": "W1.5",
+      "treffer": "W1.5",
+      "anteil": 454,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "88": {
+  "name": "Neerach",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2a",
+    "egrid": "CH557296773636",
+    "punkt": [
+     2678145,
+     1262738
+    ],
+    "gemeinde_oereb": "Neerach",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": " (W2a)",
+      "code": "W2a",
+      "treffer": "W2a",
+      "anteil": 745,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "K I",
+    "egrid": "CH927778963616",
+    "punkt": [
+     2677888,
+     1261637
+    ],
+    "gemeinde_oereb": "Neerach",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Zweck ist die Erhaltung von Eigenart und Einheit des historischen Ortskernes. (K I)",
+      "code": "K I",
+      "treffer": "K I",
+      "anteil": 918,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "89": {
+  "name": "Niederglatt",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W3/60",
+    "egrid": "CH244693777932",
+    "punkt": [
+     2679620,
+     1260949
+    ],
+    "gemeinde_oereb": "Niederglatt",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzonen sind in erster Linie für Wohnbauten bestimmt. Neben der Wohnnutzung sind nur nichtstörende Betriebe gestattet. (W3/60)",
+      "code": "W3/60",
+      "treffer": "W3/60",
+      "anteil": 2118,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2/30",
+    "egrid": "CH639377467318",
+    "punkt": [
+     2680437,
+     1260986
+    ],
+    "gemeinde_oereb": "Niederglatt",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzonen sind in erster Linie für Wohnbauten bestimmt. Neben der Wohnnutzung sind nur nichtstörende Betriebe gestattet. (W2/30)",
+      "code": "W2/30",
+      "treffer": "W2/30",
+      "anteil": 774,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "90": {
+  "name": "Niederhasli",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "WE2",
+    "egrid": "CH407742803938",
+    "punkt": [
+     2679541,
+     1259791
+    ],
+    "gemeinde_oereb": "Niederhasli",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "In der Einfamilienhauszone E2 sind nur Einfamilien- und Doppeleinfamilienhäuser zugelassen. Nicht störende Betriebe sind zulässig, wenn sie sich mit dem Wohnen auch im Übrigen vertragen oder ausschliesslich der Quartierversorgung dienen. (WE2)",
+      "code": "WE2",
+      "treffer": "WE2",
+      "anteil": 805,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "K2",
+    "egrid": "CH907742923926",
+    "punkt": [
+     2679959,
+     1257665
+    ],
+    "gemeinde_oereb": "Niederhasli",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Bezweckt die Erhaltung des Ortsbildes und der charakteristischen Umgebung, die Einordnung von Neu- und Umbauten in die gewachsene Siedlungsstruktur sowie die sinnvolle Erweiterung der bestehenden Ortskerne. (K2)",
+      "code": "K2",
+      "treffer": "K2",
+      "anteil": 2598,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "91": {
+  "name": "Niederweningen",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2.1",
+    "egrid": "CH488731547735",
+    "punkt": [
+     2670746,
+     1262157
+    ],
+    "gemeinde_oereb": "Niederweningen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Die Wohnzone W2.1 dient der Überbauung mit Wohnhäusern. Nicht störende Betriebe sind gestattet. (W2.1)",
+      "code": "W2.1",
+      "treffer": "W2.1",
+      "anteil": 1059,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "K",
+    "egrid": "CH333177548809",
+    "punkt": [
+     2670839,
+     1262017
+    ],
+    "gemeinde_oereb": "Niederweningen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Die Kernzone bezweckt den Erhalt von Einheit und Eigenart des Dorfkerns in seiner typischen Zürcher Unterländer Siedlungsstruktur sowie die sinnvolle Einordnung von Um- und Neubauten mit Spielraum für zeitgemässe architektonische Lösungen. (K)",
+      "code": "K",
+      "treffer": "K",
+      "anteil": 430,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "92": {
+  "name": "Oberglatt",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2/40",
+    "egrid": "CH127788892635",
+    "punkt": [
+     2681912,
+     1258773
+    ],
+    "gemeinde_oereb": "Oberglatt",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone 2 Geschosse  40 (W2/40)",
+      "code": "W2/40",
+      "treffer": "W2/40",
+      "anteil": 1804,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "K2/20",
+    "egrid": "CH942689778474",
+    "punkt": [
+     2681654,
+     1259370
+    ],
+    "gemeinde_oereb": "Oberglatt",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone 20 (K2/20)",
+      "code": "K2/20",
+      "treffer": "K2/20",
+      "anteil": 279,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "93": {
+  "name": "Oberweningen",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W1.3",
+    "egrid": "CH857417773906",
+    "punkt": [
+     2672761,
+     1261825
+    ],
+    "gemeinde_oereb": "Oberweningen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Die Wohnzone W1.3 ist für eine Überbauung von Gebäuden mit Landhaus- und Einfamilienhaus-Charakter sowie Reihenhäusern bestimmt. Neben der Wohnnutzung sind nicht störende Betriebe zulässig, die sich mit dem Wohnen vertragen. (W1.3)",
+      "code": "W1.3",
+      "treffer": "W1.3",
+      "anteil": 1587,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W1.9",
+    "egrid": "CH743917777857",
+    "punkt": [
+     2673099,
+     1261599
+    ],
+    "gemeinde_oereb": "Oberweningen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Die Wohnzone W1.9 ist für eine Überbauung mit Reihen- und Mehrfamilienhäusern bestimmt. Neben der Wohnnutzung sind nicht störende Betriebe zulässig, die sich mit dem Wohnen vertragen. (W1.9)",
+      "code": "W1.9",
+      "treffer": "W1.9",
+      "anteil": 1660,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "94": {
+  "name": "Otelfingen",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "K II",
+    "egrid": "CH171677705744",
+    "punkt": [
+     2671447,
+     1257574
+    ],
+    "gemeinde_oereb": "Otelfingen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzonen umfassen schutzwürdige Ortsbilder, wie Stadt- und Dorfkerne oder einzelne Gebäudegruppen, die in ihrer Eigenart erhalten oder erweitert werden sollen. Zulässig sind mässig störende Betriebe. (K II)",
+      "code": "K II",
+      "treffer": "K II",
+      "anteil": 553,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2B",
+    "egrid": "CH707716795758",
+    "punkt": [
+     2671691,
+     1257637
+    ],
+    "gemeinde_oereb": "Otelfingen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Die Wohnzonen sind für Wohnbauten bestimmt. Es sind nur nicht störende Betriebe bis maximal einen Drittel der Bruttogeschossflächen zulässig. (W2B)",
+      "code": "W2B",
+      "treffer": "W2B",
+      "anteil": 903,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "95": {
+  "name": "Regensberg",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "K II",
+    "egrid": "CH534377127745",
+    "punkt": [
+     2675172,
+     1259538
+    ],
+    "gemeinde_oereb": "Regensberg",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzonen umfassen schutzwürdige Ortsbilder, wie Stadt- und Dorfkerne oder einzelne Gebäudegruppen, die in ihrer Eigenart erhalten oder erweitert werden sollen. (K II)",
+      "code": "K II",
+      "treffer": "K II",
+      "anteil": 1024,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "K I",
+    "egrid": "CH267743127768",
+    "punkt": [
+     2675280,
+     1259609
+    ],
+    "gemeinde_oereb": "Regensberg",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzonen umfassen schutzwürdige Ortsbilder, wie Stadt- und Dorfkerne oder einzelne Gebäudegruppen, die in ihrer Eigenart erhalten oder erweitert werden sollen. (K I)",
+      "code": "K I",
+      "treffer": "K I",
+      "anteil": 1253,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "96": {
+  "name": "Regensdorf",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2.2",
+    "egrid": "CH867787610473",
+    "punkt": [
+     2678877,
+     1255883
+    ],
+    "gemeinde_oereb": "Regensdorf",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone K (K)",
+      "code": "K",
+      "treffer": "K",
+      "anteil": 218,
+      "status": "inForce"
+     },
+     {
+      "legende": "Wohnzone W2.2 (W2.2)",
+      "code": "W2.2",
+      "treffer": "W2.2",
+      "anteil": 3989,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2.5",
+    "egrid": "CH538777610147",
+    "punkt": [
+     2678069,
+     1253688
+    ],
+    "gemeinde_oereb": "Regensdorf",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone W2.5 (W2.5)",
+      "code": "W2.5",
+      "treffer": "W2.5",
+      "anteil": 14032,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "97": {
+  "name": "Rümlang",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2.0",
+    "egrid": "CH607702731782",
+    "punkt": [
+     2682763,
+     1256082
+    ],
+    "gemeinde_oereb": "Rümlang",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone, Baumassenziffer 2.0 (W2.0)",
+      "code": "W2.0",
+      "treffer": "W2.0",
+      "anteil": 11263,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "WG2.5",
+    "egrid": "CH367717028695",
+    "punkt": [
+     2682172,
+     1256229
+    ],
+    "gemeinde_oereb": "Rümlang",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone II B (K II B)",
+      "code": "K II B",
+      "treffer": "K II B",
+      "anteil": 3,
+      "status": "inForce"
+     },
+     {
+      "legende": "Wohn- und Gewerbezone, Baumassenziffer 2.5 (WG2.5)",
+      "code": "WG2.5",
+      "treffer": "WG2.5",
+      "anteil": 2563,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "98": {
+  "name": "Schleinikon",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "WnD",
+    "egrid": "CH167791537237",
+    "punkt": [
+     2671563,
+     1261217
+    ],
+    "gemeinde_oereb": "Schleinikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Neben der Wohnnutzung sind nur nichtstörende Nutzungen, die mit dem Wohnen vereinbar sind und die üblichen Arbeitszeiten am Tag einhalten, zulässig. (WnD)",
+      "code": "WnD",
+      "treffer": "WnD",
+      "anteil": 1000,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "WmD",
+    "egrid": "CH799177705382",
+    "punkt": [
+     2671960,
+     1261302
+    ],
+    "gemeinde_oereb": "Schleinikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Neben der Wohnnutzung sind nur nichtstörende Nutzungen, die mit dem Wohnen vereinbar sind und die üblichen Arbeitszeiten am Tag einhalten, zulässig. (WmD)",
+      "code": "WmD",
+      "treffer": "WmD",
+      "anteil": 1114,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "99": {
+  "name": "Schöfflisdorf",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "WG2",
+    "egrid": "CH999877732538",
+    "punkt": [
+     2673380,
+     1261331
+    ],
+    "gemeinde_oereb": "Schöfflisdorf",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Neben Wohnungen sind höchstens mässig störende Betriebe zugelassen. (WG2)",
+      "code": "WG2",
+      "treffer": "WG2",
+      "anteil": 1010,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W1 B",
+    "egrid": "CH367798257089",
+    "punkt": [
+     2673465,
+     1261771
+    ],
+    "gemeinde_oereb": "Schöfflisdorf",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Es sind nur Wohnungen und nicht störende Betriebe zulässig. (W1 B)",
+      "code": "W1 B",
+      "treffer": "W1 B",
+      "anteil": 302,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "100": {
+  "name": "Stadel",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W 1.5",
+    "egrid": "CH813079187732",
+    "punkt": [
+     2677360,
+     1265380
+    ],
+    "gemeinde_oereb": "Stadel",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone W 1.5 (W 1.5)",
+      "code": "W 1.5",
+      "treffer": "W 1.5",
+      "anteil": 1622,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "K",
+    "egrid": "CH257818773005",
+    "punkt": [
+     2677376,
+     1265709
+    ],
+    "gemeinde_oereb": "Stadel",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone (K)",
+      "code": "K",
+      "treffer": "K",
+      "anteil": 2274,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kantonale Landwirtschaftszone (Lk)",
+      "code": "Lk",
+      "treffer": "Lk",
+      "anteil": 4695,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "101": {
+  "name": "Steinmaur",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "K",
+    "egrid": "CH957657776319",
+    "punkt": [
+     2676018,
+     1260727
+    ],
+    "gemeinde_oereb": "Steinmaur",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzonen umfassen schutzwürdige Ortsbilder, wie Stadt- und Dorfkerne oder einzelne Gebäudegruppen, die in ihrer Eigenart erhalten oder erweitert werden sollen. Die Kernzone dient der Wohnnutzung, zulässig sind ferner Büros, Ateliers und Praxen, Läden, landwirtschaftliche und andere mässig störende Betriebe. (K)",
+      "code": "K",
+      "treffer": "K",
+      "anteil": 211,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W1",
+    "egrid": "CH907763775758",
+    "punkt": [
+     2676459,
+     1261205
+    ],
+    "gemeinde_oereb": "Steinmaur",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzonen sind in erster Linie für Wohnbauten bestimmt. Nicht störende Betriebe sind gestattet. (W1)",
+      "code": "W1",
+      "treffer": "W1",
+      "anteil": 324,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "102": {
+  "name": "Weiach",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2a",
+    "egrid": "CH212180767705",
+    "punkt": [
+     2674344,
+     1268353
+    ],
+    "gemeinde_oereb": "Weiach",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "In den Wohnzonen ist höchstens nicht störendes Gewerbe bis zu einem Drittel der Ausnützung zulässig, das sich mit Wohnen im Übrigen verträgt oder ausschliesslich der Quartierversorgung dient. (W2a)",
+      "code": "W2a",
+      "treffer": "W2a",
+      "anteil": 2948,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "WG2",
+    "egrid": "CH697677792141",
+    "punkt": [
+     2674949,
+     1268043
+    ],
+    "gemeinde_oereb": "Weiach",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "In den Wohnzonen mit Gewerbeerleichterungen sind neben der Wohnnutzung Betriebe zulässig, die höchstens mässig störende Einwirkungen verursachen. (WG2)",
+      "code": "WG2",
+      "treffer": "WG2",
+      "anteil": 4873,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kantonale Landwirtschaftszone (Lk)",
+      "code": "Lk",
+      "treffer": "Lk",
+      "anteil": 8487,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "111": {
+  "name": "Bäretswil",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "WG3/50",
+    "egrid": "CH107789706116",
+    "punkt": [
+     2706650,
+     1243598
+    ],
+    "gemeinde_oereb": "Bäretswil",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "3-geschossige Wohnzone mit Gewerbeerleichterung (WG3/50)",
+      "code": "WG3/50",
+      "treffer": "WG3/50",
+      "anteil": 6603,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kantonale Landwirtschaftszone (Lk)",
+      "code": "Lk",
+      "treffer": "Lk",
+      "anteil": 478,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2/35",
+    "egrid": "CH436177891209",
+    "punkt": [
+     2707377,
+     1243839
+    ],
+    "gemeinde_oereb": "Bäretswil",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone W2/35 (W2/35)",
+      "code": "W2/35",
+      "treffer": "W2/35",
+      "anteil": 540,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "112": {
+  "name": "Bubikon",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "WG3",
+    "egrid": "CH348734778102",
+    "punkt": [
+     2704863,
+     1236615
+    ],
+    "gemeinde_oereb": "Bubikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "3-geschossige Wohnzone mit Gewerbeerleichterung (WG3)",
+      "code": "WG3",
+      "treffer": "WG3",
+      "anteil": 8720,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "WK",
+    "egrid": "CH433477878193",
+    "punkt": [
+     2704138,
+     1235348
+    ],
+    "gemeinde_oereb": "Bubikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Weilerkernzonen, Aussenwachten (WK)",
+      "code": "WK",
+      "treffer": "WK",
+      "anteil": 2574,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "113": {
+  "name": "Dürnten",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W 2.3",
+    "egrid": "CH727789553512",
+    "punkt": [
+     2707114,
+     1236365
+    ],
+    "gemeinde_oereb": "Dürnten",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone W/2.3 (W 2.3)",
+      "code": "W 2.3",
+      "treffer": "W 2.3",
+      "anteil": 573,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W 2.9",
+    "egrid": "CH267755358973",
+    "punkt": [
+     2707066,
+     1236557
+    ],
+    "gemeinde_oereb": "Dürnten",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone W/2.9 (W 2.9)",
+      "code": "W 2.9",
+      "treffer": "W 2.9",
+      "anteil": 1783,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "114": {
+  "name": "Fischenthal",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "K",
+    "egrid": "CH545927778966",
+    "punkt": [
+     2712011,
+     1246506
+    ],
+    "gemeinde_oereb": "Fischenthal",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kantonale Landwirtschaftszone (Lk)",
+      "code": "Lk",
+      "treffer": "Lk",
+      "anteil": 228,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kernzone (K)",
+      "code": "K",
+      "treffer": "K",
+      "anteil": 3130,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "WG2/40%",
+    "egrid": "CH967727597826",
+    "punkt": [
+     2712913,
+     1245209
+    ],
+    "gemeinde_oereb": "Fischenthal",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone (K)",
+      "code": "K",
+      "treffer": "K",
+      "anteil": 784,
+      "status": "inForce"
+     },
+     {
+      "legende": "Wald ()",
+      "code": "",
+      "treffer": null,
+      "anteil": 740,
+      "status": "inForce"
+     },
+     {
+      "legende": "Zweigeschossige Wohnzone mit Gewerbeerleichterung (WG2/40%)",
+      "code": "WG2/40%",
+      "treffer": "WG2/40%",
+      "anteil": 5176,
+      "status": "inForce"
+     },
+     {
+      "legende": "Dreigeschossige Wohnzone mit Gewerbeerleichterung (WG3/50%)",
+      "code": "WG3/50%",
+      "treffer": "WG3/50%",
+      "anteil": 1411,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "115": {
+  "name": "Gossau (ZH)",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W1.7",
+    "egrid": "CH951108776777",
+    "punkt": [
+     2699808,
+     1241918
+    ],
+    "gemeinde_oereb": "Gossau (ZH)",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone 1.7 (W1.7)",
+      "code": "W1.7",
+      "treffer": "W 1.7",
+      "anteil": 103,
+      "status": "inForce"
+     },
+     {
+      "legende": "Wohnzone 1.7 (W1.7)",
+      "code": "W1.7",
+      "treffer": "W 1.7",
+      "anteil": 253,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kernzone A (KA)",
+      "code": "KA",
+      "treffer": "KA",
+      "anteil": 156,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2.4",
+    "egrid": "CH190877046792",
+    "punkt": [
+     2699537,
+     1240100
+    ],
+    "gemeinde_oereb": "Gossau (ZH)",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone 2.4 (W2.4)",
+      "code": "W2.4",
+      "treffer": "W 2.4",
+      "anteil": 2688,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kantonale Landwirtschaftszone (Lk)",
+      "code": "Lk",
+      "treffer": "Lk",
+      "anteil": 7615,
+      "status": "inForce"
+     },
+     {
+      "legende": "Reservezone (R)",
+      "code": "R",
+      "treffer": "R",
+      "anteil": 9986,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "116": {
+  "name": "Grüningen",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2/50",
+    "egrid": "CH571077753478",
+    "punkt": [
+     2700004,
+     1237085
+    ],
+    "gemeinde_oereb": "Grüningen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "zweigeschossige Wohnzone Ausnützung max. 50% (W2/50)",
+      "code": "W2/50",
+      "treffer": "W2/50",
+      "anteil": 2488,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "WZ",
+    "egrid": "CH371077863416",
+    "punkt": [
+     2698682,
+     1236498
+    ],
+    "gemeinde_oereb": "Grüningen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kantonale Landwirtschaftszone (Lk)",
+      "code": "Lk",
+      "treffer": "Lk",
+      "anteil": 10480,
+      "status": "inForce"
+     },
+     {
+      "legende": "Weilerzone (WZ)",
+      "code": "WZ",
+      "treffer": "WZ",
+      "anteil": 1098,
+      "status": "inForce"
+     },
+     {
+      "legende": "zweigeschossige Wohnzone Ausnützung max. 50% (W2/50)",
+      "code": "W2/50",
+      "treffer": "W2/50",
+      "anteil": 72,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "117": {
+  "name": "Hinwil",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W/2.0",
+    "egrid": "CH511784097779",
+    "punkt": [
+     2707102,
+     1238254
+    ],
+    "gemeinde_oereb": "Hinwil",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "W/2.0 (W/2.0)",
+      "code": "W/2.0",
+      "treffer": "W/2.0",
+      "anteil": 295,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W/1.8",
+    "egrid": "CH707717100913",
+    "punkt": [
+     2705810,
+     1239325
+    ],
+    "gemeinde_oereb": "Hinwil",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "W/1.8 (W/1.8)",
+      "code": "W/1.8",
+      "treffer": "W/1.8",
+      "anteil": 538,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "118": {
+  "name": "Rüti (ZH)",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2a",
+    "egrid": "CH607706825974",
+    "punkt": [
+     2706184,
+     1234828
+    ],
+    "gemeinde_oereb": "Rüti (ZH)",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "2-geschossige Wohnzone, locker (W2a)",
+      "code": "W2a",
+      "treffer": "W2a",
+      "anteil": 571,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W3",
+    "egrid": "CH427777590645",
+    "punkt": [
+     2706488,
+     1235213
+    ],
+    "gemeinde_oereb": "Rüti (ZH)",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "3-geschossige Wohnzone (W3)",
+      "code": "W3",
+      "treffer": "W3",
+      "anteil": 521,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "119": {
+  "name": "Seegräben",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W 1.8",
+    "egrid": "CH911678567777",
+    "punkt": [
+     2700770,
+     1244140
+    ],
+    "gemeinde_oereb": "Seegräben",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone (W 1.8)",
+      "code": "W 1.8",
+      "treffer": "W 1.8",
+      "anteil": 996,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "K III",
+    "egrid": "CH427772561689",
+    "punkt": [
+     2699944,
+     1243113
+    ],
+    "gemeinde_oereb": "Seegräben",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone (W 1.8)",
+      "code": "W 1.8",
+      "treffer": "W 1.8",
+      "anteil": 2602,
+      "status": "inForce"
+     },
+     {
+      "legende": "Sack, Aretshalden, Ober-Aathal (K III)",
+      "code": "K III",
+      "treffer": "K III",
+      "anteil": 1371,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "120": {
+  "name": "Wald (ZH)",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W 1.4",
+    "egrid": "CH414890867758",
+    "punkt": [
+     2712897,
+     1236200
+    ],
+    "gemeinde_oereb": "Wald (ZH)",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone, Bz 1.4m3/m2 (W 1.4)",
+      "code": "W 1.4",
+      "treffer": "W 1.4",
+      "anteil": 888,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W 1.8",
+    "egrid": "CH314895867747",
+    "punkt": [
+     2712080,
+     1236352
+    ],
+    "gemeinde_oereb": "Wald (ZH)",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone, Bz 1.8m3/m2 (W 1.8)",
+      "code": "W 1.8",
+      "treffer": "W 1.8",
+      "anteil": 633,
+      "status": "inForce"
+     },
+     {
+      "legende": "Wohnzone, Bz 2.4m3/m2 (W 2.4)",
+      "code": "W 2.4",
+      "treffer": "W 2.4",
+      "anteil": 639,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "121": {
+  "name": "Wetzikon (ZH)",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W1.6",
+    "egrid": "CH927707955260",
+    "punkt": [
+     2703594,
+     1243692
+    ],
+    "gemeinde_oereb": "Wetzikon (ZH)",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone (W1.6)",
+      "code": "W1.6",
+      "treffer": "W1.6",
+      "anteil": 725,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2.4",
+    "egrid": "CH739577520973",
+    "punkt": [
+     2703715,
+     1243500
+    ],
+    "gemeinde_oereb": "Wetzikon (ZH)",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone (W2.4)",
+      "code": "W2.4",
+      "treffer": "W2.4",
+      "anteil": 1075,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "131": {
+  "name": "Adliswil",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2",
+    "egrid": "CH915176067776",
+    "punkt": [
+     2681623,
+     1240703
+    ],
+    "gemeinde_oereb": "Adliswil",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzonen 2 Vollgeschosse (W2)",
+      "code": "W2",
+      "treffer": "W2",
+      "anteil": 483,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W3",
+    "egrid": "CH307751750639",
+    "punkt": [
+     2681372,
+     1241822
+    ],
+    "gemeinde_oereb": "Adliswil",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzonen 3 Vollgeschosse (W3)",
+      "code": "W3",
+      "treffer": "W3",
+      "anteil": 50,
+      "status": "inForce"
+     },
+     {
+      "legende": "Wohnzonen 3 Vollgeschosse (W3)",
+      "code": "W3",
+      "treffer": "W3",
+      "anteil": 54,
+      "status": "inForce"
+     },
+     {
+      "legende": "Gewässer ()",
+      "code": "",
+      "treffer": null,
+      "anteil": 121,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "135": {
+  "name": "Kilchberg (ZH)",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W1",
+    "egrid": "CH199377849155",
+    "punkt": [
+     2683833,
+     1241017
+    ],
+    "gemeinde_oereb": "Kilchberg (ZH)",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone, 1 Geschoss (W1)",
+      "code": "W1",
+      "treffer": "W1",
+      "anteil": 2258,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2B",
+    "egrid": "CH307791819359",
+    "punkt": [
+     2683029,
+     1242759
+    ],
+    "gemeinde_oereb": "Kilchberg (ZH)",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone B, 2 Geschosse (W2B)",
+      "code": "W2B",
+      "treffer": "W2B",
+      "anteil": 706,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "136": {
+  "name": "Langnau am Albis",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W/2.5",
+    "egrid": "CH307797708942",
+    "punkt": [
+     2683041,
+     1238151
+    ],
+    "gemeinde_oereb": "Langnau am Albis",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Die Zone W/2.5 ist für Wohnbauten und nicht störende Betriebe bestimmt. (W/2.5)",
+      "code": "W/2.5",
+      "treffer": "W/2.5",
+      "anteil": 5938,
+      "status": "inForce"
+     },
+     {
+      "legende": "In der Kernzone KI sind Wohnungen, Büros, Praxen und Läden sowie mässig störende Betriebe zulässig. (KI)",
+      "code": "KI",
+      "treffer": "KI",
+      "anteil": 2667,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W/1.5",
+    "egrid": "CH258289779764",
+    "punkt": [
+     2681775,
+     1236789
+    ],
+    "gemeinde_oereb": "Langnau am Albis",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Die Zone W/1.5 ist für Wohnbauten und nicht störende Betriebe bestimmt. (W/1.5)",
+      "code": "W/1.5",
+      "treffer": "W/1.5",
+      "anteil": 926,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "137": {
+  "name": "Oberrieden",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2 35",
+    "egrid": "CH667709527028",
+    "punkt": [
+     2686421,
+     1237117
+    ],
+    "gemeinde_oereb": "Oberrieden",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "W2 35 (W2 35)",
+      "code": "W2 35",
+      "treffer": "W2 35",
+      "anteil": 3629,
+      "status": "inForce"
+     },
+     {
+      "legende": "WG 3 50 (WG3 50)",
+      "code": "WG3 50",
+      "treffer": "WG3 50",
+      "anteil": 1036,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2 25",
+    "egrid": "CH715289097788",
+    "punkt": [
+     2686222,
+     1235778
+    ],
+    "gemeinde_oereb": "Oberrieden",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "W2 25 (W2 25)",
+      "code": "W2 25",
+      "treffer": "W2 25",
+      "anteil": 261,
+      "status": "inForce"
+     },
+     {
+      "legende": "F (F)",
+      "code": "F",
+      "treffer": "F",
+      "anteil": 798,
+      "status": "inForce"
+     },
+     {
+      "legende": "ÖB (ÖB)",
+      "code": "ÖB",
+      "treffer": "ÖB",
+      "anteil": 48,
+      "status": "inForce"
+     },
+     {
+      "legende": "ÖB (ÖB)",
+      "code": "ÖB",
+      "treffer": "ÖB",
+      "anteil": 56,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "138": {
+  "name": "Richterswil",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2/30",
+    "egrid": "CH315102867727",
+    "punkt": [
+     2695481,
+     1229173
+    ],
+    "gemeinde_oereb": "Richterswil",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Die Zone W2 ist für Wohnbauten und nicht störende Betriebe bestimmt. (W2/30)",
+      "code": "W2/30",
+      "treffer": "W2/30",
+      "anteil": 1819,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W3/50",
+    "egrid": "CH107751728636",
+    "punkt": [
+     2695254,
+     1229311
+    ],
+    "gemeinde_oereb": "Richterswil",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Die Zone W3 ist für Wohnbauten und nicht störende Betriebe bestimmt. (W3/50)",
+      "code": "W3/50",
+      "treffer": "W3/50",
+      "anteil": 7912,
+      "status": "inForce"
+     },
+     {
+      "legende": "Wald ()",
+      "code": "",
+      "treffer": null,
+      "anteil": 681,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "139": {
+  "name": "Rüschlikon",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "K3",
+    "egrid": "CH244646777274",
+    "punkt": [
+     2684385,
+     1240510
+    ],
+    "gemeinde_oereb": "Rüschlikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnungen, Büros, Ateliers und Praxisräume, Läden und mässig störendes Gewerbe sind zulässig. (K3)",
+      "code": "K3",
+      "treffer": "K3",
+      "anteil": 665,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2B",
+    "egrid": "CH587646467790",
+    "punkt": [
+     2683932,
+     1240280
+    ],
+    "gemeinde_oereb": "Rüschlikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Nicht störendes Gewerbe ist gestattet. Die gewerblich genutzte Geschossfläche darf höchstens die Hälfte der zulässig anrechenbaren Geschossfläche betragen. (W2B)",
+      "code": "W2B",
+      "treffer": "W2B",
+      "anteil": 1303,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "141": {
+  "name": "Thalwil",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W3",
+    "egrid": "CH858541776252",
+    "punkt": [
+     2685463,
+     1238594
+    ],
+    "gemeinde_oereb": "Thalwil",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Dreigeschossige Wohnzone (W3)",
+      "code": "W3",
+      "treffer": "W3",
+      "anteil": 3124,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2",
+    "egrid": "CH894177796204",
+    "punkt": [
+     2686004,
+     1237489
+    ],
+    "gemeinde_oereb": "Thalwil",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Zweigeschossige Wohnzone (W2)",
+      "code": "W2",
+      "treffer": "W2",
+      "anteil": 5364,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "151": {
+  "name": "Erlenbach (ZH)",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "K",
+    "egrid": "CH907703807784",
+    "punkt": [
+     2687657,
+     1239151
+    ],
+    "gemeinde_oereb": "Erlenbach (ZH)",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Die Kernzonen bezwecken die Erhaltung und Erneuerung der für die Erscheinung des Dorfkerns und der Weiler bedeutsamen Bauten mitsamt ihrem Umschwung. Sie sollen ortsbildgerechte Neubauten sowie den Weiterbestand der gemischten Wohn- Gewerbenutzung gewährleisten. (K)",
+      "code": "K",
+      "treffer": "K",
+      "anteil": 112,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2/35",
+    "egrid": "CH837777038217",
+    "punkt": [
+     2687549,
+     1240380
+    ],
+    "gemeinde_oereb": "Erlenbach (ZH)",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzonen sind in erster Linie für Wohnbauten bestimmt. Nicht störendes Gewerbe ist zulässig. (W2/35)",
+      "code": "W2/35",
+      "treffer": "W2/35",
+      "anteil": 1071,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "152": {
+  "name": "Herrliberg",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2/1.7",
+    "egrid": "CH671477973563",
+    "punkt": [
+     2688641,
+     1238757
+    ],
+    "gemeinde_oereb": "Herrliberg",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone zweigeschossig 1.7 BMZ (W2/1.7)",
+      "code": "W2/1.7",
+      "treffer": "W2/1.7",
+      "anteil": 420,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "KW",
+    "egrid": "CH207714933532",
+    "punkt": [
+     2690182,
+     1238834
+    ],
+    "gemeinde_oereb": "Herrliberg",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone Weiler (KW)",
+      "code": "KW",
+      "treffer": "KW",
+      "anteil": 1231,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kantonale Landwirtschaftszone (Lk)",
+      "code": "Lk",
+      "treffer": "Lk",
+      "anteil": 1597,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "153": {
+  "name": "Hombrechtikon",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W 2/35",
+    "egrid": "CH133177099016",
+    "punkt": [
+     2701657,
+     1234625
+    ],
+    "gemeinde_oereb": "Hombrechtikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Die Zone W 2/35 ist für Wohnbauten und nicht störende Betriebe bestimmt. (W 2/35)",
+      "code": "W 2/35",
+      "treffer": "W 2/35",
+      "anteil": 204,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "KW",
+    "egrid": "CH333177097461",
+    "punkt": [
+     2700581,
+     1236082
+    ],
+    "gemeinde_oereb": "Hombrechtikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Die Zone bezweckt die Erhaltung des Ortsbildes und der charakteristischen Umgebung, die Einordnung von Neu- und Umbauten in die gewachsene Siedlungsstruktur sowie die sinnvolle Erweiterung der bestehenden Ortskerne. (KW)",
+      "code": "KW",
+      "treffer": "KW",
+      "anteil": 1498,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "154": {
+  "name": "Küsnacht (ZH)",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "K2",
+    "egrid": "CH648151770384",
+    "punkt": [
+     2690505,
+     1241696
+    ],
+    "gemeinde_oereb": "Küsnacht (ZH)",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kantonale Landwirtschaftszone (Lk)",
+      "code": "Lk",
+      "treffer": "Lk",
+      "anteil": 2264,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kernzone 2-geschossig (K2)",
+      "code": "K2",
+      "treffer": "K2",
+      "anteil": 1233,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2/1.20",
+    "egrid": "CH295177898183",
+    "punkt": [
+     2686871,
+     1241969
+    ],
+    "gemeinde_oereb": "Küsnacht (ZH)",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone 2-geschossig 1.20 Baumassenziffer (W2/1.20)",
+      "code": "W2/1.20",
+      "treffer": "W2/1.20",
+      "anteil": 1518,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "155": {
+  "name": "Männedorf",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W 1.4",
+    "egrid": "CH535077969373",
+    "punkt": [
+     2695733,
+     1234635
+    ],
+    "gemeinde_oereb": "Männedorf",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone  BMZ 1.4 (W 1.4)",
+      "code": "W 1.4",
+      "treffer": "W 1.4",
+      "anteil": 2528,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W 1.7",
+    "egrid": "CH927776509615",
+    "punkt": [
+     2695180,
+     1235121
+    ],
+    "gemeinde_oereb": "Männedorf",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone  BMZ 1.7 (W 1.7)",
+      "code": "W 1.7",
+      "treffer": "W 1.7",
+      "anteil": 423,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "156": {
+  "name": "Meilen",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W 2.2",
+    "egrid": "CH946568779374",
+    "punkt": [
+     2689881,
+     1236897
+    ],
+    "gemeinde_oereb": "Meilen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzonen sind in erster Linie für Wohnbauten bestimmt; dieser Nutzweise zugerechnet werden auch Arbeitsräume, die mit einer Wohnung zusammenhängen und in einem angemessenen Verhältnis zur eigentlichen Wohnfläche stehen. (W 2.2)",
+      "code": "W 2.2",
+      "treffer": "W 2.2",
+      "anteil": 2451,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W 1.4",
+    "egrid": "CH567768651730",
+    "punkt": [
+     2692939,
+     1235612
+    ],
+    "gemeinde_oereb": "Meilen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzonen sind in erster Linie für Wohnbauten bestimmt; dieser Nutzweise zugerechnet werden auch Arbeitsräume, die mit einer Wohnung zusammenhängen und in einem angemessenen Verhältnis zur eigentlichen Wohnfläche stehen. (W 1.4)",
+      "code": "W 1.4",
+      "treffer": "W 1.4",
+      "anteil": 696,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "157": {
+  "name": "Oetwil am See",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W3",
+    "egrid": "CH788799137726",
+    "punkt": [
+     2696653,
+     1236382
+    ],
+    "gemeinde_oereb": "Oetwil am See",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Dreigeschossige Wohnzone (W3)",
+      "code": "W3",
+      "treffer": "W3",
+      "anteil": 2604,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "K1",
+    "egrid": "CH567799138335",
+    "punkt": [
+     2696824,
+     1237177
+    ],
+    "gemeinde_oereb": "Oetwil am See",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kantonale Landwirtschaftszone (Lk)",
+      "code": "Lk",
+      "treffer": "Lk",
+      "anteil": 2201,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kernzone 1 (K1)",
+      "code": "K1",
+      "treffer": "K1",
+      "anteil": 1109,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "158": {
+  "name": "Stäfa",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2/1.9",
+    "egrid": "CH610813767747",
+    "punkt": [
+     2697982,
+     1232573
+    ],
+    "gemeinde_oereb": "Stäfa",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone (W2/1.9)",
+      "code": "W2/1.9",
+      "treffer": "W2/1.9",
+      "anteil": 6076,
+      "status": "inForce"
+     },
+     {
+      "legende": "Wohnzone mit Gewerbeerleichterung (WG3/2.4)",
+      "code": "WG3/2.4",
+      "treffer": "WG3/2.4",
+      "anteil": 1399,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2/1.0",
+    "egrid": "CH967776088324",
+    "punkt": [
+     2697559,
+     1232639
+    ],
+    "gemeinde_oereb": "Stäfa",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone (W2/1.0)",
+      "code": "W2/1.0",
+      "treffer": "W2/1.0",
+      "anteil": 700,
+      "status": "inForce"
+     },
+     {
+      "legende": "Wohnzone (W2/1.0)",
+      "code": "W2/1.0",
+      "treffer": "W2/1.0",
+      "anteil": 712,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "159": {
+  "name": "Uetikon am See",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "K2",
+    "egrid": "CH567753847055",
+    "punkt": [
+     2693532,
+     1236262
+    ],
+    "gemeinde_oereb": "Uetikon am See",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Die Kernzone K2 umfasst die übrigen Teile der Kernbebauung Um-, Ersatz-, und Neubauten sollen zu einer zeitgemässen Weiterentwicklung der Kernzone beitragen. (K2)",
+      "code": "K2",
+      "treffer": "K2",
+      "anteil": 3030,
+      "status": "inForce"
+     },
+     {
+      "legende": "Reservezone (R)",
+      "code": "R",
+      "treffer": "R",
+      "anteil": 2160,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kantonale Freihaltezone (Fk)",
+      "code": "Fk",
+      "treffer": "Fk",
+      "anteil": 13,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W/1.3",
+    "egrid": "CH988253847703",
+    "punkt": [
+     2694003,
+     1235234
+    ],
+    "gemeinde_oereb": "Uetikon am See",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzonen sind in erster Linie für Wohnbauten bestimmt; dieser Nutzweise zugerechnet werden auch Arbeitsräume, die mit einer Wohnung zusammenhängen und in einem angemessenen Verhältnis zur eigentlichen Wohnfläche stehen. (W/1.3)",
+      "code": "W/1.3",
+      "treffer": "W/1.3",
+      "anteil": 1190,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "160": {
+  "name": "Zumikon",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2/35",
+    "egrid": "CH975777826081",
+    "punkt": [
+     2688816,
+     1242844
+    ],
+    "gemeinde_oereb": "Zumikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Zweigeschossige Wohnzone Ausnützungsziffer 35 (W2/35)",
+      "code": "W2/35",
+      "treffer": "W2/35",
+      "anteil": 368,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2/60",
+    "egrid": "CH827772605794",
+    "punkt": [
+     2688970,
+     1243244
+    ],
+    "gemeinde_oereb": "Zumikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Zweigeschossige Wohnzone Ausnützungsziffer 60 (W2/60)",
+      "code": "W2/60",
+      "treffer": "W2/60",
+      "anteil": 3685,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "161": {
+  "name": "Zollikon",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W 2.10",
+    "egrid": "CH642223778801",
+    "punkt": [
+     2685999,
+     1244419
+    ],
+    "gemeinde_oereb": "Zollikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone mit mittlerer Dichte W 2.10 / 2.20 (W 2.10)",
+      "code": "W 2.10",
+      "treffer": "W 2.10",
+      "anteil": 1248,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W 1.60",
+    "egrid": "CH158323772261",
+    "punkt": [
+     2688315,
+     1244816
+    ],
+    "gemeinde_oereb": "Zollikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone mit niedriger Dichte W 1.60 / 1.65 (W 1.60)",
+      "code": "W 1.60",
+      "treffer": "W 1.60",
+      "anteil": 1171,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "172": {
+  "name": "Fehraltorf",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2.7",
+    "egrid": "CH112277647775",
+    "punkt": [
+     2698879,
+     1249751
+    ],
+    "gemeinde_oereb": "Fehraltorf",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone 2.7 (W2.7)",
+      "code": "W2.7",
+      "treffer": "W2.7",
+      "anteil": 3000,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "KB",
+    "egrid": "CH687464227720",
+    "punkt": [
+     2698684,
+     1251259
+    ],
+    "gemeinde_oereb": "Fehraltorf",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone B (KB)",
+      "code": "KB",
+      "treffer": "KB",
+      "anteil": 3160,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "173": {
+  "name": "Hittnau",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "K",
+    "egrid": "CH792677728553",
+    "punkt": [
+     2704250,
+     1244855
+    ],
+    "gemeinde_oereb": "Hittnau",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kantonale Landwirtschaftszone (Lk)",
+      "code": "Lk",
+      "treffer": "Lk",
+      "anteil": 1382,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kernzone (K)",
+      "code": "K",
+      "treffer": "K",
+      "anteil": 996,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "WG2.3",
+    "egrid": "CH267726859284",
+    "punkt": [
+     2704772,
+     1247093
+    ],
+    "gemeinde_oereb": "Hittnau",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone 2.3 mit Gewerbeerleichterung (WG2.3)",
+      "code": "WG2.3",
+      "treffer": "WG2.3",
+      "anteil": 368,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "176": {
+  "name": "Lindau",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2/1.3",
+    "egrid": "CH515498017745",
+    "punkt": [
+     2694346,
+     1256774
+    ],
+    "gemeinde_oereb": "Lindau",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Zweigeschossige Wohnzone 1.3 (W2/1.3)",
+      "code": "W2/1.3",
+      "treffer": "W2/1.3",
+      "anteil": 1000,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2/1.5",
+    "egrid": "CH559901775447",
+    "punkt": [
+     2693241,
+     1254019
+    ],
+    "gemeinde_oereb": "Lindau",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Zweigeschossige Wohnzone 1.5 (W2/1.5)",
+      "code": "W2/1.5",
+      "treffer": "W2/1.5",
+      "anteil": 4519,
+      "status": "inForce"
+     },
+     {
+      "legende": "Zweigeschossige Wohnzone 1.3 (W2/1.3)",
+      "code": "W2/1.3",
+      "treffer": "W2/1.3",
+      "anteil": 2141,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "177": {
+  "name": "Pfäffikon",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2.2",
+    "egrid": "CH980355837784",
+    "punkt": [
+     2702110,
+     1247252
+    ],
+    "gemeinde_oereb": "Pfäffikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone (W2.2)",
+      "code": "W2.2",
+      "treffer": "W2.2",
+      "anteil": 4731,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "K",
+    "egrid": "CH818396557783",
+    "punkt": [
+     2704150,
+     1244412
+    ],
+    "gemeinde_oereb": "Pfäffikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone (K)",
+      "code": "K",
+      "treffer": "K",
+      "anteil": 925,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "178": {
+  "name": "Russikon",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2",
+    "egrid": "CH587453347720",
+    "punkt": [
+     2701209,
+     1250529
+    ],
+    "gemeinde_oereb": "Russikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "zweigeschossige Wohnzone (W2)",
+      "code": "W2",
+      "treffer": "W2",
+      "anteil": 803,
+      "status": "inForce"
+     },
+     {
+      "legende": "zweigeschossige Wohnzone (W2)",
+      "code": "W2",
+      "treffer": "W2",
+      "anteil": 83,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "K1",
+    "egrid": "CH513486537752",
+    "punkt": [
+     2699676,
+     1251773
+    ],
+    "gemeinde_oereb": "Russikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone 1 (K1)",
+      "code": "K1",
+      "treffer": "K1",
+      "anteil": 50,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "180": {
+  "name": "Weisslingen",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "KW",
+    "egrid": "CH233177867854",
+    "punkt": [
+     2701800,
+     1254074
+    ],
+    "gemeinde_oereb": "Weisslingen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone Weiler (KW)",
+      "code": "KW",
+      "treffer": "KW",
+      "anteil": 922,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "WG 2.5",
+    "egrid": "CH948631777255",
+    "punkt": [
+     2700134,
+     1253943
+    ],
+    "gemeinde_oereb": "Weisslingen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone mit Gewerbeerleichterung 2.5 Baumassenziffer (WG 2.5)",
+      "code": "WG 2.5",
+      "treffer": "WG 2.5",
+      "anteil": 213,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "181": {
+  "name": "Wila",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "K",
+    "egrid": "CH667736967239",
+    "punkt": [
+     2710530,
+     1251179
+    ],
+    "gemeinde_oereb": "Wila",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kantonale Landwirtschaftszone (Lk)",
+      "code": "Lk",
+      "treffer": "Lk",
+      "anteil": 20,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kantonale Landwirtschaftszone (Lk)",
+      "code": "Lk",
+      "treffer": "Lk",
+      "anteil": 57,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kernzone (K)",
+      "code": "K",
+      "treffer": "K",
+      "anteil": 445,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "WG2",
+    "egrid": "CH288236967767",
+    "punkt": [
+     2706141,
+     1253336
+    ],
+    "gemeinde_oereb": "Wila",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "zweigeschossige Wohnzone mit Gewerbebonus (WG2)",
+      "code": "WG2",
+      "treffer": "WG2",
+      "anteil": 1510,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "182": {
+  "name": "Wildberg",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2/35",
+    "egrid": "CH716077967710",
+    "punkt": [
+     2704119,
+     1253642
+    ],
+    "gemeinde_oereb": "Wildberg",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Zweigeschossige Wohnzone (W2/35)",
+      "code": "W2/35",
+      "treffer": "W2/35",
+      "anteil": 735,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "K",
+    "egrid": "CH539677607722",
+    "punkt": [
+     2703901,
+     1253919
+    ],
+    "gemeinde_oereb": "Wildberg",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone (K)",
+      "code": "K",
+      "treffer": "K",
+      "anteil": 531,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "191": {
+  "name": "Dübendorf",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W3",
+    "egrid": "CH457994770329",
+    "punkt": [
+     2688929,
+     1249757
+    ],
+    "gemeinde_oereb": "Dübendorf",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone dreigeschossig (W3)",
+      "code": "W3",
+      "treffer": "W3",
+      "anteil": 4122,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2c",
+    "egrid": "CH258394770386",
+    "punkt": [
+     2688935,
+     1251071
+    ],
+    "gemeinde_oereb": "Dübendorf",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone zweigeschossig (W2c)",
+      "code": "W2c",
+      "treffer": "W2c",
+      "anteil": 3461,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "192": {
+  "name": "Egg",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W40",
+    "egrid": "CH927774604059",
+    "punkt": [
+     2695219,
+     1238639
+    ],
+    "gemeinde_oereb": "Egg",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone W 40 (W40)",
+      "code": "W40",
+      "treffer": "W40",
+      "anteil": 496,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W30",
+    "egrid": "CH359560774094",
+    "punkt": [
+     2694263,
+     1240360
+    ],
+    "gemeinde_oereb": "Egg",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone W 30 (W30)",
+      "code": "W30",
+      "treffer": "W30",
+      "anteil": 397,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "193": {
+  "name": "Fällanden",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "KB",
+    "egrid": "CH558839775697",
+    "punkt": [
+     2690488,
+     1247415
+    ],
+    "gemeinde_oereb": "Fällanden",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone KB (KB)",
+      "code": "KB",
+      "treffer": "KB",
+      "anteil": 2590,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W3D",
+    "egrid": "CH233977569013",
+    "punkt": [
+     2690543,
+     1247683
+    ],
+    "gemeinde_oereb": "Fällanden",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone dreigeschossig (W3D)",
+      "code": "W3D",
+      "treffer": "W3D",
+      "anteil": 239,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "194": {
+  "name": "Greifensee",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "K II",
+    "egrid": "CH673077733195",
+    "punkt": [
+     2693669,
+     1246705
+    ],
+    "gemeinde_oereb": "Greifensee",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone II (K II)",
+      "code": "K II",
+      "treffer": "K II",
+      "anteil": 3467,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2",
+    "egrid": "CH687831307788",
+    "punkt": [
+     2693631,
+     1247424
+    ],
+    "gemeinde_oereb": "Greifensee",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "2-geschossige Wohnzone (W2)",
+      "code": "W2",
+      "treffer": "W2",
+      "anteil": 1634,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "195": {
+  "name": "Maur",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W1/25",
+    "egrid": "CH267730150158",
+    "punkt": [
+     2689753,
+     1245478
+    ],
+    "gemeinde_oereb": "Maur",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "1-geschossige Wohnzone (W1/25)",
+      "code": "W1/25",
+      "treffer": "W1/25",
+      "anteil": 1865,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2/35",
+    "egrid": "CH359230771582",
+    "punkt": [
+     2693178,
+     1244096
+    ],
+    "gemeinde_oereb": "Maur",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "2-geschossige Wohnzone (W2/35)",
+      "code": "W2/35",
+      "treffer": "W2/35",
+      "anteil": 1001,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "196": {
+  "name": "Mönchaltorf",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2/30",
+    "egrid": "CH827774411083",
+    "punkt": [
+     2697200,
+     1240894
+    ],
+    "gemeinde_oereb": "Mönchaltorf",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "zweigeschossige Wohnzone (W2/30)",
+      "code": "W2/30",
+      "treffer": "W2/30",
+      "anteil": 691,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "K2",
+    "egrid": "CH894177791056",
+    "punkt": [
+     2696633,
+     1240647
+    ],
+    "gemeinde_oereb": "Mönchaltorf",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone 2 (K2)",
+      "code": "K2",
+      "treffer": "K2",
+      "anteil": 677,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "197": {
+  "name": "Schwerzenbach",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W4",
+    "egrid": "CH142722777756",
+    "punkt": [
+     2691710,
+     1249107
+    ],
+    "gemeinde_oereb": "Schwerzenbach",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzonen dreigeschossig (W3)",
+      "code": "W3",
+      "treffer": "W3",
+      "anteil": 15920,
+      "status": "inForce"
+     },
+     {
+      "legende": "Wohnzonen viergeschossig (W4)",
+      "code": "W4",
+      "treffer": "W4",
+      "anteil": 10806,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2",
+    "egrid": "CH957722772752",
+    "punkt": [
+     2692270,
+     1248658
+    ],
+    "gemeinde_oereb": "Schwerzenbach",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzonen zweigeschossig (W2)",
+      "code": "W2",
+      "treffer": "W2",
+      "anteil": 10848,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "198": {
+  "name": "Uster",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2/40",
+    "egrid": "CH593177230618",
+    "punkt": [
+     2695154,
+     1244708
+    ],
+    "gemeinde_oereb": "Uster",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wald ()",
+      "code": "",
+      "treffer": null,
+      "anteil": 1233,
+      "status": "inForce"
+     },
+     {
+      "legende": "Wohnzone, 2-geschossig (W2/40)",
+      "code": "W2/40",
+      "treffer": "W2/40",
+      "anteil": 172,
+      "status": "inForce"
+     },
+     {
+      "legende": "Wohnzone, 2-geschossig (W2/40)",
+      "code": "W2/40",
+      "treffer": "W2/40",
+      "anteil": 795,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W3/50",
+    "egrid": "CH767731069407",
+    "punkt": [
+     2697165,
+     1244241
+    ],
+    "gemeinde_oereb": "Uster",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Dorfzone (D2)",
+      "code": "D2",
+      "treffer": "D2",
+      "anteil": 1185,
+      "status": "inForce"
+     },
+     {
+      "legende": "Wohnzone, 3-geschossig (W3/50)",
+      "code": "W3/50",
+      "treffer": "W3/50",
+      "anteil": 3201,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "199": {
+  "name": "Volketswil",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "WG2/45",
+    "egrid": "CH867767119917",
+    "punkt": [
+     2694921,
+     1249376
+    ],
+    "gemeinde_oereb": "Volketswil",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohn- und Gewerbezone zweigeschossig (WG2/45)",
+      "code": "WG2/45",
+      "treffer": "WG2/45",
+      "anteil": 5175,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "KII",
+    "egrid": "CH236777119467",
+    "punkt": [
+     2694981,
+     1249527
+    ],
+    "gemeinde_oereb": "Volketswil",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone II (KII)",
+      "code": "KII",
+      "treffer": "KII",
+      "anteil": 3945,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "200": {
+  "name": "Wangen-Brüttisellen",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2 30%",
+    "egrid": "CH788525147764",
+    "punkt": [
+     2690173,
+     1252627
+    ],
+    "gemeinde_oereb": "Wangen-Brüttisellen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "2-geschossige Wohnzone 30% Ausnützung (W2 30%)",
+      "code": "W2 30%",
+      "treffer": "W2 30%",
+      "anteil": 808,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "KB",
+    "egrid": "CH771477022533",
+    "punkt": [
+     2690996,
+     1252063
+    ],
+    "gemeinde_oereb": "Wangen-Brüttisellen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone B (KB)",
+      "code": "KB",
+      "treffer": "KB",
+      "anteil": 860,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "211": {
+  "name": "Altikon",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "K",
+    "egrid": "CH632477187226",
+    "punkt": [
+     2702446,
+     1270670
+    ],
+    "gemeinde_oereb": "Altikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone (K)",
+      "code": "K",
+      "treffer": "K",
+      "anteil": 5024,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W1",
+    "egrid": "CH571877782457",
+    "punkt": [
+     2701188,
+     1269791
+    ],
+    "gemeinde_oereb": "Altikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone 1-geschossig (W1)",
+      "code": "W1",
+      "treffer": "W1",
+      "anteil": 754,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "213": {
+  "name": "Brütten",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "K2",
+    "egrid": "CH927776183377",
+    "punkt": [
+     2693076,
+     1258431
+    ],
+    "gemeinde_oereb": "Brütten",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone 2 (K2)",
+      "code": "K2",
+      "treffer": "K2",
+      "anteil": 669,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2/40",
+    "egrid": "CH843318777582",
+    "punkt": [
+     2693758,
+     1258666
+    ],
+    "gemeinde_oereb": "Brütten",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "zweigeschossige Wohnzone (W2/40)",
+      "code": "W2/40",
+      "treffer": "W2/40",
+      "anteil": 319,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "214": {
+  "name": "Dägerlen",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "K",
+    "egrid": "CH930277697274",
+    "punkt": [
+     2697377,
+     1268879
+    ],
+    "gemeinde_oereb": "Dägerlen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone (K)",
+      "code": "K",
+      "treffer": "K",
+      "anteil": 1130,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2",
+    "egrid": "CH227787026934",
+    "punkt": [
+     2696080,
+     1269846
+    ],
+    "gemeinde_oereb": "Dägerlen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "zweigeschossige Wohnzone (W2)",
+      "code": "W2",
+      "treffer": "W2",
+      "anteil": 294,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "215": {
+  "name": "Dättlikon",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2/1.4",
+    "egrid": "CH907781779750",
+    "punkt": [
+     2688946,
+     1264675
+    ],
+    "gemeinde_oereb": "Dättlikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone zweigeschossig (W2/1.4)",
+      "code": "W2/1.4",
+      "treffer": "W2/1.4",
+      "anteil": 1476,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "KII",
+    "egrid": "CH448197777851",
+    "punkt": [
+     2689440,
+     1264433
+    ],
+    "gemeinde_oereb": "Dättlikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone II (KII)",
+      "code": "KII",
+      "treffer": "KII",
+      "anteil": 1573,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kantonale Freihaltezone (Fk)",
+      "code": "Fk",
+      "treffer": "Fk",
+      "anteil": 1555,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "216": {
+  "name": "Dinhard",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "K",
+    "egrid": "CH541550777393",
+    "punkt": [
+     2700461,
+     1268926
+    ],
+    "gemeinde_oereb": "Dinhard",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone (K)",
+      "code": "K",
+      "treffer": "K",
+      "anteil": 141,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2",
+    "egrid": "CH287850157701",
+    "punkt": [
+     2699317,
+     1269404
+    ],
+    "gemeinde_oereb": "Dinhard",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone, 2-geschossig (W2)",
+      "code": "W2",
+      "treffer": "W2",
+      "anteil": 298,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "218": {
+  "name": "Ellikon an der Thur",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W1",
+    "egrid": "CH590577780571",
+    "punkt": [
+     2704144,
+     1269073
+    ],
+    "gemeinde_oereb": "Ellikon an der Thur",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone 1-geschossig (W1)",
+      "code": "W1",
+      "treffer": "W1",
+      "anteil": 1824,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2",
+    "egrid": "CH110575057750",
+    "punkt": [
+     2704471,
+     1268592
+    ],
+    "gemeinde_oereb": "Ellikon an der Thur",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone 1-geschossig (W1)",
+      "code": "W1",
+      "treffer": "W1",
+      "anteil": 6841,
+      "status": "inForce"
+     },
+     {
+      "legende": "Wohnzone 2-geschossig (W2)",
+      "code": "W2",
+      "treffer": "W2",
+      "anteil": 2550,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "219": {
+  "name": "Elsau",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "K",
+    "egrid": "CH978077985893",
+    "punkt": [
+     2702716,
+     1262568
+    ],
+    "gemeinde_oereb": "Elsau",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone (K)",
+      "code": "K",
+      "treffer": "K",
+      "anteil": 1820,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2B",
+    "egrid": "CH787158807744",
+    "punkt": [
+     2702164,
+     1262237
+    ],
+    "gemeinde_oereb": "Elsau",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "zweigeschossige Wohnzone (W2B)",
+      "code": "W2B",
+      "treffer": "W2B",
+      "anteil": 720,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "220": {
+  "name": "Hagenbuch",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "K ll",
+    "egrid": "CH598377872255",
+    "punkt": [
+     2707260,
+     1263786
+    ],
+    "gemeinde_oereb": "Hagenbuch",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kantonale Landwirtschaftszone (Lk)",
+      "code": "Lk",
+      "treffer": "Lk",
+      "anteil": 25650,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kernzone II (K ll)",
+      "code": "K ll",
+      "treffer": "K ll",
+      "anteil": 661,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2/35",
+    "egrid": "CH158283772233",
+    "punkt": [
+     2708930,
+     1264354
+    ],
+    "gemeinde_oereb": "Hagenbuch",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "zweigeschossige Wohnzone (W2/35)",
+      "code": "W2/35",
+      "treffer": "W2/35",
+      "anteil": 770,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "221": {
+  "name": "Hettlingen",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2/35",
+    "egrid": "CH607734792955",
+    "punkt": [
+     2695828,
+     1267177
+    ],
+    "gemeinde_oereb": "Hettlingen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "zweigeschossige Wohnzone (W2/35)",
+      "code": "W2/35",
+      "treffer": "W2/35",
+      "anteil": 244,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W1/20",
+    "egrid": "CH557029773416",
+    "punkt": [
+     2696155,
+     1267088
+    ],
+    "gemeinde_oereb": "Hettlingen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "eingeschossige Wohnzone (W1/20)",
+      "code": "W1/20",
+      "treffer": "W1/20",
+      "anteil": 822,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "223": {
+  "name": "Neftenbach",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "K",
+    "egrid": "CH532577469622",
+    "punkt": [
+     2692535,
+     1264726
+    ],
+    "gemeinde_oereb": "Neftenbach",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone mit Gewerbeerleichterung (WG2/45)",
+      "code": "WG2/45",
+      "treffer": "WG2/45",
+      "anteil": 9827,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kernzone (K)",
+      "code": "K",
+      "treffer": "K",
+      "anteil": 1899,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "WG2/45",
+    "egrid": "CH559625774617",
+    "punkt": [
+     2691571,
+     1264436
+    ],
+    "gemeinde_oereb": "Neftenbach",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone mit Gewerbeerleichterung (WG2/45)",
+      "code": "WG2/45",
+      "treffer": "WG2/45",
+      "anteil": 7005,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "224": {
+  "name": "Pfungen",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "Wb 1.3",
+    "egrid": "CH237877377106",
+    "punkt": [
+     2690765,
+     1263238
+    ],
+    "gemeinde_oereb": "Pfungen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone mit Baumassenziffer 1.3 (Wb 1.3)",
+      "code": "Wb 1.3",
+      "treffer": "Wb 1.3",
+      "anteil": 531,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W 2.4",
+    "egrid": "CH673777777841",
+    "punkt": [
+     2690541,
+     1263610
+    ],
+    "gemeinde_oereb": "Pfungen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone mit Gewerbeerleichterung 2.4 (WG 2.4)",
+      "code": "WG 2.4",
+      "treffer": "WG 2.4",
+      "anteil": 9619,
+      "status": "inForce"
+     },
+     {
+      "legende": "Wohnzone mit Baumassenziffer 2.4 (W 2.4)",
+      "code": "W 2.4",
+      "treffer": "W 2.4",
+      "anteil": 4974,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "225": {
+  "name": "Rickenbach (ZH)",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "KK",
+    "egrid": "CH678377714613",
+    "punkt": [
+     2702159,
+     1267970
+    ],
+    "gemeinde_oereb": "Rickenbach (ZH)",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone kommunal (KK)",
+      "code": "KK",
+      "treffer": "KK",
+      "anteil": 1278,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2/50",
+    "egrid": "CH687846837785",
+    "punkt": [
+     2701677,
+     1266830
+    ],
+    "gemeinde_oereb": "Rickenbach (ZH)",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone 2-geschossig (W2/50)",
+      "code": "W2/50",
+      "treffer": "W2/50",
+      "anteil": 1278,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kernzone kommunal (KK)",
+      "code": "KK",
+      "treffer": "KK",
+      "anteil": 189,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "226": {
+  "name": "Schlatt (ZH)",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "K l",
+    "egrid": "CH794077793493",
+    "punkt": [
+     2704130,
+     1259602
+    ],
+    "gemeinde_oereb": "Schlatt (ZH)",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kantonale Landwirtschaftszone (Lk)",
+      "code": "Lk",
+      "treffer": "Lk",
+      "anteil": 1272,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kernzone 1 (K l)",
+      "code": "K l",
+      "treffer": "K l",
+      "anteil": 1582,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kernzone 2 (K ll)",
+      "code": "K ll",
+      "treffer": "K ll",
+      "anteil": 1437,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "K ll",
+    "egrid": "CH834077347953",
+    "punkt": [
+     2704068,
+     1259477
+    ],
+    "gemeinde_oereb": "Schlatt (ZH)",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone 2 (K ll)",
+      "code": "K ll",
+      "treffer": "K ll",
+      "anteil": 826,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "227": {
+  "name": "Seuzach",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W1.6",
+    "egrid": "CH667745927168",
+    "punkt": [
+     2698322,
+     1265631
+    ],
+    "gemeinde_oereb": "Seuzach",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone mit Baumasse 1.6 m3/m2 (W1.6)",
+      "code": "W1.6",
+      "treffer": "W1.6",
+      "anteil": 804,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "K",
+    "egrid": "CH949245779337",
+    "punkt": [
+     2697242,
+     1264878
+    ],
+    "gemeinde_oereb": "Seuzach",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone (K)",
+      "code": "K",
+      "treffer": "K",
+      "anteil": 618,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "228": {
+  "name": "Turbenthal",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "K",
+    "egrid": "CH249742777786",
+    "punkt": [
+     2709675,
+     1256972
+    ],
+    "gemeinde_oereb": "Turbenthal",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone (K)",
+      "code": "K",
+      "treffer": "K",
+      "anteil": 2327,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kantonale Landwirtschaftszone (Lk)",
+      "code": "Lk",
+      "treffer": "Lk",
+      "anteil": 991,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "WG3",
+    "egrid": "CH357742779706",
+    "punkt": [
+     2706113,
+     1255204
+    ],
+    "gemeinde_oereb": "Turbenthal",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "dreigeschossige Wohnzone mit Gewerbeerleichterung (WG3)",
+      "code": "WG3",
+      "treffer": "WG3",
+      "anteil": 1088,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "230": {
+  "name": "Winterthur",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W3/2.6",
+    "egrid": "CH110897207717",
+    "punkt": [
+     2697703,
+     1261426
+    ],
+    "gemeinde_oereb": "Winterthur",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Dreigeschossige Wohnzone BMZ 2.6 (W3/2.6)",
+      "code": "W3/2.6",
+      "treffer": "W3/2.6",
+      "anteil": 2843,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2/2.0",
+    "egrid": "CH832079087080",
+    "punkt": [
+     2697344,
+     1262543
+    ],
+    "gemeinde_oereb": "Winterthur",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Zweigeschossige Wohnzone  BMZ 2.0 (W2/2.0)",
+      "code": "W2/2.0",
+      "treffer": "W2/2.0",
+      "anteil": 916,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "231": {
+  "name": "Zell (ZH)",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2/40",
+    "egrid": "CH758329775759",
+    "punkt": [
+     2702110,
+     1255988
+    ],
+    "gemeinde_oereb": "Zell (ZH)",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Zweigeschossige Wohnzone (W2/40)",
+      "code": "W2/40",
+      "treffer": "W2/40",
+      "anteil": 1254,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W3/60",
+    "egrid": "CH707757012948",
+    "punkt": [
+     2704589,
+     1255249
+    ],
+    "gemeinde_oereb": "Zell (ZH)",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Dreigeschossige Wohnzone mit Gewerbeerleichterung (WG3/60)",
+      "code": "WG3/60",
+      "treffer": "WG3/60",
+      "anteil": 1497,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kantonale Landwirtschaftszone (Lk)",
+      "code": "Lk",
+      "treffer": "Lk",
+      "anteil": 4031,
+      "status": "inForce"
+     },
+     {
+      "legende": "Dreigeschossige Wohnzone (W3/60)",
+      "code": "W3/60",
+      "treffer": "W3/60",
+      "anteil": 1732,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kommunale Freihaltezone (F)",
+      "code": "F",
+      "treffer": "F",
+      "anteil": 326,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "241": {
+  "name": "Aesch (ZH)",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2 1/2B",
+    "egrid": "CH316971007751",
+    "punkt": [
+     2675698,
+     1243420
+    ],
+    "gemeinde_oereb": "Aesch (ZH)",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone 2 1/2B (W2 1/2B)",
+      "code": "W2 1/2B",
+      "treffer": "W2 1/2B",
+      "anteil": 4362,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W1A",
+    "egrid": "CH967700697845",
+    "punkt": [
+     2675893,
+     1243124
+    ],
+    "gemeinde_oereb": "Aesch (ZH)",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone 1A (W1A)",
+      "code": "W1A",
+      "treffer": "W1A",
+      "anteil": 1604,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "242": {
+  "name": "Birmensdorf (ZH)",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2/45%",
+    "egrid": "CH731177098269",
+    "punkt": [
+     2675829,
+     1245580
+    ],
+    "gemeinde_oereb": "Birmensdorf (ZH)",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "zweigeschossige Wohnzone W2/45% (W2/45%)",
+      "code": "W2/45%",
+      "treffer": "W2/45%",
+      "anteil": 20,
+      "status": "inForce"
+     },
+     {
+      "legende": "zweigeschossige Wohnzone W2/45% (W2/45%)",
+      "code": "W2/45%",
+      "treffer": "W2/45%",
+      "anteil": 7391,
+      "status": "inForce"
+     },
+     {
+      "legende": "zweigeschossige Wohnzone W2/45% (W2/45%)",
+      "code": "W2/45%",
+      "treffer": "W2/45%",
+      "anteil": 46,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "WG2/45%",
+    "egrid": "CH488811097732",
+    "punkt": [
+     2677368,
+     1245208
+    ],
+    "gemeinde_oereb": "Birmensdorf (ZH)",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "zweigeschossige Wohnzone mit Gewerbeerleichterung WG2/45% (WG2/45%)",
+      "code": "WG2/45%",
+      "treffer": "WG2/45%",
+      "anteil": 4374,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "243": {
+  "name": "Dietikon",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W3/65%",
+    "egrid": "CH450361775595",
+    "punkt": [
+     2672607,
+     1250418
+    ],
+    "gemeinde_oereb": "Dietikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Dreigeschossige Wohnzone (W3/65%)",
+      "code": "W3/65%",
+      "treffer": "W3/65%",
+      "anteil": 980,
+      "status": "inForce"
+     },
+     {
+      "legende": "Zone für öffentliche Bauten (Oe)",
+      "code": "Oe",
+      "treffer": "Oe",
+      "anteil": 4,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W4/80%",
+    "egrid": "CH707755966140",
+    "punkt": [
+     2672380,
+     1250549
+    ],
+    "gemeinde_oereb": "Dietikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Viergeschossige Wohnzone (W4/80%)",
+      "code": "W4/80%",
+      "treffer": "W4/80%",
+      "anteil": 1933,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "244": {
+  "name": "Geroldswil",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W 2.6",
+    "egrid": "CH187627897774",
+    "punkt": [
+     2673753,
+     1251668
+    ],
+    "gemeinde_oereb": "Geroldswil",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone (W 2.6)",
+      "code": "W 2.6",
+      "treffer": "W 2.6",
+      "anteil": 2374,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W 1.6",
+    "egrid": "CH388727897797",
+    "punkt": [
+     2672991,
+     1253045
+    ],
+    "gemeinde_oereb": "Geroldswil",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone (W 1.6)",
+      "code": "W 1.6",
+      "treffer": "W 1.6",
+      "anteil": 527,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "245": {
+  "name": "Oberengstringen",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W/2.3",
+    "egrid": "CH187389637763",
+    "punkt": [
+     2678319,
+     1251045
+    ],
+    "gemeinde_oereb": "Oberengstringen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone 2.3 (W/2.3)",
+      "code": "W/2.3",
+      "treffer": "W/2.3",
+      "anteil": 6392,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W/1.7",
+    "egrid": "CH487789637747",
+    "punkt": [
+     2677308,
+     1251240
+    ],
+    "gemeinde_oereb": "Oberengstringen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone 0.7 (W/1.7)",
+      "code": "W/1.7",
+      "treffer": "W/1.7",
+      "anteil": 5919,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "246": {
+  "name": "Oetwil an der Limmat",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2.8",
+    "egrid": "CH627779405366",
+    "punkt": [
+     2671909,
+     1253463
+    ],
+    "gemeinde_oereb": "Oetwil an der Limmat",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone mit Baumassenziffer 2.8 (W2.8)",
+      "code": "W2.8",
+      "treffer": "W2.8",
+      "anteil": 11880,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W1.6a",
+    "egrid": "CH675377774035",
+    "punkt": [
+     2672373,
+     1253409
+    ],
+    "gemeinde_oereb": "Oetwil an der Limmat",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone mit Baumassenziffer 1.6 (W1.6a)",
+      "code": "W1.6a",
+      "treffer": "W1.6a",
+      "anteil": 1719,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "247": {
+  "name": "Schlieren",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W3 0.60",
+    "egrid": "CH612674867749",
+    "punkt": [
+     2676760,
+     1250113
+    ],
+    "gemeinde_oereb": "Schlieren",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "dreigeschossige Wohnzone 0.60 ohne Gewerbeerleichterung (W3 0.60)",
+      "code": "W3 0.60",
+      "treffer": "W3 0.60",
+      "anteil": 851,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W4 0.80",
+    "egrid": "CH958986772626",
+    "punkt": [
+     2675682,
+     1250013
+    ],
+    "gemeinde_oereb": "Schlieren",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "viergeschossige Wohnzone 0.80 ohne Gewerbeerleichterung (W4 0.80)",
+      "code": "W4 0.80",
+      "treffer": "W4 0.80",
+      "anteil": 784,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "248": {
+  "name": "Uitikon",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2a",
+    "egrid": "CH907748782627",
+    "punkt": [
+     2676565,
+     1247355
+    ],
+    "gemeinde_oereb": "Uitikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "2-geschossige Wohnzone (W2a)",
+      "code": "W2a",
+      "treffer": "W2a",
+      "anteil": 1084,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "KII",
+    "egrid": "CH514870267793",
+    "punkt": [
+     2677890,
+     1245719
+    ],
+    "gemeinde_oereb": "Uitikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone II (KII)",
+      "code": "KII",
+      "treffer": "KII",
+      "anteil": 3632,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kantonale Landwirtschaftszone (Lk)",
+      "code": "Lk",
+      "treffer": "Lk",
+      "anteil": 30095,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "249": {
+  "name": "Unterengstringen",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2D",
+    "egrid": "CH195777749781",
+    "punkt": [
+     2676405,
+     1251926
+    ],
+    "gemeinde_oereb": "Unterengstringen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "2-geschossige Wohnzone dicht (W2D)",
+      "code": "W2D",
+      "treffer": "W2D",
+      "anteil": 1373,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2L",
+    "egrid": "CH767757977603",
+    "punkt": [
+     2675516,
+     1251605
+    ],
+    "gemeinde_oereb": "Unterengstringen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "2-geschossige Wohnzone locker (W2L)",
+      "code": "W2L",
+      "treffer": "W2L",
+      "anteil": 2299,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "250": {
+  "name": "Urdorf",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2/45%",
+    "egrid": "CH788957007701",
+    "punkt": [
+     2673974,
+     1249316
+    ],
+    "gemeinde_oereb": "Urdorf",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Zweigeschossige Wohnzone mit 45% Ausnützung (W2/45%)",
+      "code": "W2/45%",
+      "treffer": "W2/45%",
+      "anteil": 3051,
+      "status": "inForce"
+     },
+     {
+      "legende": "Dreigeschossige Wohnzone mit 55% Ausnützung (W3/55%)",
+      "code": "W3/55%",
+      "treffer": "W3/55%",
+      "anteil": 216,
+      "status": "inForce"
+     },
+     {
+      "legende": "Zweigeschossige Wohnzone mit 45% Ausnützung (W2/45%)",
+      "code": "W2/45%",
+      "treffer": "W2/45%",
+      "anteil": 59,
+      "status": "inForce"
+     },
+     {
+      "legende": "Fünfgeschossige Industriezone (I5)",
+      "code": "I5",
+      "treffer": "I5",
+      "anteil": 4,
+      "status": "inForce"
+     },
+     {
+      "legende": "Zweigeschossige Kernzone mit 50% Ausnüzung (K2/50%)",
+      "code": "K2/50%",
+      "treffer": "K2/50%",
+      "anteil": 83,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W3/55%",
+    "egrid": "CH458857770025",
+    "punkt": [
+     2674626,
+     1249060
+    ],
+    "gemeinde_oereb": "Urdorf",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Dreigeschossige Wohnzone mit 55% Ausnützung (W3/55%)",
+      "code": "W3/55%",
+      "treffer": "W3/55%",
+      "anteil": 4182,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "251": {
+  "name": "Weiningen (ZH)",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W2 40",
+    "egrid": "CH894177719988",
+    "punkt": [
+     2675030,
+     1252426
+    ],
+    "gemeinde_oereb": "Weiningen (ZH)",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "zweigeschossige Wohnzone 40% (W2 40)",
+      "code": "W2 40",
+      "treffer": "W2 40",
+      "anteil": 143,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kernzone (K)",
+      "code": "K",
+      "treffer": "K",
+      "anteil": 15,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W3 60",
+    "egrid": "CH594177829960",
+    "punkt": [
+     2675839,
+     1252094
+    ],
+    "gemeinde_oereb": "Weiningen (ZH)",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "dreigeschossige Wohnzone (W3 60)",
+      "code": "W3 60",
+      "treffer": "W3 60",
+      "anteil": 688,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "261": {
+  "name": "Zürich",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W4",
+    "egrid": "CH379179589961",
+    "punkt": [
+     2684333,
+     1246227
+    ],
+    "gemeinde_oereb": "Zürich",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "siehe gültige Bau- und Zonenordnung der Stadt Zürich (W4)",
+      "code": "W4",
+      "treffer": "W4",
+      "anteil": 1979,
+      "status": "inForce"
+     },
+     {
+      "legende": "siehe gültige Bau- und Zonenordnung der Stadt Zürich (W4)",
+      "code": "W4",
+      "treffer": "W4",
+      "anteil": 2415,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W5",
+    "egrid": "CH188399917905",
+    "punkt": [
+     2680430,
+     1252721
+    ],
+    "gemeinde_oereb": "Zürich",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "siehe gültige Bau- und Zonenordnung der Stadt Zürich (W5)",
+      "code": "W5",
+      "treffer": "W5",
+      "anteil": 757,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "291": {
+  "name": "Andelfingen",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "K",
+    "egrid": "CH207751770073",
+    "punkt": [
+     2692707,
+     1270103
+    ],
+    "gemeinde_oereb": "Andelfingen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone (K)",
+      "code": "K",
+      "treffer": "K",
+      "anteil": 2660,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2A",
+    "egrid": "CH488986117703",
+    "punkt": [
+     2692955,
+     1271892
+    ],
+    "gemeinde_oereb": "Andelfingen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone 2 Geschosse (W2A)",
+      "code": "W2A",
+      "treffer": "W2A",
+      "anteil": 994,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "292": {
+  "name": "Stammheim",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W1/25",
+    "egrid": "CH810071147753",
+    "punkt": [
+     2702589,
+     1276804
+    ],
+    "gemeinde_oereb": "Stammheim",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Freihaltezone (F)",
+      "code": "F",
+      "treffer": "F",
+      "anteil": 1,
+      "status": "inForce"
+     },
+     {
+      "legende": "eingeschossige Wohnzone (W1/25)",
+      "code": "W1/25",
+      "treffer": "W1/25",
+      "anteil": 10,
+      "status": "inForce"
+     },
+     {
+      "legende": "eingeschossige Wohnzone (W1/25)",
+      "code": "W1/25",
+      "treffer": "W1/25",
+      "anteil": 1961,
+      "status": "inForce"
+     },
+     {
+      "legende": "Freihaltezone (F)",
+      "code": "F",
+      "treffer": "F",
+      "anteil": 740,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "KII",
+    "egrid": "CH107700721482",
+    "punkt": [
+     2701999,
+     1276857
+    ],
+    "gemeinde_oereb": "Stammheim",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone I (KI)",
+      "code": "KI",
+      "treffer": "KI",
+      "anteil": 3061,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kernzone II (KII)",
+      "code": "KII",
+      "treffer": "KII",
+      "anteil": 4247,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "293": {
+  "name": "Wädenswil",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W3/55%",
+    "egrid": "CH533677403102",
+    "punkt": [
+     2693535,
+     1230473
+    ],
+    "gemeinde_oereb": "Wädenswil",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone_W3_55 (W3/55%)",
+      "code": "W3/55%",
+      "treffer": "W3/55%",
+      "anteil": 4006,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2/40%",
+    "egrid": "CH157836784058",
+    "punkt": [
+     2691491,
+     1232902
+    ],
+    "gemeinde_oereb": "Wädenswil",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone_W2_40 (W2/40%)",
+      "code": "W2/40%",
+      "treffer": "W2/40%",
+      "anteil": 351,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "294": {
+  "name": "Elgg",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "KIV",
+    "egrid": "CH987946267730",
+    "punkt": [
+     2706650,
+     1258921
+    ],
+    "gemeinde_oereb": "Elgg",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone 5 (KV)",
+      "code": "KV",
+      "treffer": "KV",
+      "anteil": 750,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kernzone 4 (KIV)",
+      "code": "KIV",
+      "treffer": "KIV",
+      "anteil": 1905,
+      "status": "inForce"
+     },
+     {
+      "legende": "Wald ()",
+      "code": "",
+      "treffer": null,
+      "anteil": 282,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kantonale Landwirtschaftszone (Lk)",
+      "code": "Lk",
+      "treffer": "Lk",
+      "anteil": 997,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2C",
+    "egrid": "CH318297707732",
+    "punkt": [
+     2707321,
+     1261251
+    ],
+    "gemeinde_oereb": "Elgg",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone zweigeschossig (W2C)",
+      "code": "W2C",
+      "treffer": "W2C",
+      "anteil": 981,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "295": {
+  "name": "Horgen",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "W 2.5",
+    "egrid": "CH887728387750",
+    "punkt": [
+     2688939,
+     1234514
+    ],
+    "gemeinde_oereb": "Horgen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone (W 2.5)",
+      "code": "W 2.5",
+      "treffer": "W 2.5",
+      "anteil": 2258,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W 1.6",
+    "egrid": "CH732877389988",
+    "punkt": [
+     2687597,
+     1234791
+    ],
+    "gemeinde_oereb": "Horgen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Wohnzone (W 1.6)",
+      "code": "W 1.6",
+      "treffer": "W 1.6",
+      "anteil": 1452,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "296": {
+  "name": "Illnau-Effretikon",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "K II",
+    "egrid": "CH127729578323",
+    "punkt": [
+     2697206,
+     1251742
+    ],
+    "gemeinde_oereb": "Illnau-Effretikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone II (K II)",
+      "code": "K II",
+      "treffer": "K II",
+      "anteil": 2383,
+      "status": "inForce"
+     },
+     {
+      "legende": "Kantonale Landwirtschaftszone (Lk)",
+      "code": "Lk",
+      "treffer": "Lk",
+      "anteil": 2,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "K I",
+    "egrid": "CH607783285730",
+    "punkt": [
+     2696466,
+     1254373
+    ],
+    "gemeinde_oereb": "Illnau-Effretikon",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone I (K I)",
+      "code": "K I",
+      "treffer": "K I",
+      "anteil": 1976,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "297": {
+  "name": "Bauma",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "K1",
+    "egrid": "CH679677937651",
+    "punkt": [
+     2709412,
+     1247496
+    ],
+    "gemeinde_oereb": "Bauma",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone 1 (K1)",
+      "code": "K1",
+      "treffer": "K1",
+      "anteil": 2459,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2b",
+    "egrid": "CH497677109647",
+    "punkt": [
+     2706811,
+     1249660
+    ],
+    "gemeinde_oereb": "Bauma",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "zweigeschossige Wohnzone (W2b)",
+      "code": "W2b",
+      "treffer": "W2b",
+      "anteil": 802,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ },
+ "298": {
+  "name": "Wiesendangen",
+  "ok": 2,
+  "von": 2,
+  "proben": [
+   {
+    "zone_wfs": "KB",
+    "egrid": "CH667756657150",
+    "punkt": [
+     2705277,
+     1263937
+    ],
+    "gemeinde_oereb": "Wiesendangen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "Kernzone B (übrige Kernzonen) (KB)",
+      "code": "KB",
+      "treffer": "KB",
+      "anteil": 2450,
+      "status": "inForce"
+     }
+    ]
+   },
+   {
+    "zone_wfs": "W2/1.6",
+    "egrid": "CH227771662728",
+    "punkt": [
+     2701403,
+     1264112
+    ],
+    "gemeinde_oereb": "Wiesendangen",
+    "gemeinde_gefunden": true,
+    "oereb": [
+     {
+      "legende": "zweigeschossige Wohnzone (W2/1.6)",
+      "code": "W2/1.6",
+      "treffer": "W2/1.6",
+      "anteil": 769,
+      "status": "inForce"
+     }
+    ]
+   }
+  ]
+ }
+}

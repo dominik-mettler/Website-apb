@@ -1,0 +1,189 @@
+{
+ "bfs": 231,
+ "name": "Zell (ZH)",
+ "modus": "ergaenzen",
+ "docid": 12823,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=12823",
+ "stand": "Bau- und Zonenordnung Gemeinde Zell vom 18.9.2023; teilweise Nichtgenehmigung 30.4.2025, Teilinkraftsetzung 11.10.2025, vollständige Inkraftsetzung 5.12.2026 (in Kraft); neues Recht (Fassadenhöhe, IVHB).",
+ "artikel": "Art. 23, 26, 33",
+ "grosser_abstand": "gegenüber der am meisten gegen Süden orientierten, längeren Gebäudeseite; bei Ost-/West-Lage oder quadratischem Grundriss Seite mit den meisten Wohn-/Schlafzimmerfenstern (Art. 57)",
+ "areal": "Art. 43/44: Arealüberbauung/Gestaltungsplan in W2a, W2, W3, WG2, WG3, WG5; Arealfläche min. 3000 m² (W2a, W2, WG2) bzw. 5000 m² (W3, WG3, WG5); AZ bis +1/5 (W2/WG2) bzw. +1/10 (übrige), bei Gestaltungsplan im Rahmen der Arealbebauung W2/WG2 bis +1/3; Gebäudelänge frei; in W2/WG2 ein zusätzliches Vollgeschoss möglich",
+ "gewerbe_bonus": "Art. 37: WG-Zonen AZ-Erhöhung um gewerblich genutzte Geschossfläche, max. 1/5 der Grundnutzung",
+ "laufend": "",
+ "zonen": {
+  "K": {
+   "vg": 2,
+   "dg": 2,
+   "fh": 7.0,
+   "artikel": "Art. 7–10",
+   "seite": 7,
+   "unsicher": true,
+   "beleg": "Für Neu- und Umbauten gelten folgende Grundmasse: Vollgeschosszahl 2*, Dachgeschosse bei erreichter Vollgeschosszahl max. 2, Traufseitige Fassadenhöhe max. 7.00 m*; Baubereich C Neubauten: Vollgeschosszahl 2, max. 2, 7.00 m",
+   "hinweis": "Nur Bautyp B und Baubereich C haben diese Grundmasse (Art. 9/10); Bautyp A: Bestandsprofil beibehalten (Art. 8). Gebäude mit Kennzeichnung B1 im Kernzonenplan: 1 Vollgeschoss, max. 4.00 m. Gebäudegrundfläche nach Flächenmassen im Kernzonenplan; Hochbauten nur innerhalb der Mantellinien/Gebäudegrundflächen. Grenzabstände, Länge und Mehrlängenzuschlag nicht in der BZO geregelt."
+  },
+  "W2a/30": {
+   "az": 0.3,
+   "attika": 1,
+   "fh": 7,
+   "fh_giebel": 11.5,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 8,
+   "ga_max": 8,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "artikel": "Art. 33/57/59",
+   "seite": [
+    12,
+    17
+   ],
+   "beleg": "Zone W2a: Ausnützungsziffer 30%, Gebäudelänge 25 m, Traufseitige Fassadenhöhe 7 m, Giebelseitige Fassadenhöhe 11.5 m, kleiner Grundabstand 5 m, grosser Grundabstand 8 m; Mehrlängenzuschlag: länger als 12 m, 1/3 der Mehrlänge",
+   "hinweis": "Grosser Grundabstand gegen die am meisten nach Süden gerichtete Längsseite (Art. 57). Mehrlängenzuschlag: Gebäudeseite über 12 m → 1/3 der Mehrlänge (1/6 bei Fassadenhöhe bis 5 m), Grundabstand höchstens bis zum grossen Grundabstand (Art. 59). Höchstens ein Attikageschoss; Aufteilung auf Dach-/Unter-/Vollgeschosse frei. Geländer/Brüstung bei Flachdach: +1.00 m Fassadenhöhe (Art. 33 Abs. 3). Geschlossene Bauweise zulässig. Gewerbeanteil max. 1/2; Untergeschoss nur beschränkt freilegbar (Art. 34)."
+  },
+  "W2/40": {
+   "az": 0.4,
+   "attika": 1,
+   "fh": 8,
+   "fh_giebel": 15,
+   "laenge": 35,
+   "ga_k": 5,
+   "ga_g": 8,
+   "ga_max": 8,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "artikel": "Art. 33/57/59",
+   "seite": [
+    12,
+    17
+   ],
+   "beleg": "Zone W2: Ausnützungsziffer 40%, Gebäudelänge 35 m, Traufseitige Fassadenhöhe 8 m, Giebelseitige Fassadenhöhe 15 m, kleiner Grundabstand 5 m, grosser Grundabstand 8 m; Mehrlängenzuschlag: länger als 12 m, 1/3 der Mehrlänge",
+   "hinweis": "Grosser Grundabstand gegen die am meisten nach Süden gerichtete Längsseite (Art. 57). Mehrlängenzuschlag: Gebäudeseite über 12 m → 1/3 der Mehrlänge (1/6 bei Fassadenhöhe bis 5 m), Grundabstand höchstens bis zum grossen Grundabstand (Art. 59). Höchstens ein Attikageschoss; Aufteilung auf Dach-/Unter-/Vollgeschosse frei. Geländer/Brüstung bei Flachdach: +1.00 m Fassadenhöhe (Art. 33 Abs. 3). Geschlossene Bauweise zulässig."
+  },
+  "W3/60": {
+   "az": 0.6,
+   "attika": 1,
+   "fh": 11,
+   "fh_giebel": 18,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 10,
+   "ga_max": 10,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "artikel": "Art. 33/57/59",
+   "seite": [
+    12,
+    17
+   ],
+   "beleg": "Zone W3: Ausnützungsziffer 60%, Gebäudelänge 40 m, Traufseitige Fassadenhöhe 11 m, Giebelseitige Fassadenhöhe 18 m, kleiner Grundabstand 5 m, grosser Grundabstand 10 m; Mehrlängenzuschlag: länger als 12 m, 1/3 der Mehrlänge",
+   "hinweis": "Grosser Grundabstand gegen die am meisten nach Süden gerichtete Längsseite (Art. 57). Mehrlängenzuschlag: Gebäudeseite über 12 m → 1/3 der Mehrlänge (1/6 bei Fassadenhöhe bis 5 m), Grundabstand höchstens bis zum grossen Grundabstand (Art. 59). Höchstens ein Attikageschoss; Aufteilung auf Dach-/Unter-/Vollgeschosse frei. Geländer/Brüstung bei Flachdach: +1.00 m Fassadenhöhe (Art. 33 Abs. 3). Geschlossene Bauweise zulässig."
+  },
+  "WG2/40": {
+   "az": 0.4,
+   "attika": 1,
+   "fh": 8,
+   "fh_giebel": 15,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 10,
+   "ga_max": 10,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "artikel": "Art. 33/57/59",
+   "seite": [
+    12,
+    17
+   ],
+   "beleg": "Zone WG2: Ausnützungsziffer 40%, Gebäudelänge 40 m, Traufseitige Fassadenhöhe 8 m, Giebelseitige Fassadenhöhe 15 m, kleiner Grundabstand 5 m, grosser Grundabstand 10 m; Mehrlängenzuschlag: länger als 12 m, 1/3 der Mehrlänge",
+   "hinweis": "Grosser Grundabstand gegen die am meisten nach Süden gerichtete Längsseite (Art. 57). Mehrlängenzuschlag: Gebäudeseite über 12 m → 1/3 der Mehrlänge (1/6 bei Fassadenhöhe bis 5 m), Grundabstand höchstens bis zum grossen Grundabstand (Art. 59). Höchstens ein Attikageschoss; Aufteilung auf Dach-/Unter-/Vollgeschosse frei. Geländer/Brüstung bei Flachdach: +1.00 m Fassadenhöhe (Art. 33 Abs. 3). Geschlossene Bauweise zulässig. AZ-Erhöhung um die gewerblich genutzten Geschossflächen, höchstens 1/5 der Grundnutzung (Art. 37); Mehrlängenzuschlag gilt nicht für dauernd gewerblich genutzte Erd-/Untergeschosse.",
+   "gewerbe": true
+  },
+  "WG3/60": {
+   "az": 0.6,
+   "attika": 1,
+   "fh": 11,
+   "fh_giebel": 18,
+   "laenge": 50,
+   "ga_k": 5,
+   "ga_g": 10,
+   "ga_max": 10,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "artikel": "Art. 33/57/59",
+   "seite": [
+    12,
+    17
+   ],
+   "beleg": "Zone WG3: Ausnützungsziffer 60%, Gebäudelänge 50 m, Traufseitige Fassadenhöhe 11 m, Giebelseitige Fassadenhöhe 18 m, kleiner Grundabstand 5 m, grosser Grundabstand 10 m; Mehrlängenzuschlag: länger als 12 m, 1/3 der Mehrlänge",
+   "hinweis": "Grosser Grundabstand gegen die am meisten nach Süden gerichtete Längsseite (Art. 57). Mehrlängenzuschlag: Gebäudeseite über 12 m → 1/3 der Mehrlänge (1/6 bei Fassadenhöhe bis 5 m), Grundabstand höchstens bis zum grossen Grundabstand (Art. 59). Höchstens ein Attikageschoss; Aufteilung auf Dach-/Unter-/Vollgeschosse frei. Geländer/Brüstung bei Flachdach: +1.00 m Fassadenhöhe (Art. 33 Abs. 3). Geschlossene Bauweise zulässig. AZ-Erhöhung um die gewerblich genutzten Geschossflächen, höchstens 1/5 der Grundnutzung (Art. 37); Mehrlängenzuschlag gilt nicht für dauernd gewerblich genutzte Erd-/Untergeschosse.",
+   "gewerbe": true
+  },
+  "WG5/100": {
+   "az": 1.0,
+   "attika": 1,
+   "fh": 17,
+   "fh_giebel": 24,
+   "laenge": 60,
+   "ga_k": 5,
+   "ga_g": 10,
+   "ga_max": 10,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "artikel": "Art. 33/57/59",
+   "seite": [
+    12,
+    17
+   ],
+   "beleg": "Zone WG5: Ausnützungsziffer 100%, Gebäudelänge 60 m, Traufseitige Fassadenhöhe 17 m, Giebelseitige Fassadenhöhe 24 m, kleiner Grundabstand 5 m, grosser Grundabstand 10 m; Mehrlängenzuschlag: länger als 12 m, 1/3 der Mehrlänge",
+   "hinweis": "Grosser Grundabstand gegen die am meisten nach Süden gerichtete Längsseite (Art. 57). Mehrlängenzuschlag: Gebäudeseite über 12 m → 1/3 der Mehrlänge (1/6 bei Fassadenhöhe bis 5 m), Grundabstand höchstens bis zum grossen Grundabstand (Art. 59). Höchstens ein Attikageschoss; Aufteilung auf Dach-/Unter-/Vollgeschosse frei. Geländer/Brüstung bei Flachdach: +1.00 m Fassadenhöhe (Art. 33 Abs. 3). Geschlossene Bauweise zulässig. AZ-Erhöhung um die gewerblich genutzten Geschossflächen, höchstens 1/5 der Grundnutzung (Art. 37); Mehrlängenzuschlag gilt nicht für dauernd gewerblich genutzte Erd-/Untergeschosse.",
+   "gewerbe": true
+  },
+  "Z/70": {
+   "az": 0.7,
+   "vg": 3,
+   "dg": 2,
+   "fh": 11,
+   "fh_giebel": 18,
+   "laenge": 50,
+   "ga_k": 5,
+   "ga_g": 8,
+   "artikel": "Art. 23",
+   "seite": 10,
+   "beleg": "Ausnützungsziffer max. 70 %, Vollgeschosszahl max. 3, Dachgeschosse bei erreichter Vollgeschosszahl max. 2, Traufseitige Fassadenhöhe 11 m, Giebelseitige 18 m, Gebäudelänge max. 50 m, kleiner Grenzabstand min. 5 m, grosser 8 m",
+   "hinweis": "Mehrlängenzuschlag gilt nur in den Wohnzonen (Art. 59). Geschlossene Bauweise bis zur maximalen Gebäudelänge. Im Erdgeschoss Wohnen höchstens 50 % der anrechenbaren Bruttogeschossfläche (Art. 25)."
+  },
+  "ZK/75": {
+   "az": 0.75,
+   "vg": 3,
+   "dg": 2,
+   "fh": 11,
+   "fh_giebel": 18,
+   "laenge": 50,
+   "ga_k": 5,
+   "ga_g": 8,
+   "artikel": "Art. 26",
+   "seite": 11,
+   "beleg": "Ausnützungsziffer max. 75 %, Vollgeschosszahl max. 3, Dachgeschosse bei erreichter Vollgeschosszahl max. 2, Traufseitige Fassadenhöhe 11 m, Giebelseitige 18 m, Gebäudelänge max. 50 m, kleiner Grenzabstand min. 5 m, grosser 8 m",
+   "hinweis": "Mehrlängenzuschlag gilt nur in den Wohnzonen (Art. 59). Geschlossene Bauweise bis zur maximalen Gebäudelänge. Im Erdgeschoss nur gewerbliche Nutzung; Mindestausnützung 80 % (Art. 27/29). Mit Sonderbauvorschriften (Art. 50 ff.) 4 Vollgeschosse, Länge 65 m, kein grosser Grenzabstand."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Kernzone K: Werte nur für Bautyp B/Baubereich C; Bautyp A Bestandsprofil, B1-Gebäude 1 VG/4.00 m",
+  "Zonenplan-Bereiche mit Gestaltungsplanpflicht (Art. 47, z. B. «Am Sunnehang») nicht einzelnen Zonen zugeordnet"
+ ],
+ "ivhb": true,
+ "rechtsstand": "in_kraft"
+}

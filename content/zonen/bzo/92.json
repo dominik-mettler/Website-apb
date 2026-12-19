@@ -1,0 +1,226 @@
+{
+ "bfs": 92,
+ "name": "Oberglatt",
+ "modus": "ergaenzen",
+ "docid": 6866,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=6866",
+ "stand": "Bauordnung Oberglatt, Stand Teilrevision 20.3.2024 (Genehmigung 20.11.2024, in Kraft); neues Recht (Fassadenhöhe, IVHB)",
+ "artikel": "Art. 23",
+ "grosser_abstand": "nur W2/30% und W2/35%: gilt für die am stärksten gegen Süden oder Westen gerichtete Längsseite (Art. 34)",
+ "areal": "",
+ "gewerbe_bonus": "",
+ "laufend": "",
+ "zonen": {
+  "K2/20": {
+   "uez": 0.2,
+   "vg": 2,
+   "dg": 2,
+   "fh": 8.1,
+   "laenge": 50,
+   "ga_k": 3.5,
+   "mlz": [
+    0.2,
+    12
+   ],
+   "ga_max": 12,
+   "artikel": "Art. 9, Art. 36",
+   "seite": [
+    6,
+    15
+   ],
+   "beleg": "K2/20% K2/28% Vollgeschosse max. 2 2 Dachgeschosse max. 2 2 Gebäudelänge max. m 50 60 Fassadenhöhe max. m 8.1 8.1 Grundabstand mit Mehrlängenzuschlag nach Art. 36 mind. m. 3.5 3.5 Überbauungsziffer max. % 20 28 Bei Fassaden von mehr als 12 m Länge die betreffenden Grundabstände um 1/3 (resp. 1/5 in der Zone K2/20%) der Mehrlänge, jedoch höchstens bis auf folgende Grenzabstände heraufzusetzen: Zonen W2/40%, WG2/48%, W3/50% WG3/60%, K2/20% und K2/28%: 12 m Zonen W2/30% und W2/35%: grosser Grenzabstand 12 m kleiner Grenzabstand 7 m",
+   "hinweis": "Gilt für Neubauten; im Kernzonenplan umrandete Gebäude nur mit bisherigem Profil (Art. 7). Neues Recht (Fassadenhöhe), giebelseitig höchstens +7 m. Mehrlängenzuschlag (Art. 36): 1/5 der Mehrlänge bei Fassaden über 12 m, Grenzabstand höchstens 12 m. Geschlossene Bauweise mit unbeschränkter Gesamtlänge gestattet (Art. 37). Klein- und Anbauten ÜZ 5 % (Art. 10)."
+  },
+  "K2/28": {
+   "uez": 0.28,
+   "vg": 2,
+   "dg": 2,
+   "fh": 8.1,
+   "laenge": 60,
+   "ga_k": 3.5,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "ga_max": 12,
+   "artikel": "Art. 9, Art. 36",
+   "seite": [
+    6,
+    15
+   ],
+   "beleg": "K2/20% K2/28% Vollgeschosse max. 2 2 Dachgeschosse max. 2 2 Gebäudelänge max. m 50 60 Fassadenhöhe max. m 8.1 8.1 Grundabstand mit Mehrlängenzuschlag nach Art. 36 mind. m. 3.5 3.5 Überbauungsziffer max. % 20 28 Bei Fassaden von mehr als 12 m Länge die betreffenden Grundabstände um 1/3 (resp. 1/5 in der Zone K2/20%) der Mehrlänge, jedoch höchstens bis auf folgende Grenzabstände heraufzusetzen: Zonen W2/40%, WG2/48%, W3/50% WG3/60%, K2/20% und K2/28%: 12 m Zonen W2/30% und W2/35%: grosser Grenzabstand 12 m kleiner Grenzabstand 7 m",
+   "hinweis": "Gilt für Neubauten; im Kernzonenplan umrandete Gebäude nur mit bisherigem Profil (Art. 7). Neues Recht (Fassadenhöhe), giebelseitig höchstens +7 m. Mehrlängenzuschlag (Art. 36): 1/3 der Mehrlänge bei Fassaden über 12 m, Grenzabstand höchstens 12 m. Geschlossene Bauweise mit unbeschränkter Gesamtlänge gestattet (Art. 37). Klein- und Anbauten ÜZ 5 % (Art. 10)."
+  },
+  "W2/30": {
+   "az": 0.3,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "fh": 8.1,
+   "laenge": 24,
+   "ga_k": 4,
+   "ga_g": 9,
+   "ga_max": 12,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "gfz_gruen": 0.3,
+   "artikel": "Art. 23, Art. 36",
+   "seite": [
+    9,
+    10,
+    15
+   ],
+   "beleg": "Ausnützungsziffer max. % 30 35 40 50 48 60 Vollgeschosse max. 2 2 2 3 2 3 Anrechenbare Dach- oder Attikageschosse 1 1 1 1 1 1 Anrechenbare Untergeschosse 1 1 1 1 1 1 Gebäudelänge max. m 24 35 45 50 45 50 Fassadenhöhe max. m 8.1 8.1 8.1 11.4 8.1 11.4 Grundabstand mind. m - - 5 6 5 6 Kleiner Grundabstand mind. m 4 4 Grosser Grundabstand mind. m 9 8 Grünflächenziffer mind. % 30 30 30 30 30** 30** Bei Fassaden von mehr als 12 m Länge die betreffenden Grundabstände um 1/3 (resp. 1/5 in der Zone K2/20%) der Mehrlänge, jedoch höchstens bis auf folgende Grenzabstände heraufzusetzen: Zonen W2/40%, WG2/48%, W3/50% WG3/60%, K2/20% und K2/28%: 12 m Zonen W2/30% und W2/35%: grosser Grenzabstand 12 m kleiner Grenzabstand 7 m",
+   "beleg_bild": "Textlayer; Seite 10 am Seitenbild geprüft 19.12.2026 (Zuordnung der Grundabstände zu den Zonen)",
+   "hinweis": "Neues Recht (Fassadenhöhe). Giebelseitig erhöht sich die Fassadenhöhe um die Höhe aus 45° Dachneigung, höchstens um 6 m; Attika +3.3 m. Mehrlängenzuschlag (Art. 36): 1/3 der Mehrlänge bei Fassaden über 12 m, Grenzabstand höchstens 12 m (grosser Abstand) bzw. 7 m (kleiner Abstand). Mindestdichte 80 % der realisierbaren Geschossfläche (Art. 32c). Grosser Grundabstand an der am stärksten gegen Süden oder Westen gerichteten Längsseite (Art. 34). Je 1 anrechenbares Dach-/Attikageschoss und Untergeschoss."
+  },
+  "W2/35": {
+   "az": 0.35,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "fh": 8.1,
+   "laenge": 35,
+   "ga_k": 4,
+   "ga_g": 8,
+   "ga_max": 12,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "gfz_gruen": 0.3,
+   "artikel": "Art. 23, Art. 36",
+   "seite": [
+    9,
+    10,
+    15
+   ],
+   "beleg": "Ausnützungsziffer max. % 30 35 40 50 48 60 Vollgeschosse max. 2 2 2 3 2 3 Anrechenbare Dach- oder Attikageschosse 1 1 1 1 1 1 Anrechenbare Untergeschosse 1 1 1 1 1 1 Gebäudelänge max. m 24 35 45 50 45 50 Fassadenhöhe max. m 8.1 8.1 8.1 11.4 8.1 11.4 Grundabstand mind. m - - 5 6 5 6 Kleiner Grundabstand mind. m 4 4 Grosser Grundabstand mind. m 9 8 Grünflächenziffer mind. % 30 30 30 30 30** 30** Bei Fassaden von mehr als 12 m Länge die betreffenden Grundabstände um 1/3 (resp. 1/5 in der Zone K2/20%) der Mehrlänge, jedoch höchstens bis auf folgende Grenzabstände heraufzusetzen: Zonen W2/40%, WG2/48%, W3/50% WG3/60%, K2/20% und K2/28%: 12 m Zonen W2/30% und W2/35%: grosser Grenzabstand 12 m kleiner Grenzabstand 7 m",
+   "beleg_bild": "Textlayer; Seite 10 am Seitenbild geprüft 19.12.2026 (Zuordnung der Grundabstände zu den Zonen)",
+   "hinweis": "Neues Recht (Fassadenhöhe). Giebelseitig erhöht sich die Fassadenhöhe um die Höhe aus 45° Dachneigung, höchstens um 6 m; Attika +3.3 m. Mehrlängenzuschlag (Art. 36): 1/3 der Mehrlänge bei Fassaden über 12 m, Grenzabstand höchstens 12 m (grosser Abstand) bzw. 7 m (kleiner Abstand). Mindestdichte 80 % der realisierbaren Geschossfläche (Art. 32c). Grosser Grundabstand an der am stärksten gegen Süden oder Westen gerichteten Längsseite (Art. 34). Je 1 anrechenbares Dach-/Attikageschoss und Untergeschoss."
+  },
+  "W2/40": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "fh": 8.1,
+   "laenge": 45,
+   "ga_k": 5,
+   "ga_max": 12,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "gfz_gruen": 0.3,
+   "artikel": "Art. 23, Art. 36",
+   "seite": [
+    9,
+    10,
+    15
+   ],
+   "beleg": "Ausnützungsziffer max. % 30 35 40 50 48 60 Vollgeschosse max. 2 2 2 3 2 3 Anrechenbare Dach- oder Attikageschosse 1 1 1 1 1 1 Anrechenbare Untergeschosse 1 1 1 1 1 1 Gebäudelänge max. m 24 35 45 50 45 50 Fassadenhöhe max. m 8.1 8.1 8.1 11.4 8.1 11.4 Grundabstand mind. m - - 5 6 5 6 Kleiner Grundabstand mind. m 4 4 Grosser Grundabstand mind. m 9 8 Grünflächenziffer mind. % 30 30 30 30 30** 30** Bei Fassaden von mehr als 12 m Länge die betreffenden Grundabstände um 1/3 (resp. 1/5 in der Zone K2/20%) der Mehrlänge, jedoch höchstens bis auf folgende Grenzabstände heraufzusetzen: Zonen W2/40%, WG2/48%, W3/50% WG3/60%, K2/20% und K2/28%: 12 m Zonen W2/30% und W2/35%: grosser Grenzabstand 12 m kleiner Grenzabstand 7 m Ausnützungsbonus von 1/10 W2/40% und W3/50%",
+   "beleg_bild": "Textlayer; Seite 10 am Seitenbild geprüft 19.12.2026 (Zuordnung der Grundabstände zu den Zonen)",
+   "hinweis": "Neues Recht (Fassadenhöhe). Giebelseitig erhöht sich die Fassadenhöhe um die Höhe aus 45° Dachneigung, höchstens um 6 m; Attika +3.3 m. Mehrlängenzuschlag (Art. 36): 1/3 der Mehrlänge bei Fassaden über 12 m, Grenzabstand höchstens 12 m. Mindestdichte 80 % der realisierbaren Geschossfläche (Art. 32c). Je 1 anrechenbares Dach-/Attikageschoss und Untergeschoss. Ausnützungsbonus +1/10 bei Mehrfamilienhäusern mit mehr als 3 Wohnungen, wenn mind. die Hälfte der Geschossfläche Familienwohnungen (§ 49a PBG)."
+  },
+  "W3/50": {
+   "az": 0.5,
+   "vg": 3,
+   "dg": 1,
+   "ug": 1,
+   "fh": 11.4,
+   "laenge": 50,
+   "ga_k": 6,
+   "ga_max": 12,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "gfz_gruen": 0.3,
+   "artikel": "Art. 23, Art. 36",
+   "seite": [
+    9,
+    10,
+    15
+   ],
+   "beleg": "Ausnützungsziffer max. % 30 35 40 50 48 60 Vollgeschosse max. 2 2 2 3 2 3 Anrechenbare Dach- oder Attikageschosse 1 1 1 1 1 1 Anrechenbare Untergeschosse 1 1 1 1 1 1 Gebäudelänge max. m 24 35 45 50 45 50 Fassadenhöhe max. m 8.1 8.1 8.1 11.4 8.1 11.4 Grundabstand mind. m - - 5 6 5 6 Kleiner Grundabstand mind. m 4 4 Grosser Grundabstand mind. m 9 8 Grünflächenziffer mind. % 30 30 30 30 30** 30** Bei Fassaden von mehr als 12 m Länge die betreffenden Grundabstände um 1/3 (resp. 1/5 in der Zone K2/20%) der Mehrlänge, jedoch höchstens bis auf folgende Grenzabstände heraufzusetzen: Zonen W2/40%, WG2/48%, W3/50% WG3/60%, K2/20% und K2/28%: 12 m Zonen W2/30% und W2/35%: grosser Grenzabstand 12 m kleiner Grenzabstand 7 m Ausnützungsbonus von 1/10 W2/40% und W3/50%",
+   "beleg_bild": "Textlayer; Seite 10 am Seitenbild geprüft 19.12.2026 (Zuordnung der Grundabstände zu den Zonen)",
+   "hinweis": "Neues Recht (Fassadenhöhe). Giebelseitig erhöht sich die Fassadenhöhe um die Höhe aus 45° Dachneigung, höchstens um 6 m; Attika +3.3 m. Mehrlängenzuschlag (Art. 36): 1/3 der Mehrlänge bei Fassaden über 12 m, Grenzabstand höchstens 12 m. Mindestdichte 80 % der realisierbaren Geschossfläche (Art. 32c). Je 1 anrechenbares Dach-/Attikageschoss und Untergeschoss. Ausnützungsbonus +1/10 bei Mehrfamilienhäusern mit mehr als 3 Wohnungen, wenn mind. die Hälfte der Geschossfläche Familienwohnungen (§ 49a PBG)."
+  },
+  "WG2/48": {
+   "az": 0.48,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "fh": 8.1,
+   "laenge": 45,
+   "ga_k": 5,
+   "ga_max": 12,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "gewerbe": true,
+   "gfz_gruen": 0.3,
+   "artikel": "Art. 23, Art. 36",
+   "seite": [
+    9,
+    10,
+    15
+   ],
+   "beleg": "Ausnützungsziffer max. % 30 35 40 50 48 60 Vollgeschosse max. 2 2 2 3 2 3 Anrechenbare Dach- oder Attikageschosse 1 1 1 1 1 1 Anrechenbare Untergeschosse 1 1 1 1 1 1 Gebäudelänge max. m 24 35 45 50 45 50 Fassadenhöhe max. m 8.1 8.1 8.1 11.4 8.1 11.4 Grundabstand mind. m - - 5 6 5 6 Kleiner Grundabstand mind. m 4 4 Grosser Grundabstand mind. m 9 8 Grünflächenziffer mind. % 30 30 30 30 30** 30** Bei Fassaden von mehr als 12 m Länge die betreffenden Grundabstände um 1/3 (resp. 1/5 in der Zone K2/20%) der Mehrlänge, jedoch höchstens bis auf folgende Grenzabstände heraufzusetzen: Zonen W2/40%, WG2/48%, W3/50% WG3/60%, K2/20% und K2/28%: 12 m Zonen W2/30% und W2/35%: grosser Grenzabstand 12 m kleiner Grenzabstand 7 m",
+   "beleg_bild": "Textlayer; Seite 10 am Seitenbild geprüft 19.12.2026 (Zuordnung der Grundabstände zu den Zonen)",
+   "hinweis": "Neues Recht (Fassadenhöhe). Giebelseitig erhöht sich die Fassadenhöhe um die Höhe aus 45° Dachneigung, höchstens um 6 m; Attika +3.3 m. Mehrlängenzuschlag (Art. 36): 1/3 der Mehrlänge bei Fassaden über 12 m, Grenzabstand höchstens 12 m. Mindestdichte 80 % der realisierbaren Geschossfläche (Art. 32c). Je 1 anrechenbares Dach-/Attikageschoss und Untergeschoss. Mässig störende Betriebe zulässig (Art. 26); Grünflächenziffer um Gewerbeanteil reduzierbar, mind. 10 %."
+  },
+  "WG3/60": {
+   "az": 0.6,
+   "vg": 3,
+   "dg": 1,
+   "ug": 1,
+   "fh": 11.4,
+   "laenge": 50,
+   "ga_k": 6,
+   "ga_max": 12,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "gewerbe": true,
+   "gfz_gruen": 0.3,
+   "artikel": "Art. 23, Art. 36",
+   "seite": [
+    9,
+    10,
+    15
+   ],
+   "beleg": "Ausnützungsziffer max. % 30 35 40 50 48 60 Vollgeschosse max. 2 2 2 3 2 3 Anrechenbare Dach- oder Attikageschosse 1 1 1 1 1 1 Anrechenbare Untergeschosse 1 1 1 1 1 1 Gebäudelänge max. m 24 35 45 50 45 50 Fassadenhöhe max. m 8.1 8.1 8.1 11.4 8.1 11.4 Grundabstand mind. m - - 5 6 5 6 Kleiner Grundabstand mind. m 4 4 Grosser Grundabstand mind. m 9 8 Grünflächenziffer mind. % 30 30 30 30 30** 30** Bei Fassaden von mehr als 12 m Länge die betreffenden Grundabstände um 1/3 (resp. 1/5 in der Zone K2/20%) der Mehrlänge, jedoch höchstens bis auf folgende Grenzabstände heraufzusetzen: Zonen W2/40%, WG2/48%, W3/50% WG3/60%, K2/20% und K2/28%: 12 m Zonen W2/30% und W2/35%: grosser Grenzabstand 12 m kleiner Grenzabstand 7 m",
+   "beleg_bild": "Textlayer; Seite 10 am Seitenbild geprüft 19.12.2026 (Zuordnung der Grundabstände zu den Zonen)",
+   "hinweis": "Neues Recht (Fassadenhöhe). Giebelseitig erhöht sich die Fassadenhöhe um die Höhe aus 45° Dachneigung, höchstens um 6 m; Attika +3.3 m. Mehrlängenzuschlag (Art. 36): 1/3 der Mehrlänge bei Fassaden über 12 m, Grenzabstand höchstens 12 m. Mindestdichte 80 % der realisierbaren Geschossfläche (Art. 32c). Je 1 anrechenbares Dach-/Attikageschoss und Untergeschoss. Mässig störende Betriebe zulässig (Art. 26); Grünflächenziffer um Gewerbeanteil reduzierbar, mind. 10 %."
+  },
+  "Z4/90": {
+   "az": 0.9,
+   "vg": 4,
+   "ug": 1,
+   "fh": 17.5,
+   "laenge": 70,
+   "ga_k": 6,
+   "gfz_gruen": 0.1,
+   "wohnanteil_min": 0.2,
+   "gewerbeanteil_min": 0.26,
+   "artikel": "Art. 26a, Art. 26b",
+   "seite": 11,
+   "beleg": "Ausnützungsziffer max. % 90 Vollgeschosse max. 4 Anrechenbare Untergeschosse 1 Gebäudelänge max. m 70 Fassadenhöhe max. m 17.5 Grundabstand mind. m 6 Grünflächenziffer mind. % 10 Der Wohnanteil muss mindestens 20 % betragen. Der Gewerbeanteil muss mindestens 26 %",
+   "hinweis": "Neues Recht (Fassadenhöhe). Keine Dach-/Attikageschosse anrechenbar. Nur Flachdächer (Art. 26c). Im Erdgeschoss grundsätzlich keine Wohnnutzung (Art. 26b). Art. 36 (Mehrlängenzuschlag) nennt die Zentrumszone nicht. Mindestdichte 80 % (Art. 32c).",
+   "beleg_bild": "Textlayer; Seite 11 am Seitenbild geprüft 19.12.2026 (Gewerbeanteil 26 %)"
+  }
+ },
+ "abweichungen_kanton": [
+  "Z4/90: BZO verlangt Gewerbeanteil min. 26 % (Art. 26b Abs. 2), Kantonsdatensatz 35 %"
+ ],
+ "unsicher": [
+  "Genehmigungsdossier docid 15960 (167 Seiten) nicht durchgelesen; Grundmasse aus der konsolidierten Bauordnung",
+  "Höchstmass 12 m (bzw. 7 m kleiner Abstand W2/30, W2/35) ist Grenzabstand inkl. Mehrlängenzuschlag (ga_max)"
+ ]
+}

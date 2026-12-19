@@ -1,0 +1,22 @@
+{
+ "bfs": 43, "name": "Volken",
+ "modus": "ergaenzen",
+ "docid": 12417,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=12417",
+ "stand": "Bau- und Zonenordnung Gemeinde Volken, Stand 5.4.2019 (in Kraft, inkl. Teilrevision genehmigt 1.2.2019); altes Recht (Gebäudehöhe), ausdrücklich ohne IVHB-Anpassung",
+ "artikel": "Art. 7",
+ "grosser_abstand": "",
+ "areal": "",
+ "gewerbe_bonus": "",
+ "laufend": "Teilrevision Nutzungsplanung, Genehmigung 12.10.2026 (docid 17634) – nicht übernommen, Inhalt nicht geprüft; Teilrevision Windenergie nicht betroffen",
+ "zonen": {
+  "K": {"uez": 0.22, "vg": 2, "dg": 2, "gh": 7.5, "firsthoehe": 7, "laenge": 30, "ga_k": 4,
+        "artikel": "Art. 7", "seite": 13,
+        "beleg": "Vollgeschosse (max.) 2 Dachgeschosse bei erreichter Vollgeschosszahl (max.) 2* Gebäudehöhe (max.) 7.5 m Firsthöhe gem. § 281 PBG (max.) 7.0 m Gebäudelänge (max.) 30.0 m Gebäudebreite (max.) 20.0 m Grundabstand allseitig (min.) 4.0 m Ueberbauungsziffer (max.) für Hauptgebäude 22% zusätzlich für besondere Gebäude 5%",
+        "hinweis": "Kernzone: allseitiger Grundabstand 4 m, kein Mehrlängenzuschlag genannt. Gebäudebreite max. 20 m. ÜZ 22 % für Hauptgebäude plus 5 % für besondere Gebäude (min. 30 m² pro Parzelle). Zweites Dachgeschoss über die Giebelseite belichten. Anrechenbares Untergeschoss ab 10 % Hangneigung. Mantellinien im Kernzonenplan (Art. 5) beachten."}
+ },
+ "abweichungen_kanton": [],
+ "unsicher": ["Teilrevision Nutzungsplanung (Genehmigung 12.10.2026) nicht ausgewertet."],
+ "rechtsstand": "in_kraft",
+ "ivhb": false
+}

@@ -1,0 +1,81 @@
+{
+ "bfs": 22,
+ "name": "Benken (ZH)",
+ "modus": "ergaenzen",
+ "docid": 11884,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=11884",
+ "stand": "Bau- und Zonenordnung Benken vom 1.9.2026 (in Kraft; inkl. Teilrevision IVHB, in Kraft 27.4.2026); neues Recht (Fassadenhöhe/Gesamthöhe).",
+ "rechtsstand": "in_kraft",
+ "ivhb": true,
+ "artikel": "Art. 8, 32",
+ "grosser_abstand": "vor der längeren gegen Süden gerichteten Fassade, bei genauer Nord-/Südrichtung vor der Hauptwohnseite (Art. 36)",
+ "areal": "",
+ "gewerbe_bonus": "Art. 32 Abs. 3/4: WG/2.0 BMZ 2.4 für dauernd gewerblich genutzte Gebäudeteile; Gebäudelänge 58 m für dauernd gewerblich genutzte Gebäude",
+ "laufend": "",
+ "zonen": {
+  "KA": {
+   "fh": 7.5,
+   "gesamthoehe": 14.5,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "artikel": "Art. 8",
+   "seite": 5,
+   "beleg": "Neubauten: Fassadenhöhe 7.5 m / 7.0 m; Gesamthöhe max. 14.5 m / 13.0 m; Gebäudelänge max. 30.0 m; Gebäudebreite max. 14.0 m; Grundabstand allseitig mind. 3.5 m",
+   "hinweis": "Grundabstand allseitig 3.5 m (kein grosser/kleiner Abstand). Gebäudebreite max. 14 m. Kein Mehrlängenzuschlag im BZO. Gestaltungsvorschriften der Kernzone beachten.",
+   "ivhb": true
+  },
+  "KB": {
+   "fh": 7.0,
+   "gesamthoehe": 13.0,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "artikel": "Art. 8",
+   "seite": 5,
+   "beleg": "Neubauten: Fassadenhöhe 7.5 m / 7.0 m; Gesamthöhe max. 14.5 m / 13.0 m; Gebäudelänge max. 30.0 m; Gebäudebreite max. 14.0 m; Grundabstand allseitig mind. 3.5 m",
+   "hinweis": "Grundabstand allseitig 3.5 m (kein grosser/kleiner Abstand). Gebäudebreite max. 14 m. Kein Mehrlängenzuschlag im BZO. Gestaltungsvorschriften der Kernzone beachten.",
+   "ivhb": true
+  },
+  "W/1.3": {
+   "bmz": 1.3,
+   "fh": 4.8,
+   "gesamthoehe": 9.8,
+   "laenge": 20,
+   "ga_k": 4,
+   "ga_g": 8,
+   "artikel": "Art. 32",
+   "seite": 9,
+   "beleg": "Art. 32 Grundmasse: Baumassenziffer W/1.3 1.3, W/1.6 1.6, WG/2.0 2.0; Fassadenhöhe 4.8 / 7.5 / 7.5 m; Gesamthöhe 9.8 / 14.5 / 14.5 m; Gebäudelänge 20 / 30 / 40 m; grosser Grundabstand 8 m; kleiner 4 m",
+   "hinweis": "Kein Mehrlängenzuschlag im BZO. Bei geschlossener Bauweise (Zusammenbau) Gebäudelänge max. 25 m (Art. 39). Kleinbauten/Anbauten zusätzlich BMZ 0.12 (bis 80 m³ nicht angerechnet).",
+   "ivhb": true
+  },
+  "W/1.6": {
+   "bmz": 1.6,
+   "fh": 7.5,
+   "gesamthoehe": 14.5,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 8,
+   "artikel": "Art. 32",
+   "seite": 9,
+   "beleg": "Art. 32 Grundmasse: Baumassenziffer W/1.3 1.3, W/1.6 1.6, WG/2.0 2.0; Fassadenhöhe 4.8 / 7.5 / 7.5 m; Gesamthöhe 9.8 / 14.5 / 14.5 m; Gebäudelänge 20 / 30 / 40 m; grosser Grundabstand 8 m; kleiner 4 m",
+   "hinweis": "Kein Mehrlängenzuschlag im BZO. Bei geschlossener Bauweise Gebäudelänge max. 40 m (Art. 39). Kleinbauten/Anbauten zusätzlich BMZ 0.15 (bis 80 m³ nicht angerechnet).",
+   "ivhb": true
+  },
+  "WG/2.0": {
+   "bmz": 2.0,
+   "fh": 7.5,
+   "gesamthoehe": 14.5,
+   "laenge": 40,
+   "ga_k": 4,
+   "ga_g": 8,
+   "artikel": "Art. 32",
+   "seite": 9,
+   "beleg": "Art. 32 Grundmasse: Baumassenziffer W/1.3 1.3, W/1.6 1.6, WG/2.0 2.0; Fassadenhöhe 4.8 / 7.5 / 7.5 m; Gesamthöhe 9.8 / 14.5 / 14.5 m; Gebäudelänge 20 / 30 / 40 m; grosser Grundabstand 8 m; kleiner 4 m",
+   "hinweis": "Gewerbebonus: BMZ 2.4 für dauernd gewerblich genutzte Gebäudeteile; Gebäudelänge 58 m für dauernd gewerblich genutzte Gebäude (Art. 32 Abs. 3/4). Kein Mehrlängenzuschlag im BZO. Bei geschlossener Bauweise max. 40 m (Art. 39).",
+   "gewerbe": true,
+   "ivhb": true
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": []
+}

@@ -1,0 +1,61 @@
+{
+ "bfs": 211,
+ "name": "Altikon",
+ "modus": "ergaenzen",
+ "docid": 11879,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=11879",
+ "stand": "Bau- und Zonenordnung Gemeinde Altikon, Stand 9.8.2016 (in Kraft, Teilrevision genehmigt 9.8.2016, docid 5415); altes Recht, keine Höhenmasse",
+ "artikel": "Art. 5 / Art. 26",
+ "grosser_abstand": "",
+ "areal": "",
+ "gewerbe_bonus": "",
+ "laufend": "Teilrevision Nutzungsplanung (docid 17353), Festsetzung 5.5.2026 – nicht übernommen",
+ "zonen": {
+  "K": {
+   "vg": 2,
+   "dg": 2,
+   "laenge": 30,
+   "ga_k": 5,
+   "artikel": "Art. 5",
+   "seite": 7,
+   "beleg": "Für Neubauten gelten folgende Grundmasse: Vollgeschosse max. 2; Anrechenbare Dachgeschosse max. 2; Gebäudelänge max. 30 m; Gebäudebreite max. 20 m; Grenzabstand mind. 5 m",
+   "hinweis": "Neubauten in der Kernzone: Gebäudebreite max. 20 m, Grenzabstand mind. 5 m. Im Bereich Kernzone Feldi nur Neubaubereiche gemäss Kernzonenplan, Gebäudebreite max. 14 m (Art. 20). Speziell bezeichnete Bauten im Kernzonenplan nur mit Beibehaltung von Lage, Form und Höhe (Art. 4)."
+  },
+  "W1": {
+   "uez": 0.22,
+   "vg": 1,
+   "dg": 1,
+   "ug": 1,
+   "laenge": 20,
+   "ga_k": 5,
+   "mlz": [
+    0.2,
+    16
+   ],
+   "artikel": "Art. 26",
+   "seite": 12,
+   "beleg": "Überbauungsziffer max. 22% 22%; Vollgeschosse max. 1 2; Anrechenbare Dachgeschosse max. 1 1; Anrechenbare Untergeschosse max. 1 1; Gebäudelänge max. 20 m 25 m; allseitiger Grundabstand mind. 5 m 5 m; bei Fassadenlängen von mehr als 16 m Länge die betreffenden Grundabstände um 1/5 der Mehrlänge heraufzusetzen",
+   "hinweis": "Allseitiger Grundabstand 5 m; Mehrlängenzuschlag 1/5 der Mehrlänge ab 16 m Fassadenlänge. Fassadenlängen benachbarter Hauptgebäude werden zusammengerechnet, wenn der Gebäudeabstand unter 7 m liegt."
+  },
+  "W2": {
+   "uez": 0.22,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "laenge": 25,
+   "ga_k": 5,
+   "mlz": [
+    0.2,
+    16
+   ],
+   "artikel": "Art. 26",
+   "seite": 12,
+   "beleg": "Überbauungsziffer max. 22% 22%; Vollgeschosse max. 1 2; Anrechenbare Dachgeschosse max. 1 1; Anrechenbare Untergeschosse max. 1 1; Gebäudelänge max. 20 m 25 m; allseitiger Grundabstand mind. 5 m 5 m; bei Fassadenlängen von mehr als 16 m Länge die betreffenden Grundabstände um 1/5 der Mehrlänge heraufzusetzen",
+   "hinweis": "Allseitiger Grundabstand 5 m; Mehrlängenzuschlag 1/5 der Mehrlänge ab 16 m Fassadenlänge. Fassadenlängen benachbarter Hauptgebäude werden zusammengerechnet, wenn der Gebäudeabstand unter 7 m liegt."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Kernzone: BZO nennt keinen Mehrlängenzuschlag (Art. 26 gilt nur für Wohnzonen) und keine Höhenmasse."
+ ]
+}

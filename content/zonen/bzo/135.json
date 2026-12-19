@@ -1,0 +1,209 @@
+{
+ "bfs": 135,
+ "name": "Kilchberg (ZH)",
+ "modus": "ergaenzen",
+ "docid": 1184,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=1184",
+ "stand": "Bauordnung Gemeinde Kilchberg (Teilrevision BZO vom 23. Mai 2012, genehmigt 18.2.2015; in Kraft). Teilrevision Brunnenmoos 2020 (Aufhebung Gestaltungsplanpflicht) ändert Grundmasse nicht.",
+ "artikel": "Ziff. 2.1",
+ "grosser_abstand": "kein grosser Grundabstand; einheitlicher Grundabstand (GA) je Zone",
+ "areal": "Ziff. 14.1 nicht ausgewertet",
+ "gewerbe_bonus": "",
+ "laufend": "Gesamtrevision Nutzungsplanung (docid 17949, Festsetzung ohne Datum) – nicht übernommen.",
+ "zonen": {
+  "Z": {
+   "bmz": 2.5,
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "gh": 13.5,
+   "laenge": 40,
+   "ga_k": 3.5,
+   "mlz": [
+    0.2,
+    14
+   ],
+   "mlz_max": 3,
+   "artikel": "Ziff. 2.1",
+   "seite": [
+    7,
+    15
+   ],
+   "beleg": "Tabelle 2.1: Zone AUG VG ADG ADG GH max. GL max. BZ HG BZ BG GA min.; Kernzone K Bendlikon 1 3 2 - 10.50 30.00 - - 3.50; Kernzone K Obere Dorfstrasse und Schwelle 1 2 2 - 8.10 30.00 - - 3.50; Zentrumszone Z 1 3 2 1 13.50 40.00 2.50 0.40 3.50; Wohnzone W1 1 1 2 1 4.80 24.00 1.40 0.20 5.00; Wohnzone W2A 1 2 2 1 8.10 24.00 1.60 0.30 5.00; Wohnzone W2B 1 2 2 1 8.10 32.00 1.80 0.30 5.00; Wohnzone W3A 1 3 2 1 11.40 40.00 2.00 0.40 6.00; Wohnzone W3B 1 3 2 1 11.40 40.00 2.50 0.40 6.00; WG2 1 2 2 1 8.10 32.00 1.90 0.30 5.00; WG3 1 3 2 1 11.40 40.00 2.60 0.40 6.00; 11.1 Mehrlängenzuschlag: Fassadenlänge von über 14.00 m um einen Fünftel der Mehrlänge, höchstens aber um 3.00 m",
+   "hinweis": "Einheitlicher Grundabstand (kein grosser/kleiner Grundabstand). Mehrlängenzuschlag 1/5 der Mehrlänge ab 14 m Fassadenlänge, max. 3 m (Ziff. 11.1). 2 anrechenbare Dachgeschosse bei Schrägdach, 1 bei Flachdach."
+  },
+  "W1": {
+   "bmz": 1.4,
+   "vg": 1,
+   "dg": 2,
+   "ug": 1,
+   "gh": 4.8,
+   "laenge": 24,
+   "ga_k": 5,
+   "mlz": [
+    0.2,
+    14
+   ],
+   "mlz_max": 3,
+   "artikel": "Ziff. 2.1",
+   "seite": [
+    7,
+    15
+   ],
+   "beleg": "Tabelle 2.1: Zone AUG VG ADG ADG GH max. GL max. BZ HG BZ BG GA min.; Kernzone K Bendlikon 1 3 2 - 10.50 30.00 - - 3.50; Kernzone K Obere Dorfstrasse und Schwelle 1 2 2 - 8.10 30.00 - - 3.50; Zentrumszone Z 1 3 2 1 13.50 40.00 2.50 0.40 3.50; Wohnzone W1 1 1 2 1 4.80 24.00 1.40 0.20 5.00; Wohnzone W2A 1 2 2 1 8.10 24.00 1.60 0.30 5.00; Wohnzone W2B 1 2 2 1 8.10 32.00 1.80 0.30 5.00; Wohnzone W3A 1 3 2 1 11.40 40.00 2.00 0.40 6.00; Wohnzone W3B 1 3 2 1 11.40 40.00 2.50 0.40 6.00; WG2 1 2 2 1 8.10 32.00 1.90 0.30 5.00; WG3 1 3 2 1 11.40 40.00 2.60 0.40 6.00; 11.1 Mehrlängenzuschlag: Fassadenlänge von über 14.00 m um einen Fünftel der Mehrlänge, höchstens aber um 3.00 m",
+   "hinweis": "Einheitlicher Grundabstand (kein grosser/kleiner Grundabstand). Mehrlängenzuschlag 1/5 der Mehrlänge ab 14 m Fassadenlänge, max. 3 m (Ziff. 11.1). 2 anrechenbare Dachgeschosse bei Schrägdach, 1 bei Flachdach. Nicht störende Betriebe bis 1/3 der Nettogeschossfläche (Ziff. 5.1)."
+  },
+  "W2A": {
+   "bmz": 1.6,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 8.1,
+   "laenge": 24,
+   "ga_k": 5,
+   "mlz": [
+    0.2,
+    14
+   ],
+   "mlz_max": 3,
+   "artikel": "Ziff. 2.1",
+   "seite": [
+    7,
+    15
+   ],
+   "beleg": "Tabelle 2.1: Zone AUG VG ADG ADG GH max. GL max. BZ HG BZ BG GA min.; Kernzone K Bendlikon 1 3 2 - 10.50 30.00 - - 3.50; Kernzone K Obere Dorfstrasse und Schwelle 1 2 2 - 8.10 30.00 - - 3.50; Zentrumszone Z 1 3 2 1 13.50 40.00 2.50 0.40 3.50; Wohnzone W1 1 1 2 1 4.80 24.00 1.40 0.20 5.00; Wohnzone W2A 1 2 2 1 8.10 24.00 1.60 0.30 5.00; Wohnzone W2B 1 2 2 1 8.10 32.00 1.80 0.30 5.00; Wohnzone W3A 1 3 2 1 11.40 40.00 2.00 0.40 6.00; Wohnzone W3B 1 3 2 1 11.40 40.00 2.50 0.40 6.00; WG2 1 2 2 1 8.10 32.00 1.90 0.30 5.00; WG3 1 3 2 1 11.40 40.00 2.60 0.40 6.00; 11.1 Mehrlängenzuschlag: Fassadenlänge von über 14.00 m um einen Fünftel der Mehrlänge, höchstens aber um 3.00 m",
+   "hinweis": "Einheitlicher Grundabstand (kein grosser/kleiner Grundabstand). Mehrlängenzuschlag 1/5 der Mehrlänge ab 14 m Fassadenlänge, max. 3 m (Ziff. 11.1). 2 anrechenbare Dachgeschosse bei Schrägdach, 1 bei Flachdach. Nicht störende Betriebe bis 1/3 der Nettogeschossfläche (Ziff. 5.1)."
+  },
+  "W2B": {
+   "bmz": 1.8,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 8.1,
+   "laenge": 32,
+   "ga_k": 5,
+   "mlz": [
+    0.2,
+    14
+   ],
+   "mlz_max": 3,
+   "artikel": "Ziff. 2.1",
+   "seite": [
+    7,
+    15
+   ],
+   "beleg": "Tabelle 2.1: Zone AUG VG ADG ADG GH max. GL max. BZ HG BZ BG GA min.; Kernzone K Bendlikon 1 3 2 - 10.50 30.00 - - 3.50; Kernzone K Obere Dorfstrasse und Schwelle 1 2 2 - 8.10 30.00 - - 3.50; Zentrumszone Z 1 3 2 1 13.50 40.00 2.50 0.40 3.50; Wohnzone W1 1 1 2 1 4.80 24.00 1.40 0.20 5.00; Wohnzone W2A 1 2 2 1 8.10 24.00 1.60 0.30 5.00; Wohnzone W2B 1 2 2 1 8.10 32.00 1.80 0.30 5.00; Wohnzone W3A 1 3 2 1 11.40 40.00 2.00 0.40 6.00; Wohnzone W3B 1 3 2 1 11.40 40.00 2.50 0.40 6.00; WG2 1 2 2 1 8.10 32.00 1.90 0.30 5.00; WG3 1 3 2 1 11.40 40.00 2.60 0.40 6.00; 11.1 Mehrlängenzuschlag: Fassadenlänge von über 14.00 m um einen Fünftel der Mehrlänge, höchstens aber um 3.00 m",
+   "hinweis": "Einheitlicher Grundabstand (kein grosser/kleiner Grundabstand). Mehrlängenzuschlag 1/5 der Mehrlänge ab 14 m Fassadenlänge, max. 3 m (Ziff. 11.1). 2 anrechenbare Dachgeschosse bei Schrägdach, 1 bei Flachdach. Nicht störende Betriebe bis 1/3 der Nettogeschossfläche (Ziff. 5.1)."
+  },
+  "W3A": {
+   "bmz": 2.0,
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "gh": 11.4,
+   "laenge": 40,
+   "ga_k": 6,
+   "mlz": [
+    0.2,
+    14
+   ],
+   "mlz_max": 3,
+   "artikel": "Ziff. 2.1",
+   "seite": [
+    7,
+    15
+   ],
+   "beleg": "Tabelle 2.1: Zone AUG VG ADG ADG GH max. GL max. BZ HG BZ BG GA min.; Kernzone K Bendlikon 1 3 2 - 10.50 30.00 - - 3.50; Kernzone K Obere Dorfstrasse und Schwelle 1 2 2 - 8.10 30.00 - - 3.50; Zentrumszone Z 1 3 2 1 13.50 40.00 2.50 0.40 3.50; Wohnzone W1 1 1 2 1 4.80 24.00 1.40 0.20 5.00; Wohnzone W2A 1 2 2 1 8.10 24.00 1.60 0.30 5.00; Wohnzone W2B 1 2 2 1 8.10 32.00 1.80 0.30 5.00; Wohnzone W3A 1 3 2 1 11.40 40.00 2.00 0.40 6.00; Wohnzone W3B 1 3 2 1 11.40 40.00 2.50 0.40 6.00; WG2 1 2 2 1 8.10 32.00 1.90 0.30 5.00; WG3 1 3 2 1 11.40 40.00 2.60 0.40 6.00; 11.1 Mehrlängenzuschlag: Fassadenlänge von über 14.00 m um einen Fünftel der Mehrlänge, höchstens aber um 3.00 m",
+   "hinweis": "Einheitlicher Grundabstand (kein grosser/kleiner Grundabstand). Mehrlängenzuschlag 1/5 der Mehrlänge ab 14 m Fassadenlänge, max. 3 m (Ziff. 11.1). 2 anrechenbare Dachgeschosse bei Schrägdach, 1 bei Flachdach. Nicht störende Betriebe bis 1/3 der Nettogeschossfläche (Ziff. 5.1)."
+  },
+  "W3B": {
+   "bmz": 2.5,
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "gh": 11.4,
+   "laenge": 40,
+   "ga_k": 6,
+   "mlz": [
+    0.2,
+    14
+   ],
+   "mlz_max": 3,
+   "artikel": "Ziff. 2.1",
+   "seite": [
+    7,
+    15
+   ],
+   "beleg": "Tabelle 2.1: Zone AUG VG ADG ADG GH max. GL max. BZ HG BZ BG GA min.; Kernzone K Bendlikon 1 3 2 - 10.50 30.00 - - 3.50; Kernzone K Obere Dorfstrasse und Schwelle 1 2 2 - 8.10 30.00 - - 3.50; Zentrumszone Z 1 3 2 1 13.50 40.00 2.50 0.40 3.50; Wohnzone W1 1 1 2 1 4.80 24.00 1.40 0.20 5.00; Wohnzone W2A 1 2 2 1 8.10 24.00 1.60 0.30 5.00; Wohnzone W2B 1 2 2 1 8.10 32.00 1.80 0.30 5.00; Wohnzone W3A 1 3 2 1 11.40 40.00 2.00 0.40 6.00; Wohnzone W3B 1 3 2 1 11.40 40.00 2.50 0.40 6.00; WG2 1 2 2 1 8.10 32.00 1.90 0.30 5.00; WG3 1 3 2 1 11.40 40.00 2.60 0.40 6.00; 11.1 Mehrlängenzuschlag: Fassadenlänge von über 14.00 m um einen Fünftel der Mehrlänge, höchstens aber um 3.00 m",
+   "hinweis": "Einheitlicher Grundabstand (kein grosser/kleiner Grundabstand). Mehrlängenzuschlag 1/5 der Mehrlänge ab 14 m Fassadenlänge, max. 3 m (Ziff. 11.1). 2 anrechenbare Dachgeschosse bei Schrägdach, 1 bei Flachdach. Nicht störende Betriebe bis 1/3 der Nettogeschossfläche (Ziff. 5.1)."
+  },
+  "WG2": {
+   "bmz": 1.9,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 8.1,
+   "laenge": 32,
+   "ga_k": 5,
+   "mlz": [
+    0.2,
+    14
+   ],
+   "mlz_max": 3,
+   "artikel": "Ziff. 2.1",
+   "seite": [
+    7,
+    15
+   ],
+   "beleg": "Tabelle 2.1: Zone AUG VG ADG ADG GH max. GL max. BZ HG BZ BG GA min.; Kernzone K Bendlikon 1 3 2 - 10.50 30.00 - - 3.50; Kernzone K Obere Dorfstrasse und Schwelle 1 2 2 - 8.10 30.00 - - 3.50; Zentrumszone Z 1 3 2 1 13.50 40.00 2.50 0.40 3.50; Wohnzone W1 1 1 2 1 4.80 24.00 1.40 0.20 5.00; Wohnzone W2A 1 2 2 1 8.10 24.00 1.60 0.30 5.00; Wohnzone W2B 1 2 2 1 8.10 32.00 1.80 0.30 5.00; Wohnzone W3A 1 3 2 1 11.40 40.00 2.00 0.40 6.00; Wohnzone W3B 1 3 2 1 11.40 40.00 2.50 0.40 6.00; WG2 1 2 2 1 8.10 32.00 1.90 0.30 5.00; WG3 1 3 2 1 11.40 40.00 2.60 0.40 6.00; 11.1 Mehrlängenzuschlag: Fassadenlänge von über 14.00 m um einen Fünftel der Mehrlänge, höchstens aber um 3.00 m",
+   "hinweis": "Einheitlicher Grundabstand (kein grosser/kleiner Grundabstand). Mehrlängenzuschlag 1/5 der Mehrlänge ab 14 m Fassadenlänge, max. 3 m (Ziff. 11.1). 2 anrechenbare Dachgeschosse bei Schrägdach, 1 bei Flachdach. Reduzierter Grenzabstand 3.5 m für dauernd gewerblich genutzte massive Gebäudeteile bis 4.0 m Höhe (Ziff. 11.3).",
+   "gewerbe": true
+  },
+  "WG3": {
+   "bmz": 2.6,
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "gh": 11.4,
+   "laenge": 40,
+   "ga_k": 6,
+   "mlz": [
+    0.2,
+    14
+   ],
+   "mlz_max": 3,
+   "artikel": "Ziff. 2.1",
+   "seite": [
+    7,
+    15
+   ],
+   "beleg": "Tabelle 2.1: Zone AUG VG ADG ADG GH max. GL max. BZ HG BZ BG GA min.; Kernzone K Bendlikon 1 3 2 - 10.50 30.00 - - 3.50; Kernzone K Obere Dorfstrasse und Schwelle 1 2 2 - 8.10 30.00 - - 3.50; Zentrumszone Z 1 3 2 1 13.50 40.00 2.50 0.40 3.50; Wohnzone W1 1 1 2 1 4.80 24.00 1.40 0.20 5.00; Wohnzone W2A 1 2 2 1 8.10 24.00 1.60 0.30 5.00; Wohnzone W2B 1 2 2 1 8.10 32.00 1.80 0.30 5.00; Wohnzone W3A 1 3 2 1 11.40 40.00 2.00 0.40 6.00; Wohnzone W3B 1 3 2 1 11.40 40.00 2.50 0.40 6.00; WG2 1 2 2 1 8.10 32.00 1.90 0.30 5.00; WG3 1 3 2 1 11.40 40.00 2.60 0.40 6.00; 11.1 Mehrlängenzuschlag: Fassadenlänge von über 14.00 m um einen Fünftel der Mehrlänge, höchstens aber um 3.00 m",
+   "hinweis": "Einheitlicher Grundabstand (kein grosser/kleiner Grundabstand). Mehrlängenzuschlag 1/5 der Mehrlänge ab 14 m Fassadenlänge, max. 3 m (Ziff. 11.1). 2 anrechenbare Dachgeschosse bei Schrägdach, 1 bei Flachdach. Reduzierter Grenzabstand 3.5 m für dauernd gewerblich genutzte massive Gebäudeteile bis 4.0 m Höhe (Ziff. 11.3).",
+   "gewerbe": true
+  },
+  "K": {
+   "dg": 2,
+   "ug": 1,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "mlz": [
+    0.2,
+    14
+   ],
+   "mlz_max": 3,
+   "artikel": "Ziff. 2.1",
+   "seite": [
+    7,
+    15
+   ],
+   "beleg": "Tabelle 2.1: Zone AUG VG ADG ADG GH max. GL max. BZ HG BZ BG GA min.; Kernzone K Bendlikon 1 3 2 - 10.50 30.00 - - 3.50; Kernzone K Obere Dorfstrasse und Schwelle 1 2 2 - 8.10 30.00 - - 3.50; Zentrumszone Z 1 3 2 1 13.50 40.00 2.50 0.40 3.50; Wohnzone W1 1 1 2 1 4.80 24.00 1.40 0.20 5.00; Wohnzone W2A 1 2 2 1 8.10 24.00 1.60 0.30 5.00; Wohnzone W2B 1 2 2 1 8.10 32.00 1.80 0.30 5.00; Wohnzone W3A 1 3 2 1 11.40 40.00 2.00 0.40 6.00; Wohnzone W3B 1 3 2 1 11.40 40.00 2.50 0.40 6.00; WG2 1 2 2 1 8.10 32.00 1.90 0.30 5.00; WG3 1 3 2 1 11.40 40.00 2.60 0.40 6.00; 11.1 Mehrlängenzuschlag: Fassadenlänge von über 14.00 m um einen Fünftel der Mehrlänge, höchstens aber um 3.00 m",
+   "hinweis": "Zwei Kernzonen-Gruppen: «Bendlikon» (3 VG, Gebäudehöhe 10.50 m) und «Obere Dorfstrasse»/«Schwelle» (2 VG, Gebäudehöhe 8.10 m); nur für Neubauten. Gebäudelänge 30 m, Grundabstand 3.5 m. Wohnanteil mind. 1/3 der Nettogeschossfläche (Ziff. 3.1.2). Dacheinschnitte nicht gestattet."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Code K im Datensatz = Bendlikon (3 VG, 10.5 m) und Obere Dorfstrasse/Schwelle (2 VG, 8.1 m); vg/gh daher nicht gesetzt (Kantonswerte bleiben), gemeinsame Werte erfasst.",
+  "Baumassenziffer für besondere Gebäude (Spalte BZ BG) nicht erfasst.",
+  "Dachgeschosse: Tabelle unterscheidet Schrägdach (2) und Flachdach (1); erfasst ist Schrägdach."
+ ]
+}

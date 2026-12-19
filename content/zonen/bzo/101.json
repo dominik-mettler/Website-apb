@@ -1,0 +1,125 @@
+{
+ "bfs": 101,
+ "name": "Steinmaur",
+ "modus": "ergaenzen",
+ "docid": 11847,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=11847",
+ "stand": "Bau- und Zonenordnung Steinmaur, Stand 8.5.1998 (in Kraft); Ausnützungsziffer, Firsthöhe, kein IVHB-Recht. Keine Revision in Kraft.",
+ "artikel": "Art. 5, 16, 18",
+ "grosser_abstand": "gilt vor der Hauptwohnseite, in der Regel der längeren, am meisten nach Süden gerichteten Gebäudeseite (Art. 29)",
+ "areal": "",
+ "gewerbe_bonus": "",
+ "laufend": "Gesamtrevision Nutzungsplanung, Festsetzung 10.11.2025 (docid 16889) – nicht übernommen.",
+ "zonen": {
+  "K": {
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "laenge": 30.0,
+   "ga_k": 3.5,
+   "ga_g": 8.0,
+   "artikel": "Art. 5",
+   "seite": 5,
+   "beleg": "Art. 5 Vollgeschosse max. 2 anrechenbare Untergeschosse max. 1 anrechenbare Dachgeschosse max. 2 Gesamtlänge max. 30 m kleiner Grundabstand mind. 3,5 m grosser Grundabstand mind. 8,0 m",
+   "hinweis": "Keine Gebäudehöhe im BZO. Umbau/Ersatz herkömmlicher Gebäude unter Beibehaltung der Erscheinung möglich (Art. 4)."
+  },
+  "Z": {
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "gh": 13.5,
+   "ga_k": 3.5,
+   "ga_g": 3.5,
+   "artikel": "Art. 16",
+   "seite": 8,
+   "beleg": "Art. 16 Vollgeschosse max. 3 anrechenbare Untergeschosse max. 1 anrechenbare Dachgeschosse max. 2 Gesamtlänge unbeschränkt Grundabstand allseitig mind. 3,5 m Gebäudehöhe max. 13,5 m",
+   "hinweis": "Gesamtlänge unbeschränkt; Grundabstand allseitig 3,5 m."
+  },
+  "W1": {
+   "az": 0.25,
+   "vg": 1,
+   "dg": 2,
+   "ug": 1,
+   "firsthoehe": 5.0,
+   "laenge": 25.0,
+   "ga_k": 5.0,
+   "ga_g": 8.0,
+   "artikel": "Art. 18",
+   "seite": [
+    9,
+    12
+   ],
+   "beleg": "Art. 18 Ausnützungsziffer max. % 25 40 60 50 Vollgeschosse 1 2 3 2 Dachgeschosse 2 Untergeschosse 1 Gesamtlänge max. m 25 30 40 30 kleiner Grundabstand 5 5 6 5 grosser Grundabstand 8 8 10 8 Firsthöhe 5 6 7 6 | Art. 30 bei Fassaden von mehr als 16 m Länge der Grundabstand um 1/5 der Mehrlänge zu erhöhen",
+   "hinweis": "Gesamtlänge max. 25 m. Grosser Grundabstand vor der Hauptwohnseite, in der Regel der am meisten nach Süden gerichteten Seite (Art. 29). Ausbau des anrechenbaren UG nur bis 50 % der Geschossfläche. Mehrlängenzuschlag 1/5 der Fassadenlänge über 16 m (Art. 30).",
+   "mlz": [
+    0.2,
+    16.0
+   ]
+  },
+  "W2": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "firsthoehe": 6.0,
+   "laenge": 30.0,
+   "ga_k": 5.0,
+   "ga_g": 8.0,
+   "artikel": "Art. 18",
+   "seite": [
+    9,
+    12
+   ],
+   "beleg": "Art. 18 Ausnützungsziffer max. % 25 40 60 50 Vollgeschosse 1 2 3 2 Dachgeschosse 2 Untergeschosse 1 Gesamtlänge max. m 25 30 40 30 kleiner Grundabstand 5 5 6 5 grosser Grundabstand 8 8 10 8 Firsthöhe 5 6 7 6 | Art. 30 bei Fassaden von mehr als 16 m Länge der Grundabstand um 1/5 der Mehrlänge zu erhöhen",
+   "hinweis": "Gesamtlänge max. 30 m. Grosser Grundabstand vor der Hauptwohnseite, in der Regel der am meisten nach Süden gerichteten Seite (Art. 29). Ausbau des anrechenbaren UG nur bis 50 % der Geschossfläche. Mehrlängenzuschlag 1/5 der Fassadenlänge über 16 m (Art. 30).",
+   "mlz": [
+    0.2,
+    16.0
+   ]
+  },
+  "W3": {
+   "az": 0.6,
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "firsthoehe": 7.0,
+   "laenge": 40.0,
+   "ga_k": 6.0,
+   "ga_g": 10.0,
+   "artikel": "Art. 18",
+   "seite": [
+    9,
+    12
+   ],
+   "beleg": "Art. 18 Ausnützungsziffer max. % 25 40 60 50 Vollgeschosse 1 2 3 2 Dachgeschosse 2 Untergeschosse 1 Gesamtlänge max. m 25 30 40 30 kleiner Grundabstand 5 5 6 5 grosser Grundabstand 8 8 10 8 Firsthöhe 5 6 7 6 | Art. 30 bei Fassaden von mehr als 16 m Länge der Grundabstand um 1/5 der Mehrlänge zu erhöhen",
+   "hinweis": "Gesamtlänge max. 40 m. Grosser Grundabstand vor der Hauptwohnseite, in der Regel der am meisten nach Süden gerichteten Seite (Art. 29). Ausbau des anrechenbaren UG nur bis 50 % der Geschossfläche. Mehrlängenzuschlag 1/5 der Fassadenlänge über 16 m (Art. 30).",
+   "mlz": [
+    0.2,
+    16.0
+   ]
+  },
+  "WG2": {
+   "az": 0.5,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "firsthoehe": 6.0,
+   "laenge": 30.0,
+   "ga_k": 5.0,
+   "ga_g": 8.0,
+   "artikel": "Art. 18",
+   "seite": [
+    9,
+    12
+   ],
+   "beleg": "Art. 18 Ausnützungsziffer max. % 25 40 60 50 Vollgeschosse 1 2 3 2 Dachgeschosse 2 Untergeschosse 1 Gesamtlänge max. m 25 30 40 30 kleiner Grundabstand 5 5 6 5 grosser Grundabstand 8 8 10 8 Firsthöhe 5 6 7 6",
+   "hinweis": "Gesamtlänge max. 30 m. Grosser Grundabstand vor der Hauptwohnseite, in der Regel der am meisten nach Süden gerichteten Seite (Art. 29). Ausbau des anrechenbaren UG nur bis 50 % der Geschossfläche.",
+   "gewerbe": true
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Mehrlängenzuschlag in WG2, K und Z im BZO nicht geregelt (Art. 30 nur W1–W3).",
+  "Gebäudehöhe in W/WG nicht als Mass, sondern über Vollgeschosse (Art. 31: 3,3 m je Vollgeschoss + 1,5 m); Firsthöhe erfasst."
+ ]
+}

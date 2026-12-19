@@ -1,0 +1,146 @@
+{
+ "bfs": 292,
+ "name": "Stammheim",
+ "modus": "ergaenzen",
+ "docid": 16715,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=16715",
+ "stand": "Bau- und Zonenordnung Stammheim, Stand März 2024 (in Kraft; Gesamtrevision Nutzungsplanung 12.12.2023); neues Recht (Fassadenhöhe)",
+ "artikel": "Art. 13, 21",
+ "grosser_abstand": "kein grosser/kleiner Grundabstand im Text",
+ "areal": "Art. 30: Arealüberbauung in allen Wohnzonen ab 3000 m²; ÜZ-Bonus +3 % (W1/W2a/W2b: 28 %, WG2: 32 %), Kleinbauten 6 %, Gebäudelänge frei (Art. 30 Abs. 2)",
+ "gewerbe_bonus": "Art. 22 Abs. 3 / Art. 13 Abs. 3: eingeschossige, dauernd gewerblich genutzte Gebäude in WG2 bzw. KII: ÜZ +6 % (auf 34 %)",
+ "laufend": "Kant. Nutzungszonen / Stat. WaG, öffentliche Auflage 27.3.–26.5.2026 (docid 17731) – nicht übernommen",
+ "ivhb": true,
+ "rechtsstand": "in_kraft",
+ "zonen": {
+  "KI": {
+   "vg": 2,
+   "dg": 2,
+   "fh": 7.8,
+   "ga_k": 3.5,
+   "artikel": "Art. 13",
+   "seite": 11,
+   "beleg": "Kernzonen KI/KW KII KIII ... Vollgeschosse max. 2 2 - ... Anrechenbare Dachgeschosse max. 2 2 ... Fassadenhöhe max. m 7.8 7.8 5.5 ... Grundabstand min. m 3.5 3.5 4.0",
+   "hinweis": "Keine Gebäudelängenbeschränkung; Bauten mit landwirtschaftlicher, gewerblicher und öffentlicher Nutzung bis 50 m Länge (Art. 13 Abs. 4). Kernzonenvorschriften (Art. 5 ff.) beachten."
+  },
+  "KII": {
+   "vg": 2,
+   "dg": 2,
+   "fh": 7.8,
+   "ga_k": 3.5,
+   "artikel": "Art. 13",
+   "seite": 11,
+   "uez": 0.28,
+   "beleg": "Überbauungsziffer für Hauptgebäude max. % 28 ... Vollgeschosse max. 2 ... Fassadenhöhe max. m 7.8 ... Grundabstand min. m 3.5",
+   "hinweis": "ÜZ 28 % (Kleinbauten/Anbauten zusätzlich 5 %), eingeschossige Gewerbebauten bis 34 % (Art. 13 Abs. 3). Kernzonenvorschriften beachten."
+  },
+  "KIII": {
+   "uez": 0.25,
+   "fh": 5.5,
+   "ga_k": 4.0,
+   "artikel": "Art. 13",
+   "seite": 11,
+   "beleg": "Überbauungsziffer für Hauptgebäude max. % 25 ... Fassadenhöhe max. m 5.5 ... Grundabstand min. m 4.0",
+   "hinweis": "Keine Vollgeschoss- und Dachgeschossvorgabe in der Tabelle (–)."
+  },
+  "KW": {
+   "vg": 2,
+   "dg": 2,
+   "fh": 7.8,
+   "ga_k": 3.5,
+   "artikel": "Art. 13",
+   "seite": 11,
+   "beleg": "Kernzonen KI/KW KII KIII ... Vollgeschosse max. 2 ... Fassadenhöhe max. m 7.8 ... Grundabstand min. m 3.5",
+   "hinweis": "Kernzone Wilen: Masse wie KI; keine Gebäudelängenbeschränkung."
+  },
+  "KWG": {
+   "artikel": "Art. 13",
+   "seite": 4,
+   "beleg": "Kernzone Weiler Girsberg KW G III",
+   "unsicher": true,
+   "hinweis": "Für die Kernzone Weiler Girsberg nennt Art. 13 keine Grundmasse; Bauvorhaben nach Kernzonenvorschriften und Ortsbild beurteilen."
+  },
+  "W1/25": {
+   "uez": 0.25,
+   "fh": 5.5,
+   "gesamthoehe": 9.0,
+   "laenge": 25,
+   "ga_k": 4.0,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "ga_max": 8,
+   "artikel": "Art. 21, 33",
+   "seite": [
+    15,
+    21
+   ],
+   "beleg": "Wohnzonen W1 W2a W2b WG2 ... Überbauungsziffer Hauptgebäude max. % 25 25 25 28 ... Grundabstand min. m 4.0 4.0 5.0 5.0 ... Gebäudelänge max. m 25 25 40 40 ... Fassadenhöhe max. m 5.5 6.5 7.8 7.8 ... Gesamthöhe max. m 9.0 10.0 - - ... Bei Fassaden von mehr als 20 m Länge ... 1/4 der Mehrlänge ... maximal auf einen Grenzabstand von 8.0 m",
+   "hinweis": "Art. 33: Grundabstand + 1/4 der Mehrlänge bei Fassaden über 20 m, Grenzabstand max. 8.0 m; gilt nicht für dauernd gewerblich genutzte EG/UG in WG2."
+  },
+  "W2a/25": {
+   "uez": 0.25,
+   "fh": 6.5,
+   "gesamthoehe": 10.0,
+   "laenge": 25,
+   "ga_k": 4.0,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "ga_max": 8,
+   "artikel": "Art. 21, 33",
+   "seite": [
+    15,
+    21
+   ],
+   "beleg": "Überbauungsziffer Hauptgebäude max. % 25 25 25 28 ... Grundabstand min. m 4.0 4.0 5.0 5.0 ... Gebäudelänge max. m 25 25 40 40 ... Fassadenhöhe max. m 5.5 6.5 7.8 7.8 ... Gesamthöhe max. m 9.0 10.0 - - ... Bei Fassaden von mehr als 20 m Länge ... 1/4 der Mehrlänge ... maximal auf einen Grenzabstand von 8.0 m",
+   "hinweis": "Art. 33: Grundabstand + 1/4 der Mehrlänge bei Fassaden über 20 m, Grenzabstand max. 8.0 m; gilt nicht für dauernd gewerblich genutzte EG/UG in WG2."
+  },
+  "W2b/25": {
+   "uez": 0.25,
+   "fh": 7.8,
+   "laenge": 40,
+   "ga_k": 5.0,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "ga_max": 8,
+   "artikel": "Art. 21, 33",
+   "seite": [
+    15,
+    21
+   ],
+   "beleg": "Überbauungsziffer Hauptgebäude max. % 25 25 25 28 ... Grundabstand min. m 4.0 4.0 5.0 5.0 ... Gebäudelänge max. m 25 25 40 40 ... Fassadenhöhe max. m 5.5 6.5 7.8 7.8 ... Bei Fassaden von mehr als 20 m Länge ... 1/4 der Mehrlänge ... maximal auf einen Grenzabstand von 8.0 m",
+   "hinweis": "Art. 33: Grundabstand + 1/4 der Mehrlänge bei Fassaden über 20 m, Grenzabstand max. 8.0 m; gilt nicht für dauernd gewerblich genutzte EG/UG in WG2. Neubauten mit mind. zwei vollen Geschossen (Art. 21 Abs. 2)."
+  },
+  "WG2/28": {
+   "uez": 0.28,
+   "fh": 7.8,
+   "laenge": 40,
+   "ga_k": 5.0,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "ga_max": 8,
+   "artikel": "Art. 21, 33",
+   "seite": [
+    15,
+    21
+   ],
+   "beleg": "Überbauungsziffer Hauptgebäude max. % 25 25 25 28 ... Grundabstand min. m 4.0 4.0 5.0 5.0 ... Gebäudelänge max. m 25 25 40 40 ... Fassadenhöhe max. m 5.5 6.5 7.8 7.8*** ... 1/4 der Mehrlänge ... maximal auf einen Grenzabstand von 8.0 m",
+   "hinweis": "Art. 33: Grundabstand + 1/4 der Mehrlänge bei Fassaden über 20 m, Grenzabstand max. 8.0 m; gilt nicht für dauernd gewerblich genutzte EG/UG in WG2. Fassadenhöhe in WG2 um max. 1.5 m erhöhbar für dauernd gewerblich genutzte Gebäudeteile; ÜZ +6 % für eingeschossige Gewerbebauten (Art. 22 Abs. 3).",
+   "gewerbe": true
+  }
+ },
+ "abweichungen_kanton": [
+  "W1/25: im Datensatz zwei Flächen-Gruppen; die zweite (az 0.25, gh 4.8, vg 1, dg 1, ug 1) ist veraltetes Recht und im BZO März 2024 nicht enthalten – es gilt Fassadenhöhe 5.5 m / Gesamthöhe 9.0 m"
+ ],
+ "unsicher": [
+  "KWG (Weiler Girsberg): keine Grundmasse in Art. 13 – nichts erfasst",
+  "WG2: Fassadenhöhe 7.8 m (+1.5 m für gewerblich genutzte Teile), UEZ 28 % (+6 % eingeschossige Gewerbebauten)"
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "bfs": 297,
+ "name": "Bauma (ZH)",
+ "modus": "ergaenzen",
+ "docid": 12826,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=12826",
+ "stand": "Bau- und Zonenordnung Bauma (Genehmigungsexemplar Ortsplanungsrevision, Baudirektion 11.12.2018); altes Recht (Gebäudehöhe, AZ; nicht IVHB) ; Rechtsstand: in Kraft laut ÖREB-Dokumentenverzeichnis (Bauordnung 12826 inKraft; Revisionen 11858/11859 inKraft 2018, 13142 inKraft 2021 nur Zonenplan; Festsetzung 17782 vom 21.9.2026 noch nicht in Kraft), WFS rechtskräftig: Zonen mit Genehmigung 11.12.2018/25.10.2018, Inkraftsetzung 19.4.2019, Abruf 19.12.2026",
+ "rechtsstand": "in_kraft",
+ "artikel": "Art. 7, 9, 23–25",
+ "grosser_abstand": "gilt für die stärker gegen Süden oder Westen orientierte Gebäudelängsseite (Art. 24)",
+ "areal": "",
+ "gewerbe_bonus": "WG2/WG3: AZ +1/5 bei gewerblichem Anteil ≥ 1/3 (Art. 31/32)",
+ "laufend": "Teilrevision BZO IVHB/MAG (docid 17782), Festsetzung 21.9.2026: noch nicht in Kraft, nicht übernommen.",
+ "zonen": {
+  "K1": {
+   "vg": 2,
+   "dg": 2,
+   "gh": 7.0,
+   "ga_k": 5,
+   "artikel": "Art. 7",
+   "seite": 4,
+   "beleg": "Vollgeschosse 2. resp. 3 Dachgeschosse max. 2 Gebäudehöhe max. 7.0 m resp. 10.0 m Grenzabstände mind. 5 m Gebäudelänge max. 35 m max. 25 m",
+   "hinweis": "Werte für Neubauten Typ B (Art. 7). In Bauma Dorf 3 Vollgeschosse und Gebäudehöhe max. 10.0 m zulässig, wenn Proportionen und Ortsbild es erlauben (Abs. 3); in den Aussenwachten max. 2 Vollgeschosse, 7.0 m. Gebäudelänge max. 35 m (K1 Bauma) bzw. 25 m (K1 Sternenberg), Gebäudetiefe max. 16 bzw. 14 m. Grenzabstand 5 m bzw. Baubegrenzungslinie im Kernzonenplan. Bautyp A: Umbau/Ersatz nur unter Beibehaltung des Gebäudeprofils (Art. 6)."
+  },
+  "K2": {
+   "vg": 3,
+   "dg": 1,
+   "gh": 10.0,
+   "laenge": 25,
+   "ga_k": 5,
+   "uez": 0.25,
+   "artikel": "Art. 9",
+   "seite": 5,
+   "beleg": "K2 K3 Vollgeschosse max. 3 Dachgeschosse max. 1 Grenzabstand mind. 5 m mind. 3.5 m Gebäudelänge max. 25 m max. 40 m Gebäudetiefe max. 16 m max. 25 m Gebäudehöhe max. 10.0 m max. 10.5 m Überbauungsziffer 25 % 25 %* 40 % für reine Gewerbe- und Industriebauten",
+   "hinweis": "Überbauungsziffer 25 %. Gebäudetiefe max. 16 m. Neubauten auf die obligatorischen Baufluchten des Kernzonenplans stellen."
+  },
+  "K3": {
+   "vg": 3,
+   "dg": 1,
+   "gh": 10.5,
+   "laenge": 40,
+   "ga_k": 3.5,
+   "uez": 0.25,
+   "artikel": "Art. 9",
+   "seite": 5,
+   "beleg": "K2 K3 Vollgeschosse max. 3 Dachgeschosse max. 1 Grenzabstand mind. 5 m mind. 3.5 m Gebäudelänge max. 25 m max. 40 m Gebäudetiefe max. 16 m max. 25 m Gebäudehöhe max. 10.0 m max. 10.5 m Überbauungsziffer 25 % 25 %* 40 % für reine Gewerbe- und Industriebauten",
+   "hinweis": "Überbauungsziffer 25 %, bei reinen Gewerbe- und Industriebauten 40 %. Gebäudetiefe max. 25 m. Neubauten auf die obligatorischen Baufluchten des Kernzonenplans stellen."
+  },
+  "W1": {
+   "az": 0.2,
+   "vg": 1,
+   "dg": 1,
+   "laenge": 20,
+   "ga_k": 5,
+   "ga_g": 10,
+   "ga_max": 10,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "ug": 1,
+   "artikel": "Art. 23–25",
+   "seite": 9,
+   "beleg": "Ausnützungsziffer 20 % 30 % 35 % 50 % 35 % 50 % Vollgeschosse 1 2 2 3 2 3 Dachgeschosse 1 1 2 2 2 2 Gebäudelänge max. 20 m 20 m 20 m 35 m 25 m 35 m Gesamtlänge max. 30 m 30 m 40 m 40 m 40 m 40 m kleiner Grundabstand 5 m grosser Grundabstand 10 m 10 m 8 m 10 m 8 m 10 m Mehrlängenzuschlag Gesamtlänge von mehr als 18 m 1/4 der Mehrlänge",
+   "hinweis": "Dachgeschosse nur bei erreichter Vollgeschosszahl. Gesamtlänge (zusammengebaut) max. 30 m. Grosser Grundabstand für die stärker gegen Süden oder Westen gerichtete Längsseite, sonst kleiner. Mehrlängenzuschlag: bei Gesamtlänge über 18 m kleiner Grundabstand +1/4 der Mehrlänge, höchstens bis zum grossen Grundabstand. Gebäudehöhe nicht in der BZO geregelt (kantonale Regelung, PBG). 1 anrechenbares Untergeschoss; Dach- und Untergeschoss zusammen höchstens im Ausmass des Vollgeschosses (Art. 23 Fn.); UG nur talseitig freilegen (Art. 27)."
+  },
+  "W2a": {
+   "az": 0.3,
+   "vg": 2,
+   "dg": 1,
+   "laenge": 20,
+   "ga_k": 5,
+   "ga_g": 10,
+   "ga_max": 10,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "artikel": "Art. 23–25",
+   "seite": 9,
+   "beleg": "Ausnützungsziffer 20 % 30 % 35 % 50 % 35 % 50 % Vollgeschosse 1 2 2 3 2 3 Dachgeschosse 1 1 2 2 2 2 Gebäudelänge max. 20 m 20 m 20 m 35 m 25 m 35 m Gesamtlänge max. 30 m 30 m 40 m 40 m 40 m 40 m kleiner Grundabstand 5 m grosser Grundabstand 10 m 10 m 8 m 10 m 8 m 10 m Mehrlängenzuschlag Gesamtlänge von mehr als 18 m 1/4 der Mehrlänge",
+   "hinweis": "Dachgeschosse nur bei erreichter Vollgeschosszahl. Gesamtlänge (zusammengebaut) max. 30 m. Grosser Grundabstand für die stärker gegen Süden oder Westen gerichtete Längsseite, sonst kleiner. Mehrlängenzuschlag: bei Gesamtlänge über 18 m kleiner Grundabstand +1/4 der Mehrlänge, höchstens bis zum grossen Grundabstand. Gebäudehöhe nicht in der BZO geregelt (kantonale Regelung, PBG)."
+  },
+  "W2b": {
+   "az": 0.35,
+   "vg": 2,
+   "dg": 2,
+   "laenge": 20,
+   "ga_k": 5,
+   "ga_g": 8,
+   "ga_max": 8,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "artikel": "Art. 23–25",
+   "seite": 9,
+   "beleg": "Ausnützungsziffer 20 % 30 % 35 % 50 % 35 % 50 % Vollgeschosse 1 2 2 3 2 3 Dachgeschosse 1 1 2 2 2 2 Gebäudelänge max. 20 m 20 m 20 m 35 m 25 m 35 m Gesamtlänge max. 30 m 30 m 40 m 40 m 40 m 40 m kleiner Grundabstand 5 m grosser Grundabstand 10 m 10 m 8 m 10 m 8 m 10 m Mehrlängenzuschlag Gesamtlänge von mehr als 18 m 1/4 der Mehrlänge",
+   "hinweis": "Dachgeschosse nur bei erreichter Vollgeschosszahl. Gesamtlänge (zusammengebaut) max. 40 m. Grosser Grundabstand für die stärker gegen Süden oder Westen gerichtete Längsseite, sonst kleiner. Mehrlängenzuschlag: bei Gesamtlänge über 18 m kleiner Grundabstand +1/4 der Mehrlänge, höchstens bis zum grossen Grundabstand. Gebäudehöhe nicht in der BZO geregelt (kantonale Regelung, PBG)."
+  },
+  "W3": {
+   "az": 0.5,
+   "vg": 3,
+   "dg": 2,
+   "laenge": 35,
+   "ga_k": 5,
+   "ga_g": 10,
+   "ga_max": 10,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "artikel": "Art. 23–25",
+   "seite": 9,
+   "beleg": "Ausnützungsziffer 20 % 30 % 35 % 50 % 35 % 50 % Vollgeschosse 1 2 2 3 2 3 Dachgeschosse 1 1 2 2 2 2 Gebäudelänge max. 20 m 20 m 20 m 35 m 25 m 35 m Gesamtlänge max. 30 m 30 m 40 m 40 m 40 m 40 m kleiner Grundabstand 5 m grosser Grundabstand 10 m 10 m 8 m 10 m 8 m 10 m Mehrlängenzuschlag Gesamtlänge von mehr als 18 m 1/4 der Mehrlänge",
+   "hinweis": "Dachgeschosse nur bei erreichter Vollgeschosszahl. Gesamtlänge (zusammengebaut) max. 40 m. Grosser Grundabstand für die stärker gegen Süden oder Westen gerichtete Längsseite, sonst kleiner. Mehrlängenzuschlag: bei Gesamtlänge über 18 m kleiner Grundabstand +1/4 der Mehrlänge, höchstens bis zum grossen Grundabstand. Gebäudehöhe nicht in der BZO geregelt (kantonale Regelung, PBG)."
+  },
+  "WG2": {
+   "az": 0.35,
+   "vg": 2,
+   "dg": 2,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 8,
+   "ga_max": 8,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "gewerbe": true,
+   "artikel": "Art. 23–25",
+   "seite": 9,
+   "beleg": "Ausnützungsziffer 20 % 30 % 35 % 50 % 35 % 50 % Vollgeschosse 1 2 2 3 2 3 Dachgeschosse 1 1 2 2 2 2 Gebäudelänge max. 20 m 20 m 20 m 35 m 25 m 35 m Gesamtlänge max. 30 m 30 m 40 m 40 m 40 m 40 m kleiner Grundabstand 5 m grosser Grundabstand 10 m 10 m 8 m 10 m 8 m 10 m Mehrlängenzuschlag Gesamtlänge von mehr als 18 m 1/4 der Mehrlänge",
+   "hinweis": "Dachgeschosse nur bei erreichter Vollgeschosszahl. Gesamtlänge (zusammengebaut) max. 40 m. Grosser Grundabstand für die stärker gegen Süden oder Westen gerichtete Längsseite, sonst kleiner. Mehrlängenzuschlag: bei Gesamtlänge über 18 m kleiner Grundabstand +1/4 der Mehrlänge, höchstens bis zum grossen Grundabstand. Gebäudehöhe nicht in der BZO geregelt (kantonale Regelung, PBG). AZ +1/5, wenn gewerbliche Geschossfläche mind. 1/3 der Gesamtnutzfläche (Art. 31/32). Dauernd gewerblich genutztes EG: Grenzabstand mind. 3.5 m, Mehrlängenzuschlag entfällt (Art. 31 Abs. 3)."
+  },
+  "WG3": {
+   "az": 0.5,
+   "vg": 3,
+   "dg": 2,
+   "laenge": 35,
+   "ga_k": 5,
+   "ga_g": 10,
+   "ga_max": 10,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "gewerbe": true,
+   "artikel": "Art. 23–25",
+   "seite": 9,
+   "beleg": "Ausnützungsziffer 20 % 30 % 35 % 50 % 35 % 50 % Vollgeschosse 1 2 2 3 2 3 Dachgeschosse 1 1 2 2 2 2 Gebäudelänge max. 20 m 20 m 20 m 35 m 25 m 35 m Gesamtlänge max. 30 m 30 m 40 m 40 m 40 m 40 m kleiner Grundabstand 5 m grosser Grundabstand 10 m 10 m 8 m 10 m 8 m 10 m Mehrlängenzuschlag Gesamtlänge von mehr als 18 m 1/4 der Mehrlänge",
+   "hinweis": "Dachgeschosse nur bei erreichter Vollgeschosszahl. Gesamtlänge (zusammengebaut) max. 40 m. Grosser Grundabstand für die stärker gegen Süden oder Westen gerichtete Längsseite, sonst kleiner. Mehrlängenzuschlag: bei Gesamtlänge über 18 m kleiner Grundabstand +1/4 der Mehrlänge, höchstens bis zum grossen Grundabstand. Gebäudehöhe nicht in der BZO geregelt (kantonale Regelung, PBG). AZ +1/5, wenn gewerbliche Geschossfläche mind. 1/3 der Gesamtnutzfläche (Art. 31/32)."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "K1: Gebäudelänge/Grenzabstand/Höhe unterscheiden Bauma (35 m) und Sternenberg (25 m) sowie Bauma Dorf (3 VG, 10 m) vs. Aussenwachten (2 VG, 7 m); Gebäudelänge nicht erfasst, Werte im Hinweis. Kanton führt K1 in zwei Varianten (2 VG/7.0 m und 3 VG/10.0 m).",
+  "Wohnzonen: keine Gebäudehöhe in der BZO (kantonale Regelung); Kanton hat keine Höhe.",
+  "Teilrevision 2021 (docid 13142, Oberzelg/Waldabstand) betrifft Zonenplan, nicht die Grundmasse; Arealüberbauung/Gestaltungsplanpflicht nicht geprüft (Artikel nicht erfasst).",
+  "Gebäudelänge (nicht Gesamtlänge) als `laenge` erfasst."
+ ]
+}

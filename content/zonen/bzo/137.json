@@ -1,0 +1,196 @@
+{
+ "bfs": 137,
+ "name": "Oberrieden",
+ "modus": "ergaenzen",
+ "docid": 1253,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=1253",
+ "stand": "Bau- und Zonenordnung vom 12.9.2013, Stand 26.1.2026 (konsolidiert, inkl. Teilrevision BZO IVHB, genehmigt 3.11.2025, docid 16816, Änderungen in Kraft ab 26.1.2026); neues Recht (IVHB: Fassadenhöhe, Gesamthöhe).",
+ "artikel": "Art. 6 / Art. 15",
+ "grosser_abstand": "entfällt – seit der IVHB-Revision nur noch ein Grundabstand von 5 m (Tabellenzeile «Gr. Grundabstand» aufgehoben)",
+ "areal": "Art. 26–29: Arealüberbauung zulässig in W2 (25%), W2 (35%), WG2 (30%), W3 (55%), WG3 (50%); Mindestarealfläche 8'000 m²; zusätzliches Vollgeschoss (+1.0 m Fassaden-/Gesamthöhe), zweites Dachgeschoss (giebelseitige Fassadenhöhe +5.5 m) oder AZ-Erhöhung max. 1/20. Abgestufte Bauten Art. 30–31 (nur W2/WG2; W3/WG3 nur im Rahmen von Arealüberbauungen).",
+ "gewerbe_bonus": "",
+ "laufend": "Teilrevision BZO klimaangepasste Siedlungsentwicklung, öffentliche Auflage 12.12.2025–25.2.2026 (docid 17440) – nicht übernommen.",
+ "zonen": {
+  "KA": {
+   "vg": 3,
+   "dg": 2,
+   "fh": 10.5,
+   "fh_giebel": 16.0,
+   "laenge": 25,
+   "ga_k": 5,
+   "gfz_gruen": 0.2,
+   "mlz": [
+    0.3333,
+    18
+   ],
+   "ga_max": 9,
+   "artikel": "Art. 6",
+   "seite": [
+    3,
+    4
+   ],
+   "beleg": "Vollgeschosszahl max. 3 Dachgeschosszahl max. 2 Gebäudelänge max. 25 m Gebäudebreite max. 12 m Grundabstand min. 5 m Traufseitige Fassadenhöhe max. 10.5 m Giebelseitige Fassadenhöhe max. 16.0 m; Grünflächenziffer min. 20%",
+   "hinweis": "Mehrlängenzuschlag (Art. 8): 1/3 der Mehrlänge bei Fassaden über 18 m, Grenzabstand höchstens 9 m. Gebäudebreite max. 12 m. In KA Näherbau (Art. 9) unter Bedingungen möglich. Bei bewilligtem Flachdach max. 1 Attikageschoss (Art. 6 Abs. 1.2)."
+  },
+  "KB": {
+   "vg": 2,
+   "dg": 2,
+   "fh": 7.5,
+   "fh_giebel": 13.0,
+   "laenge": 25,
+   "ga_k": 5,
+   "gfz_gruen": 0.3,
+   "mlz": [
+    0.3333,
+    18
+   ],
+   "ga_max": 9,
+   "artikel": "Art. 6",
+   "seite": [
+    3,
+    4
+   ],
+   "beleg": "KB 35% Ausnützungsziffer max. 35% Grünflächenziffer min. 30% Vollgeschosszahl max. 2 Dachgeschosszahl max. 2 Gebäudelänge max. 25 m Grundabstand min. 5 m Traufseitige Fassadenhöhe max. 7.5 m Giebelseitige Fassadenhöhe max. 13.0 m",
+   "hinweis": "Mehrlängenzuschlag (Art. 8): 1/3 der Mehrlänge bei Fassaden über 18 m, Grenzabstand höchstens 9 m. Gebäudebreite max. 12 m. In KA Näherbau (Art. 9) unter Bedingungen möglich. Bei bewilligtem Flachdach max. 1 Attikageschoss (Art. 6 Abs. 1.2).",
+   "az": 0.35
+  },
+  "W2 25": {
+   "az": 0.25,
+   "vg": 2,
+   "dg": 1,
+   "attika": 1,
+   "ug": 0.5,
+   "fh": 8.5,
+   "fh_giebel": 13.0,
+   "fh_flach": 9.0,
+   "gesamthoehe": 12.3,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_max": 9,
+   "mlz": [
+    0.3333,
+    18
+   ],
+   "gfz_gruen": 0.4,
+   "artikel": "Art. 15",
+   "seite": [
+    6,
+    7
+   ],
+   "hinweis": "Nur ein Grundabstand (5 m). Mehrlängenzuschlag 1/3 der Mehrlänge bei Fassaden über 18 m, Grenzabstand höchstens 9 m (Art. 18); Fassadenlängen benachbarter Hauptgebäude werden zusammengerechnet, wenn der Gebäudeabstand unter 7 m liegt. Bei Verzicht auf ein Vollgeschoss reduziert sich der Grundabstand um 1.0 m je Geschoss, höchstens bis 3.5 m (Art. 17). Flachdach: Fassadenhöhe 9.0 m, Gesamthöhe 12.3 m; +1 m bei offener/transparenter Brüstung (Art. 15 Abs. 2). Attikageschosse nur mit Flachdach (Art. 32).",
+   "beleg": "W2 (25%) Ausnützungsziffer max. 25% Grünflächenziffer min. 40% Vollgeschosszahl max. 2 Dachgeschosszahl max. 1 Attikageschosszahl max. 1 Gebäudelänge max. 25 m Grundabstand min. 5 m Traufseitige Fassadenhöhe max. 8.5 m Giebelseitige Fassadenhöhe max. 13.0 m Fassadenhöhe bei Flachdach 9.0 m Gesamthöhe bei Flachdach 12.3 m; Mehrlängenzuschlag ein Drittel der Mehrlänge, höchstens 9 m (Art. 18)"
+  },
+  "W2 35": {
+   "az": 0.35,
+   "vg": 2,
+   "dg": 1,
+   "attika": 1,
+   "ug": 0.5,
+   "fh": 8.5,
+   "fh_giebel": 13.0,
+   "fh_flach": 9.0,
+   "gesamthoehe": 12.3,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_max": 9,
+   "mlz": [
+    0.3333,
+    18
+   ],
+   "gfz_gruen": 0.4,
+   "artikel": "Art. 15",
+   "seite": [
+    6,
+    7
+   ],
+   "hinweis": "Nur ein Grundabstand (5 m). Mehrlängenzuschlag 1/3 der Mehrlänge bei Fassaden über 18 m, Grenzabstand höchstens 9 m (Art. 18); Fassadenlängen benachbarter Hauptgebäude werden zusammengerechnet, wenn der Gebäudeabstand unter 7 m liegt. Bei Verzicht auf ein Vollgeschoss reduziert sich der Grundabstand um 1.0 m je Geschoss, höchstens bis 3.5 m (Art. 17). Flachdach: Fassadenhöhe 9.0 m, Gesamthöhe 12.3 m; +1 m bei offener/transparenter Brüstung (Art. 15 Abs. 2). Attikageschosse nur mit Flachdach (Art. 32).",
+   "beleg": "W2 (35%) Ausnützungsziffer max. 35% Grünflächenziffer min. 40% Vollgeschosszahl max. 2 Dachgeschosszahl max. 1 Attikageschosszahl max. 1 Gebäudelänge max. 25 m Grundabstand min. 5 m Traufseitige Fassadenhöhe max. 8.5 m Giebelseitige Fassadenhöhe max. 13.0 m Fassadenhöhe bei Flachdach 9.0 m Gesamthöhe bei Flachdach 12.3 m; Mehrlängenzuschlag ein Drittel der Mehrlänge, höchstens 9 m (Art. 18)"
+  },
+  "WG2 30": {
+   "az": 0.3,
+   "vg": 2,
+   "dg": 1,
+   "attika": 1,
+   "ug": 0.5,
+   "fh": 8.5,
+   "fh_giebel": 13.0,
+   "fh_flach": 9.0,
+   "gesamthoehe": 12.3,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_max": 9,
+   "mlz": [
+    0.3333,
+    18
+   ],
+   "gfz_gruen": 0.4,
+   "artikel": "Art. 15",
+   "seite": [
+    6,
+    7
+   ],
+   "hinweis": "Nur ein Grundabstand (5 m). Mehrlängenzuschlag 1/3 der Mehrlänge bei Fassaden über 18 m, Grenzabstand höchstens 9 m (Art. 18); Fassadenlängen benachbarter Hauptgebäude werden zusammengerechnet, wenn der Gebäudeabstand unter 7 m liegt. Bei Verzicht auf ein Vollgeschoss reduziert sich der Grundabstand um 1.0 m je Geschoss, höchstens bis 3.5 m (Art. 17). Flachdach: Fassadenhöhe 9.0 m, Gesamthöhe 12.3 m; +1 m bei offener/transparenter Brüstung (Art. 15 Abs. 2). Attikageschosse nur mit Flachdach (Art. 32).",
+   "beleg": "WG2 (30%) Ausnützungsziffer max. 30% Grünflächenziffer min. 40% Vollgeschosszahl max. 2 Dachgeschosszahl max. 1 Attikageschosszahl max. 1 Gebäudelänge max. 25 m Grundabstand min. 5 m Traufseitige Fassadenhöhe max. 8.5 m Giebelseitige Fassadenhöhe max. 13.0 m Fassadenhöhe bei Flachdach 9.0 m Gesamthöhe bei Flachdach 12.3 m; Mehrlängenzuschlag ein Drittel der Mehrlänge, höchstens 9 m (Art. 18)",
+   "gewerbe": true
+  },
+  "W3 55": {
+   "az": 0.55,
+   "vg": 3,
+   "dg": 2,
+   "attika": 1,
+   "ug": 0.5,
+   "fh": 11.5,
+   "fh_giebel": 17.0,
+   "fh_flach": 12.0,
+   "gesamthoehe": 15.3,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_max": 12,
+   "mlz": [
+    0.3333,
+    18
+   ],
+   "gfz_gruen": 0.3,
+   "artikel": "Art. 15",
+   "seite": [
+    6,
+    7
+   ],
+   "hinweis": "Nur ein Grundabstand (5 m). Mehrlängenzuschlag 1/3 der Mehrlänge bei Fassaden über 18 m, Grenzabstand höchstens 12 m (Art. 18); Fassadenlängen benachbarter Hauptgebäude werden zusammengerechnet, wenn der Gebäudeabstand unter 7 m liegt. Bei Verzicht auf ein Vollgeschoss reduziert sich der Grundabstand um 1.0 m je Geschoss, höchstens bis 3.5 m (Art. 17). Flachdach: Fassadenhöhe 12.0 m, Gesamthöhe 15.3 m; +1 m bei offener/transparenter Brüstung (Art. 15 Abs. 2). Attikageschosse nur mit Flachdach (Art. 32).",
+   "beleg": "W3 (55%) Ausnützungsziffer max. 55% Grünflächenziffer min. 30% Vollgeschosszahl max. 3 Dachgeschosszahl max. 2 Attikageschosszahl max. 1 Gebäudelänge max. 40 m Grundabstand min. 5 m Traufseitige Fassadenhöhe max. 11.5 m Giebelseitige Fassadenhöhe max. 17.0 m Fassadenhöhe bei Flachdach 12.0 m Gesamthöhe bei Flachdach 15.3 m; Mehrlängenzuschlag ein Drittel der Mehrlänge, höchstens 12 m (Art. 18)"
+  },
+  "WG3 50": {
+   "az": 0.5,
+   "vg": 3,
+   "dg": 2,
+   "attika": 1,
+   "ug": 0.5,
+   "fh": 11.5,
+   "fh_giebel": 17.0,
+   "fh_flach": 12.0,
+   "gesamthoehe": 15.3,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_max": 12,
+   "mlz": [
+    0.3333,
+    18
+   ],
+   "gfz_gruen": 0.3,
+   "artikel": "Art. 15",
+   "seite": [
+    6,
+    7
+   ],
+   "hinweis": "Nur ein Grundabstand (5 m). Mehrlängenzuschlag 1/3 der Mehrlänge bei Fassaden über 18 m, Grenzabstand höchstens 12 m (Art. 18); Fassadenlängen benachbarter Hauptgebäude werden zusammengerechnet, wenn der Gebäudeabstand unter 7 m liegt. Bei Verzicht auf ein Vollgeschoss reduziert sich der Grundabstand um 1.0 m je Geschoss, höchstens bis 3.5 m (Art. 17). Flachdach: Fassadenhöhe 12.0 m, Gesamthöhe 15.3 m; +1 m bei offener/transparenter Brüstung (Art. 15 Abs. 2). Attikageschosse nur mit Flachdach (Art. 32).",
+   "beleg": "WG3 (50%) Ausnützungsziffer max. 50% Grünflächenziffer min. 30% Vollgeschosszahl max. 3 Dachgeschosszahl max. 2 Attikageschosszahl max. 1 Gebäudelänge max. 40 m Grundabstand min. 5 m Traufseitige Fassadenhöhe max. 11.5 m Giebelseitige Fassadenhöhe max. 17.0 m Fassadenhöhe bei Flachdach 12.0 m Gesamthöhe bei Flachdach 15.3 m; Mehrlängenzuschlag ein Drittel der Mehrlänge, höchstens 12 m (Art. 18)",
+   "gewerbe": true
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Anrechenbare Untergeschosse: BZO nennt «1/2» (Bezug auf § 255 Abs. 3 PBG); als ug 0.5 erfasst, Kanton-Datensatz hat ug nicht.",
+  "Kernzonen: Mehrlängenzuschlag/Grenzabstand-Höchstmass 9 m gemäss Art. 8 (Neubauten); Näherbau KA (Art. 9) nicht als Grundmass erfasst.",
+  "Zone G3/G6 und ÖB nicht erfasst (keine Wohnzonen)."
+ ]
+}

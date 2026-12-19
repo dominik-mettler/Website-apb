@@ -1,0 +1,186 @@
+{
+ "bfs": 157,
+ "name": "Oetwil am See",
+ "modus": "ergaenzen",
+ "docid": 7861,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=7861",
+ "stand": "Bau- und Zonenordnung Oetwil am See, GV-Beschluss 28.3.2022, von der Baudirektion teilweise genehmigt 10.1.2023 (Verfügung Nr. 1212/22), in Kraft gesetzt mit Publikation 24.04.2023; altes Recht (Ausnützungsziffer, Fassadenhöhe). Grau hinterlegte Stellen (Kleinsiedlungen/Weiler) sind nicht in Kraft.",
+ "artikel": "Art. 8, 19, 22, 23, 61",
+ "grosser_abstand": "Wert aus Zonentabelle (Art. 22/19/8); Mehrlängenzuschlag erhöht den kleinen Grundabstand höchstens bis zum grossen Grundabstand (Art. 23)",
+ "areal": "",
+ "gewerbe_bonus": "Art. 24 Abs. 3: WG Ausnützungsziffer +5 % für dauernd gewerblich genutzte Geschossflächen",
+ "laufend": "Teilrevision BZO Windenergie (docid 16784, öffentliche Auflage 17.05.–16.07.2024) – betrifft nicht die Grundmasse, nicht übernommen.",
+ "zonen": {
+  "W2a": {
+   "az": 0.3,
+   "vg": 2,
+   "dg": 1,
+   "ug": 0,
+   "attika": 1,
+   "fh": 7.5,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 10,
+   "ga_max": 10,
+   "mlz": [
+    0.3333,
+    15
+   ],
+   "gfz_gruen": 0.4,
+   "artikel": "Art. 22, 23",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "Grundmasse W2a W2b W2c WG W3; Vollgeschosse max. 2 2 2 2 3; Dachgeschoss oder Attikageschoss max. 1; Anrechenbare Untergeschosse max. 0 1 1 1 0; Fassadenhöhe max. 7.5 7.5 7.5 7.8 10.5; Ausnützungsziffer max. % 30 30 35 40 50; Gebäudelänge max. 25.0 30.0 35.0 40.0 50.0; Kleiner Grenzabstand 5.0 5.0 5.0 5.0 6.0; Grosser Grenzabstand 10.0 8.0 8.0 8.0 10.0; Grünflächenziffer 40; Art. 23: Fassaden von mehr als 15.0 m Länge (W3: 25.0 m) um 1/3 der Mehrlänge",
+   "hinweis": "Fassadenhöhe traufseitig; Zuschläge (Art. 22 Abs. 3): +1,0 m offene Absturzsicherung, +3,3 m Attikageschoss, +5 m giebelseitig bei Schrägdach. Mehrlängenzuschlag (Art. 23): kleiner Grundabstand um 1/3 der Mehrlänge, höchstens bis zum grossen Grundabstand. Dach- oder Attikageschoss: 1 (Art. 22 Abs. 1 lit. b)."
+  },
+  "W2b": {
+   "az": 0.3,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "attika": 1,
+   "fh": 7.5,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 8,
+   "ga_max": 8,
+   "mlz": [
+    0.3333,
+    15
+   ],
+   "gfz_gruen": 0.4,
+   "artikel": "Art. 22, 23",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "Grundmasse W2a W2b W2c WG W3; Vollgeschosse max. 2 2 2 2 3; Dachgeschoss oder Attikageschoss max. 1; Anrechenbare Untergeschosse max. 0 1 1 1 0; Fassadenhöhe max. 7.5 7.5 7.5 7.8 10.5; Ausnützungsziffer max. % 30 30 35 40 50; Gebäudelänge max. 25.0 30.0 35.0 40.0 50.0; Kleiner Grenzabstand 5.0 5.0 5.0 5.0 6.0; Grosser Grenzabstand 10.0 8.0 8.0 8.0 10.0; Grünflächenziffer 40; Art. 23: Fassaden von mehr als 15.0 m Länge (W3: 25.0 m) um 1/3 der Mehrlänge",
+   "hinweis": "Fassadenhöhe traufseitig; Zuschläge (Art. 22 Abs. 3): +1,0 m offene Absturzsicherung, +3,3 m Attikageschoss, +5 m giebelseitig bei Schrägdach. Mehrlängenzuschlag (Art. 23): kleiner Grundabstand um 1/3 der Mehrlänge, höchstens bis zum grossen Grundabstand. Dach- oder Attikageschoss: 1 (Art. 22 Abs. 1 lit. b)."
+  },
+  "W2c": {
+   "az": 0.35,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "attika": 1,
+   "fh": 7.5,
+   "laenge": 35,
+   "ga_k": 5,
+   "ga_g": 8,
+   "ga_max": 8,
+   "mlz": [
+    0.3333,
+    15
+   ],
+   "gfz_gruen": 0.4,
+   "artikel": "Art. 22, 23",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "Grundmasse W2a W2b W2c WG W3; Vollgeschosse max. 2 2 2 2 3; Dachgeschoss oder Attikageschoss max. 1; Anrechenbare Untergeschosse max. 0 1 1 1 0; Fassadenhöhe max. 7.5 7.5 7.5 7.8 10.5; Ausnützungsziffer max. % 30 30 35 40 50; Gebäudelänge max. 25.0 30.0 35.0 40.0 50.0; Kleiner Grenzabstand 5.0 5.0 5.0 5.0 6.0; Grosser Grenzabstand 10.0 8.0 8.0 8.0 10.0; Grünflächenziffer 40; Art. 23: Fassaden von mehr als 15.0 m Länge (W3: 25.0 m) um 1/3 der Mehrlänge",
+   "hinweis": "Fassadenhöhe traufseitig; Zuschläge (Art. 22 Abs. 3): +1,0 m offene Absturzsicherung, +3,3 m Attikageschoss, +5 m giebelseitig bei Schrägdach. Mehrlängenzuschlag (Art. 23): kleiner Grundabstand um 1/3 der Mehrlänge, höchstens bis zum grossen Grundabstand. Dach- oder Attikageschoss: 1 (Art. 22 Abs. 1 lit. b)."
+  },
+  "W3": {
+   "az": 0.5,
+   "vg": 3,
+   "dg": 1,
+   "ug": 0,
+   "attika": 1,
+   "fh": 10.5,
+   "laenge": 50,
+   "ga_k": 6,
+   "ga_g": 10,
+   "ga_max": 10,
+   "mlz": [
+    0.3333,
+    25
+   ],
+   "gfz_gruen": 0.4,
+   "artikel": "Art. 22, 23",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "Grundmasse W2a W2b W2c WG W3; Vollgeschosse max. 2 2 2 2 3; Dachgeschoss oder Attikageschoss max. 1; Anrechenbare Untergeschosse max. 0 1 1 1 0; Fassadenhöhe max. 7.5 7.5 7.5 7.8 10.5; Ausnützungsziffer max. % 30 30 35 40 50; Gebäudelänge max. 25.0 30.0 35.0 40.0 50.0; Kleiner Grenzabstand 5.0 5.0 5.0 5.0 6.0; Grosser Grenzabstand 10.0 8.0 8.0 8.0 10.0; Grünflächenziffer 40; Art. 23: Fassaden von mehr als 15.0 m Länge (W3: 25.0 m) um 1/3 der Mehrlänge",
+   "hinweis": "Fassadenhöhe traufseitig; Zuschläge (Art. 22 Abs. 3): +1,0 m offene Absturzsicherung, +3,3 m Attikageschoss, +5 m giebelseitig bei Schrägdach. Mehrlängenzuschlag (Art. 23): kleiner Grundabstand um 1/3 der Mehrlänge, höchstens bis zum grossen Grundabstand. Dach- oder Attikageschoss: 1 (Art. 22 Abs. 1 lit. b)."
+  },
+  "WG": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "attika": 1,
+   "fh": 7.8,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 8,
+   "ga_max": 8,
+   "mlz": [
+    0.3333,
+    15
+   ],
+   "gfz_gruen": 0.4,
+   "artikel": "Art. 22, 23",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "Grundmasse W2a W2b W2c WG W3; Vollgeschosse max. 2 2 2 2 3; Dachgeschoss oder Attikageschoss max. 1; Anrechenbare Untergeschosse max. 0 1 1 1 0; Fassadenhöhe max. 7.5 7.5 7.5 7.8 10.5; Ausnützungsziffer max. % 30 30 35 40 50; Gebäudelänge max. 25.0 30.0 35.0 40.0 50.0; Kleiner Grenzabstand 5.0 5.0 5.0 5.0 6.0; Grosser Grenzabstand 10.0 8.0 8.0 8.0 10.0; Grünflächenziffer 40; Art. 23: Fassaden von mehr als 15.0 m Länge (W3: 25.0 m) um 1/3 der Mehrlänge",
+   "hinweis": "Fassadenhöhe traufseitig; Zuschläge (Art. 22 Abs. 3): +1,0 m offene Absturzsicherung, +3,3 m Attikageschoss, +5 m giebelseitig bei Schrägdach. Mehrlängenzuschlag (Art. 23): kleiner Grundabstand um 1/3 der Mehrlänge, höchstens bis zum grossen Grundabstand. Dach- oder Attikageschoss: 1 (Art. 22 Abs. 1 lit. b). Gewerbeerleichterung (Art. 24 Abs. 3): Ausnützungsziffer +5 % für dauernd gewerblich genutzte Geschossflächen.",
+   "gewerbe": true
+  },
+  "Z": {
+   "az": 0.6,
+   "vg": 3,
+   "dg": 1,
+   "ug": 0,
+   "attika": 1,
+   "fh": 10.5,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 8,
+   "gfz_gruen": 0.2,
+   "artikel": "Art. 19",
+   "seite": 10,
+   "beleg": "Vollgeschosse max. 3; Anrechenbare Dach- oder Attikageschosse max. 1; Anrechenbare Untergeschosse 0; Fassadenhöhe (generelles Mass, traufseitig) max. m 10.5; Ausnützungsziffer max. % 60; Gebäudelänge max. m 40.0; Kleiner Grenzabstand 5.0; Grosser Grenzabstand 8.0; Grünflächenziffer mind. % 20",
+   "hinweis": "Fassadenhöhe traufseitig; Zuschläge (Art. 19 Abs. 3): +1,0 m offene Absturzsicherung, +3,3 m Attikageschoss, +5 m giebelseitig bei Schrägdach. Gewerbeanteil mind. 25 % der Gesamtnutzfläche, Erdgeschoss entlang von Strassen gewerblich (Art. 20)."
+  },
+  "K1": {
+   "vg": 3,
+   "dg": 1,
+   "fh": 10.5,
+   "fh_giebel": 15.0,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "ga_g": 6,
+   "gfz_gruen": 0.2,
+   "artikel": "Art. 8",
+   "seite": 7,
+   "beleg": "Vollgeschosse max. 3*; Dachgeschosse max. 1; Fassadenhöhe (traufseitig) max. m 10.5*; Fassadenhöhe Schrägdach (giebelseitig) max. m 15.0*; Gebäudelänge max. m 30.0; Kleiner Grenzabstand max. m 3.5; Grosser Grenzabstand max. m 6.0; Grünflächenziffer mind. % 20",
+   "hinweis": "Kernzone Gusch: 2 Vollgeschosse, Fassadenhöhe 7,5 m traufseitig / 12,5 m giebelseitig (Art. 8 Abs. 4). Dachneigung 30°–45°. Neubauten müssen zusätzlich die Kernzonenvorschriften (Art. 4–17) und den Kernzonenplan einhalten."
+  },
+  "K2": {
+   "vg": 2,
+   "dg": 1,
+   "fh": 7.5,
+   "gesamthoehe": 12.0,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "ga_g": 6,
+   "artikel": "Art. 61",
+   "seite": 23,
+   "beleg": "Neubauten: Vollgeschosse max. 2; Dachgeschosse max. 1; Fassadenhöhe max. m 7.5; Gesamthöhe max. m 12.0; Gebäudebreite max. m 12.0; Gebäudelänge max. m 30.0; Kleiner Grenzabstand max. m 3.5; Grosser Grenzabstand max. m 6.0",
+   "hinweis": "Übergangsbestimmungen für die Kernzone K2 (Art. 59–68). Gebäudebreite max. 12 m."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "KW (Kernzone Weiler): nicht erfasst; Neubauten ausser Kleinbauten/Anbauten nicht zulässig (Art. 8 Abs. 5); Kantonswerte (gh 7.5/Gesamthöhe 11.5) stammen aus nicht in Kraft gesetzten/übergangsrechtlichen Regeln.",
+  "K1/K2: Grenzabstände im Text als «max.» bezeichnet (K1 lit. f/g, K2 Art. 61), als Mindestabstände gelesen.",
+  "Kantonswert W2a: kein anrechenbares Untergeschoss (BZO ug 0), Kanton hat kein ug.",
+  "Arealüberbauung/Bonus: nicht gelesen, nicht erfasst."
+ ]
+}

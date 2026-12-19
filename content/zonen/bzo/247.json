@@ -1,0 +1,349 @@
+{
+ "bfs": 247,
+ "name": "Schlieren (ZH)",
+ "modus": "ergaenzen",
+ "docid": 5053,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=5053",
+ "stand": "Bauordnung Stadt Schlieren vom 16.9.1996 (in Kraft, altes Recht ohne IVHB)",
+ "artikel": "Art. 5, 12–15",
+ "grosser_abstand": "",
+ "areal": "Art. 24: Arealüberbauung in allen Wohnzonen und Zentrumszone; Arealfläche min. 3000 m² (Zentrumszone und zweigeschossige Wohnzonen) bzw. 5000 m² (übrige Wohnzonen, Wohnzonen mit Gewerbeerleichterung); Ausnützungsziffer +1/10; Gebäudelängenbeschränkung entfällt; in zweigeschossigen Zonen 1, in drei- und mehrgeschossigen 2 zusätzliche Vollgeschosse",
+ "gewerbe_bonus": "",
+ "laufend": "Teilrevision Zentrum (docid 16516, Überweisung Legislative 26.11.2025, Vorprüfung/öffentliche Auflage) – nicht übernommen. Genehmigungen 2023 (Alterszentrum, docid 15051) und 2025 (Kiga Moos II, docid 16092) betreffen lokale Teilgebiete, nicht die Grundmasse; nicht ausgewertet.",
+ "zonen": {
+  "W2 0.30": {
+   "artikel": "Art. 14",
+   "seite": [
+    5,
+    6
+   ],
+   "az": 0.3,
+   "vg": 2,
+   "dg": 1,
+   "laenge": 28,
+   "ga_k": 5,
+   "gh": 7.5,
+   "firsthoehe": 5,
+   "wohnanteil_min": 1.0,
+   "beleg": "zweigesch. Wohnzone W2 0.30 0.30 - 2 1 0 28 5.00 7.50 5.00 100",
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "ga_max": 11,
+   "mlz_artikel": "Art. 15"
+  },
+  "W2 0.40": {
+   "artikel": "Art. 14",
+   "seite": [
+    5,
+    6
+   ],
+   "az": 0.4,
+   "vg": 2,
+   "dg": 1,
+   "laenge": 40,
+   "ga_k": 5,
+   "gh": 7.5,
+   "firsthoehe": 5,
+   "wohnanteil_min": 0.8,
+   "beleg": "zweigesch. Wohnzone W2 0.40 0.40 - 2 1 0 40 5.00 7.50 5.00 80",
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "ga_max": 11,
+   "mlz_artikel": "Art. 15"
+  },
+  "W2 0.45": {
+   "artikel": "Art. 14",
+   "seite": [
+    5,
+    6
+   ],
+   "az": 0.45,
+   "vg": 2,
+   "dg": 1,
+   "laenge": 60,
+   "ga_k": 5,
+   "gh": 7.5,
+   "firsthoehe": 5,
+   "wohnanteil_min": 0.8,
+   "beleg": "zweigesch. Wohnzone W2 0.45 0.45 - 2 1 0 60 5.00 7.50 5.00 80",
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "ga_max": 11,
+   "mlz_artikel": "Art. 15"
+  },
+  "W2 PBG": {
+   "artikel": "Art. 14",
+   "seite": [
+    5,
+    6
+   ],
+   "uez": 0.3,
+   "vg": 2,
+   "dg": 1,
+   "laenge": 21,
+   "gh": 7.5,
+   "firsthoehe": 5,
+   "wohnanteil_min": 0.8,
+   "hinweis": "Grenzabstand nach PBG; Überbauungsziffer 30 % statt Ausnützungsziffer.",
+   "beleg": "zweigesch. Wohnzone W2 PBG - 0.30** 2 1 0 21 PBG 7.50 5.00 80",
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "ga_max": 11,
+   "mlz_artikel": "Art. 15"
+  },
+  "W3 0.60": {
+   "artikel": "Art. 14",
+   "seite": [
+    5,
+    6
+   ],
+   "az": 0.6,
+   "vg": 3,
+   "dg": 1,
+   "laenge": 60,
+   "ga_k": 5,
+   "gh": 10.5,
+   "firsthoehe": 5,
+   "wohnanteil_min": 0.8,
+   "beleg": "dreigesch. Wohnzone W3 0.60 0.60 - 3 1 0 60 5.00 10.50 5.00 80",
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "ga_max": 11,
+   "mlz_artikel": "Art. 15"
+  },
+  "W3 0.70": {
+   "artikel": "Art. 14",
+   "seite": [
+    5,
+    6
+   ],
+   "az": 0.7,
+   "vg": 3,
+   "dg": 1,
+   "laenge": 60,
+   "ga_k": 5,
+   "gh": 10.5,
+   "firsthoehe": 5,
+   "wohnanteil_min": 0.8,
+   "beleg": "dreigesch. Wohnzone W3 0.70 0.70 - 3 1 0 60 5.00 10.50 5.00 80",
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "ga_max": 11,
+   "mlz_artikel": "Art. 15"
+  },
+  "W3 PBG": {
+   "artikel": "Art. 14",
+   "seite": [
+    5,
+    6
+   ],
+   "uez": 0.25,
+   "vg": 3,
+   "dg": 1,
+   "laenge": 21,
+   "gh": 10.5,
+   "firsthoehe": 5,
+   "wohnanteil_min": 0.8,
+   "hinweis": "Grenzabstand nach PBG; Überbauungsziffer 25 % statt Ausnützungsziffer.",
+   "beleg": "dreigesch. Wohnzone W3 PBG - 0.25** 3 1 0 21 PBG 10.50 5.00 80",
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "ga_max": 11,
+   "mlz_artikel": "Art. 15"
+  },
+  "W4 0.80": {
+   "artikel": "Art. 14",
+   "seite": [
+    5,
+    6
+   ],
+   "az": 0.8,
+   "vg": 4,
+   "dg": 1,
+   "laenge": 60,
+   "ga_k": 5,
+   "gh": 13.5,
+   "firsthoehe": 6,
+   "wohnanteil_min": 0.6,
+   "beleg": "viergesch. Wohnzone W4 .080 0.80 - 4 1 0 60 5.00 13.50 6.00 60",
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "ga_max": 11,
+   "mlz_artikel": "Art. 15"
+  },
+  "W4 PBG": {
+   "artikel": "Art. 14",
+   "seite": 6,
+   "uez": 0.3,
+   "vg": 4,
+   "dg": 1,
+   "laenge": 60,
+   "gh": 13.5,
+   "firsthoehe": 6,
+   "wohnanteil_min": 0.4,
+   "hinweis": "Grenzabstand nach PBG; Überbauungsziffer 30 % statt Ausnützungsziffer.",
+   "beleg": "viergesch. Wohnzone W4 PBG - 0.30** 4 1 0 60 PBG 13.50 6.00 40",
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "ga_max": 11,
+   "mlz_artikel": "Art. 15"
+  },
+  "W5 PBG": {
+   "artikel": "Art. 14",
+   "seite": 6,
+   "uez": 0.5,
+   "vg": 5,
+   "dg": 1,
+   "laenge": 100,
+   "gh": 16.5,
+   "firsthoehe": 6,
+   "wohnanteil_min": 0.3,
+   "hinweis": "Grenzabstand nach PBG; Überbauungsziffer 50 % statt Ausnützungsziffer.",
+   "beleg": "fünfgesch. Wohnzone W5 PBG - 0.50** 5 1 0 100 PBG 16.50 6.00 30",
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "ga_max": 11,
+   "mlz_artikel": "Art. 15"
+  },
+  "WG2 0.45": {
+   "artikel": "Art. 14",
+   "seite": 6,
+   "az": 0.45,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "laenge": 60,
+   "ga_k": 3.5,
+   "gh": 7.5,
+   "firsthoehe": 5,
+   "gewerbe": true,
+   "hinweis": "Untergeschoss nur bei Gewerbenutzung anrechenbar. Mehrlängenzuschlag gilt nicht für dauernd gewerblich genutzte Erdgeschosse (Art. 15).",
+   "beleg": "zweigesch. Wohnz. mit Gewerbeerleicht. WG2 0.45 0.45 - 2 1 1*** 60 3.50 7.50 5.00 -",
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "ga_max": 11,
+   "mlz_artikel": "Art. 15"
+  },
+  "WG4 0.80": {
+   "artikel": "Art. 14",
+   "seite": 6,
+   "az": 0.8,
+   "vg": 4,
+   "dg": 1,
+   "ug": 1,
+   "laenge": 60,
+   "ga_k": 5,
+   "gh": 13.5,
+   "firsthoehe": 6,
+   "wohnanteil_min": 0.3,
+   "gewerbe": true,
+   "hinweis": "Untergeschoss nur bei Gewerbenutzung anrechenbar. Mehrlängenzuschlag gilt nicht für dauernd gewerblich genutzte Erdgeschosse (Art. 15).",
+   "beleg": "viergesch. Wohnz. mit Gewerbeerleicht. WG4 0.80 0.80 - 4 1 1*** 60 5.00 13.50 6.00 30",
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "ga_max": 11,
+   "mlz_artikel": "Art. 15"
+  },
+  "WG4 0.90": {
+   "artikel": "Art. 14",
+   "seite": 6,
+   "az": 0.9,
+   "vg": 4,
+   "dg": 1,
+   "ug": 1,
+   "laenge": 100,
+   "ga_k": 5,
+   "gh": 13.5,
+   "firsthoehe": 6,
+   "gewerbe": true,
+   "hinweis": "Untergeschoss nur bei Gewerbenutzung anrechenbar. Mehrlängenzuschlag gilt nicht für dauernd gewerblich genutzte Erdgeschosse (Art. 15).",
+   "beleg": "viergesch. Wohnz. mit Gewerbeerleicht. WG4 0.90 0.90 - 4 1 1*** 100 5.00 13.50 6.00 -",
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "ga_max": 11,
+   "mlz_artikel": "Art. 15"
+  },
+  "Z 1.10": {
+   "az": 1.1,
+   "vg": 5,
+   "dg": 1,
+   "ug": 1,
+   "gh": 21.5,
+   "ga_k": 5,
+   "ffz": 0.1,
+   "wohnanteil_min": 0.3,
+   "artikel": "Art. 12, 13",
+   "seite": 4,
+   "hinweis": "Bautiefe nicht beschränkt, geschlossene Überbauung gestattet. Mind. 30 % der Gesamtausnützung Wohnen (Art. 13).",
+   "beleg": "Ausnützungsziffer max. - 1.10 Freiflächenziffer 10% 10% Vollgeschosse max. 5 5 Dachgeschosse 1 1 Untergeschosse 1 1 Gebäudehöhe max. 21.50 m 21.50 m Grenzabstand min. PBG 5.00 m"
+  },
+  "Z PBG": {
+   "vg": 5,
+   "dg": 1,
+   "ug": 1,
+   "gh": 21.5,
+   "ffz": 0.1,
+   "wohnanteil_min": 0.3,
+   "artikel": "Art. 12, 13",
+   "seite": 4,
+   "hinweis": "Grenzabstand nach PBG; Bautiefe nicht beschränkt, geschlossene Überbauung gestattet. Mind. 30 % der Gesamtausnützung Wohnen (Art. 13).",
+   "beleg": "Gebäudehöhe max. 21.50 m Grenzabstand min. PBG Vollgeschosse max. 5"
+  },
+  "K": {
+   "vg": 3,
+   "dg": 1,
+   "ug": 1,
+   "gh": 10,
+   "laenge": 25,
+   "ga_k": 3.5,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "artikel": "Art. 5",
+   "seite": 3,
+   "hinweis": "Untergeschoss nur bei Gewerbenutzung. Gebäudetiefe max. 14 m. Mehrlängenzuschlag: Grenzabstand + 1/3 der Mehrlänge bei Fassaden über 12 m (Art. 5). Kernzonenplan und Ortsbildschutz beachten.",
+   "beleg": "Vollgeschosse max. 3 Dachgeschoss max. 1 Anrechenbare Untergeschosse max. 1* Gebäudehöhe max. 10.00 m Gebäudelänge max. 25.00 m Gebäudetiefe max. 14.00 m Grenzabstand min. 3.50 m Bei Fassadenlängen von mehr als 12.00 m erhöht sich der Grenzabstand um 1/3 der Mehrlänge"
+  },
+  "QE": {
+   "wohnanteil_min": 0.8,
+   "artikel": "Art. 13a–13d",
+   "seite": 5,
+   "hinweis": "Quartiererhaltungszone: bisheriges Gebäudevolumen beibehalten, einmalig max. 15 % Vergrösserung; Neubauten nach Nutzungsmass der Nachbargebäude im Baubewilligungsverfahren. Kein Rechenwert ableitbar.",
+   "beleg": "Der Wohnanteil beträgt min. 80%"
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Revisionen docid 15051 und 16092 nur nach Titel (Alterszentrum / Kiga Moos II) beurteilt, Inhalt nicht gelesen.",
+  "Zone K: Art. 4 (Bautyp-Kategorien Kernzonenplan) nicht ausgewertet; Werte gelten für Neubauten (Art. 5).",
+  "PBG-Zonen (W2/W3/W4/W5/Z PBG): Grenzabstand nach § 270 PBG, keine eigenen Werte im BZO; Mehrlängenzuschlag Art. 15 gilt für alle Wohnzonen, Höchstabstand 11 m.",
+  "QE: kein Nutzungsmass ziffernmässig geregelt."
+ ]
+}

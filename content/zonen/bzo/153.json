@@ -1,0 +1,206 @@
+{
+ "bfs": 153,
+ "name": "Hombrechtikon",
+ "modus": "ergaenzen",
+ "docid": 6856,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=6856",
+ "stand": "Bau- und Zonenordnung Hombrechtikon, festgesetzt 22.3.1995, Teilrevision 7 in Kraft seit 17.1.2014 (ÖREB-Stand 17.1.2014, in Kraft); altes Recht (Gebäudehöhe, Ausnützungsziffer). Spätere Revisionen in Kraft (2019 Gewässerabstandslinie, 2022 Mehrwertausgleich, 2026 Schule Neues Dörfli) betreffen nicht die Grundmasse.",
+ "artikel": "Ziff. 5.1",
+ "grosser_abstand": "gilt für die längere oder am meisten gegen Süden gerichtete Fassade (Ziff. 2.2.1)",
+ "areal": "Ziff. 9.1: Arealüberbauung in Wohnzonen, WG und Zentrumszone; Mindestarealfläche 3000 m² (zweigeschossige Wohnzonen, Zentrumszone), 6000 m² (dreigeschossige Wohnzonen); Ausnützungszuschlag 1/10 der Grundnutzung; Gebäudelänge nicht beschränkt; bei 6000 m² ein Vollgeschoss und 3 m Gebäudehöhe mehr",
+ "gewerbe_bonus": "WG 2/35: AZ 42 %, WG 3/55: AZ 66 % für dauernd gewerblich genutzte Flächen (Ziff. 5.4.3)",
+ "laufend": "Teilrev. Nutzungsplanung Gewerbezone Eichtal (Genehmigung 2025), Windenergieanlagen (Festsetzung 2024), kant. Nutzungszonen/Stat. WaG (öffentl. Auflage 2026) – nicht übernommen.",
+ "zonen": {
+  "W 1/20": {
+   "az": 0.2,
+   "vg": 1,
+   "dg": 2,
+   "ug": 1,
+   "gh": 4.8,
+   "firsthoehe": 5.0,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 5,
+   "artikel": "Ziff. 5.1, 5.2",
+   "seite": [
+    31,
+    33
+   ],
+   "beleg": "Grundmasse W1/20: Vollgeschosszahl 1; Dachgeschoss 2; Ausnützungsziffer 20 %; Kleiner Grundabstand 4 m; Grosser Grundabstand 9 m; Gebäudelänge 30 m; Gebäudehöhe 4.8 m; Firsthöhe 5.0 m; Fassaden von mehr als 15 m Länge ... einen Viertel der Mehrlänge ... höchstens um 5 m",
+   "hinweis": "2 Dachgeschosse nur unter Schrägdächern; Wohn- und Arbeitsflächen in Dach- und Untergeschossen zusammen höchstens so gross wie ein durchschnittliches Vollgeschoss. Gebäudehöhe (altes Recht).",
+   "uez": 0.3,
+   "beleg_bild": "Textlayer des PDF ohne Ziffern; S. 21/29/31/33 am Seitenbild geprüft 19.12.2026"
+  },
+  "W 2/30": {
+   "az": 0.3,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 7.5,
+   "firsthoehe": 7.0,
+   "laenge": 35,
+   "ga_k": 4,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 5,
+   "artikel": "Ziff. 5.1, 5.2",
+   "seite": [
+    31,
+    33
+   ],
+   "beleg": "Grundmasse W2/30: Vollgeschosszahl 2; Dachgeschoss 2; Ausnützungsziffer 30 %; Kleiner Grundabstand 4 m; Grosser Grundabstand 9 m; Gebäudelänge 35 m; Gebäudehöhe 7.5 m; Firsthöhe 7.0 m; Fassaden von mehr als 15 m Länge ... einen Viertel der Mehrlänge ... höchstens um 5 m",
+   "hinweis": "2 Dachgeschosse nur unter Schrägdächern; Wohn- und Arbeitsflächen in Dach- und Untergeschossen zusammen höchstens so gross wie ein durchschnittliches Vollgeschoss. Gebäudehöhe (altes Recht).",
+   "uez": 0.3,
+   "beleg_bild": "Textlayer des PDF ohne Ziffern; S. 21/29/31/33 am Seitenbild geprüft 19.12.2026"
+  },
+  "W 2/35": {
+   "az": 0.35,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 7.5,
+   "firsthoehe": 7.0,
+   "laenge": 35,
+   "ga_k": 4,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 5,
+   "artikel": "Ziff. 5.1, 5.2",
+   "seite": [
+    31,
+    33
+   ],
+   "beleg": "Grundmasse W2/35: Vollgeschosszahl 2; Dachgeschoss 2; Ausnützungsziffer 35 %; Kleiner Grundabstand 4 m; Grosser Grundabstand 9 m; Gebäudelänge 35 m; Gebäudehöhe 7.5 m; Firsthöhe 7.0 m; Fassaden von mehr als 15 m Länge ... einen Viertel der Mehrlänge ... höchstens um 5 m",
+   "hinweis": "2 Dachgeschosse nur unter Schrägdächern; Wohn- und Arbeitsflächen in Dach- und Untergeschossen zusammen höchstens so gross wie ein durchschnittliches Vollgeschoss. Gebäudehöhe (altes Recht).",
+   "uez": 0.3,
+   "beleg_bild": "Textlayer des PDF ohne Ziffern; S. 21/29/31/33 am Seitenbild geprüft 19.12.2026"
+  },
+  "W 3/55": {
+   "az": 0.55,
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "gh": 10.5,
+   "firsthoehe": 7.0,
+   "laenge": 50,
+   "ga_k": 6,
+   "ga_g": 12,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 5,
+   "artikel": "Ziff. 5.1, 5.2",
+   "seite": [
+    31,
+    33
+   ],
+   "beleg": "Grundmasse W3/55: Vollgeschosszahl 3; Dachgeschoss 2; Ausnützungsziffer 55 %; Kleiner Grundabstand 6 m; Grosser Grundabstand 12 m; Gebäudelänge 50 m; Gebäudehöhe 10.5 m; Firsthöhe 7.0 m; Fassaden von mehr als 15 m Länge ... einen Viertel der Mehrlänge ... höchstens um 5 m",
+   "hinweis": "2 Dachgeschosse nur unter Schrägdächern; Wohn- und Arbeitsflächen in Dach- und Untergeschossen zusammen höchstens so gross wie ein durchschnittliches Vollgeschoss. Gebäudehöhe (altes Recht).",
+   "uez": 0.3,
+   "beleg_bild": "Textlayer des PDF ohne Ziffern; S. 21/29/31/33 am Seitenbild geprüft 19.12.2026"
+  },
+  "WG 2/35": {
+   "az": 0.35,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 7.5,
+   "firsthoehe": 7.0,
+   "laenge": 35,
+   "ga_k": 4,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 5,
+   "artikel": "Ziff. 5.1, 5.2",
+   "seite": [
+    31,
+    33
+   ],
+   "beleg": "Grundmasse WG2/35: Vollgeschosszahl 2; Dachgeschoss 2; Ausnützungsziffer 35 %; Kleiner Grundabstand 4 m; Grosser Grundabstand 9 m; Gebäudelänge 35 m; Gebäudehöhe 7.5 m; Firsthöhe 7.0 m; Fassaden von mehr als 15 m Länge ... einen Viertel der Mehrlänge ... höchstens um 5 m",
+   "hinweis": "2 Dachgeschosse nur unter Schrägdächern; Wohn- und Arbeitsflächen in Dach- und Untergeschossen zusammen höchstens so gross wie ein durchschnittliches Vollgeschoss. Gebäudehöhe (altes Recht). WG-Zone: keine Überbauungsziffer; für dauernd gewerblich genutzte Flächen Ausnützungsziffer 42 % (Ziff. 5.4.3, S. 35).",
+   "gewerbe": true,
+   "beleg_bild": "Textlayer des PDF ohne Ziffern; S. 21/29/31/33 am Seitenbild geprüft 19.12.2026"
+  },
+  "WG 3/55": {
+   "az": 0.55,
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "gh": 10.5,
+   "firsthoehe": 7.0,
+   "laenge": 50,
+   "ga_k": 6,
+   "ga_g": 12,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 5,
+   "artikel": "Ziff. 5.1, 5.2",
+   "seite": [
+    31,
+    33
+   ],
+   "beleg": "Grundmasse WG3/55: Vollgeschosszahl 3; Dachgeschoss 2; Ausnützungsziffer 55 %; Kleiner Grundabstand 6 m; Grosser Grundabstand 12 m; Gebäudelänge 50 m; Gebäudehöhe 10.5 m; Firsthöhe 7.0 m; Fassaden von mehr als 15 m Länge ... einen Viertel der Mehrlänge ... höchstens um 5 m",
+   "hinweis": "2 Dachgeschosse nur unter Schrägdächern; Wohn- und Arbeitsflächen in Dach- und Untergeschossen zusammen höchstens so gross wie ein durchschnittliches Vollgeschoss. Gebäudehöhe (altes Recht). WG-Zone: keine Überbauungsziffer; für dauernd gewerblich genutzte Flächen Ausnützungsziffer 66 % (Ziff. 5.4.3, S. 35).",
+   "gewerbe": true,
+   "beleg_bild": "Textlayer des PDF ohne Ziffern; S. 21/29/31/33 am Seitenbild geprüft 19.12.2026"
+  },
+  "Z 3/50": {
+   "az": 0.5,
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "gh": 11.0,
+   "firsthoehe": 7.0,
+   "laenge": 50,
+   "ga_k": 6,
+   "ga_g": 12,
+   "artikel": "Ziff. 4.1",
+   "seite": 29,
+   "beleg": "Zentrumszone Grundmasse: Vollgeschosszahl 3; Dachgeschosse 2; Ausnützungsziffer 50 %; Kleiner Grundabstand 6.0 m; Grosser Grundabstand 12.0 m; Gebäudelänge 50.0 m; Gebäudehöhe 11.0 m; Firsthöhe 7.0 m",
+   "hinweis": "Wohn- und Arbeitsflächen in Dach- und Untergeschossen zusammen höchstens zwei durchschnittliche Vollgeschosse. Mehrlängenzuschlag (Ziff. 5.2) steht im Kapitel Wohnzonen, für die Zentrumszone nicht erfasst.",
+   "beleg_bild": "Textlayer des PDF ohne Ziffern; S. 21/29/31/33 am Seitenbild geprüft 19.12.2026"
+  },
+  "KD": {
+   "vg": 2,
+   "dg": 2,
+   "gh": 7.5,
+   "laenge": 25,
+   "ga_k": 3.5,
+   "ga_g": 7.0,
+   "artikel": "Ziff. 3.2.1",
+   "seite": 21,
+   "beleg": "Kernzone Dorf Neubauten Grundmasse: Vollgeschosszahl 2; Dachgeschosse 2; Kleiner Grundabstand 3.5 m; Grosser Grundabstand 7.0 m; Gebäudehöhe 7.5 m; Gebäudelänge 25.0 m",
+   "hinweis": "Um- und Ersatzbauten nach Bestand und Kernzonenplan (Ziff. 3.1); geschlossene Überbauung bis 16 m Bautiefe und 40 m Gesamtlänge bei Anbau (Ziff. 3.2.2). Grenzabstand: Ziff. 2.2.1.",
+   "beleg_bild": "Textlayer des PDF ohne Ziffern; S. 21/29/31/33 am Seitenbild geprüft 19.12.2026"
+  },
+  "KW": {
+   "artikel": "Ziff. 3.2.3",
+   "seite": 21,
+   "beleg": "In der Kernzone Weiler sind ausser Ersatzbauten gemäss Ziffer 3.1 und einzelnen besonderen Gebäuden keine Neubauten zugelassen.",
+   "hinweis": "Weilerkernzone: ausser Ersatzbauten und einzelnen besonderen Gebäuden keine Neubauten; keine Potenzialberechnung nach Ziffern."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Das PDF (docid 6856) hat im Textlayer keine Ziffern (Schriftcodierung); die Werte wurden visuell an den Seitenbildern abgelesen, die automatische Belegprüfung kann sie daher nicht bestätigen.",
+  "Mehrlängenzuschlag Ziff. 5.2 steht im Kapitel Wohnzonen; für WG übernommen, für Z und Kernzone nicht.",
+  "Kernzonen: Gebäudehöhen/Fassadenlinien nach Kernzonenplänen; Werte nur für Neubauten (Ziff. 3.2)."
+ ]
+}

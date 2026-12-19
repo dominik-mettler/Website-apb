@@ -1,0 +1,67 @@
+{
+ "bfs": 23,
+ "name": "Berg am Irchel",
+ "modus": "ergaenzen",
+ "docid": 5519,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=5519",
+ "stand": "Bau- und Zonenordnung Berg am Irchel vom 4.4.1997 (Genehmigung Regierungsrat 21.1.1998, in Kraft); altes Recht (Gebäudehöhe). Gescannter Text, Werte am Seitenbild geprüft.",
+ "rechtsstand": "in_kraft",
+ "ivhb": false,
+ "artikel": "Art. 5, 18",
+ "grosser_abstand": "Wohnzone: vor der längeren, gegen Süden gerichteten Fassade, bei Nord/Süd-Richtung vor der Hauptwohnseite (Art. 18 Abs. 4)",
+ "areal": "",
+ "gewerbe_bonus": "",
+ "laufend": "Gesamtrevision Nutzungsplanung (docid 17388), Festsetzung 7.11.2025 – noch nicht in Kraft, nicht übernommen.",
+ "zonen": {
+  "K1": {
+   "vg": 2,
+   "dg": 1,
+   "gh": 6.5,
+   "laenge": 30,
+   "ga_g": 8,
+   "ga_k": 5,
+   "artikel": "Art. 5",
+   "seite": 4,
+   "beleg_bild": true,
+   "beleg": "Art. 5 Neubauten in den Kernzonen: Vollgeschosse 2; Dachgeschosse 1; Gebäudehöhe 6.5 m; Gebäudelänge 30 m; grosser Grundabstand 8 m; kleiner Grundabstand 5 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Oekonomiebauten allseitig mind. 5 m Grenzabstand. Im Gebiet Abuss/Pünt gelten die Masse des Gestaltungsplans (Art. 5 Abs. 4). Geschlossene Bauweise bis max. 35 m Gesamtlänge (Art. 24). Kein Mehrlängenzuschlag im BZO."
+  },
+  "K2": {
+   "vg": 2,
+   "dg": 1,
+   "gh": 6.5,
+   "laenge": 30,
+   "ga_g": 8,
+   "ga_k": 5,
+   "artikel": "Art. 5",
+   "seite": 4,
+   "beleg_bild": true,
+   "beleg": "Art. 5 Neubauten in den Kernzonen: Vollgeschosse 2; Dachgeschosse 1; Gebäudehöhe 6.5 m; Gebäudelänge 30 m; grosser Grundabstand 8 m; kleiner Grundabstand 5 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Oekonomiebauten allseitig mind. 5 m Grenzabstand. Im Gebiet Abuss/Pünt gelten die Masse des Gestaltungsplans (Art. 5 Abs. 4). Geschlossene Bauweise bis max. 35 m Gesamtlänge (Art. 24). Kein Mehrlängenzuschlag im BZO."
+  },
+  "W": {
+   "az": 0.35,
+   "vg": 2,
+   "gh": 4.8,
+   "firsthoehe": 4,
+   "laenge": 20,
+   "ga_g": 8,
+   "ga_k": 5,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "artikel": "Art. 18",
+   "seite": 6,
+   "beleg_bild": true,
+   "beleg": "Art. 18 Wohnzone: Vollgeschosse 2; Ausnützungsziffer 35 %; Gebäudehöhe max. 4.8 m; Firsthöhe max. 4 m; Gebäudelänge max. 20 m; grosser Grundabstand 8 m; kleiner 5 m; Bei Fassadenlängen über 15 m erhöht sich der Grundabstand um 1/4 der Mehrlänge",
+   "hinweis": "Gebäudehöhe (altes Recht). Im Gebiet Ifang gelten abweichend Gebäudehöhe 6.7 m und ein anrechenbares Dachgeschoss (Firsthöhe nach PBG) – diese Werte sind hier nicht eingetragen. Kein Höchstmass beim Mehrlängenzuschlag. Geschlossene Bauweise bis max. 30 m Gesamtlänge (Art. 24)."
+  }
+ },
+ "abweichungen_kanton": [
+  "W: Kanton hat zwei Varianten; die zweite (Gebiet Ifang: Gebäudehöhe 6.7 m, 1 DG, Firsthöhe 7.0) steht im BZO als Gebäudehöhe 6.7 m + 1 Dachgeschoss, Firsthöhe nach PBG"
+ ],
+ "unsicher": [
+  "Zone W: Gebiet Ifang (Zonenplan) hat abweichende Masse – im ÖREB prüfen."
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "bfs": 90,
+ "name": "Niederhasli",
+ "modus": "ergaenzen",
+ "docid": 8719,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=8719",
+ "stand": "Bauordnung Niederhasli vom 11.12.2024, gültig ab 8.8.2025 (in Kraft; ÖREB-Titel «BZO vom 16. Juni 2025»); neues Recht (Fassadenhöhe, IVHB)",
+ "artikel": "Art. 20",
+ "grosser_abstand": "Art. 20 Abs. 1 lit. e: grosser Grundabstand 10 m in W3, WG3, WG4 (ohne Angabe der Seite)",
+ "areal": "Art. 27 ff.: Arealüberbauung ab 3000 m² in WE2, W2, W3, WG2–WG4: Längen bis 20/40/50/50/60 m (WE2/W2/W3/WG2/WG3), zusätzliches Vollgeschoss, +10 % Geschossfläche bei Mehrnutzung als zusätzliches Geschoss (Art. 27, 29)",
+ "gewerbe_bonus": "",
+ "laufend": "",
+ "zonen": {
+  "K2": {
+   "vg": 2,
+   "dg": 2,
+   "fh": 8.1,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "artikel": "Art. 4",
+   "seite": 4,
+   "beleg": "Kernzone K3 Kernzone K2 Vollgeschosse max. 3 2 Dachgeschosse max. 2 2 Gebäudelänge max. m 30.00 30.00 Fassadenhöhe max. m 10.50 8.10 Gebäudebreite max. m 14.00 14.00 Grundabstand mind. m 5.00 3.50",
+   "hinweis": "Neues Recht (Fassadenhöhe). Gilt für Neubauten nach Regelbauweise; im Kernzonenplan rot eingetragene Gebäude nur mit bisherigem Profil (Art. 3). Gebäudebreite max. 14 m, Gebäudeabstand 10 m (K3) / 7 m (K2). Satteldächer 40–50° (Art. 7)."
+  },
+  "K3": {
+   "vg": 3,
+   "dg": 2,
+   "fh": 10.5,
+   "laenge": 30,
+   "ga_k": 5,
+   "artikel": "Art. 4",
+   "seite": 4,
+   "beleg": "Kernzone K3 Kernzone K2 Vollgeschosse max. 3 2 Dachgeschosse max. 2 2 Gebäudelänge max. m 30.00 30.00 Fassadenhöhe max. m 10.50 8.10 Gebäudebreite max. m 14.00 14.00 Grundabstand mind. m 5.00 3.50",
+   "hinweis": "Neues Recht (Fassadenhöhe). Gilt für Neubauten nach Regelbauweise; im Kernzonenplan rot eingetragene Gebäude nur mit bisherigem Profil (Art. 3). Gebäudebreite max. 14 m, Gebäudeabstand 10 m (K3) / 7 m (K2). Satteldächer 40–50° (Art. 7)."
+  },
+  "QEZ": {
+   "artikel": "Art. 16",
+   "seite": 8,
+   "unsicher": true,
+   "beleg": "Quartiererhaltungszone unterliegt den Bestimmungen der Wohnzone W3. Die maximalen Gesamthöhen sind mittels Höhenkoten im Quartiererhaltungszonenplan festgelegt. Gebäudelänge und Gebäudebreite ist nicht beschränkt.",
+   "hinweis": "Baumasse und Gesamthöhe ergeben sich aus den Baubereichen und Höhenkoten im Quartiererhaltungszonenplan (Art. 16/17), nicht aus Standardmassen; Baubereiche gehen den Abständen vor. Gebäudelänge/-breite nicht beschränkt."
+  },
+  "W2": {
+   "fh": 8.1,
+   "laenge": 22,
+   "ga_k": 5,
+   "artikel": "Art. 20",
+   "seite": 9,
+   "beleg": "Gebäudelänge max. m 16.00 22.00 30.00 30.00 50.00 60.00 70.00 Fassadenhöhe max. m 7.50 8.10 10.50 8.10 11.40 14.70 15.40 Kleiner Grundabstand mind. m 5.00 Grosser Grundabstand mind. m 10.00",
+   "hinweis": "Neues Recht (Fassadenhöhe). Giebelseitig erhöht sich die Fassadenhöhe um die Höhe aus 45° Dachneigung, höchstens um den Wert in Art. 20 (WE2/W2/W3/WG2/WG3: 7 m, WG4/Z: 5 m); Attika +3.3 m. Gebäudebreite max. 14 m (WE2 16 m). Kein Vollgeschoss- oder Dichtewert in der BZO.  Arealüberbauung (Art. 27/29, ab 3000 m²): Gebäudelänge bis 40 m, zusätzliches Vollgeschoss, +10 % Geschossfläche.",
+   "gewerbe": null
+  },
+  "W3": {
+   "fh": 10.5,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 10,
+   "artikel": "Art. 20",
+   "seite": 9,
+   "beleg": "Gebäudelänge max. m 16.00 22.00 30.00 30.00 50.00 60.00 70.00 Fassadenhöhe max. m 7.50 8.10 10.50 8.10 11.40 14.70 15.40 Kleiner Grundabstand mind. m 5.00 Grosser Grundabstand mind. m 10.00",
+   "hinweis": "Neues Recht (Fassadenhöhe). Giebelseitig erhöht sich die Fassadenhöhe um die Höhe aus 45° Dachneigung, höchstens um den Wert in Art. 20 (WE2/W2/W3/WG2/WG3: 7 m, WG4/Z: 5 m); Attika +3.3 m. Gebäudebreite max. 14 m (WE2 16 m). Kein Vollgeschoss- oder Dichtewert in der BZO.  Arealüberbauung (Art. 27/29, ab 3000 m²): Gebäudelänge bis 50 m, zusätzliches Vollgeschoss, +10 % Geschossfläche.",
+   "gewerbe": null
+  },
+  "WE2": {
+   "fh": 7.5,
+   "laenge": 16,
+   "ga_k": 5,
+   "artikel": "Art. 20",
+   "seite": 9,
+   "beleg": "Gebäudelänge max. m 16.00 22.00 30.00 30.00 50.00 60.00 70.00 Fassadenhöhe max. m 7.50 8.10 10.50 8.10 11.40 14.70 15.40 Kleiner Grundabstand mind. m 5.00 Grosser Grundabstand mind. m 10.00",
+   "hinweis": "Neues Recht (Fassadenhöhe). Giebelseitig erhöht sich die Fassadenhöhe um die Höhe aus 45° Dachneigung, höchstens um den Wert in Art. 20 (WE2/W2/W3/WG2/WG3: 7 m, WG4/Z: 5 m); Attika +3.3 m. Gebäudebreite max. 14 m (WE2 16 m). Kein Vollgeschoss- oder Dichtewert in der BZO.  Arealüberbauung (Art. 27/29, ab 3000 m²): Gebäudelänge bis 20 m, zusätzliches Vollgeschoss, +10 % Geschossfläche. Nur Einfamilien- und Doppeleinfamilienhäuser (Art. 20 Abs. 3).",
+   "gewerbe": null
+  },
+  "WG2": {
+   "fh": 8.1,
+   "laenge": 30,
+   "ga_k": 5,
+   "gewerbe": true,
+   "artikel": "Art. 20, Art. 22",
+   "seite": [
+    9,
+    10
+   ],
+   "beleg": "Gebäudelänge max. m 16.00 22.00 30.00 30.00 50.00 60.00 70.00 Fassadenhöhe max. m 7.50 8.10 10.50 8.10 11.40 14.70 15.40 Kleiner Grundabstand mind. m 5.00 Grosser Grundabstand mind. m 10.00 Gewerbeanteil von mindestens 10 %",
+   "hinweis": "Neues Recht (Fassadenhöhe). Giebelseitig erhöht sich die Fassadenhöhe um die Höhe aus 45° Dachneigung, höchstens um den Wert in Art. 20 (WE2/W2/W3/WG2/WG3: 7 m, WG4/Z: 5 m); Attika +3.3 m. Gebäudebreite max. 14 m (WE2 16 m). Kein Vollgeschoss- oder Dichtewert in der BZO.  Arealüberbauung (Art. 27/29, ab 3000 m²): Gebäudelänge bis 50 m, zusätzliches Vollgeschoss, +10 % Geschossfläche.",
+   "gewerbeanteil_min": 0.1
+  },
+  "WG3": {
+   "fh": 11.4,
+   "laenge": 50,
+   "ga_k": 5,
+   "ga_g": 10,
+   "gewerbe": true,
+   "artikel": "Art. 20, Art. 22",
+   "seite": [
+    9,
+    10
+   ],
+   "beleg": "Gebäudelänge max. m 16.00 22.00 30.00 30.00 50.00 60.00 70.00 Fassadenhöhe max. m 7.50 8.10 10.50 8.10 11.40 14.70 15.40 Kleiner Grundabstand mind. m 5.00 Grosser Grundabstand mind. m 10.00 Gewerbeanteil von mindestens 10 %",
+   "hinweis": "Neues Recht (Fassadenhöhe). Giebelseitig erhöht sich die Fassadenhöhe um die Höhe aus 45° Dachneigung, höchstens um den Wert in Art. 20 (WE2/W2/W3/WG2/WG3: 7 m, WG4/Z: 5 m); Attika +3.3 m. Gebäudebreite max. 14 m (WE2 16 m). Kein Vollgeschoss- oder Dichtewert in der BZO.  Arealüberbauung (Art. 27/29, ab 3000 m²): Gebäudelänge bis 60 m, zusätzliches Vollgeschoss, +10 % Geschossfläche.",
+   "gewerbeanteil_min": 0.1
+  },
+  "WG4": {
+   "fh": 14.7,
+   "laenge": 60,
+   "ga_k": 5,
+   "ga_g": 10,
+   "gewerbe": true,
+   "artikel": "Art. 20, Art. 22",
+   "seite": [
+    9,
+    10
+   ],
+   "beleg": "Gebäudelänge max. m 16.00 22.00 30.00 30.00 50.00 60.00 70.00 Fassadenhöhe max. m 7.50 8.10 10.50 8.10 11.40 14.70 15.40 Kleiner Grundabstand mind. m 5.00 Grosser Grundabstand mind. m 10.00 Gewerbeanteil von mindestens 10 %",
+   "hinweis": "Neues Recht (Fassadenhöhe). Giebelseitig erhöht sich die Fassadenhöhe um die Höhe aus 45° Dachneigung, höchstens um den Wert in Art. 20 (WE2/W2/W3/WG2/WG3: 7 m, WG4/Z: 5 m); Attika +3.3 m. Gebäudebreite max. 14 m (WE2 16 m). Kein Vollgeschoss- oder Dichtewert in der BZO.  Arealüberbauung in WG4: Art. 29 nennt dort nur das zusätzliche Vollgeschoss.",
+   "gewerbeanteil_min": 0.1
+  },
+  "Z": {
+   "fh": 15.4,
+   "laenge": 70,
+   "ga_k": 5,
+   "artikel": "Art. 20, Art. 22",
+   "seite": [
+    9,
+    10
+   ],
+   "beleg": "Gebäudelänge max. m 16.00 22.00 30.00 30.00 50.00 60.00 70.00 Fassadenhöhe max. m 7.50 8.10 10.50 8.10 11.40 14.70 15.40 Kleiner Grundabstand mind. m 5.00 Grosser Grundabstand mind. m 10.00 mindestens 20 % Gewerbenutzungen",
+   "hinweis": "Neues Recht (Fassadenhöhe). Giebelseitig erhöht sich die Fassadenhöhe um die Höhe aus 45° Dachneigung, höchstens um den Wert in Art. 20 (WE2/W2/W3/WG2/WG3: 7 m, WG4/Z: 5 m); Attika +3.3 m. Gebäudebreite max. 14 m (WE2 16 m). Kein Vollgeschoss- oder Dichtewert in der BZO.  Arealüberbauung in der Z nicht zulässig (Art. 27); Art. 29 Abs. 2 nennt Z trotzdem.",
+   "gewerbeanteil_min": 0.2,
+   "unsicher": false
+  }
+ },
+ "abweichungen_kanton": [
+  "Kanton führt für QEZ vg 3/dg 2 und fh 10.5 (aus W3 abgeleitet); der BZO-Text gibt dort nur Gesamthöhen per Plan an – nicht übernommen",
+  "Kanton führt fh_giebel (Summe aus fh + Giebelzuschlag); BZO nennt nur den Zuschlag – im hinweis"
+ ],
+ "unsicher": [
+  "Art. 29 Abs. 4 (Fassadenhöhe 11.40 m in W2/WG2 bei Arealüberbauung) ist im Rechtstext selbst abgebrochen (Satz unvollständig) – nicht erfasst",
+  "Art. 29 Abs. 3: Fassadenhöhe 13.50 m in W3/WG3 (nur Arealüberbauung) – nicht als Grundmass erfasst",
+  "Keine Vollgeschoss-/Dachgeschossangabe und keine AZ/BMZ/ÜZ für Wohnzonen in der BZO; Dichte ergibt sich aus Höhen, Abständen, Länge, Breite und Grünflächenziffer",
+  "Kein Mehrlängenzuschlag in der BZO"
+ ]
+}

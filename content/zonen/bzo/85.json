@@ -1,0 +1,171 @@
+{
+ "bfs": 85,
+ "name": "Dänikon",
+ "modus": "ergaenzen",
+ "docid": 12298,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=12298",
+ "stand": "Bau- und Zonenordnung Dänikon, 17.03.2022 (Stand laut Kanton 17.03.2022); neues Recht (Fassadenhöhe, Gesamthöhe). Genehmigung 2014 (docid 3778) ist älter. ; Rechtsstand: in Kraft laut ÖREB-Dokumentenverzeichnis (12298 inKraft) und WFS rechtskräftig (Festsetzung 17.3.2022, Genehmigung 7.11.2022, Inkraftsetzung 10.2.2023; keine laufenden Änderungen), Abruf 19.12.2026",
+ "rechtsstand": "in_kraft",
+ "artikel": "Art. 16",
+ "grosser_abstand": "gilt gegenüber der längeren Hauptwohnseite (Art. 17 Abs. 4)",
+ "areal": "",
+ "gewerbe_bonus": "WG 2.0: für dauernd gewerblich genutzte Gebäudeteile Baumasse +20 %, Fassadenhöhe +1,5 m, kein Mehrlängenzuschlag (Art. 19 Abs. 2)",
+ "laufend": "",
+ "zonen": {
+  "K": {
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "fh": 7.5,
+   "fh_giebel": 14.5,
+   "laenge": 40,
+   "ga_k": 4,
+   "artikel": "Art. 6",
+   "seite": 6,
+   "beleg": "anrechenbares Untergeschoss max. 1 ... Vollgeschosse max. 2 ... Dachgeschosse max. 1 ... Fassadenhöhe max. 7,5 m ... giebelseitig max. 14,5 m ... Gebäudelänge max. 40 m ... Grenzabstand mind. 4 m ... gegenüber anderen Zonen mind. 5 m",
+   "hinweis": "Grenzabstand 4 m, gegenüber Grundstücken in anderen Zonen 5 m. Bei im Kernzonenplan bezeichneten ortsbildprägenden Bauten gilt für Um- und Ersatzbauten das bisherige Gebäudeprofil (Art. 5). Abweichungen bei besonders guter Gestaltung möglich (Art. 12)."
+  },
+  "Qe": {
+   "artikel": "Art. 13–15",
+   "seite": 9,
+   "unsicher": true,
+   "beleg": "Quartiererhaltungszone ... ursprünglich bewilligten oberirdischen Gebäudevolumens ... um maximal 10 % erweitert",
+   "hinweis": "Keine Grundmasse (Ziffern, Höhen, Abstände) in der BZO: Das bestehende Gebäudevolumen darf höchstens um 10 % erweitert werden (Art. 14 Abs. 2). Gewerbeanteil max. 1/3 der Geschossfläche."
+  },
+  "W 1.2": {
+   "bmz": 1.2,
+   "fh": 7.5,
+   "gesamthoehe": 11.5,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "mlz_max": 5,
+   "gfz_gruen": 0.3,
+   "artikel": "Art. 16; Art. 17",
+   "seite": [
+    10,
+    11
+   ],
+   "hinweis": "Gesamthöhe 11.5 m bei Schrägdach, 10.8 m bei Attikageschoss. In der W 1.2 darf die Dachkonstruktion höchstens 9,5 m über der höchsten Kote der Fassadenlinie liegen (Art. 16 Abs. 4). Mehrlängenzuschlag: bei Fassadenlängen über 20 m 1/4 der Mehrlänge, höchstens 5 m (Art. 17 Abs. 5). Grosser Grundabstand gegenüber der längeren Hauptwohnseite (Art. 17 Abs. 4). Fassadenhöhe +1 m bei Flachdach mit Attika und Absturzsicherung in der Fassadenflucht (Art. 16 Abs. 2).",
+   "beleg": "Baumassenziffer 1,2 ... Fassadenhöhe 7,5 ... Gesamthöhe Schrägdächern 11,5 ... Attikageschoss 10,8 ... Gebäudelänge 25 ... Grosser Grundabstand 9 ... Kleiner Grundabstand 5 ... 30 %"
+  },
+  "W 1.7": {
+   "bmz": 1.7,
+   "fh": 7.5,
+   "gesamthoehe": 11.5,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "mlz_max": 5,
+   "gfz_gruen": 0.3,
+   "artikel": "Art. 16; Art. 17",
+   "seite": [
+    10,
+    11
+   ],
+   "hinweis": "Gesamthöhe 11.5 m bei Schrägdach, 10.8 m bei Attikageschoss. Im im Zonenplan speziell bezeichneten Bereich darf die Dachkonstruktion höchstens 9,5 m über der höchsten Kote der Fassadenlinie liegen (Art. 16 Abs. 4). Mehrlängenzuschlag: bei Fassadenlängen über 20 m 1/4 der Mehrlänge, höchstens 5 m (Art. 17 Abs. 5). Grosser Grundabstand gegenüber der längeren Hauptwohnseite (Art. 17 Abs. 4). Fassadenhöhe +1 m bei Flachdach mit Attika und Absturzsicherung in der Fassadenflucht (Art. 16 Abs. 2).",
+   "beleg": "Baumassenziffer 1,7 ... Fassadenhöhe 7,5 ... Gesamthöhe Schrägdächern 11,5 ... Attikageschoss 10,8 ... Gebäudelänge 30 ... Grosser Grundabstand 9 ... Kleiner Grundabstand 5 ... 30 %"
+  },
+  "W 2.0": {
+   "bmz": 2.0,
+   "fh": 7.5,
+   "gesamthoehe": 12.5,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "mlz_max": 5,
+   "gfz_gruen": 0.3,
+   "artikel": "Art. 16; Art. 17",
+   "seite": [
+    10,
+    11
+   ],
+   "hinweis": "Gesamthöhe 12.5 m bei Schrägdach, 10.8 m bei Attikageschoss. Mehrlängenzuschlag: bei Fassadenlängen über 20 m 1/4 der Mehrlänge, höchstens 5 m (Art. 17 Abs. 5). Grosser Grundabstand gegenüber der längeren Hauptwohnseite (Art. 17 Abs. 4). Fassadenhöhe +1 m bei Flachdach mit Attika und Absturzsicherung in der Fassadenflucht (Art. 16 Abs. 2).",
+   "beleg": "Baumassenziffer 2,0 ... Fassadenhöhe 7,5 ... Gesamthöhe Schrägdächern 12,5 ... Attikageschoss 10,8 ... Gebäudelänge 40 ... Grosser Grundabstand 9 ... Kleiner Grundabstand 5 ... 30 %"
+  },
+  "W 2.2": {
+   "bmz": 2.2,
+   "fh": 10.5,
+   "gesamthoehe": 15.5,
+   "laenge": 50,
+   "ga_k": 6,
+   "ga_g": 11,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "mlz_max": 5,
+   "gfz_gruen": 0.3,
+   "artikel": "Art. 16; Art. 17",
+   "seite": [
+    10,
+    11
+   ],
+   "hinweis": "Gesamthöhe 15.5 m bei Schrägdach, 13.8 m bei Attikageschoss. Mehrlängenzuschlag: bei Fassadenlängen über 20 m 1/4 der Mehrlänge, höchstens 5 m (Art. 17 Abs. 5). Grosser Grundabstand gegenüber der längeren Hauptwohnseite (Art. 17 Abs. 4). Fassadenhöhe +1 m bei Flachdach mit Attika und Absturzsicherung in der Fassadenflucht (Art. 16 Abs. 2).",
+   "beleg": "Baumassenziffer 2,2 ... Fassadenhöhe 10,5 ... Gesamthöhe Schrägdächern 15,5 ... Attikageschoss 13,8 ... Gebäudelänge 50 ... Grosser Grundabstand 11 ... Kleiner Grundabstand 6 ... 30 %"
+  },
+  "WG 2.0": {
+   "bmz": 2.0,
+   "fh": 7.5,
+   "gesamthoehe": 12.5,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "mlz_max": 5,
+   "gfz_gruen": 0.3,
+   "artikel": "Art. 16; Art. 17; Art. 19",
+   "seite": [
+    10,
+    11
+   ],
+   "hinweis": "Gesamthöhe 12.5 m bei Schrägdach, 10.8 m bei Attikageschoss. Für dauernd gewerblich genutzte Gebäudeteile: Baumasse bis +20 %, Fassadenhöhe +1,5 m, Verzicht auf Mehrlängenzuschlag (Art. 19 Abs. 2). Mehrlängenzuschlag: bei Fassadenlängen über 20 m 1/4 der Mehrlänge, höchstens 5 m (Art. 17 Abs. 5). Grosser Grundabstand gegenüber der längeren Hauptwohnseite (Art. 17 Abs. 4). Fassadenhöhe +1 m bei Flachdach mit Attika und Absturzsicherung in der Fassadenflucht (Art. 16 Abs. 2).",
+   "gewerbe": true,
+   "beleg": "Baumassenziffer 2,0 ... Fassadenhöhe 7,5 ... Gesamthöhe Schrägdächern 12,5 ... Attikageschoss 10,8 ... Gebäudelänge 40 ... Grosser Grundabstand 9 ... Kleiner Grundabstand 5 ... 30 %"
+  },
+  "WG2": {
+   "bmz": 1.6,
+   "fh": 7.5,
+   "gesamthoehe": 12.5,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "mlz_max": 5,
+   "gfz_gruen": 0.3,
+   "artikel": "Art. 16; Art. 17; Art. 19",
+   "seite": [
+    10,
+    11
+   ],
+   "hinweis": "Gesamthöhe 12.5 m bei Schrägdach, 10.8 m bei Attikageschoss. Zuordnung zur BZO-Zone WG 1.6 (Kantonscode «WG2», BMZ 1.6, Fassadenhöhe 7.5 identisch). Mehrlängenzuschlag: bei Fassadenlängen über 20 m 1/4 der Mehrlänge, höchstens 5 m (Art. 17 Abs. 5). Grosser Grundabstand gegenüber der längeren Hauptwohnseite (Art. 17 Abs. 4). Fassadenhöhe +1 m bei Flachdach mit Attika und Absturzsicherung in der Fassadenflucht (Art. 16 Abs. 2).",
+   "gewerbe": true,
+   "beleg": "Baumassenziffer 1,6 ... Fassadenhöhe 7,5 ... Gesamthöhe Schrägdächern 12,5 ... Attikageschoss 10,8 ... Gebäudelänge 40 ... Grosser Grundabstand 9 ... Kleiner Grundabstand 5 ... 30 %",
+   "unsicher": true
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Kantonscode «WG2» (Wohnzone G2) der BZO-Zone WG 1.6 zugeordnet (gleiche BMZ 1.6 und Fassadenhöhe 7.5); Zuordnung nicht im Text belegt.",
+  "Quartiererhaltungszone Qe: keine Grundmasse in der BZO.",
+  "Geschosszahlen in W/WG nicht geregelt (nur Höhenmasse)."
+ ]
+}

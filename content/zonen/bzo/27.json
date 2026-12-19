@@ -1,0 +1,181 @@
+{
+ "bfs": 27,
+ "name": "Feuerthalen",
+ "modus": "ergaenzen",
+ "docid": 8902,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=8902",
+ "stand": "Bauordnung Gemeinde Feuerthalen, Stand 3.10.2026 (in Kraft, Art. 21 Abs. 1 Fussnote: geändert durch Gemeinderatsbeschluss 2.11.2026); neues Recht (Fassadenhöhe). Teilrevision Nutzungsplanung (docid 15079, in Kraft 3.6.2026) ist älter als der Bauordnungsstand und wurde nicht separat ausgewertet.",
+ "artikel": "Art. 21",
+ "ivhb": true,
+ "rechtsstand": "in_kraft",
+ "grosser_abstand": "W/WG: wahlweise gegenüber der West- oder Südfassade (Art. 22 Abs. 1); Kernzonen: Gebäudeseite mit der grössten Fensterfläche an Wohn-, Schlaf- und Arbeitsräumen (Art. 8 Abs. 3)",
+ "areal": "Art. 27: Arealüberbauung in allen Wohnzonen ausser W/1.2; Arealfläche min. 4000 m²; BMZ max. 1/10 über Regelüberbauung; Gebäudelänge darf überschritten werden; in W/1.6, W/2.0, WG/2.0 Fassadenhöhe bis 10.5 m, wenn kein Untergeschoss in Erscheinung tritt (Abs. 5-6)",
+ "gewerbe_bonus": "Art. 26 Abs. 3: in WG für dauernd gewerblich genutzte Gebäudeteile BMZ Hauptgebäude + max. 1/5 der Grundziffer; Grundabstand für Gebäudeteile bis 4.5 m Höhe auf 3.5 m reduzierbar (nicht gegenüber Wohnzonen). WG 2.5 Itasruhstieg/Schützenstrasse: Mindestgewerbeanteil 20 % (Abs. 4)",
+ "laufend": "",
+ "zonen": {
+  "W 1.2": {
+   "bmz": 1.2,
+   "fh": 6.5,
+   "fh_giebel": 11.5,
+   "fh_flach": 9.0,
+   "laenge": 20,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "artikel": "Art. 21-22",
+   "seite": 14,
+   "beleg": "W/1.2 Baumassenziffer 1.2 Kleiner Grundabstand 4.0 Grosser Grundabstand 8.0 traufseitig 6.5 giebelseitig 11.5 9.0 Gebäudelänge/Gesamtlänge 20.0",
+   "hinweis": "Grosser Grundabstand wahlweise West- oder Südseite, ohne Mehrlängenzuschlag. Mehrlängenzuschlag 1/4 der Mehrlänge bei Fassaden über 15 m (nur kleiner Grundabstand). Flachdach: Fassadenhöhe 9.0 m (gilt zugleich als Gesamthöhe)."
+  },
+  "W 1.6": {
+   "bmz": 1.6,
+   "fh": 7.5,
+   "fh_giebel": 14.5,
+   "fh_flach": 11.0,
+   "laenge": 25,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "artikel": "Art. 21-22",
+   "seite": 14,
+   "beleg": "W/1.6 Baumassenziffer 1.6 Kleiner Grundabstand 4.0 Grosser Grundabstand 8.0 7.5 14.5 11.0 Gebäudelänge/Gesamtlänge 25.0",
+   "hinweis": "Grosser Grundabstand wahlweise West- oder Südseite, ohne Mehrlängenzuschlag; der Wert 8.0 trägt eine Fussnote (Änderung Gemeinderatsbeschluss 2.11.2026). Mehrlängenzuschlag 1/4 der Mehrlänge ab 15 m Fassadenlänge (nur kleiner Grundabstand). Fassadenhöhe in Arealüberbauung bis 10.5 m möglich.",
+   "unsicher": true
+  },
+  "W 2.0": {
+   "bmz": 2.0,
+   "fh": 7.5,
+   "fh_giebel": 14.5,
+   "fh_flach": 11.0,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "artikel": "Art. 21-22",
+   "seite": 14,
+   "beleg": "W/2.0 Baumassenziffer 2.0 Kleiner Grundabstand 5.0 Grosser Grundabstand 10.0 7.5 14.5 11.0 Gebäudelänge/Gesamtlänge 30.0",
+   "hinweis": "Grosser Grundabstand wahlweise West- oder Südseite, ohne Mehrlängenzuschlag. Mehrlängenzuschlag 1/4 der Mehrlänge ab 15 m Fassadenlänge (nur kleiner Grundabstand). Der Kantonsdatensatz führt zusätzlich eine W 2.0 mit Gebäudehöhe 7.5/Firsthöhe 7.0 (altes Recht); dazu enthält die BZO nichts, dort gelten die Werte der BZO unter Vorbehalt."
+  },
+  "W 2.5": {
+   "bmz": 2.5,
+   "fh": 10.5,
+   "fh_giebel": 17.5,
+   "fh_flach": 14.0,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "artikel": "Art. 21-22",
+   "seite": 14,
+   "beleg": "W/2.5 Baumassenziffer 2.5 Kleiner Grundabstand 5.0 Grosser Grundabstand 10.0 10.5 17.5 14.0 Gebäudelänge/Gesamtlänge 40.0",
+   "hinweis": "Grosser Grundabstand wahlweise West- oder Südseite, ohne Mehrlängenzuschlag. Mehrlängenzuschlag 1/4 der Mehrlänge ab 15 m Fassadenlänge (nur kleiner Grundabstand)."
+  },
+  "WG 2.0": {
+   "bmz": 2.0,
+   "fh": 7.5,
+   "fh_giebel": 14.5,
+   "fh_flach": 11.0,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "gewerbe": true,
+   "artikel": "Art. 21-22, 26",
+   "seite": [
+    14,
+    15
+   ],
+   "beleg": "WG/2.0 Baumassenziffer 2.0 Kleiner Grundabstand 5.0 Grosser Grundabstand 10.0 7.5 14.5 11.0 Gebäudelänge/Gesamtlänge 30.0",
+   "hinweis": "Gewerbeerleichterung (Art. 26 Abs. 3): BMZ für gewerbliche Gebäudeteile + 1/5, Grundabstand für Teile bis 4.5 m Höhe 3.5 m. Mehrlängenzuschlag 1/4 ab 15 m (nur kleiner Grundabstand)."
+  },
+  "WG 2.5": {
+   "bmz": 2.5,
+   "fh": 10.5,
+   "fh_giebel": 17.5,
+   "fh_flach": 14.0,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "gewerbe": true,
+   "artikel": "Art. 21-22, 26",
+   "seite": [
+    14,
+    15
+   ],
+   "beleg": "WG/2.5 Baumassenziffer 2.5 Kleiner Grundabstand 5.0 Grosser Grundabstand 10.0 10.5 17.5 14.0 Gebäudelänge/Gesamtlänge 40.0",
+   "hinweis": "Gewerbeerleichterung (Art. 26 Abs. 3). WG 2.5 Itasruhstieg/Schützenstrasse: Mindestgewerbeanteil 20 %. Mehrlängenzuschlag 1/4 ab 15 m (nur kleiner Grundabstand)."
+  },
+  "KA": {
+   "fh": 7.5,
+   "fh_giebel": 14.5,
+   "laenge": 40,
+   "ga_k": 3.5,
+   "ga_g": 6,
+   "artikel": "Art. 8",
+   "seite": 8,
+   "beleg": "Kleiner Grundabstand (m) min. 3.5 3.5 Grosser Grundabstand (m) min. 6.0 Fassadenhöhe traufseitig 7.5 giebelseitig 14.5 Gebäudelänge/Gesamtlänge 40.0 30.0",
+   "hinweis": "Grosser Grundabstand für die Gebäudeseite mit der grössten Fensterfläche an Wohn-, Schlaf- und Arbeitsräumen."
+  },
+  "KB": {
+   "fh": 7.5,
+   "fh_giebel": 14.5,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "ga_g": 6,
+   "artikel": "Art. 8",
+   "seite": 8,
+   "beleg": "Kleiner Grundabstand (m) min. 3.5 3.5 Grosser Grundabstand (m) min. 6.0 6.0 Fassadenhöhe traufseitig 7.5 giebelseitig 14.5 Gebäudelänge/Gesamtlänge 40.0 30.0",
+   "hinweis": "Gilt für KB «Langwiesen» und KB «Reformierte Kirche». Grosser Grundabstand für die Gebäudeseite mit der grössten Fensterfläche an Wohn-, Schlaf- und Arbeitsräumen."
+  },
+  "QEZ 25": {
+   "uez": 0.25,
+   "fh": 7.5,
+   "fh_giebel": 14.5,
+   "laenge": 18,
+   "ga_k": 3.5,
+   "ga_g": 10,
+   "artikel": "Art. 16",
+   "seite": 12,
+   "beleg": "Dahlienstrasse Überbauungsziffer (%) max. 30 25 Kleiner Grundabstand (m) min. 3.5 3.5 Grosser Grundabstand (m) min. 10.0 10.0 7.5 14.5 18.0 18.0",
+   "hinweis": "Quartiererhaltungszone Dahlienstrasse: Überbauungsziffer max. 25 %; nur Schrägdächer."
+  },
+  "QEZ 30": {
+   "uez": 0.3,
+   "fh": 7.5,
+   "fh_giebel": 14.5,
+   "laenge": 18,
+   "ga_k": 3.5,
+   "ga_g": 10,
+   "artikel": "Art. 16",
+   "seite": 12,
+   "beleg": "Kirchstrasse Überbauungsziffer (%) max. 30 25 Kleiner Grundabstand (m) min. 3.5 3.5 Grosser Grundabstand (m) min. 10.0 10.0 7.5 14.5 18.0 18.0",
+   "hinweis": "Quartiererhaltungszone Kirchstrasse: Überbauungsziffer max. 30 %; nur Schrägdächer."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Art. 21 Abs. 1: Grosser Grundabstand W/1.6 «8.0¹» mit Fussnote «Geändert durch Gemeinderatsbeschluss vom 2. November 2026» – Wert 8.0 übernommen; Änderung per Gemeinderatsbeschluss ungewöhnlich, Rechtskraft prüfen.",
+  "Zweite W 2.0-Fläche im Kantonsdatensatz (Gebäudehöhe 7.5 / Firsthöhe 7.0) hat in der BZO keine Entsprechung.",
+  "Teilrevision docid 15079 (in Kraft 3.6.2026, 204 Seiten) nicht ausgewertet; Bauordnungsstand 3.10.2026 ist jünger.",
+  "Gestaltungsplanpflichtgebiete (Kohlfirst, Bahnhof, Toggenburg, Art. 28): Werte dort nur mit Gestaltungsplan."
+ ]
+}

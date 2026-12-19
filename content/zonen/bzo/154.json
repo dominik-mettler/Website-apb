@@ -1,0 +1,361 @@
+{
+ "bfs": 154,
+ "name": "Küsnacht (ZH)",
+ "modus": "ergaenzen",
+ "docid": 1468,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=1468",
+ "stand": "Bau- und Zonenordnung Gemeinde Küsnacht, Stand Juli 2019 (in Kraft seit 18.12.2018, Teilrevision 29.3.2019 eingearbeitet); altes Recht (Baumassenziffer, Gebäudehöhe)",
+ "artikel": "Art. 10, 19",
+ "grosser_abstand": "Kein grosser/kleiner Grundabstand: ein einheitlicher Grundgrenzabstand je Zone; in W2/WG2 Nord-Seite 6,0 m, wenn gegenüberliegend 8,0 m (Art. 21)",
+ "areal": "Art. 45: nur in im Zonenplan bezeichneten Gebieten; Mindestarealfläche 4000 m²; Nutzungszuschlag 10 % der Baumassenziffer; Gebäudelängenbeschränkung entfällt; bei Areal über 6000 m² Gebäudehöhe talseits +2,0 m (ausser W2/1.40)",
+ "gewerbe_bonus": "Art. 24: in WG2/2.30 und WG3/2.75 Baumassenziffer +1/5 bei dauernd gewerblicher Nutzung des Mehrraums",
+ "laufend": "Teilrevision BZO (docid 17213, Festsetzung 22.06.2026 laut ÖREB-Dokumenttitel) – noch nicht in Kraft, nicht übernommen",
+ "zonen": {
+  "W2/1.00": {
+   "bmz": 1.0,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 7.5,
+   "firsthoehe": 4.5,
+   "laenge": 25,
+   "ga_k": 7,
+   "mlz": [
+    0.5,
+    25
+   ],
+   "artikel": "Art. 19, 19 Abs. 1a, 21, 21a Abs. 2",
+   "seite": [
+    17,
+    18,
+    20
+   ],
+   "beleg": "W2 1.00 ... Vollgeschosszahl 2 ... Grundgrenzabstand 7,0 ... Gebäudelänge 25,0 ... Firsthöhe 4,5; Abs. 1a: neben zwei Vollgeschossen höchstens ein anrechenbares Untergeschoss oder ein anrechenbares Dachgeschoss; Gebäudehöhe 7,5 m (mit Dachgeschoss); Fassadenlänge mehr als 25,0 m: Grenzabstand um die Hälfte der Mehrlänge",
+   "hinweis": "Gebäudehöhe 7,5 m bei 2 Vollgeschossen + Dachgeschoss; 8,1 m bei 2 Vollgeschossen + anrechenbarem Untergeschoss (dann Gesamthöhe max. 10,5 m). Grenzabstand auf der Nord-Seite 6,0 m möglich, wenn gegenüber 8,0 m (Art. 21). Mehrlängenzuschlag: halbe Mehrlänge über 25 m, ohne Höchstmass."
+  },
+  "W2/1.15": {
+   "bmz": 1.15,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 7.5,
+   "firsthoehe": 4.5,
+   "laenge": 25,
+   "ga_k": 7,
+   "mlz": [
+    0.5,
+    25
+   ],
+   "artikel": "Art. 19, 19 Abs. 1a, 21, 21a Abs. 2",
+   "seite": [
+    17,
+    18,
+    20
+   ],
+   "beleg": "W2 1.15 ... Vollgeschosszahl 2 ... Grundgrenzabstand 7,0 ... Gebäudelänge 25,0 ... Firsthöhe 4,5; Abs. 1a: neben zwei Vollgeschossen höchstens ein anrechenbares Untergeschoss oder ein anrechenbares Dachgeschoss; Gebäudehöhe 7,5 m (mit Dachgeschoss); Fassadenlänge mehr als 25,0 m: Grenzabstand um die Hälfte der Mehrlänge",
+   "hinweis": "Gebäudehöhe 7,5 m bei 2 Vollgeschossen + Dachgeschoss; 8,1 m bei 2 Vollgeschossen + anrechenbarem Untergeschoss (dann Gesamthöhe max. 10,5 m). Grenzabstand auf der Nord-Seite 6,0 m möglich, wenn gegenüber 8,0 m (Art. 21). Mehrlängenzuschlag: halbe Mehrlänge über 25 m, ohne Höchstmass."
+  },
+  "W2/1.20": {
+   "bmz": 1.2,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 7.5,
+   "firsthoehe": 4.5,
+   "laenge": 25,
+   "ga_k": 7,
+   "mlz": [
+    0.5,
+    25
+   ],
+   "artikel": "Art. 19, 19 Abs. 1a, 21, 21a Abs. 2",
+   "seite": [
+    17,
+    18,
+    20
+   ],
+   "beleg": "W2 1.20 ... Vollgeschosszahl 2 ... Grundgrenzabstand 7,0 ... Gebäudelänge 25,0 ... Firsthöhe 4,5; Abs. 1a: neben zwei Vollgeschossen höchstens ein anrechenbares Untergeschoss oder ein anrechenbares Dachgeschoss; Gebäudehöhe 7,5 m (mit Dachgeschoss); Fassadenlänge mehr als 25,0 m: Grenzabstand um die Hälfte der Mehrlänge",
+   "hinweis": "Gebäudehöhe 7,5 m bei 2 Vollgeschossen + Dachgeschoss; 8,1 m bei 2 Vollgeschossen + anrechenbarem Untergeschoss (dann Gesamthöhe max. 10,5 m). Grenzabstand auf der Nord-Seite 6,0 m möglich, wenn gegenüber 8,0 m (Art. 21). Mehrlängenzuschlag: halbe Mehrlänge über 25 m, ohne Höchstmass."
+  },
+  "W2/1.30": {
+   "bmz": 1.3,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 7.5,
+   "firsthoehe": 4.5,
+   "laenge": 25,
+   "ga_k": 7,
+   "mlz": [
+    0.5,
+    25
+   ],
+   "artikel": "Art. 19, 19 Abs. 1a, 21, 21a Abs. 2",
+   "seite": [
+    17,
+    18,
+    20
+   ],
+   "beleg": "W2 1.30 ... Vollgeschosszahl 2 ... Grundgrenzabstand 7,0 ... Gebäudelänge 25,0 ... Firsthöhe 4,5; Abs. 1a: neben zwei Vollgeschossen höchstens ein anrechenbares Untergeschoss oder ein anrechenbares Dachgeschoss; Gebäudehöhe 7,5 m (mit Dachgeschoss); Fassadenlänge mehr als 25,0 m: Grenzabstand um die Hälfte der Mehrlänge",
+   "hinweis": "Gebäudehöhe 7,5 m bei 2 Vollgeschossen + Dachgeschoss; 8,1 m bei 2 Vollgeschossen + anrechenbarem Untergeschoss (dann Gesamthöhe max. 10,5 m). Grenzabstand auf der Nord-Seite 6,0 m möglich, wenn gegenüber 8,0 m (Art. 21). Mehrlängenzuschlag: halbe Mehrlänge über 25 m, ohne Höchstmass."
+  },
+  "W2/1.40": {
+   "bmz": 1.4,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 7.5,
+   "firsthoehe": 5.0,
+   "laenge": 25,
+   "ga_k": 7,
+   "mlz": [
+    0.5,
+    25
+   ],
+   "artikel": "Art. 19, 19 Abs. 1a, 21, 21a Abs. 2",
+   "seite": [
+    17,
+    18,
+    20
+   ],
+   "beleg": "W2 1.40 ... Vollgeschosszahl 2 ... Grundgrenzabstand 7,0 ... Gebäudelänge 25,0 ... Firsthöhe 5,0; Abs. 1a: neben zwei Vollgeschossen höchstens ein anrechenbares Untergeschoss oder ein anrechenbares Dachgeschoss; Gebäudehöhe 7,5 m (mit Dachgeschoss); Fassadenlänge mehr als 25,0 m: Grenzabstand um die Hälfte der Mehrlänge",
+   "hinweis": "Gebäudehöhe 7,5 m bei 2 Vollgeschossen + Dachgeschoss; 8,1 m bei 2 Vollgeschossen + anrechenbarem Untergeschoss (dann Gesamthöhe max. 10,5 m). Grenzabstand auf der Nord-Seite 6,0 m möglich, wenn gegenüber 8,0 m (Art. 21). Mehrlängenzuschlag: halbe Mehrlänge über 25 m, ohne Höchstmass."
+  },
+  "W2/1.50": {
+   "bmz": 1.5,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 7.5,
+   "firsthoehe": 5.0,
+   "laenge": 25,
+   "ga_k": 7,
+   "mlz": [
+    0.5,
+    25
+   ],
+   "artikel": "Art. 19, 19 Abs. 1a, 21, 21a Abs. 2",
+   "seite": [
+    17,
+    18,
+    20
+   ],
+   "beleg": "W2 1.50 ... Vollgeschosszahl 2 ... Grundgrenzabstand 7,0 ... Gebäudelänge 25,0 ... Firsthöhe 5,0; Abs. 1a: neben zwei Vollgeschossen höchstens ein anrechenbares Untergeschoss oder ein anrechenbares Dachgeschoss; Gebäudehöhe 7,5 m (mit Dachgeschoss); Fassadenlänge mehr als 25,0 m: Grenzabstand um die Hälfte der Mehrlänge",
+   "hinweis": "Gebäudehöhe 7,5 m bei 2 Vollgeschossen + Dachgeschoss; 8,1 m bei 2 Vollgeschossen + anrechenbarem Untergeschoss (dann Gesamthöhe max. 10,5 m). Grenzabstand auf der Nord-Seite 6,0 m möglich, wenn gegenüber 8,0 m (Art. 21). Mehrlängenzuschlag: halbe Mehrlänge über 25 m, ohne Höchstmass."
+  },
+  "W2/1.75": {
+   "bmz": 1.75,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 7.5,
+   "firsthoehe": 5.0,
+   "laenge": 25,
+   "ga_k": 7,
+   "mlz": [
+    0.5,
+    25
+   ],
+   "artikel": "Art. 19, 19 Abs. 1a, 21, 21a Abs. 2",
+   "seite": [
+    17,
+    18,
+    20
+   ],
+   "beleg": "W2 1.75 ... Vollgeschosszahl 2 ... Grundgrenzabstand 7,0 ... Gebäudelänge 25,0 ... Firsthöhe 5,0; Abs. 1a: neben zwei Vollgeschossen höchstens ein anrechenbares Untergeschoss oder ein anrechenbares Dachgeschoss; Gebäudehöhe 7,5 m (mit Dachgeschoss); Fassadenlänge mehr als 25,0 m: Grenzabstand um die Hälfte der Mehrlänge",
+   "hinweis": "Gebäudehöhe 7,5 m bei 2 Vollgeschossen + Dachgeschoss; 8,1 m bei 2 Vollgeschossen + anrechenbarem Untergeschoss (dann Gesamthöhe max. 10,5 m). Grenzabstand auf der Nord-Seite 6,0 m möglich, wenn gegenüber 8,0 m (Art. 21). Mehrlängenzuschlag: halbe Mehrlänge über 25 m, ohne Höchstmass."
+  },
+  "WG2/2.30": {
+   "bmz": 2.3,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 10.5,
+   "firsthoehe": 5.0,
+   "laenge": 25,
+   "ga_k": 7,
+   "gewerbe": true,
+   "artikel": "Art. 19, 24",
+   "seite": [
+    17,
+    22
+   ],
+   "beleg": "WG2 2.30 ... 2 ... 1 ... 1 ... Grundgrenzabstand 7,0 ... Gebäudelänge 25,0 ... Gebäudehöhe 10,5 ... Firsthöhe 5,0; Art. 24: Baumassenziffer um einen Fünftel erhöht, sofern der Mehrraum dauernd gewerblich genutzt wird",
+   "hinweis": "BMZ +1/5 bei dauernd gewerblich genutztem Mehrraum (Art. 24). Mehrlängenzuschlag laut Art. 21a für WG2 nicht geregelt."
+  },
+  "W3/2.40": {
+   "vg": 3,
+   "dg": 1,
+   "ug": 1,
+   "gh": 10.5,
+   "firsthoehe": 6,
+   "laenge": 30,
+   "ga_k": 6,
+   "artikel": "Art. 19, 19b, 21a",
+   "seite": [
+    17,
+    18,
+    19,
+    20
+   ],
+   "bmz": 2.4,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "ga_max": 9,
+   "beleg": "W3/2.40 ... Vollgeschosszahl 3 ... Anrechenbare Dachgeschosse 1 ... Anrechenbare Untergeschosse 1 ... Grundgrenzabstand 6,0 ... Gebäudelänge 30,0 ... Gebäudehöhe 10,5 ... Firsthöhe 6,0; Fassadenlänge mehr als 12,0 m: Grenzabstand um einen Drittel der Mehrlänge bis auf das Maximalmass von 9,0 m",
+   "hinweis": "Mit beidseitig geneigtem Schrägdach BMZ +0.10 (Art. 19 Abs. 5, 3-geschossige Zonen); Sonderbauvorschriften Art. 19b (Vollgeschoss statt Dachgeschoss, Höhe max. 13,5 m, nur mit Fachgutachten)."
+  },
+  "W3/2.75": {
+   "vg": 3,
+   "dg": 1,
+   "ug": 1,
+   "gh": 10.5,
+   "firsthoehe": 6,
+   "laenge": 30,
+   "ga_k": 6,
+   "artikel": "Art. 19, 19b, 21a",
+   "seite": [
+    17,
+    18,
+    19,
+    20
+   ],
+   "bmz": 2.75,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "ga_max": 9,
+   "beleg": "W3/2.75 ... Vollgeschosszahl 3 ... Anrechenbare Dachgeschosse 1 ... Anrechenbare Untergeschosse 1 ... Grundgrenzabstand 6,0 ... Gebäudelänge 30,0 ... Gebäudehöhe 10,5 ... Firsthöhe 6,0; Fassadenlänge mehr als 12,0 m: Grenzabstand um einen Drittel der Mehrlänge bis auf das Maximalmass von 9,0 m",
+   "hinweis": "Mit beidseitig geneigtem Schrägdach BMZ +0.10 (Art. 19 Abs. 5, 3-geschossige Zonen); Sonderbauvorschriften Art. 19b (Vollgeschoss statt Dachgeschoss, Höhe max. 13,5 m, nur mit Fachgutachten)."
+  },
+  "WG3/2.75": {
+   "vg": 3,
+   "dg": 1,
+   "ug": 1,
+   "gh": 10.5,
+   "firsthoehe": 6,
+   "laenge": 40,
+   "ga_k": 6,
+   "artikel": "Art. 19, 19b, 24",
+   "seite": [
+    17,
+    18,
+    19,
+    20
+   ],
+   "bmz": 2.75,
+   "gewerbe": true,
+   "beleg": "WG3/2.75 ... Vollgeschosszahl 3 ... Anrechenbare Dachgeschosse 1 ... Anrechenbare Untergeschosse 1 ... Grundgrenzabstand 6,0 ... Gebäudelänge 40,0 ... Gebäudehöhe 10,5 ... Firsthöhe 6,0",
+   "hinweis": "BMZ +1/5 bei dauernd gewerblich genutztem Mehrraum (Art. 24). Mehrlängenzuschlag laut Art. 21a für WG3 nicht geregelt."
+  },
+  "W4/3.80": {
+   "vg": 4,
+   "dg": 1,
+   "ug": 1,
+   "gh": 13.5,
+   "firsthoehe": 6,
+   "laenge": 40,
+   "ga_k": 5,
+   "artikel": "Art. 19, 19b, 21a",
+   "seite": [
+    17,
+    18,
+    19,
+    20
+   ],
+   "bmz": 3.8,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "ga_max": 9,
+   "beleg": "W4/3.80 ... Vollgeschosszahl 4 ... Anrechenbare Dachgeschosse 1 ... Anrechenbare Untergeschosse 1 ... Grundgrenzabstand 5,0 ... Gebäudelänge 40,0 ... Gebäudehöhe 13,5 ... Firsthöhe 6,0; Fassadenlänge mehr als 12,0 m: Grenzabstand um einen Drittel der Mehrlänge bis auf das Maximalmass von 9,0 m",
+   "hinweis": "Ohne Baumassenziffer bzw. 3.80; nicht anrechenbare Dach-/Untergeschosse siehe Tabelle Art. 19."
+  },
+  "W4/oB": {
+   "vg": 4,
+   "dg": 1,
+   "ug": 1,
+   "gh": 13.5,
+   "firsthoehe": 6,
+   "laenge": 40,
+   "ga_k": 5,
+   "artikel": "Art. 19, 19b, 21a",
+   "seite": [
+    17,
+    18,
+    19,
+    20
+   ],
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "ga_max": 9,
+   "beleg": "W4/oB ... Vollgeschosszahl 4 ... Anrechenbare Dachgeschosse 1 ... Anrechenbare Untergeschosse 1 ... Grundgrenzabstand 5,0 ... Gebäudelänge 40,0 ... Gebäudehöhe 13,5 ... Firsthöhe 6,0; Fassadenlänge mehr als 12,0 m: Grenzabstand um einen Drittel der Mehrlänge bis auf das Maximalmass von 9,0 m",
+   "hinweis": "Keine Baumassenziffer (Art. 19 Abs. 2); Ausnützung ergibt sich aus den Abmessungen."
+  },
+  "K2": {
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 7.5,
+   "laenge": 25,
+   "ga_k": 3.5,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "ga_max": 9,
+   "artikel": "Art. 10, 11",
+   "seite": [
+    12,
+    13
+   ],
+   "beleg": "Zone K2 ... Vollgeschosszahl max. 2 ... Dachgeschosszahl anrechenbar max. 1 ... Untergeschosszahl anrechenbar max. 1 ... Gebäudehöhe max. 7,5 m ... Grundgrenzabstand min. 3,5 m ... Gebäudelänge max. 25,0 m; Fassadenlänge mehr als 12,0 m: Grenzabstand um einen Drittel der Mehrlänge bis auf das Maximalmass von 9,0 m",
+   "hinweis": "Kernzone: Gestaltungsanforderungen Art. 5 ff. beachten. Gebäudebreite max. 14,0 m. Sonderfall K2 Itschnach (Art. 10a, Kat.-Nr. 12982): Länge 44,0 m."
+  },
+  "K3": {
+   "vg": 3,
+   "dg": 1,
+   "ug": 1,
+   "gh": 9.0,
+   "laenge": 25,
+   "ga_k": 3.5,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "ga_max": 9,
+   "artikel": "Art. 10, 11",
+   "seite": [
+    12,
+    13
+   ],
+   "beleg": "K3 ... Vollgeschosszahl max. 3 ... Dachgeschosszahl anrechenbar max. 1 ... Untergeschosszahl anrechenbar max. 1 ... Gebäudehöhe max. 9,0 m ... Grundgrenzabstand min. 3,5 m ... Gebäudelänge max. 35,0 m; Fassadenlänge mehr als 12,0 m: Grenzabstand um einen Drittel der Mehrlänge bis auf das Maximalmass von 9,0 m",
+   "hinweis": "Kernzone: Gestaltungsanforderungen Art. 5 ff. beachten. Gebäudebreite max. 14,0 m. Sonderfall K2 Itschnach (Art. 10a, Kat.-Nr. 12982): Länge 44,0 m."
+  },
+  "QEZ": {
+   "vg": 3,
+   "artikel": "Art. 18a, 18b",
+   "seite": 15,
+   "beleg": "Die bestehenden Bauten dürfen um-, aus- oder wiederaufgebaut werden. Zulässig sind ein nicht anrechenbares Untergeschoss (Sockelgeschoss), drei Vollgeschosse und ein nicht anrechenbares Dachgeschoss.",
+   "hinweis": "Quartiererhaltungszone Eigenheimstrasse: nur bestehende Bauten (bewilligt vor 3.2.2012) dürfen um-, aus- oder wiederaufgebaut werden; keine Baumassenziffer in der BZO. Kniestock max. 0,9 m (Art. 18d).",
+   "bmz": null
+  }
+ },
+ "abweichungen_kanton": [
+  "K2: Kanton dg 2, BZO Art. 10: Dachgeschosszahl anrechenbar max. 1.",
+  "QEZ: Kanton BMZ 1.75/2 VG, BZO Art. 18a: 3 Vollgeschosse, keine BMZ (nur Bestandsbauten)."
+ ],
+ "unsicher": [
+  "QEZ: Kantonsdatensatz hat BMZ 1.75 / 2 VG, BZO Art. 18a nennt 3 Vollgeschosse und keine BMZ (nur Bestand umbaubar) – BZO-Wert übernommen, bitte gegenprüfen.",
+  "Gewerbezonen G1–G3 und OeB nicht erfasst (keine Wohnzonen).",
+  "Mehrlängenzuschlag WG2/WG3: Art. 21a nennt diese Zonen nicht; deshalb kein mlz erfasst.",
+  "W2: Gebäudehöhe 7,5 m nur mit Dachgeschoss; mit anrechenbarem Untergeschoss 8,1 m (im hinweis).",
+  "Art. 19b (Sonderbauvorschriften 3-geschossig) und gemeinnütziger Wohnungsbau (+1/10 BMZ, Länge 40 m) nicht in Kennwerten abgebildet."
+ ]
+}

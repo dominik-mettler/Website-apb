@@ -1,0 +1,151 @@
+{
+ "bfs": 60,
+ "name": "Höri",
+ "modus": "ergaenzen",
+ "docid": 8901,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=8901",
+ "stand": "Bau- und Zonenordnung Höri vom 7.12.2022, Stand 31.3.2023 (in Kraft); altes Recht (Gebäudehöhe, Vollgeschosse). Revision 2023 (docid 14991, Schoren/Grund, Säufurt) betrifft Zonenplan, nicht die Grundmasse.",
+ "artikel": "Ziff. 301",
+ "grosser_abstand": "Kernzone: grosser Grenzabstand gilt auf der Hauptwohnseite, in der Regel die am meisten nach Süden gerichtete längere Gebäudeseite (Ziff. 203)",
+ "areal": "",
+ "gewerbe_bonus": "",
+ "laufend": "",
+ "zonen": {
+  "E 1": {
+   "az": 0.3,
+   "vg": 1,
+   "dg": 1,
+   "ug": 1,
+   "laenge": 25,
+   "ga_k": 4,
+   "mlz": [
+    0.3333,
+    16
+   ],
+   "ga_max": 8,
+   "artikel": "Ziff. 301, 703",
+   "seite": [
+    10,
+    15
+   ],
+   "beleg": "Zone E1 E2 W2 W3 Ausnützungsziffer max. % 30 Vollgeschosse max. 1 Gebäudelänge max. m 25.0 Grundabstand min. m 4.0 Mehrlängenzuschlag 1/3 Höchstmass max. m 8.0 / Ziff. 703 Mehrlängenzuschlag für die Mehrlänge an der Fassade über 16.0 m"
+  },
+  "E 2": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "laenge": 30,
+   "ga_k": 5,
+   "mlz": [
+    0.3333,
+    16
+   ],
+   "ga_max": 8,
+   "artikel": "Ziff. 301, 703",
+   "seite": [
+    10,
+    15
+   ],
+   "beleg": "Ausnützungsziffer max. % 30 40 50 70 Gebäudelänge max. m 25.0 30.0 30.0 40.0 Grundabstand min. m 4.0 5.0 5.0 5.0 Höchstmass max. m 8.0 8.0 8.0 8.0 / Ziff. 703 Mehrlängenzuschlag für die Mehrlänge an der Fassade über 16.0 m"
+  },
+  "W 2": {
+   "az": 0.5,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "laenge": 30,
+   "ga_k": 5,
+   "mlz": [
+    0.3333,
+    16
+   ],
+   "ga_max": 8,
+   "artikel": "Ziff. 301, 703",
+   "seite": [
+    10,
+    15
+   ],
+   "beleg": "Ausnützungsziffer max. % 30 40 50 70 Gebäudelänge max. m 25.0 30.0 30.0 40.0 Grundabstand min. m 4.0 5.0 5.0 5.0 Höchstmass max. m 8.0 8.0 8.0 8.0 / Ziff. 703 Mehrlängenzuschlag für die Mehrlänge an der Fassade über 16.0 m"
+  },
+  "W 3": {
+   "az": 0.7,
+   "vg": 3,
+   "dg": 1,
+   "ug": 1,
+   "laenge": 40,
+   "ga_k": 5,
+   "mlz": [
+    0.3333,
+    16
+   ],
+   "ga_max": 8,
+   "artikel": "Ziff. 301, 703",
+   "seite": [
+    10,
+    15
+   ],
+   "beleg": "Ausnützungsziffer max. % 30 40 50 70 Gebäudelänge max. m 25.0 30.0 30.0 40.0 Grundabstand min. m 4.0 5.0 5.0 5.0 Höchstmass max. m 8.0 8.0 8.0 8.0 / Ziff. 703 Mehrlängenzuschlag für die Mehrlänge an der Fassade über 16.0 m"
+  },
+  "WG 2": {
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 8.1,
+   "laenge": 40,
+   "ga_k": 5,
+   "mlz": [
+    0.3333,
+    16
+   ],
+   "ga_max": 10,
+   "gewerbe": true,
+   "artikel": "Ziff. 401, 703",
+   "seite": [
+    11,
+    15
+   ],
+   "beleg": "Gebäudehöhe max. m 8.1 11.4 Gebäudelänge max. m 40.0 50.0 Grundabstand min. m 5.0 5.0 Mehrlängenzuschlag 1/3 1/3 Höchstmass max. m 10.0 12.0 / Ziff. 703 Mehrlängenzuschlag für die Mehrlänge an der Fassade über 16.0 m",
+   "hinweis": "Ausnützungsziffer je nach Nutzung: 50 % reine Wohnnutzung, 60 % bei Wohn- und Gewerbenutzung oder reiner Gewerbenutzung.",
+   "az": 0.5
+  },
+  "WG 3": {
+   "az": 0.7,
+   "vg": 3,
+   "dg": 1,
+   "ug": 1,
+   "gh": 11.4,
+   "laenge": 50,
+   "ga_k": 5,
+   "mlz": [
+    0.3333,
+    16
+   ],
+   "ga_max": 12,
+   "gewerbe": true,
+   "artikel": "Ziff. 401, 703",
+   "seite": [
+    11,
+    15
+   ],
+   "beleg": "Gebäudehöhe max. m 8.1 11.4 Gebäudelänge max. m 40.0 50.0 Grundabstand min. m 5.0 5.0 Mehrlängenzuschlag 1/3 1/3 Höchstmass max. m 10.0 12.0 / Ziff. 703 Mehrlängenzuschlag für die Mehrlänge an der Fassade über 16.0 m"
+  },
+  "K": {
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "ga_g": 6,
+   "artikel": "Ziff. 203",
+   "seite": 7,
+   "beleg": "Grundmasse für Neubauten Vollgeschosse max. 2 Untergeschosse max. 1 Dachgeschosse max. 2 Gebäudelänge max. m 30.0 grosser Grenzabstand min. m 6.0 kleiner Grenzabstand min. m 3.5",
+   "hinweis": "Werte gelten für Neubauten; Umbauten und Ersatzbauten gemäss Kernzonenplan unter Beibehaltung der bisherigen Erscheinung (Ziff. 202). Kein Mehrlängenzuschlag in der Kernzone (Ziff. 703)."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "WG 2: Ausnützungsziffer nutzungsabhängig (50/60 %), daher nicht als Einzelwert erfasst.",
+  "Kernzone: Höhenmass nicht in der BZO geregelt (nur Geschosse)."
+ ]
+}

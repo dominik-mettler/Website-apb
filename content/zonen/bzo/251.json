@@ -1,0 +1,116 @@
+{
+ "bfs": 251,
+ "name": "Weiningen (ZH)",
+ "modus": "ergaenzen",
+ "docid": 5050,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=5050",
+ "stand": "Bau- und Zonenordnung Gemeinde Weiningen, Stand 9.5.2023 (in Kraft; Teilrevision genehmigt 9.5.2023, docid 13071); neues Recht (Fassadenhöhe, IVHB)",
+ "artikel": "Art. 7, 18, 22, 43–46",
+ "grosser_abstand": "Art. 43: grosser Grundabstand in Zentrums- und Wohnzonen an der am stärksten nach Süden gerichteten Seite, kleiner an den übrigen Seiten",
+ "areal": "Art. 38–39: nur W2 40 und W3 60; Arealfläche mind. 4000 m² Bauzonenfläche; AZ +1/10; Gebäudelängenbeschränkung gilt nicht; im Ortsteil Fahrweid +1 Vollgeschoss (Abstände dann +1 m)",
+ "gewerbe_bonus": "",
+ "laufend": "Keine laufenden Verfahren im ÖREB-Auftrag gelistet.",
+ "zonen": {
+  "W2 30": {
+   "az": 0.3,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "attika": 1,
+   "fh": 7,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 22, 43–46",
+   "seite": [
+    14,
+    23
+   ],
+   "beleg": "W2 30 ... Ausnützungsziffer max. 30 % ... Vollgeschosse max. 2 ... Dachgeschosse max. 1 ... Gebäudelänge max. 30 m ... Grundmass traufseitig max. 7 m ... klein min. 4 m ... gross min. 8 m; Art. 46: Fassaden länger als 20 m ... ¼ der Mehrlänge, jedoch höchstens um 4 m",
+   "hinweis": "Zuschlag giebelseitig bei Schrägdächern max. 4 m; Attikageschoss +3.3 m; Flachdach +1 m. Grosser Grundabstand an der am stärksten nach Süden gerichteten Seite; je weggelassenes Vollgeschoss −1 m (Art. 43–44). Mehrlängenzuschlag 1/4 der Mehrlänge ab 20 m Fassadenlänge, max. 4 m."
+  },
+  "W2 40": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "attika": 1,
+   "fh": 7.5,
+   "laenge": 40,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 22, 43–46",
+   "seite": [
+    14,
+    23
+   ],
+   "beleg": "W2 40 ... Ausnützungsziffer 40 % ... Vollgeschosse 2 ... Dachgeschosse 2 ... Gebäudelänge 40 m ... Grundmass traufseitig 7.5 m ... klein 4 m ... gross 8 m; Art. 46: Fassaden länger als 20 m ... ¼ der Mehrlänge, jedoch höchstens um 4 m",
+   "hinweis": "Zuschlag giebelseitig bei Schrägdächern max. 6 m; Attikageschoss +3.3 m; Flachdach +1 m. Arealüberbauung ab 4000 m² (Art. 38–39). Grosser Grundabstand an der am stärksten nach Süden gerichteten Seite; je weggelassenes Vollgeschoss −1 m (Art. 43–44). Mehrlängenzuschlag 1/4 der Mehrlänge ab 20 m Fassadenlänge, max. 4 m."
+  },
+  "W3 60": {
+   "az": 0.6,
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "attika": 1,
+   "fh": 10.5,
+   "laenge": 50,
+   "ga_k": 5.5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 22, 43–46",
+   "seite": [
+    14,
+    23
+   ],
+   "beleg": "W3 60 ... Ausnützungsziffer 60 % ... Vollgeschosse 3 ... Dachgeschosse 2 ... Gebäudelänge 50 m ... Grundmass traufseitig 10.5 m ... klein 5.5 m ... gross 10 m; Art. 46: Fassaden länger als 20 m ... ¼ der Mehrlänge, jedoch höchstens um 4 m",
+   "hinweis": "Zuschlag giebelseitig bei Schrägdächern max. 7 m; Attikageschoss +3.3 m; Flachdach +1 m. Arealüberbauung ab 4000 m² (Art. 38–39). Grosser Grundabstand an der am stärksten nach Süden gerichteten Seite; je weggelassenes Vollgeschoss −1 m (Art. 43–44). Mehrlängenzuschlag 1/4 der Mehrlänge ab 20 m Fassadenlänge, max. 4 m."
+  },
+  "K": {
+   "vg": 2,
+   "dg": 2,
+   "fh": 8.1,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "artikel": "Art. 7",
+   "seite": 7,
+   "beleg": "Vollgeschosse max. 2 Dachgeschosse max. 2 Gebäudelänge max. 30 m Gebäudebreite max. 16 m Grundabstand allseitig min. 3.5 m Fassadenhöhe: Grundmass traufseitig max. 8.1 m Zuschlag giebelseitig max. 7m",
+   "hinweis": "Nur wo der Kernzonenplan nichts anderes festlegt. Gebäudebreite max. 16 m; Grundabstand allseitig 3.5 m; Zuschlag giebelseitig 7 m (Schrägdach). Querhäuser mit Balkonvorbauten (max. 4 m breit): 3 Vollgeschosse, traufseitig 10.5 m, giebelseitiger Zuschlag 2 m."
+  },
+  "Z 80": {
+   "az": 0.8,
+   "vg": 4,
+   "dg": 1,
+   "ug": 1,
+   "attika": 1,
+   "fh": 12,
+   "laenge": 50,
+   "ga_k": 4,
+   "ga_g": 8,
+   "artikel": "Art. 18, 43",
+   "seite": 12,
+   "beleg": "Z 80 Vollgeschosse max. 4 Dach- oder Attikageschosse max. 1 anrechenbare Untergeschosse max. 1 Grundmass traufseitig max. 12 m Ausnützungsziffer max. 80 % grosser Grundabstand min. 8 m kleiner Grundabstand min. 4 m Gebäudelänge max. 50 m",
+   "hinweis": "Zuschlag giebelseitig bei Schrägdächern 5 m; Attikageschoss +3.3 m; Flachdach +1 m. Kein Mehrlängenzuschlag in der Zentrumszone (Art. 46 gilt nur für Wohnzonen). Grosser Grundabstand an der am stärksten nach Süden gerichteten Seite."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Genehmigung 9.5.2023 nicht genehmigt: Art. 2 Abs. 2 (2. Satz), Art. 21 Abs. 2, Art. 24 Abs. 3, Art. 27 Abs. 2 BZO (Rückversetzung Attikageschosse) – berührt die Grundmasse nicht, Attika-Rückversetzung daher nicht erfasst.",
+  "Kernzone: Fassadenhöhe giebelseitig als Zuschlag 7 m angegeben (nicht als Gesamtwert erfasst).",
+  "Seitenzählung: Seitenzahl nach zonen_pdf.py (gedruckte Seite = Tool-Seite − 1)."
+ ]
+}

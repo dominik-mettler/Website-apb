@@ -1,0 +1,78 @@
+{
+ "bfs": 182,
+ "name": "Wildberg",
+ "modus": "ergaenzen",
+ "docid": 12824,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=12824",
+ "stand": "Bauordnung Gemeinde Wildberg, Stand 9.8.2005 (in Kraft); altes Recht (Gebäudehöhe, Ausnützung)",
+ "artikel": "Art. 12",
+ "grosser_abstand": "gilt für die Hauptwohnseite (Art. 12 Abs. 3)",
+ "areal": "",
+ "gewerbe_bonus": "",
+ "laufend": "Teilrevision Nutzungsplanung, Festsetzung 24.6.2026 – nicht übernommen",
+ "zonen": {
+  "W2/30": {
+   "az": 0.3,
+   "vg": 2,
+   "dg": 1,
+   "gh": 7.5,
+   "firsthoehe": 5,
+   "laenge": 25,
+   "ga_k": 4,
+   "ga_g": 8,
+   "ga_max": 8,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "artikel": "Art. 12",
+   "seite": [
+    6
+   ],
+   "beleg": "Art. 12 Grundmasse W2/30: Vollgeschosse 2; Dachgeschosse 1; Ausnützung 30 %; Gebäudelänge 25.00 m; Gebäudehöhe 7.50 m; Firsthöhe 5.00 m; kleiner Grundabstand 4.00 m; grosser Grundabstand 8.00 m; Fassadenlänge mehr als 18 m 1/4 der Mehrlänge",
+   "hinweis": "Gebäudehöhe (altes Recht). Grosser Grundabstand gilt für die Hauptwohnseite. Mehrlängenzuschlag 1/4 der Mehrlänge ab 18 m Fassadenlänge, Grenzabstand höchstens das Mass des grossen Grundabstands (Art. 12 Abs. 4). Bei Einfamilienhäusern zusätzlich ein anrechenbares UG (Art. 12 Abs. 2)."
+  },
+  "W2/35": {
+   "az": 0.35,
+   "vg": 2,
+   "dg": 1,
+   "gh": 7.5,
+   "firsthoehe": 7,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 9,
+   "ga_max": 9,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "artikel": "Art. 12",
+   "seite": [
+    6
+   ],
+   "beleg": "Art. 12 Grundmasse W2/35: Vollgeschosse 2; Dachgeschosse 1; Ausnützung 35 %; Gebäudelänge 30.00 m; Gebäudehöhe 7.50 m; Firsthöhe 7.00 m; kleiner Grundabstand 5.00 m; grosser Grundabstand 9.00 m; Fassadenlänge mehr als 18 m 1/4 der Mehrlänge",
+   "hinweis": "Gebäudehöhe (altes Recht). Grosser Grundabstand gilt für die Hauptwohnseite. Mehrlängenzuschlag 1/4 der Mehrlänge ab 18 m Fassadenlänge, Grenzabstand höchstens das Mass des grossen Grundabstands (Art. 12 Abs. 4). Bei Einfamilienhäusern zusätzlich ein anrechenbares UG (Art. 12 Abs. 2)."
+  },
+  "K": {
+   "vg": 2,
+   "dg": 2,
+   "laenge": 40,
+   "ga_k": 3.5,
+   "ga_g": 5.5,
+   "mlz": [
+    0.25,
+    18
+   ],
+   "mlz_max": 4,
+   "artikel": "Art. 4",
+   "seite": 3,
+   "beleg": "Art. 4 Neubauten Grundmasse: Vollgeschosse max. 2; Dachgeschosse max. 2; Gebäudelänge max. 40 m; Gebäudetiefe 14 m; kleiner Grundabstand 3.5 m; grosser Grundabstand 5.5 m; Fassaden von mehr als 18 m Länge 1/4 der Mehrlänge, höchstens um 4 m",
+   "hinweis": "Kernzone: keine Gebäudehöhe, Ausnützung oder Firsthöhe festgelegt; Gebäudetiefe max. 14 m. Gebäude sind den herkömmlichen Bauten in Ausmass und Proportionen anzupassen (Art. 4 Abs. 7)."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Kernzone: Gebäudehöhe nicht geregelt in BZO; Kernzonenpläne/Dachvorgaben (Art. 7) nicht vertieft",
+  "Zone für öffentliche Bauten und Reservezone nicht erfasst"
+ ]
+}

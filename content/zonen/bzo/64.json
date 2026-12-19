@@ -1,0 +1,152 @@
+{
+ "bfs": 64,
+ "name": "Nürensdorf (ZH)",
+ "modus": "ergaenzen",
+ "docid": 7863,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=7863",
+ "stand": "Bau- und Zonenordnung Nürensdorf vom 16.11.2022 (docid 7863), Genehmigung Baudirektion 7.6.2023 (Verfügung docid 15082), in Kraft; neues Recht (Fassadenhöhe/IVHB)",
+ "artikel": "Art. 22/23",
+ "grosser_abstand": "gilt für die am stärksten gegen Süden bzw. Südwesten gerichtete Gebäudelänge, nur in eine Richtung (Art. 43)",
+ "areal": "Art. 24: Gebiet Tobelwies erhöhte Abmessungen bei Areal ab 5000 m²; Gestaltungsplanpflicht Seewadel",
+ "gewerbe_bonus": "",
+ "laufend": "",
+ "zonen": {
+  "W1": {
+   "uez": 0.25,
+   "vg": 1,
+   "dg": 1,
+   "ug": 1,
+   "attika": 1,
+   "fh": 5.8,
+   "fh_flach": 6.0,
+   "gesamthoehe": 10.3,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 8,
+   "mlz": [
+    0.3333,
+    15
+   ],
+   "ga_max": 8,
+   "artikel": "Art. 22/25",
+   "seite": [
+    8,
+    10
+   ],
+   "beleg": "W1 ... Überbauungsziffer max. 25 % ... Gebäudelänge max. 25,0 m ... Fassadenhöhe max. 5,8 m ... Fassadenhöhe bei Flachdach max. 6,0 m ... Gesamthöhe max. 10,3 m ... grosser Grundabstand min. 8,0 m ... kleiner Grundabstand min. 5,0 m; Art. 25: Fassade länger als 15 m ... Drittel der Mehrlänge ... W1 8,0 m",
+   "hinweis": "Bei Verzicht auf das anrechenbare Untergeschoss: 2 Dachgeschosse, Fassadenhöhe 4,3 m (Flachdach 4,5 m). Für Gebäudeteile mit Fassadenhöhe bis 4,0 m kleiner Grundabstand 4 m. Mehrlängenzuschlag nur zum kleinen Grundabstand, höchstens bis 8 m. Terrassierte Gebäude: Art. 38."
+  },
+  "W2": {
+   "uez": 0.3,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "attika": 1,
+   "fh": 7.3,
+   "fh_flach": 7.5,
+   "gesamthoehe": 11.8,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.3333,
+    15
+   ],
+   "ga_max": 10,
+   "artikel": "Art. 23/25",
+   "seite": [
+    9,
+    10
+   ],
+   "beleg": "W2 W3 W4 ... Überbauungsziffer max. 30 % ... Gebäudelänge max. 40,0 m ... Fassadenhöhe max. 7,3 m ... Gesamthöhe max. 11,8 m ... grosser Grundabstand min. ... kleiner Grundabstand min. ...; Art. 25: Fassade länger als 15 m ... Drittel der Mehrlänge",
+   "hinweis": "Anrechenbares Untergeschoss nur in Hanglagen (Gefälle mind. 1,50 m). Mehrlängenzuschlag nur zum kleinen Grundabstand, höchstens bis 10 m."
+  },
+  "W3": {
+   "uez": 0.3,
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "attika": 1,
+   "fh": 10.3,
+   "fh_flach": 10.5,
+   "gesamthoehe": 14.8,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 12,
+   "mlz": [
+    0.3333,
+    15
+   ],
+   "ga_max": 11,
+   "artikel": "Art. 23/25",
+   "seite": [
+    9,
+    10
+   ],
+   "beleg": "W2 W3 W4 ... Überbauungsziffer max. 30 % ... Gebäudelänge max. 40,0 m ... Fassadenhöhe max. 10,3 m ... Gesamthöhe max. 14,8 m ... grosser Grundabstand min. ... kleiner Grundabstand min. ...; Art. 25: Fassade länger als 15 m ... Drittel der Mehrlänge",
+   "hinweis": "Anrechenbares Untergeschoss nur in Hanglagen (Gefälle mind. 1,50 m). Mehrlängenzuschlag nur zum kleinen Grundabstand, höchstens bis 11 m. Abweichend im Gebiet Seewadel (Gestaltungsplanpflicht, Art. 24 Abs. 2): 3 Vollgeschosse, 1 Dachgeschoss, Fassadenhöhe 9,8 m, Gesamthöhe 12,8 m, Grenzabstand 5 m; Gebiet Tobelwies (Areal ab 5000 m²): Fassadenhöhe 10,3 m, Gesamthöhe 13,3 m."
+  },
+  "W4": {
+   "uez": 0.3,
+   "vg": 4,
+   "dg": 1,
+   "ug": 1,
+   "attika": 1,
+   "fh": 13.3,
+   "fh_flach": 13.5,
+   "gesamthoehe": 17.8,
+   "laenge": 40,
+   "ga_k": 6,
+   "ga_g": 12,
+   "mlz": [
+    0.3333,
+    15
+   ],
+   "ga_max": 12,
+   "artikel": "Art. 23/25",
+   "seite": [
+    9,
+    10
+   ],
+   "beleg": "W2 W3 W4 ... Überbauungsziffer max. 30 % ... Gebäudelänge max. 40,0 m ... Fassadenhöhe max. 13,3 m ... Gesamthöhe max. 17,8 m ... grosser Grundabstand min. ... kleiner Grundabstand min. ...; Art. 25: Fassade länger als 15 m ... Drittel der Mehrlänge",
+   "hinweis": "Anrechenbares Untergeschoss nur in Hanglagen (Gefälle mind. 1,50 m). Mehrlängenzuschlag nur zum kleinen Grundabstand, höchstens bis 12 m."
+  },
+  "WG2": {
+   "uez": 0.3,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "attika": 1,
+   "fh": 7.3,
+   "fh_flach": 7.5,
+   "gesamthoehe": 14.3,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 10,
+   "gewerbe": true,
+   "artikel": "Art. 28",
+   "seite": 11,
+   "beleg": "Wohn- und Gewerbezone (WG2) ... Überbauungsziffer max. 30 % ... Gebäudelänge max. 40,0 m ... Fassadenhöhe max. 7,3 m ... Gesamthöhe max. 14,3 m ... grosser Grundabstand min. 10.0 m",
+   "hinweis": "Mässig störende Gewerbebetriebe zulässig. Der Mehrlängenzuschlag (Art. 25) nennt WG2 nicht; Anwendung unklar."
+  },
+  "K": {
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "fh": 7.3,
+   "gesamthoehe": 14.3,
+   "artikel": "Art. 5–9",
+   "seite": 5,
+   "beleg": "Baubereich B ... Vollgeschosse max. 2 ... Anrechenbare Dachgeschosse max. 2 ... Anrechenbare Untergeschosse max. 1 ... Fassadenhöhe max. 7,30 m ... Gesamthöhe max. 14,30 m",
+   "hinweis": "Bauen nur in den Baubereichen des Kernzonenplans. Baubereich A: bestehendes Gebäudeprofil bleibt (keine Neumasse). Baubereich B: Werte wie angegeben. Baubereich C: zusätzlich Gebäudelänge max. 25 m, Gebäudebreite max. 14 m, Grenzabstand 5 m, Überbauungsziffer 30 %; in den Gebieten mit Gestaltungsplanpflicht Zentrum Nüeri 3 Vollgeschosse, 1 Dachgeschoss, Fassadenhöhe 10,3 m, Gesamthöhe 13,3 m."
+  }
+ },
+ "abweichungen_kanton": [
+  "Kanton W3 hat zweite Fläche mit 1 Dachgeschoss/Gesamthöhe 12.8 m = Gebiet Seewadel (Art. 24 Abs. 2), nicht W3 allgemein.",
+  "Kanton Kernzone K ohne Werte: Baubereich B/C gemeinsame Werte ergänzt."
+ ],
+ "unsicher": [
+  "Mehrlängenzuschlag in WG2: Art. 25 nennt nur W1–W4.",
+  "Spezialgebiete (Tobelwies, Seewadel, Baubereich A–C) nur im Hinweis, Regelwerte erfasst."
+ ]
+}

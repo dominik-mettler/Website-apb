@@ -1,0 +1,124 @@
+{
+ "bfs": 99,
+ "name": "Schöfflisdorf",
+ "modus": "ergaenzen",
+ "docid": 11650,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=11650",
+ "stand": "Bau- und Zonenordnung Gemeinde Schöfflisdorf 1995, Stand 27.9.1995 (in Kraft); altes Recht (Gebäudehöhe, Vollgeschosse)",
+ "artikel": "Ziff. 3.2 / 4.1 / 4.5.1 / 9.1.2",
+ "grosser_abstand": "vor der Hauptwohnseite, in der Regel längere, am meisten gegen Süden gerichtete Gebäudeseite (Ziff. 9.1.1)",
+ "areal": "",
+ "gewerbe_bonus": "WG2: BMZ 2.3 statt 1.9 für Hauptgebäude(teile) mit dauernd gewerblicher Nutzung, nicht kumulierbar (Ziff. 4.5.1)",
+ "laufend": "Revision BZO (öffentliche Auflage 5.6.2025–4.8.2026, docid 17814) und Kantonale Nutzungszonen/Statische Waldgrenzen (docid 17794, Festsetzung) – nicht übernommen.",
+ "zonen": {
+  "W1 A": {
+   "bmz": 1.2,
+   "ug": 1,
+   "vg": 1,
+   "dg": 1,
+   "gh": 4.8,
+   "laenge": 20,
+   "ga_k": 5,
+   "ga_g": 12,
+   "mlz": [
+    0.25,
+    16.0
+   ],
+   "mlz_max": 6.0,
+   "artikel": "Ziff. 4.1 / 9.1.2",
+   "seite": [
+    10,
+    13
+   ],
+   "beleg": "Anrechenbares Untergeschoss 1 1 0; Vollgeschosse max. 1 1 2; Anrechenbare Dachgeschosse max. 1 1 2; Gebäudehöhe max.m 4.80 4.80 8.10; Gebäude- bzw. Gesamtlänge max.m 20 25 25; Baumassenziffer für Hauptgebäude max. m3fm2 1.20 1.30 1.60; Grosser Grundabstand min.m 12 10 10; Kleiner Grundabstand min.m 5 5 5",
+   "hinweis": "Gebäudehöhe nach altem Recht. Grosser Grundabstand vor der Hauptwohnseite (meist Südseite). Mehrlängenzuschlag: 1/4 der Gebäudemehrlänge über 16 m, max. 6 m (Ziff. 9.1.2). Freiflächenziffer min. 30 %."
+  },
+  "W1 B": {
+   "bmz": 1.3,
+   "ug": 1,
+   "vg": 1,
+   "dg": 1,
+   "gh": 4.8,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    16.0
+   ],
+   "mlz_max": 6.0,
+   "artikel": "Ziff. 4.1 / 9.1.2",
+   "seite": [
+    10,
+    13
+   ],
+   "beleg": "Anrechenbares Untergeschoss 1 1 0; Vollgeschosse max. 1 1 2; Anrechenbare Dachgeschosse max. 1 1 2; Gebäudehöhe max.m 4.80 4.80 8.10; Gebäude- bzw. Gesamtlänge max.m 20 25 25; Baumassenziffer für Hauptgebäude max. m3fm2 1.20 1.30 1.60; Grosser Grundabstand min.m 12 10 10; Kleiner Grundabstand min.m 5 5 5",
+   "hinweis": "Gebäudehöhe nach altem Recht. Grosser Grundabstand vor der Hauptwohnseite (meist Südseite). Mehrlängenzuschlag: 1/4 der Gebäudemehrlänge über 16 m, max. 6 m (Ziff. 9.1.2). Freiflächenziffer min. 30 %."
+  },
+  "W2": {
+   "bmz": 1.6,
+   "ug": 0,
+   "vg": 2,
+   "dg": 2,
+   "gh": 8.1,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    16.0
+   ],
+   "mlz_max": 6.0,
+   "artikel": "Ziff. 4.1 / 9.1.2",
+   "seite": [
+    10,
+    13
+   ],
+   "beleg": "Anrechenbares Untergeschoss 1 1 0; Vollgeschosse max. 1 1 2; Anrechenbare Dachgeschosse max. 1 1 2; Gebäudehöhe max.m 4.80 4.80 8.10; Gebäude- bzw. Gesamtlänge max.m 20 25 25; Baumassenziffer für Hauptgebäude max. m3fm2 1.20 1.30 1.60; Grosser Grundabstand min.m 12 10 10; Kleiner Grundabstand min.m 5 5 5",
+   "hinweis": "Gebäudehöhe nach altem Recht. Grosser Grundabstand vor der Hauptwohnseite (meist Südseite). Mehrlängenzuschlag: 1/4 der Gebäudemehrlänge über 16 m, max. 6 m (Ziff. 9.1.2). Freiflächenziffer min. 25 %."
+  },
+  "K": {
+   "bmz": 2.3,
+   "vg": 2,
+   "dg": 2,
+   "gh": 7.5,
+   "laenge": 30.0,
+   "ga_k": 4.0,
+   "ga_g": 8.0,
+   "artikel": "Ziff. 3.2 / 9.1.2",
+   "seite": [
+    7,
+    13
+   ],
+   "beleg": "Vollgeschosse max. 2; Anrechenbare Dachgeschosse max. 2; Gebäudehöhe max. m 7.50; Gebäude- bzw. Gesamtlänge max. m 30.00; Grosser Grundabstand min.m 8.00; Kleiner Grundabstand min.m 4.00; Baumassenziffer für Hauptgebäude max. m3fm2 2.30",
+   "hinweis": "Gebäudehöhe nach altem Recht. Kein Mehrlängenzuschlag in der Kernzone (Ziff. 9.1.2 Abs. 2). BMZ für Besondere Gebäude 0.5. Im Kernzonenplan bezeichnete Gebäude: nur Umbau/Ersatz mit bisheriger Erscheinung (Ziff. 3.1)."
+  },
+  "WG2": {
+   "bmz": 1.9,
+   "vg": 2,
+   "dg": 2,
+   "gh": 8.1,
+   "laenge": 30.0,
+   "ga_k": 5.0,
+   "ga_g": 10.0,
+   "mlz": [
+    0.25,
+    16.0
+   ],
+   "mlz_max": 6.0,
+   "gewerbe": true,
+   "artikel": "Ziff. 4.5.1 / 9.1.2",
+   "seite": [
+    11,
+    13
+   ],
+   "beleg": "Vollgeschosse max. 2; Anrechenbare Dachgeschosse max. 2; Gebäudehöhe max.m 8.10; Gebäudelänge max.m 30.00; Baumassenziffer für Hauptgebäude mit Wohnnutzung max. m3fm2 1.90; Baumassenziffer für Hauptgebäude oder -gebäudeteile mit dauernd gewerblicher Nutzung max. m3fm2 2.30; Grosser Grenzabstand min. m 10.00; Kleiner Grenzabstand min.m 5.00",
+   "hinweis": "Gebäudehöhe nach altem Recht. BMZ 1.9 für Wohnnutzung, 2.3 für Hauptgebäude(teile) mit dauernd gewerblicher Nutzung; nicht kumulierbar (Ziff. 4.5.1). Mehrlängenzuschlag 1/4 der Mehrlänge über 16 m, max. 6 m. Freiflächenziffer min. 20 %.",
+   "beleg_bild": "Seitenbild S. 11 (gedr. S. 19) geprüft: BMZ Wohnnutzung 1.90 (Fussnote 2, Textlayer liest «1.902»), gewerblich 2.30"
+  }
+ },
+ "abweichungen_kanton": [
+  "WG2: Kanton führt BMZ 2.3 (Gewerbe-Wert); BZO nennt 1.9 für Wohnnutzung und 2.3 für dauernd gewerbliche Nutzung – Wohnwert erfasst, 2.3 im Hinweis."
+ ],
+ "unsicher": []
+}

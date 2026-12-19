@@ -1,0 +1,375 @@
+{
+ "bfs": 295,
+ "name": "Horgen",
+ "modus": "ergaenzen",
+ "docid": 1101,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=1101",
+ "stand": "Horgen: Bauordnung Gemeinde Horgen, nachgeführt bis 5.6.2023 (in Kraft), altes Recht (Gebäudehöhe, BMZ). Hirzel (seit 2019 Ortsteil): Bau- und Zonenordnung Hirzel vom 18.3.1994 mit Teilrevisionen bis 2011 (docid 6833, «Stand April 2015»); Codes K2A/K2B/K3A/W1/W2A/W2B/W2C/W3/WG2.",
+ "artikel": "Ziff. 5.1",
+ "grosser_abstand": "Horgen: vor der Hauptwohnseite (Ziff. 5.2.1); Hirzel: vor der Hauptwohnseite (Art. 30)",
+ "areal": "",
+ "gewerbe_bonus": "",
+ "laufend": "Teilrevision Zufahrt Vorderi Höchi (Festsetzung 11.9.2025, docid 16989) – nicht übernommen.",
+ "zonen": {
+  "W 1.2": {
+   "bmz": 1.2,
+   "gh": 7.5,
+   "firsthoehe": 7,
+   "laenge": 25,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 5,
+   "artikel": "Ziff. 5.1",
+   "seite": 13,
+   "beleg": "Zone W1.2 W1.6 W1.9 W2.5 W2.7 W3.3 WG1.6 WG2.5 WG4.8; Baumassenziffer für Hauptgebäude max. 1.2 1.6 1.9 2.5 2.7 3.3 1.6 2.5 4.8; Kleiner Grundabstand min. 4,0 m 4,0 m 4,0 m 4,0 m 5,0 m 5,0 m 4,0 m 4,0 m 4,0 m; Grosser Grundabstand min. 8,0 m 8,0 m 10,0 m 10,0 m 12,0 m 15,0 m 8,0 m 10,0 m 10,0 m; Gebäudelänge/Gesamtlänge max. 25,0 m 25,0 m 30,0 m 30,0 m 40,0 m 50,0 m 30,0 m 40,0 m -; Gebäudehöhe max. 7,5 m 7,5 m 10,5 m 10,5 m 13,5 m 16,5 m 7,5 m 10,5 m -; Firsthöhe max. 7,0 m; Gesamthöhe 24,5 m",
+   "hinweis": "Grosser Grundabstand vor der Hauptwohnseite (Ziff. 5.2.1); Mehrlängenzuschlag 1/4 der Mehrlänge ab 15 m Fassadenlänge, max. 5 m, Fassadenlängen benachbarter Gebäude werden zusammengerechnet (Ziff. 5.2.2). Aufteilung der Nutzung auf Dach-, Unter- und Vollgeschosse frei innerhalb Gebäude- und Firsthöhe (Ziff. 5.1.1), daher keine Geschosszahlen. Gebäudelänge 30 m, wenn Gesamthöhe 7.5 m nicht überschritten wird (Ziff. 5.1.2)."
+  },
+  "W 1.6": {
+   "bmz": 1.6,
+   "gh": 7.5,
+   "firsthoehe": 7,
+   "laenge": 25,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 5,
+   "artikel": "Ziff. 5.1",
+   "seite": 13,
+   "beleg": "Zone W1.2 W1.6 W1.9 W2.5 W2.7 W3.3 WG1.6 WG2.5 WG4.8; Baumassenziffer für Hauptgebäude max. 1.2 1.6 1.9 2.5 2.7 3.3 1.6 2.5 4.8; Kleiner Grundabstand min. 4,0 m 4,0 m 4,0 m 4,0 m 5,0 m 5,0 m 4,0 m 4,0 m 4,0 m; Grosser Grundabstand min. 8,0 m 8,0 m 10,0 m 10,0 m 12,0 m 15,0 m 8,0 m 10,0 m 10,0 m; Gebäudelänge/Gesamtlänge max. 25,0 m 25,0 m 30,0 m 30,0 m 40,0 m 50,0 m 30,0 m 40,0 m -; Gebäudehöhe max. 7,5 m 7,5 m 10,5 m 10,5 m 13,5 m 16,5 m 7,5 m 10,5 m -; Firsthöhe max. 7,0 m; Gesamthöhe 24,5 m",
+   "hinweis": "Grosser Grundabstand vor der Hauptwohnseite (Ziff. 5.2.1); Mehrlängenzuschlag 1/4 der Mehrlänge ab 15 m Fassadenlänge, max. 5 m, Fassadenlängen benachbarter Gebäude werden zusammengerechnet (Ziff. 5.2.2). Aufteilung der Nutzung auf Dach-, Unter- und Vollgeschosse frei innerhalb Gebäude- und Firsthöhe (Ziff. 5.1.1), daher keine Geschosszahlen. Gebäudelänge 30 m, wenn Gesamthöhe 7.5 m nicht überschritten wird (Ziff. 5.1.2)."
+  },
+  "W 1.9": {
+   "bmz": 1.9,
+   "gh": 10.5,
+   "firsthoehe": 7,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 5,
+   "artikel": "Ziff. 5.1",
+   "seite": 13,
+   "beleg": "Zone W1.2 W1.6 W1.9 W2.5 W2.7 W3.3 WG1.6 WG2.5 WG4.8; Baumassenziffer für Hauptgebäude max. 1.2 1.6 1.9 2.5 2.7 3.3 1.6 2.5 4.8; Kleiner Grundabstand min. 4,0 m 4,0 m 4,0 m 4,0 m 5,0 m 5,0 m 4,0 m 4,0 m 4,0 m; Grosser Grundabstand min. 8,0 m 8,0 m 10,0 m 10,0 m 12,0 m 15,0 m 8,0 m 10,0 m 10,0 m; Gebäudelänge/Gesamtlänge max. 25,0 m 25,0 m 30,0 m 30,0 m 40,0 m 50,0 m 30,0 m 40,0 m -; Gebäudehöhe max. 7,5 m 7,5 m 10,5 m 10,5 m 13,5 m 16,5 m 7,5 m 10,5 m -; Firsthöhe max. 7,0 m; Gesamthöhe 24,5 m",
+   "hinweis": "Grosser Grundabstand vor der Hauptwohnseite (Ziff. 5.2.1); Mehrlängenzuschlag 1/4 der Mehrlänge ab 15 m Fassadenlänge, max. 5 m, Fassadenlängen benachbarter Gebäude werden zusammengerechnet (Ziff. 5.2.2). Aufteilung der Nutzung auf Dach-, Unter- und Vollgeschosse frei innerhalb Gebäude- und Firsthöhe (Ziff. 5.1.1), daher keine Geschosszahlen."
+  },
+  "W 2.5": {
+   "bmz": 2.5,
+   "gh": 10.5,
+   "firsthoehe": 7,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 5,
+   "artikel": "Ziff. 5.1",
+   "seite": 13,
+   "beleg": "Zone W1.2 W1.6 W1.9 W2.5 W2.7 W3.3 WG1.6 WG2.5 WG4.8; Baumassenziffer für Hauptgebäude max. 1.2 1.6 1.9 2.5 2.7 3.3 1.6 2.5 4.8; Kleiner Grundabstand min. 4,0 m 4,0 m 4,0 m 4,0 m 5,0 m 5,0 m 4,0 m 4,0 m 4,0 m; Grosser Grundabstand min. 8,0 m 8,0 m 10,0 m 10,0 m 12,0 m 15,0 m 8,0 m 10,0 m 10,0 m; Gebäudelänge/Gesamtlänge max. 25,0 m 25,0 m 30,0 m 30,0 m 40,0 m 50,0 m 30,0 m 40,0 m -; Gebäudehöhe max. 7,5 m 7,5 m 10,5 m 10,5 m 13,5 m 16,5 m 7,5 m 10,5 m -; Firsthöhe max. 7,0 m; Gesamthöhe 24,5 m",
+   "hinweis": "Grosser Grundabstand vor der Hauptwohnseite (Ziff. 5.2.1); Mehrlängenzuschlag 1/4 der Mehrlänge ab 15 m Fassadenlänge, max. 5 m, Fassadenlängen benachbarter Gebäude werden zusammengerechnet (Ziff. 5.2.2). Aufteilung der Nutzung auf Dach-, Unter- und Vollgeschosse frei innerhalb Gebäude- und Firsthöhe (Ziff. 5.1.1), daher keine Geschosszahlen."
+  },
+  "W 2.7": {
+   "bmz": 2.7,
+   "gh": 13.5,
+   "firsthoehe": 7,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 12,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 5,
+   "artikel": "Ziff. 5.1",
+   "seite": 13,
+   "beleg": "Zone W1.2 W1.6 W1.9 W2.5 W2.7 W3.3 WG1.6 WG2.5 WG4.8; Baumassenziffer für Hauptgebäude max. 1.2 1.6 1.9 2.5 2.7 3.3 1.6 2.5 4.8; Kleiner Grundabstand min. 4,0 m 4,0 m 4,0 m 4,0 m 5,0 m 5,0 m 4,0 m 4,0 m 4,0 m; Grosser Grundabstand min. 8,0 m 8,0 m 10,0 m 10,0 m 12,0 m 15,0 m 8,0 m 10,0 m 10,0 m; Gebäudelänge/Gesamtlänge max. 25,0 m 25,0 m 30,0 m 30,0 m 40,0 m 50,0 m 30,0 m 40,0 m -; Gebäudehöhe max. 7,5 m 7,5 m 10,5 m 10,5 m 13,5 m 16,5 m 7,5 m 10,5 m -; Firsthöhe max. 7,0 m; Gesamthöhe 24,5 m",
+   "hinweis": "Grosser Grundabstand vor der Hauptwohnseite (Ziff. 5.2.1); Mehrlängenzuschlag 1/4 der Mehrlänge ab 15 m Fassadenlänge, max. 5 m, Fassadenlängen benachbarter Gebäude werden zusammengerechnet (Ziff. 5.2.2). Aufteilung der Nutzung auf Dach-, Unter- und Vollgeschosse frei innerhalb Gebäude- und Firsthöhe (Ziff. 5.1.1), daher keine Geschosszahlen."
+  },
+  "W 3.3": {
+   "bmz": 3.3,
+   "gh": 16.5,
+   "firsthoehe": 7,
+   "laenge": 50,
+   "ga_k": 5,
+   "ga_g": 15,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 5,
+   "artikel": "Ziff. 5.1",
+   "seite": 13,
+   "beleg": "Zone W1.2 W1.6 W1.9 W2.5 W2.7 W3.3 WG1.6 WG2.5 WG4.8; Baumassenziffer für Hauptgebäude max. 1.2 1.6 1.9 2.5 2.7 3.3 1.6 2.5 4.8; Kleiner Grundabstand min. 4,0 m 4,0 m 4,0 m 4,0 m 5,0 m 5,0 m 4,0 m 4,0 m 4,0 m; Grosser Grundabstand min. 8,0 m 8,0 m 10,0 m 10,0 m 12,0 m 15,0 m 8,0 m 10,0 m 10,0 m; Gebäudelänge/Gesamtlänge max. 25,0 m 25,0 m 30,0 m 30,0 m 40,0 m 50,0 m 30,0 m 40,0 m -; Gebäudehöhe max. 7,5 m 7,5 m 10,5 m 10,5 m 13,5 m 16,5 m 7,5 m 10,5 m -; Firsthöhe max. 7,0 m; Gesamthöhe 24,5 m",
+   "hinweis": "Grosser Grundabstand vor der Hauptwohnseite (Ziff. 5.2.1); Mehrlängenzuschlag 1/4 der Mehrlänge ab 15 m Fassadenlänge, max. 5 m, Fassadenlängen benachbarter Gebäude werden zusammengerechnet (Ziff. 5.2.2). Aufteilung der Nutzung auf Dach-, Unter- und Vollgeschosse frei innerhalb Gebäude- und Firsthöhe (Ziff. 5.1.1), daher keine Geschosszahlen."
+  },
+  "WG 1.6": {
+   "bmz": 1.6,
+   "gh": 7.5,
+   "firsthoehe": 7,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 5,
+   "artikel": "Ziff. 5.1",
+   "seite": 13,
+   "beleg": "Zone W1.2 W1.6 W1.9 W2.5 W2.7 W3.3 WG1.6 WG2.5 WG4.8; Baumassenziffer für Hauptgebäude max. 1.2 1.6 1.9 2.5 2.7 3.3 1.6 2.5 4.8; Kleiner Grundabstand min. 4,0 m 4,0 m 4,0 m 4,0 m 5,0 m 5,0 m 4,0 m 4,0 m 4,0 m; Grosser Grundabstand min. 8,0 m 8,0 m 10,0 m 10,0 m 12,0 m 15,0 m 8,0 m 10,0 m 10,0 m; Gebäudelänge/Gesamtlänge max. 25,0 m 25,0 m 30,0 m 30,0 m 40,0 m 50,0 m 30,0 m 40,0 m -; Gebäudehöhe max. 7,5 m 7,5 m 10,5 m 10,5 m 13,5 m 16,5 m 7,5 m 10,5 m -; Firsthöhe max. 7,0 m; Gesamthöhe 24,5 m",
+   "hinweis": "Grosser Grundabstand vor der Hauptwohnseite (Ziff. 5.2.1); Mehrlängenzuschlag 1/4 der Mehrlänge ab 15 m Fassadenlänge, max. 5 m, Fassadenlängen benachbarter Gebäude werden zusammengerechnet (Ziff. 5.2.2). Aufteilung der Nutzung auf Dach-, Unter- und Vollgeschosse frei innerhalb Gebäude- und Firsthöhe (Ziff. 5.1.1), daher keine Geschosszahlen. Gewerbeerleichterung (Ziff. 5.5.3): für dauernd gewerblich genutzte Gebäude(teile) Baumassenzifferzuschlag 1/4 der Grundausnützung; Grenzabstand für Gebäudeteile bis 4,0 m Höhe mind. 4,0 m. Mässig störende Betriebe zulässig (Ziff. 5.5.2).",
+   "gewerbe": true
+  },
+  "WG 2.5": {
+   "bmz": 2.5,
+   "gh": 10.5,
+   "firsthoehe": 7,
+   "laenge": 40,
+   "ga_k": 4,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 5,
+   "artikel": "Ziff. 5.1",
+   "seite": 13,
+   "beleg": "Zone W1.2 W1.6 W1.9 W2.5 W2.7 W3.3 WG1.6 WG2.5 WG4.8; Baumassenziffer für Hauptgebäude max. 1.2 1.6 1.9 2.5 2.7 3.3 1.6 2.5 4.8; Kleiner Grundabstand min. 4,0 m 4,0 m 4,0 m 4,0 m 5,0 m 5,0 m 4,0 m 4,0 m 4,0 m; Grosser Grundabstand min. 8,0 m 8,0 m 10,0 m 10,0 m 12,0 m 15,0 m 8,0 m 10,0 m 10,0 m; Gebäudelänge/Gesamtlänge max. 25,0 m 25,0 m 30,0 m 30,0 m 40,0 m 50,0 m 30,0 m 40,0 m -; Gebäudehöhe max. 7,5 m 7,5 m 10,5 m 10,5 m 13,5 m 16,5 m 7,5 m 10,5 m -; Firsthöhe max. 7,0 m; Gesamthöhe 24,5 m",
+   "hinweis": "Grosser Grundabstand vor der Hauptwohnseite (Ziff. 5.2.1); Mehrlängenzuschlag 1/4 der Mehrlänge ab 15 m Fassadenlänge, max. 5 m, Fassadenlängen benachbarter Gebäude werden zusammengerechnet (Ziff. 5.2.2). Aufteilung der Nutzung auf Dach-, Unter- und Vollgeschosse frei innerhalb Gebäude- und Firsthöhe (Ziff. 5.1.1), daher keine Geschosszahlen. Gewerbeerleichterung (Ziff. 5.5.3): für dauernd gewerblich genutzte Gebäude(teile) Baumassenzifferzuschlag 1/4 der Grundausnützung; Grenzabstand für Gebäudeteile bis 4,0 m Höhe mind. 4,0 m. Mässig störende Betriebe zulässig (Ziff. 5.5.2).",
+   "gewerbe": true
+  },
+  "WG 4.8": {
+   "bmz": 4.8,
+   "gesamthoehe": 24.5,
+   "ga_k": 4,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    15
+   ],
+   "mlz_max": 5,
+   "gewerbe": true,
+   "artikel": "Ziff. 5.1",
+   "seite": [
+    13,
+    14
+   ],
+   "beleg": "Zone W1.2 W1.6 W1.9 W2.5 W2.7 W3.3 WG1.6 WG2.5 WG4.8; Baumassenziffer für Hauptgebäude max. 1.2 1.6 1.9 2.5 2.7 3.3 1.6 2.5 4.8; Kleiner Grundabstand min. 4,0 m 4,0 m 4,0 m 4,0 m 5,0 m 5,0 m 4,0 m 4,0 m 4,0 m; Grosser Grundabstand min. 8,0 m 8,0 m 10,0 m 10,0 m 12,0 m 15,0 m 8,0 m 10,0 m 10,0 m; Gebäudelänge/Gesamtlänge max. 25,0 m 25,0 m 30,0 m 30,0 m 40,0 m 50,0 m 30,0 m 40,0 m -; Gebäudehöhe max. 7,5 m 7,5 m 10,5 m 10,5 m 13,5 m 16,5 m 7,5 m 10,5 m -; Firsthöhe max. 7,0 m; Gesamthöhe 24,5 m; Gewerbeanteil mindestens 15 % der Gesamtnutzfläche",
+   "hinweis": "Grosser Grundabstand vor der Hauptwohnseite (Ziff. 5.2.1); Mehrlängenzuschlag 1/4 der Mehrlänge ab 15 m Fassadenlänge, max. 5 m, Fassadenlängen benachbarter Gebäude werden zusammengerechnet (Ziff. 5.2.2). Aufteilung der Nutzung auf Dach-, Unter- und Vollgeschosse frei innerhalb Gebäude- und Firsthöhe (Ziff. 5.1.1), daher keine Geschosszahlen. Keine Gebäudelängen- und Gebäudehöhenbegrenzung (nur Gesamthöhe 24.5 m). Gewerbeanteil mind. 15 % der Gesamtnutzfläche (Ziff. 5.5.2).",
+   "gewerbeanteil_min": 0.15
+  },
+  "Za": {
+   "gh": 21.5,
+   "firsthoehe": 7,
+   "ga_k": 3.5,
+   "artikel": "Ziff. 4.1",
+   "seite": 12,
+   "beleg": "Zone Za Zb Zc; Baumassenziffer für Hauptgebäude max. - 3.5 3.5; Grenzabstand min. 3,5 m 5,0 m 5,0 m; Gebäudelänge/Gesamtlänge max. - 50,0 m -; Gebäudehöhe max. 21,5 m 17,5 m 12,0 m; Firsthöhe max. 7,0 m 7,0 m 4,0 m",
+   "hinweis": "Einheitlicher Grenzabstand (kein grosser/kleiner Grundabstand). Aufteilung der Nutzung auf Dach-, Unter- und Vollgeschosse frei innerhalb Gebäude- und Firsthöhe (Ziff. 4.1). Keine Beschränkung der Baumassenziffer in Za. Keine Gebäudelängenbeschränkung. Za Oberdorf: Gewerbeanteil mind. 20 % der Gesamtnutzfläche, im EG keine Wohnungen (Ziff. 4.4.3)."
+  },
+  "Zb": {
+   "bmz": 3.5,
+   "gh": 17.5,
+   "firsthoehe": 7,
+   "laenge": 50,
+   "ga_k": 5,
+   "artikel": "Ziff. 4.1",
+   "seite": 12,
+   "beleg": "Zone Za Zb Zc; Baumassenziffer für Hauptgebäude max. - 3.5 3.5; Grenzabstand min. 3,5 m 5,0 m 5,0 m; Gebäudelänge/Gesamtlänge max. - 50,0 m -; Gebäudehöhe max. 21,5 m 17,5 m 12,0 m; Firsthöhe max. 7,0 m 7,0 m 4,0 m",
+   "hinweis": "Einheitlicher Grenzabstand (kein grosser/kleiner Grundabstand). Aufteilung der Nutzung auf Dach-, Unter- und Vollgeschosse frei innerhalb Gebäude- und Firsthöhe (Ziff. 4.1). Keine Beschränkung der Baumassenziffer in Za."
+  },
+  "Zc": {
+   "bmz": 3.5,
+   "gh": 12,
+   "firsthoehe": 4,
+   "ga_k": 5,
+   "artikel": "Ziff. 4.1",
+   "seite": 12,
+   "beleg": "Zone Za Zb Zc; Baumassenziffer für Hauptgebäude max. - 3.5 3.5; Grenzabstand min. 3,5 m 5,0 m 5,0 m; Gebäudelänge/Gesamtlänge max. - 50,0 m -; Gebäudehöhe max. 21,5 m 17,5 m 12,0 m; Firsthöhe max. 7,0 m 7,0 m 4,0 m",
+   "hinweis": "Einheitlicher Grenzabstand (kein grosser/kleiner Grundabstand). Aufteilung der Nutzung auf Dach-, Unter- und Vollgeschosse frei innerhalb Gebäude- und Firsthöhe (Ziff. 4.1). Keine Beschränkung der Baumassenziffer in Za. Keine Gebäudelängenbeschränkung."
+  },
+  "Ka": {
+   "gh": 13.5,
+   "firsthoehe": 7,
+   "ga_k": 3.5,
+   "artikel": "Ziff. 2.2.2",
+   "seite": 7,
+   "beleg": "Zone Ka Dorf Kb Arn/Käpfnach; Gebäudehöhe max. 13,5 m 7,5 m; Firsthöhe max. 7,0 m 7,0 m; Grundabstand min. 3,5 m 4,0 m; Gebäudelänge/Gesamtlänge max. – 40,0 m",
+   "hinweis": "Neubauten (Ziff. 2.2); Ersatz-/Umbauten bestehender Gebäude in den Ausmassen des Altbaus (Ziff. 2.1). Keine Gebäudelängenbeschränkung. Mässig störende Betriebe zulässig."
+  },
+  "Kb": {
+   "gh": 7.5,
+   "firsthoehe": 7,
+   "laenge": 40,
+   "ga_k": 4,
+   "artikel": "Ziff. 2.2.2",
+   "seite": 7,
+   "beleg": "Zone Ka Dorf Kb Arn/Käpfnach; Gebäudehöhe max. 13,5 m 7,5 m; Firsthöhe max. 7,0 m 7,0 m; Grundabstand min. 3,5 m 4,0 m; Gebäudelänge/Gesamtlänge max. – 40,0 m",
+   "hinweis": "Neubauten (Ziff. 2.2); Ersatz-/Umbauten bestehender Gebäude in den Ausmassen des Altbaus (Ziff. 2.1). Mässig störende Betriebe zulässig."
+  },
+  "Q": {
+   "artikel": "Ziff. 3.2",
+   "seite": [
+    10,
+    11
+   ],
+   "beleg": "Quartiererhaltungszonen Cholenrain, Allmendgütlistrasse, Drusbergstrasse und Ennetbühlstrasse; Die bestehenden Bauvolumen dürfen um-, aus- oder wiederaufgebaut werden. Dabei darf die Baumasse über gewachsenem Boden gemäss Stammbaubewilligung um höchstens einen Fünftel erweitert werden.",
+   "hinweis": "Keine Ziffern: bestehende Bauvolumen dürfen um-, aus- oder wiederaufgebaut werden; Erweiterung der Baumasse über gewachsenem Boden um höchstens 1/5 gegenüber der Stammbaubewilligung. Zusätzliche quartierspezifische Merkmale (Ziff. 3.6)."
+  },
+  "K2A": {
+   "uez": 0.25,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 7,
+   "laenge": 25,
+   "ga_k": 4,
+   "ga_g": 4,
+   "docid": 6833,
+   "artikel": "Art. 5",
+   "seite": 10,
+   "beleg": "Art. 5 Neubauten: Grundmasse K2A K2B K3A; Vollgeschosse max. 2 2 3; anrechenbare Untergeschosse 1 1 1; anrechenbare Dachgeschosse 2 2 2; Gebäudehöhe max. m 7.0 7.0 9.0; Gebäude- bzw. Gesamtlänge max. m 25.0 25.0 30.0; grosser Grundabstand min. m 4.0 8.0 8.0; kleiner Grundabstand 4.0 4.0 4.0; Überbauungsziffer Hauptgebäude max. % 25.0 25.0 30.0; Freiflächenziffer min. % 25.0 30.0 10.0",
+   "hinweis": "Altes Recht Gemeinde Hirzel (Bauordnung 1994, bis 2011 revidiert). Besondere Gebäude: ÜZ zusätzlich 7.5 %. Gegenüber Zonen ausserhalb der Kernzonen mind. 5.00 m Grenzabstand, sofern nicht ohnehin der grosse Grundabstand gilt (Art. 5 Abs. 4)."
+  },
+  "K2B": {
+   "uez": 0.25,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "gh": 7,
+   "laenge": 25,
+   "ga_k": 4,
+   "ga_g": 8,
+   "docid": 6833,
+   "artikel": "Art. 5",
+   "seite": 10,
+   "beleg": "Art. 5 Neubauten: Grundmasse K2A K2B K3A; Vollgeschosse max. 2 2 3; anrechenbare Untergeschosse 1 1 1; anrechenbare Dachgeschosse 2 2 2; Gebäudehöhe max. m 7.0 7.0 9.0; Gebäude- bzw. Gesamtlänge max. m 25.0 25.0 30.0; grosser Grundabstand min. m 4.0 8.0 8.0; kleiner Grundabstand 4.0 4.0 4.0; Überbauungsziffer Hauptgebäude max. % 25.0 25.0 30.0; Freiflächenziffer min. % 25.0 30.0 10.0",
+   "hinweis": "Altes Recht Gemeinde Hirzel (Bauordnung 1994, bis 2011 revidiert). Besondere Gebäude: ÜZ zusätzlich 7.5 %. Gegenüber Zonen ausserhalb der Kernzonen mind. 5.00 m Grenzabstand, sofern nicht ohnehin der grosse Grundabstand gilt (Art. 5 Abs. 4)."
+  },
+  "K3A": {
+   "uez": 0.3,
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "gh": 9,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 8,
+   "docid": 6833,
+   "artikel": "Art. 5",
+   "seite": 10,
+   "beleg": "Art. 5 Neubauten: Grundmasse K2A K2B K3A; Vollgeschosse max. 2 2 3; anrechenbare Untergeschosse 1 1 1; anrechenbare Dachgeschosse 2 2 2; Gebäudehöhe max. m 7.0 7.0 9.0; Gebäude- bzw. Gesamtlänge max. m 25.0 25.0 30.0; grosser Grundabstand min. m 4.0 8.0 8.0; kleiner Grundabstand 4.0 4.0 4.0; Überbauungsziffer Hauptgebäude max. % 25.0 25.0 30.0; Freiflächenziffer min. % 25.0 30.0 10.0",
+   "hinweis": "Altes Recht Gemeinde Hirzel (Bauordnung 1994, bis 2011 revidiert). Besondere Gebäude: ÜZ zusätzlich 7.5 %. Gegenüber Zonen ausserhalb der Kernzonen mind. 5.00 m Grenzabstand, sofern nicht ohnehin der grosse Grundabstand gilt (Art. 5 Abs. 4)."
+  },
+  "W1": {
+   "uez": 0.18,
+   "vg": 1,
+   "dg": 1,
+   "ug": 1,
+   "gh": 5,
+   "laenge": 15,
+   "ga_k": 5,
+   "ga_g": 10,
+   "docid": 6833,
+   "artikel": "Art. 14",
+   "seite": 13,
+   "beleg": "Art. 14 Grundmasse: Zone W1 W2A W2B W2C W3; Vollgeschosse max. 1 2 2 2 3; Anrechenbare Untergeschosse 1; Anrechenbare Dachgeschosse 1; Gebäudehöhe max. m 5.0 7.5 7.5 7.5* 10.5*; Gebäude- bzw. Gesamtlänge max. m 15.0 25.0 20.0 20.0 35.0; Überbauungsziffer für Hauptgebäude max. % 18.0 25.0 20.0 18.0** 25.0; Freiflächenziffer min. % 30.0 25.0 30.0 30.0 25.0; grosser Grundabstand min. m 10.0 10.0 10.0 8.0 10.0; kleiner Grundabstand min. m 5.0 5.0 5.0 4.0 5.0",
+   "hinweis": "Altes Recht Gemeinde Hirzel (Bauordnung 1994, bis 2011 revidiert). Grosser Grundabstand vor der Hauptwohnseite (Art. 30). Besondere Gebäude: ÜZ zusätzlich 5 %; ÜZ-Zuschlag bei Verzicht auf ein Vollgeschoss (Art. 14 Abs. 2)."
+  },
+  "W2A": {
+   "uez": 0.25,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 7.5,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 10,
+   "docid": 6833,
+   "artikel": "Art. 14",
+   "seite": 13,
+   "beleg": "Art. 14 Grundmasse: Zone W1 W2A W2B W2C W3; Vollgeschosse max. 1 2 2 2 3; Anrechenbare Untergeschosse 1; Anrechenbare Dachgeschosse 1; Gebäudehöhe max. m 5.0 7.5 7.5 7.5* 10.5*; Gebäude- bzw. Gesamtlänge max. m 15.0 25.0 20.0 20.0 35.0; Überbauungsziffer für Hauptgebäude max. % 18.0 25.0 20.0 18.0** 25.0; Freiflächenziffer min. % 30.0 25.0 30.0 30.0 25.0; grosser Grundabstand min. m 10.0 10.0 10.0 8.0 10.0; kleiner Grundabstand min. m 5.0 5.0 5.0 4.0 5.0",
+   "hinweis": "Altes Recht Gemeinde Hirzel (Bauordnung 1994, bis 2011 revidiert). Grosser Grundabstand vor der Hauptwohnseite (Art. 30). Besondere Gebäude: ÜZ zusätzlich 5 %; ÜZ-Zuschlag bei Verzicht auf ein Vollgeschoss (Art. 14 Abs. 2)."
+  },
+  "W2B": {
+   "uez": 0.2,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 7.5,
+   "laenge": 20,
+   "ga_k": 5,
+   "ga_g": 10,
+   "docid": 6833,
+   "artikel": "Art. 14",
+   "seite": 13,
+   "beleg": "Art. 14 Grundmasse: Zone W1 W2A W2B W2C W3; Vollgeschosse max. 1 2 2 2 3; Anrechenbare Untergeschosse 1; Anrechenbare Dachgeschosse 1; Gebäudehöhe max. m 5.0 7.5 7.5 7.5* 10.5*; Gebäude- bzw. Gesamtlänge max. m 15.0 25.0 20.0 20.0 35.0; Überbauungsziffer für Hauptgebäude max. % 18.0 25.0 20.0 18.0** 25.0; Freiflächenziffer min. % 30.0 25.0 30.0 30.0 25.0; grosser Grundabstand min. m 10.0 10.0 10.0 8.0 10.0; kleiner Grundabstand min. m 5.0 5.0 5.0 4.0 5.0",
+   "hinweis": "Altes Recht Gemeinde Hirzel (Bauordnung 1994, bis 2011 revidiert). Grosser Grundabstand vor der Hauptwohnseite (Art. 30). Besondere Gebäude: ÜZ zusätzlich 5 %; ÜZ-Zuschlag bei Verzicht auf ein Vollgeschoss (Art. 14 Abs. 2)."
+  },
+  "W2C": {
+   "uez": 0.18,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 7.5,
+   "laenge": 20,
+   "ga_k": 4,
+   "ga_g": 8,
+   "docid": 6833,
+   "artikel": "Art. 14",
+   "seite": 13,
+   "beleg": "Art. 14 Grundmasse: Zone W1 W2A W2B W2C W3; Vollgeschosse max. 1 2 2 2 3; Anrechenbare Untergeschosse 1; Anrechenbare Dachgeschosse 1; Gebäudehöhe max. m 5.0 7.5 7.5 7.5* 10.5*; Gebäude- bzw. Gesamtlänge max. m 15.0 25.0 20.0 20.0 35.0; Überbauungsziffer für Hauptgebäude max. % 18.0 25.0 20.0 18.0** 25.0; Freiflächenziffer min. % 30.0 25.0 30.0 30.0 25.0; grosser Grundabstand min. m 10.0 10.0 10.0 8.0 10.0; kleiner Grundabstand min. m 5.0 5.0 5.0 4.0 5.0",
+   "hinweis": "Altes Recht Gemeinde Hirzel (Bauordnung 1994, bis 2011 revidiert). Grosser Grundabstand vor der Hauptwohnseite (Art. 30). Besondere Gebäude: ÜZ zusätzlich 5 %; ÜZ-Zuschlag bei Verzicht auf ein Vollgeschoss (Art. 14 Abs. 2). In speziell bezeichneten Gebieten Gebäudehöhe 6.50 bzw. 7.50 m und um 3 % erhöhte ÜZ."
+  },
+  "W3": {
+   "uez": 0.25,
+   "vg": 3,
+   "dg": 1,
+   "ug": 1,
+   "gh": 10.5,
+   "laenge": 35,
+   "ga_k": 5,
+   "ga_g": 10,
+   "docid": 6833,
+   "artikel": "Art. 14",
+   "seite": 13,
+   "beleg": "Art. 14 Grundmasse: Zone W1 W2A W2B W2C W3; Vollgeschosse max. 1 2 2 2 3; Anrechenbare Untergeschosse 1; Anrechenbare Dachgeschosse 1; Gebäudehöhe max. m 5.0 7.5 7.5 7.5* 10.5*; Gebäude- bzw. Gesamtlänge max. m 15.0 25.0 20.0 20.0 35.0; Überbauungsziffer für Hauptgebäude max. % 18.0 25.0 20.0 18.0** 25.0; Freiflächenziffer min. % 30.0 25.0 30.0 30.0 25.0; grosser Grundabstand min. m 10.0 10.0 10.0 8.0 10.0; kleiner Grundabstand min. m 5.0 5.0 5.0 4.0 5.0",
+   "hinweis": "Altes Recht Gemeinde Hirzel (Bauordnung 1994, bis 2011 revidiert). Grosser Grundabstand vor der Hauptwohnseite (Art. 30). Besondere Gebäude: ÜZ zusätzlich 5 %; ÜZ-Zuschlag bei Verzicht auf ein Vollgeschoss (Art. 14 Abs. 2). In speziell bezeichneten Gebieten Gebäudehöhe 6.50 bzw. 7.50 m."
+  },
+  "WG2": {
+   "uez": 0.275,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 8.5,
+   "laenge": 35,
+   "ga_k": 5,
+   "ga_g": 10,
+   "gewerbe": true,
+   "docid": 6833,
+   "artikel": "Art. 18",
+   "seite": 15,
+   "beleg": "Art. 18 Grundmasse: Vollgeschosse max. 2; anrechenbare Untergeschosse 1; anrechenbare Dachgeschosse 1; Gebäude- bzw. Gesamtlänge max. m 35.0; Gebäudehöhe max. m 8.5; Überbauungsziffer für Hauptgebäude max. % 27.5; Freiflächenziffer min. % 25.0; grosser Grundabstand min. m 10.0; kleiner Grundabstand min. m 5.0",
+   "hinweis": "Altes Recht Gemeinde Hirzel. Wohnanteil mind. 1/3 der Nettogeschossfläche; mässig störende Betriebe zulässig (Art. 19)."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Hirzel-Zonen (K2A…WG2): Quelle ist die Hirzeler BZO 1994/2011; das Dokument trägt kein In-Kraft-Datum im Verzeichnis, Fortgeltung nach Fusion 2019 nicht geprüft.",
+  "Hirzel WG2: ÜZ im Text 27.5 %, im kantonalen Datensatz auf 0.28 gerundet.",
+  "Quartiererhaltungszone Q (Horgen): vier Quartiere ohne Ziffern; Erweiterung um max. 1/5 der Baumasse.",
+  "Kernzonen Ka/Kb: Ersatzbauten gemäss Kernzonenplan in Ausmassen des Altbaus; Geschosse nicht begrenzt (Höhen massgebend).",
+  "Horgen-Teilrevisionen 2012–2018 (Bahnhof Horgen-Oberdorf u. a.) nicht einzeln gelesen; konsolidierte BO 2023 massgebend."
+ ]
+}

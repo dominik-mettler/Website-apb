@@ -1,0 +1,43 @@
+{
+ "bfs": 226,
+ "name": "Schlatt (ZH)",
+ "modus": "ergaenzen",
+ "docid": 12393,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=12393",
+ "stand": "Bau- und Zonenordnung Schlatt, Stand April 2025 / 9.8.2025 (in Kraft; Gesamtrevision festgesetzt 28.10.2021, von der Baudirektion am 22.2.2023 teilweise nicht genehmigt, Art. 49 nachträglich genehmigt 14.4.2025); Fassadenhöhe/Gesamthöhe (neues Recht).",
+ "rechtsstand": "teilweise",
+ "ivhb": true,
+ "artikel": "Art. 6, 16, 33",
+ "grosser_abstand": "gilt vor der Hauptfassade (Art. 40)",
+ "areal": "",
+ "gewerbe_bonus": "",
+ "laufend": "",
+ "zonen": {
+  "K l": {
+   "vg": 2, "dg": 2, "fh": 7.5, "gesamthoehe": 12.0, "laenge": 25, "ga_k": 5,
+   "artikel": "Art. 6", "seite": 4,
+   "beleg": "Neubauten in der Kernzone I Art. 6: Vollgeschoss max. 2; Dachgeschoss max. 2; Allseitiger Grenzabstand min. 5.0 m; Gesamthöhe max. 12.0 m; Gebäudelänge max. 25.0 m; Gesamtlänge max. 40.0 m; traufseitige Fassadenhöhe 7.5 m",
+   "hinweis": "Nur für Neubauten. Gesamtlänge max. 40 m; Längenbeschränkung gilt nicht für landwirtschaftliche Bauten. Das 2. Dachgeschoss darf nur ausgebaut werden, soweit die Belichtung stirnseitig erfolgen kann. Bei Umbau und Ersatz herkömmlicher Hauptgebäude bleibt das bestehende Profil massgebend (Art. 5). Die Weilerkernzonen (Art. 22–32) sind nicht genehmigt."
+  },
+  "K ll": {
+   "vg": 2, "dg": 2, "fh": 7.5, "gesamthoehe": 12.0, "laenge": 25, "ga_k": 5,
+   "artikel": "Art. 16", "seite": 7,
+   "beleg": "Grundmasse Art. 16: Vollgeschoss max. 2; Dachgeschoss max. 2; Allseitiger Grenzabstand min. 5.0 m; Gesamthöhe max. 12.0 m; Gebäudelänge max. 25.0 m; Gesamtlänge max. 40.0 m; traufseitige Fassadenhöhe 7.5 m",
+   "hinweis": "Gesamtlänge max. 40 m; Längenbeschränkung gilt nicht für landwirtschaftliche Bauten. Das 2. Dachgeschoss darf nur ausgebaut werden, soweit die Belichtung stirnseitig erfolgen kann."
+  },
+  "W1": {
+   "az": 0.2, "vg": 1, "dg": 1, "ug": 1, "fh": 6.0, "laenge": 25, "ga_k": 5, "ga_g": 10, "mlz": [0.3333, 12], "mlz_max": 3,
+   "artikel": "Art. 33", "seite": [10, 11],
+   "beleg": "Grundmasse Art. 33: Zone W1 W2 Vollgeschosse max. 1 2 Dachgeschosse max. 1 1 Anrechenbares Untergeschoss max. 1 Ausnützungsziffer max. 20 % 30 % Kleiner Grundabstand min. 5.0 m 5.0 m Grosser Grundabstand min. 10.0 m 10.0 m Gebäudelänge / Gesamtlänge max. 25.0 m 30.0 m traufseitige Fassadenhöhe 6.0 m 7.5 m; Mehrlängenzuschlag Art. 41: Fassaden von mehr als 12 m Länge um einen Drittel der Mehrlänge, jedoch höchstens um 3 m",
+   "hinweis": "Ausnützungsziffer steigt auf 30 %, wenn das anrechenbare Untergeschoss mehrheitlich über dem gewachsenen Terrain liegt (Art. 33 Abs. 3). Untergeschoss höchstens zur Hälfte zum Wohnen nutzbar. Grosser Grundabstand vor der Hauptfassade. Mehrlängenzuschlag 1/3 der Mehrlänge ab 12 m Fassadenlänge, max. 3 m, auf kleinen und grossen Grundabstand (Art. 41)."
+  },
+  "W2": {
+   "az": 0.3, "vg": 2, "dg": 1, "fh": 7.5, "laenge": 30, "ga_k": 5, "ga_g": 10, "mlz": [0.3333, 12], "mlz_max": 3,
+   "artikel": "Art. 33", "seite": [10, 11],
+   "beleg": "Grundmasse Art. 33: Zone W1 W2 Vollgeschosse max. 1 2 Dachgeschosse max. 1 1 Anrechenbares Untergeschoss max. 1 Ausnützungsziffer max. 20 % 30 % Kleiner Grundabstand min. 5.0 m 5.0 m Grosser Grundabstand min. 10.0 m 10.0 m Gebäudelänge / Gesamtlänge max. 25.0 m 30.0 m traufseitige Fassadenhöhe 6.0 m 7.5 m; Mehrlängenzuschlag Art. 41: Fassaden von mehr als 12 m Länge um einen Drittel der Mehrlänge, jedoch höchstens um 3 m",
+   "hinweis": "Kein anrechenbares Untergeschoss. Grosser Grundabstand vor der Hauptfassade. Mehrlängenzuschlag 1/3 der Mehrlänge ab 12 m Fassadenlänge, max. 3 m, auf kleinen und grossen Grundabstand (Art. 41)."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": []
+}

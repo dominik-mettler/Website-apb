@@ -1,0 +1,145 @@
+{
+ "bfs": 84,
+ "name": "Dällikon",
+ "modus": "ergaenzen",
+ "docid": 6865,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=6865",
+ "stand": "Bau- und Zonenordnung Dällikon 2024, Stand 20.02.2025 (in Kraft); neues Recht (Fassadenhöhe, IVHB). Genehmigung 20.2.2025 (docid 16050) ist darin enthalten.",
+ "artikel": "Art. 3",
+ "grosser_abstand": "gilt für die am meisten gegen Süden oder Westen gerichtete Hauptwohnseite bzw. Hauptfassade (Art. 20)",
+ "areal": "",
+ "gewerbe_bonus": "",
+ "laufend": "",
+ "zonen": {
+  "K": {
+   "az": 0.5,
+   "vg": 2,
+   "dg": 2,
+   "attika": 1,
+   "fh": 7.5,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 5,
+   "artikel": "Art. 3; Art. 7",
+   "seite": 3,
+   "beleg": "Vollgeschosszahl max. 2 ... Dachgeschosszahl max. 2 ... Attikageschosszahl max. 1 ... 7.5 ... Ausnützungsziffer in % 50 ... Kleiner Grundabstand min. in m 5.0 ... Grosser Grundabstand 5.0 ... Gesamtlänge max. in m 25.0",
+   "hinweis": "Kernzone: Für rot bezeichnete Gebäude gilt Art. 4 (bisheriges Profil erhalten), zusätzlich mBGF laut Kernzonenplan (Art. 7). Art. 21 (Mehrlängenzuschlag) nennt die Kernzone nicht. Fassadenhöhe giebelseitig aus Dachneigung 45°, max. +7 m."
+  },
+  "W2/35": {
+   "az": 0.35,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "attika": 1,
+   "fh": 6.6,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    12
+   ],
+   "ga_max": 9,
+   "artikel": "Art. 3; Art. 20; Art. 21",
+   "seite": [
+    3,
+    8
+   ],
+   "beleg": "Vollgeschosszahl max. 2 ... Untergeschoss max. 1 ... Fassadenhöhe 6.6 ... Ausnützungsziffer in % 35 ... Kleiner Grundabstand 5.0 ... Grosser Grundabstand 9.0 ... 25.0",
+   "hinweis": "Grosser Grundabstand für die am meisten gegen Süden oder Westen gerichtete Hauptfassade (Art. 20). Mehrlängenzuschlag: ab 12 m Fassadenlänge 1/4 der Mehrlänge, Grundabstand höchstens 9 m (Art. 21). Giebelseitig Fassadenhöhe max. +4.5 m."
+  },
+  "W2/50": {
+   "az": 0.5,
+   "vg": 2,
+   "dg": 2,
+   "attika": 1,
+   "fh": 7.5,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 9,
+   "mlz": [
+    0.25,
+    12
+   ],
+   "ga_max": 9,
+   "artikel": "Art. 3; Art. 20; Art. 21",
+   "seite": [
+    3,
+    8
+   ],
+   "beleg": "Vollgeschosszahl max. 2 ... Dachgeschosszahl max. 2 ... 7.5 ... Ausnützungsziffer in % 50 ... Grosser Grundabstand 9.0 ... 40.0",
+   "hinweis": "Grosser Grundabstand für die am meisten gegen Süden oder Westen gerichtete Hauptfassade (Art. 20). Mehrlängenzuschlag ab 12 m Fassadenlänge, Grundabstand höchstens 9 m (Art. 21)."
+  },
+  "W3/60": {
+   "az": 0.6,
+   "vg": 3,
+   "dg": 2,
+   "attika": 1,
+   "fh": 10.5,
+   "laenge": 50,
+   "ga_k": 6,
+   "ga_g": 11,
+   "mlz": [
+    0.25,
+    12
+   ],
+   "ga_max": 11,
+   "artikel": "Art. 3; Art. 20; Art. 21",
+   "seite": [
+    3,
+    8
+   ],
+   "beleg": "Vollgeschosszahl max. 3 ... Dachgeschosszahl max. 2 ... 10.5 ... Ausnützungsziffer in % 60 ... Kleiner Grundabstand 6.0 ... Grosser Grundabstand 11.0 ... 50.0",
+   "hinweis": "Grosser Grundabstand für die am meisten gegen Süden oder Westen gerichtete Hauptfassade (Art. 20). Mehrlängenzuschlag ab 12 m Fassadenlänge, Grundabstand höchstens 11 m (Art. 21)."
+  },
+  "W3/65": {
+   "az": 0.65,
+   "vg": 3,
+   "dg": 2,
+   "attika": 1,
+   "fh": 10.5,
+   "laenge": 50,
+   "ga_k": 6,
+   "ga_g": 11,
+   "mlz": [
+    0.25,
+    12
+   ],
+   "ga_max": 11,
+   "artikel": "Art. 3; Art. 20; Art. 21",
+   "seite": [
+    3,
+    8
+   ],
+   "beleg": "Vollgeschosszahl max. 3 ... 10.5 ... Ausnützungsziffer in % 65 ... Kleiner Grundabstand 6.0 ... Grosser Grundabstand 11.0 ... 50.0",
+   "hinweis": "Grosser Grundabstand für die am meisten gegen Süden oder Westen gerichtete Hauptfassade (Art. 20). Mehrlängenzuschlag ab 12 m Fassadenlänge, Grundabstand höchstens 11 m (Art. 21)."
+  },
+  "Z": {
+   "az": 0.7,
+   "vg": 3,
+   "dg": 2,
+   "attika": 1,
+   "fh": 13.5,
+   "laenge": 50,
+   "ga_k": 5,
+   "ga_g": 5,
+   "mlz": [
+    0.25,
+    12
+   ],
+   "ga_max": 11,
+   "artikel": "Art. 3; Art. 21",
+   "seite": [
+    3,
+    8
+   ],
+   "beleg": "Vollgeschosszahl max. 3 ... Dachgeschosszahl max. 2 ... 13.5 ... Ausnützungsziffer in % 70 ... Kleiner Grundabstand 5.0 ... Grosser Grundabstand 5.0 ... 50.0",
+   "hinweis": "Mehrlängenzuschlag ab 12 m Fassadenlänge 1/4 der Mehrlänge, Grundabstand höchstens 11 m (Art. 21)."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Mehrlängenzuschlag in der Kernzone nicht geregelt (Art. 21 nennt K nicht); Grundabstand dort 5 m.",
+  "Art. 7: Zusatz-mBGF laut Kernzonenplan bei rot bezeichneten Gebäuden, nicht erfasst."
+ ]
+}

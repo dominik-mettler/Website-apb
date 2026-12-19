@@ -1,0 +1,149 @@
+{
+ "bfs": 245,
+ "name": "Oberengstringen (ZH)",
+ "modus": "ergaenzen",
+ "docid": 12152,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=12152",
+ "stand": "Bau- und Zonenordnung Oberengstringen, Gemeindeversammlung 14.6.2021, teilweise genehmigt BDV 0514/22 vom 18.8.2022 (Stand 5.11.2022, in Kraft); neues Recht (Fassadenhöhe)",
+ "artikel": "Art. 27",
+ "grosser_abstand": "gilt vor der Hauptwohnseite, in der Regel vor der längeren, am meisten nach Süden gerichteten Gebäudeseite (Art. 47)",
+ "areal": "Art. 39–42: Arealüberbauung in W/1.7, W/1.9, W/2.3, W/2.5, W/2.8, WG/3.0, Z; Areal mind. 3000 m² (W/1.7, W/1.9) bzw. 5000 m² (übrige); BMZ +1/10; Gebäudelänge nicht beschränkt; Fassadenhöhe +3 m (Z: Gesamthöhe +3 m)",
+ "gewerbe_bonus": "",
+ "laufend": "",
+ "zonen": {
+  "W/1.1": {
+   "bmz": 1.1,
+   "fh": 7.5,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 8,
+   "artikel": "Art. 27",
+   "seite": 10,
+   "beleg": "Art. 27 Grundmasse ... Baumassenziffer ... Fassadenhöhe traufseitig ... Gebäudelänge max. m ... grosser Grenzabstand 8 ... kleiner Grenzabstand 5",
+   "hinweis": "Gesamtlänge (mit Klein- und Anbauten) siehe Art. 27 Zeile e. Kein Mehrlängenzuschlag im BZO."
+  },
+  "W/1.3": {
+   "bmz": 1.3,
+   "fh": 7.5,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 8,
+   "artikel": "Art. 27",
+   "seite": 10,
+   "beleg": "Art. 27 Grundmasse ... Baumassenziffer ... Fassadenhöhe traufseitig ... Gebäudelänge max. m ... grosser Grenzabstand 8 ... kleiner Grenzabstand 5",
+   "hinweis": "Gesamtlänge (mit Klein- und Anbauten) siehe Art. 27 Zeile e. Kein Mehrlängenzuschlag im BZO."
+  },
+  "W/1.7": {
+   "bmz": 1.7,
+   "fh": 7.5,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 8,
+   "artikel": "Art. 27",
+   "seite": 10,
+   "beleg": "Art. 27 Grundmasse ... Baumassenziffer ... Fassadenhöhe traufseitig ... Gebäudelänge max. m ... grosser Grenzabstand 8 ... kleiner Grenzabstand 5",
+   "hinweis": "Gesamtlänge 30 m mit Klein- und Anbauten. Kantonsdatensatz nennt diese Zone «Wohnzone 0.7» (BZO: W/0.7 mit BMZ 0.7 ist eine eigene Zone) und hat eine zweite Fläche mit BMZ 3.0/FH 10.5 – nicht erfasst."
+  },
+  "W/1.9": {
+   "bmz": 1.9,
+   "fh": 7.5,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 8,
+   "artikel": "Art. 27",
+   "seite": 10,
+   "beleg": "Art. 27 Grundmasse ... Baumassenziffer ... Fassadenhöhe traufseitig ... Gebäudelänge max. m ... grosser Grenzabstand 8 ... kleiner Grenzabstand 5",
+   "hinweis": "Gesamtlänge (mit Klein- und Anbauten) siehe Art. 27 Zeile e. Kein Mehrlängenzuschlag im BZO."
+  },
+  "W/2.3": {
+   "bmz": 2.3,
+   "fh": 10.5,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 8,
+   "artikel": "Art. 27",
+   "seite": 10,
+   "beleg": "Art. 27 Grundmasse ... Baumassenziffer ... Fassadenhöhe traufseitig ... Gebäudelänge max. m ... grosser Grenzabstand 8 ... kleiner Grenzabstand 5",
+   "hinweis": "Gesamtlänge (mit Klein- und Anbauten) siehe Art. 27 Zeile e. Kein Mehrlängenzuschlag im BZO."
+  },
+  "W/2.5": {
+   "bmz": 2.5,
+   "fh": 10.5,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 8,
+   "artikel": "Art. 27",
+   "seite": 10,
+   "beleg": "Art. 27 Grundmasse ... Baumassenziffer ... Fassadenhöhe traufseitig ... Gebäudelänge max. m ... grosser Grenzabstand 8 ... kleiner Grenzabstand 5",
+   "hinweis": "Gesamtlänge (mit Klein- und Anbauten) siehe Art. 27 Zeile e. Kein Mehrlängenzuschlag im BZO."
+  },
+  "W/2.8": {
+   "bmz": 2.8,
+   "fh": 13.5,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 8,
+   "artikel": "Art. 27",
+   "seite": 10,
+   "beleg": "Art. 27 Grundmasse ... Baumassenziffer ... Fassadenhöhe traufseitig ... Gebäudelänge max. m ... grosser Grenzabstand 8 ... kleiner Grenzabstand 5",
+   "hinweis": "Gesamtlänge (mit Klein- und Anbauten) siehe Art. 27 Zeile e. Kein Mehrlängenzuschlag im BZO."
+  },
+  "W Stalden": {
+   "fh": 4.8,
+   "gesamthoehe": 7.0,
+   "laenge": 14,
+   "ga_k": 3.5,
+   "ga_g": 5.5,
+   "artikel": "Art. 27",
+   "seite": 10,
+   "beleg": "WStalden ... Fassadenhöhe traufseitig max. m 4.5 4.8 ... Gesamthöhe max. m ... 7.0 ... Gebäudelänge max. m 20 14 ... grosser Grenzabstand 8 5.5 ... kleiner Grenzabstand 5 3.5*",
+   "hinweis": "Keine Baumassenziffer. Gebäudebreite max. 11 m, Gebäudeabstand 7.0 m. Kleiner Grenzabstand 3.5 m: Näherbauvereinbarung für Hauptgebäudeteile bis 3.5 m Gesamthöhe möglich (Art. 27 Abs. 2)."
+  },
+  "WG/3.0": {
+   "bmz": 3.0,
+   "fh": 10.5,
+   "laenge": 60,
+   "ga_k": 5,
+   "ga_g": 8,
+   "gewerbe": true,
+   "artikel": "Art. 29",
+   "seite": 11,
+   "beleg": "Wohn- und Gewerbezone 3.0 Art. 29 ... Baumassenziffer Hauptgebäude max. 3.0 ... Fassadenhöhe traufseitig max. 10.5 m ... Gebäudelänge/Gesamtlänge max. 60 m ... grosser Grenzabstand mind. 8m ... kleiner Grenzabstand mind. 5m",
+   "hinweis": "Mässig störende Betriebe zulässig (Art. 30). Gebäude- und Gesamtlänge gleich 60 m."
+  },
+  "Z": {
+   "bmz": 6.0,
+   "gesamthoehe": 18,
+   "ga_k": 6,
+   "ga_g": 8,
+   "artikel": "Art. 25",
+   "seite": 10,
+   "beleg": "Zentrumszone Art. 25 Grundmasse ... Baumassenziffer ... Hauptgebäude max. 6.0 m³/m² ... Gesamthöhe max. 18 m ... Gebäudelänge unbegrenzt ... grosser Grenzabstand mind. 8m ... kleiner Grenzabstand mind. 6m",
+   "hinweis": "Gebäudelänge unbegrenzt."
+  },
+  "K": {
+   "fh": 7.5,
+   "laenge": 25,
+   "ga_k": 3.5,
+   "ga_g": 5,
+   "artikel": "Art. 7",
+   "seite": 6,
+   "beleg": "Art. 7 Grundmasse für Neubauten ... traufseitige Fassadenhöhe max. 7.5 m ... Gebäudelänge max. 25 m ... Gebäudebreite max. 14 m ... grosser Grenzabstand mind. 5m ... kleiner Grenzabstand mind. 3.5 m",
+   "hinweis": "Gilt für Neu- und Ersatzbauten nicht speziell bezeichneter Gebäude; Gebäudebreite max. 14 m; keine Ausnützungsbeschränkung. Strukturbildende Gebäude (im Zonenplan blau): Stellung und Profil des Altbaus übernehmen (Art. 6)."
+  },
+  "Q": {
+   "artikel": "Art. 18",
+   "seite": 8,
+   "beleg": "Art. 18 Grundmasse ... ausschliesslich Ersatz- oder Umbauten zulässig ... in den Ausmassen des bestehenden oberirdischen Gebäudevolumens unter Einhaltung der vorhandenen Fassaden- bzw. Gesamthöhe sowie Geschosszahl",
+   "hinweis": "Nur Ersatz- oder Umbauten im bestehenden Volumen, an bisheriger Stelle; keine Ziffern. Sonderbauvorschriften Art. 24: Zusatzbauten nur im Baubereich des Ergänzungsplans, Gesamthöhe max. 7.50 m, Überbauungsziffer max. 50 %."
+  }
+ },
+ "abweichungen_kanton": [
+  "Q: Kanton uez 0.5/Gesamthöhe 7.5 stammen aus den Sonderbauvorschriften Art. 24 (ÜZ 50 %, Gesamthöhe 7.50 m), nicht aus der Grundregel Art. 18",
+  "W/1.7: Kanton führt zweite Fläche mit BMZ 3.0/FH 10.5 unter diesem Code – im BZO nicht auffindbar"
+ ],
+ "unsicher": [
+  "W/1.7: Zuordnung der Kantonsfläche «Wohnzone 0.7»/BMZ 3.0 unklar",
+  "Mehrlängenzuschlag: im BZO keiner geregelt"
+ ]
+}

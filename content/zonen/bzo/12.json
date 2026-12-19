@@ -1,0 +1,43 @@
+{
+ "bfs": 12,
+ "name": "Rifferswil (ZH)",
+ "modus": "ergaenzen",
+ "docid": 11652,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=11652",
+ "stand": "Bauordnung Rifferswil, Stand 19.04.2019 (in Kraft); altes Recht (Gebäudehöhe). Keine AZ/BMZ: Gebäudeprofil (Höhe, Länge, Breite, Abstände) bestimmt das Volumen, Geschosszahl frei (Art. 11 Abs. 2, Art. 18 Abs. 2).",
+ "artikel": "Art. 11 / Art. 18",
+ "grosser_abstand": "gilt in der Regel für die am meisten nach Süden oder Westen gerichtete Gebäudelängsseite (Art. 18 Abs. 4); nur Wohnzone",
+ "areal": "Art. 21: Arealüberbauung nur in der Kernzone, ab 2000 m² Arealfläche; Gebäudelänge/-breite erhöhbar, Mindestgrenzabstand 5 m zu Nachbarn",
+ "gewerbe_bonus": "",
+ "laufend": "Revision Ortsplanung (docid 16927, Festsetzung 18.03.2026) – nicht übernommen.",
+ "zonen": {
+  "K": {
+   "gh": 7.5,
+   "laenge": 25,
+   "ga_k": 5,
+   "artikel": "Art. 11",
+   "seite": 7,
+   "beleg": "Art. 11 Massvorschriften für Neubauten: Gebäudehöhe max. 7.5 m; Gebäudelänge max. 25 m; Gebäudebreite max. 14 m; Grenzabstand min. 5 m; Gebäudeabstand min. 10 m",
+   "hinweis": "Gebäudehöhe (altes Recht) 7.5 m, talseitig bis 8 m bei über 10 % Geländeneigung (Abs. 3). Gebäudelänge bei geschlossener Bauweise (Einvernehmen der Nachbarn, gleichzeitiges Bauen) bis 30 m (Abs. 5). Gebäudebreite max. 14 m, Dachneigung 35–45°. Geschosszahl frei innerhalb des Gebäudeprofils; keine Ausnützungsziffer. Grenzabstand einheitlich 5 m."
+  },
+  "W": {
+   "gh": 7.5,
+   "laenge": 20,
+   "ga_k": 4,
+   "ga_g": 7,
+   "mlz": [
+    0.25,
+    16
+   ],
+   "artikel": "Art. 18",
+   "seite": 10,
+   "beleg": "Art. 18 Massvorschriften: Gebäudehöhe max. 7.5 m; Gebäudelänge max. 20 m; Gebäudebreite max. 12 m; Grosser Grenzabstand min. 7 m; Kleiner Grenzabstand min. 4 m; Bei Fassaden von mehr als 16 m Länge erhöht sich der Grenzabstand um einen Viertel der Mehrlänge",
+   "hinweis": "Gebäudehöhe (altes Recht). Gebäudebreite max. 12 m, Dachneigung max. 35°. Geschosszahl frei innerhalb des Gebäudeprofils; keine Ausnützungsziffer. Grosser Grenzabstand für die am meisten nach Süden/Westen gerichtete Längsseite; Mehrlängenzuschlag ¼ der Mehrlänge ab 16 m Fassadenlänge, ohne Höchstmass."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Keine AZ/BMZ/ÜZ und keine Geschosszahl im BZO: Volumen ergibt sich nur aus Gebäudeprofil (Höhe, Länge, Breite).",
+  "Art. 8 (Ersatzbauten) und Art. 10 (zusätzliche Neubauten im Zonenplan) in der Kernzone: Sonderregeln je Objekt, nicht erfasst."
+ ]
+}

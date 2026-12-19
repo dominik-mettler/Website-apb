@@ -1,0 +1,143 @@
+{
+ "bfs": 180,
+ "name": "Weisslingen",
+ "modus": "ergaenzen",
+ "docid": 5510,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=5510",
+ "stand": "Bau- und Zonenordnung Weisslingen, Stand 04.12.2023 (Gesamtrevision in Kraft 26.11.2018; Änderung Art. 23/25 genehmigt 26.4.2024, ohne Einfluss auf Grundmasse); altes Recht (Fassadenhöhe, Baumassenziffer)",
+ "artikel": "Art. 3, 24, 29–30",
+ "grosser_abstand": "gilt für die am stärksten gegen Süden bzw. Südwesten orientierte längere Gebäudeseite (Art. 29)",
+ "areal": "",
+ "gewerbe_bonus": "WG 2.5: BMZ +1.0, Fassadenhöhe +2.00 m (Art. 24)",
+ "laufend": "",
+ "zonen": {
+  "K": {
+   "fh": 7.5,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 4,
+   "hinweis": "Aufteilung auf Voll-, Dach- und Untergeschosse frei innerhalb der Fassadenhöhe (keine Geschosszahl); Kernzonenplan massgebend; Neubauten gemäss Grundmasse Art. 3",
+   "artikel": "Art. 3",
+   "seite": 5,
+   "beleg": "Art. 3 Grundmasse, Zeile Kernzone Dorf: Gebäudelänge 30.00, Grundabstand gross 4.00 / klein 4.00, Baumassenziffer -, Fassadenhöhe 7.50"
+  },
+  "KW": {
+   "fh": 7.5,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 4,
+   "hinweis": "Aufteilung auf Voll-, Dach- und Untergeschosse frei innerhalb der Fassadenhöhe (keine Geschosszahl); Kernzonenplan massgebend; Neubauten gemäss Grundmasse Art. 3",
+   "artikel": "Art. 3",
+   "seite": 5,
+   "beleg": "Art. 3 Grundmasse, Zeile Kernzone Weiler: Gebäudelänge 30.00, Grundabstand gross 4.00 / klein 4.00, Baumassenziffer -, Fassadenhöhe 7.50"
+  },
+  "Z 2.5": {
+   "bmz": 2.5,
+   "fh": 10.0,
+   "laenge": 35,
+   "ga_k": 4,
+   "ga_g": 4,
+   "hinweis": "Aufteilung auf Voll-, Dach- und Untergeschosse frei innerhalb der Fassadenhöhe (keine Geschosszahl); kein Mehrlängenzuschlag-Wert erfasst: Art. 30 gilt für Wohnzonen; für gewerbliche Bauten in Z nur gegenüber anderen Zonen",
+   "artikel": "Art. 3",
+   "seite": 5,
+   "beleg": "Art. 3 Grundmasse, Zeile Zentrumszone Z2.5: Gebäudelänge 35.00, Grundabstand gross 4.00 / klein 4.00, Baumassenziffer 2.5, Fassadenhöhe 10.00"
+  },
+  "Z 4.0": {
+   "bmz": 4.0,
+   "fh": 12.0,
+   "ga_k": 4,
+   "ga_g": 4,
+   "hinweis": "Aufteilung auf Voll-, Dach- und Untergeschosse frei innerhalb der Fassadenhöhe (keine Geschosszahl); Wohnnutzung höchstens BMZ 2.5; keine Gebäudelängenbegrenzung; kein Mehrlängenzuschlag-Wert erfasst: Art. 30 gilt für Wohnzonen; für gewerbliche Bauten in Z nur gegenüber anderen Zonen",
+   "artikel": "Art. 3",
+   "seite": 5,
+   "beleg": "Art. 3 Grundmasse, Zeile Zentrumszone Z4.0: Gebäudelänge -, Grundabstand gross 4.00 / klein 4.00, Baumassenziffer 4.0, Fassadenhöhe 12.00"
+  },
+  "W 1.4": {
+   "bmz": 1.4,
+   "fh": 4.8,
+   "laenge": 25,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    12
+   ],
+   "hinweis": "Aufteilung auf Voll-, Dach- und Untergeschosse frei innerhalb der Fassadenhöhe (keine Geschosszahl)",
+   "artikel": "Art. 3, Art. 29–30",
+   "seite": [
+    5,
+    9
+   ],
+   "beleg": "Art. 3 Grundmasse, Zeile Wohnzone W1.4: Gebäudelänge 25.00, Grundabstand gross 10.00 / klein 5.00, Baumassenziffer 1.4, Fassadenhöhe 4.80; Art. 30: Fassaden von mehr als 12.00 m Länge, 1/4 der Mehrlänge"
+  },
+  "W 1.7": {
+   "bmz": 1.7,
+   "fh": 7.5,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    12
+   ],
+   "hinweis": "Aufteilung auf Voll-, Dach- und Untergeschosse frei innerhalb der Fassadenhöhe (keine Geschosszahl)",
+   "artikel": "Art. 3, Art. 29–30",
+   "seite": [
+    5,
+    9
+   ],
+   "beleg": "Art. 3 Grundmasse, Zeile Wohnzone W1.7: Gebäudelänge 30.00, Grundabstand gross 10.00 / klein 5.00, Baumassenziffer 1.7, Fassadenhöhe 7.50; Art. 30: Fassaden von mehr als 12.00 m Länge, 1/4 der Mehrlänge"
+  },
+  "W 2.0": {
+   "bmz": 2.0,
+   "fh": 10.5,
+   "laenge": 35,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    12
+   ],
+   "hinweis": "Aufteilung auf Voll-, Dach- und Untergeschosse frei innerhalb der Fassadenhöhe (keine Geschosszahl)",
+   "artikel": "Art. 3, Art. 29–30",
+   "seite": [
+    5,
+    9
+   ],
+   "beleg": "Art. 3 Grundmasse, Zeile Wohnzone W2.0: Gebäudelänge 35.00, Grundabstand gross 10.00 / klein 5.00, Baumassenziffer 2.0, Fassadenhöhe 10.50; Art. 30: Fassaden von mehr als 12.00 m Länge, 1/4 der Mehrlänge"
+  },
+  "WG 2.5": {
+   "bmz": 2.5,
+   "fh": 7.5,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    12
+   ],
+   "hinweis": "Aufteilung auf Voll-, Dach- und Untergeschosse frei innerhalb der Fassadenhöhe (keine Geschosszahl); Gewerbebonus: BMZ +1.0 m³/m² und Fassadenhöhe +2.00 m für dauernd gewerblich genutzte Gebäudeteile, diese zählen nicht zur Gebäudelänge (Art. 24); Mehrlängenzuschlag bei ausschliesslich gewerblich genutzten Bauten nur gegenüber Grundstücken in anderen Zonen (Art. 30 Abs. 2)",
+   "gewerbe": true,
+   "artikel": "Art. 3, Art. 29–30, Art. 24",
+   "seite": [
+    5,
+    8,
+    9
+   ],
+   "beleg": "Art. 3 Grundmasse, Zeile Wohnzone mit Gewerbeerleichterung WG2.5: Gebäudelänge 30.00, Grundabstand gross 8.00 / klein 4.00, Baumassenziffer 2.5, Fassadenhöhe 7.50; Art. 30: Fassaden von mehr als 12.00 m Länge, 1/4 der Mehrlänge"
+  },
+  "Q": {
+   "fh": 7.0,
+   "artikel": "Art. 21 (Q Leisibüel)",
+   "seite": 8,
+   "beleg": "Höhe und Dachform: Bei Neubauten beträgt die Fassadenhöhe maximal 7.00 m. Es dürfen nur Bauten mit Flachdach erstellt werden.",
+   "hinweis": "Baubereiche, Lage und Abstände gemäss Quartiererhaltungszonenplan Leisibüel (Art. 17 ff); nur Flachdach"
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Artikelnummern in der PDF-Textebene nicht extrahierbar; Art. 3 (Grundmasse), 21, 24, 29, 30 aus Seitenbild abgelesen bzw. via Querverweis",
+  "Z 2.5/Z 4.0: Mehrlängenzuschlag nicht erfasst (Art. 30 Abs. 1 nennt nur Wohnzonen)",
+  "Zone Oe (Fassadenhöhe 12.50 m) und Erholungszone nicht erfasst (keine Wohnzone)"
+ ]
+}

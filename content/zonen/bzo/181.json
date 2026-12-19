@@ -1,0 +1,162 @@
+{
+ "bfs": 181,
+ "name": "Wila",
+ "modus": "ergaenzen",
+ "docid": 12843,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=12843",
+ "stand": "Bauordnung Gemeinde Wila, Stand 27.3.2013 (in Kraft); altes Recht (Gebäudehöhe, BMZ)",
+ "artikel": "Art. 23",
+ "grosser_abstand": "kein grosser/kleiner Grundabstand: ein Grundabstand mit Höchstmass (Art. 23 lit. g)",
+ "areal": "",
+ "gewerbe_bonus": "Art. 29: BMZ +1/5 in WG2/WG3a bei mind. 1/3 gewerblich genutzter oberirdischer Baumasse",
+ "laufend": "Teilrevision Nutzungsplanung (Genehmigung, 13.11.2026) und Teilrevision BZO Windenergie (Festsetzung 4.12.2025) – nicht übernommen, Auswirkung auf Grundmasse nicht geprüft",
+ "zonen": {
+  "W2a": {
+   "bmz": 1.7,
+   "vg": 2,
+   "dg": 1,
+   "ug": 0,
+   "gh": 8.1,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_max": 9,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "artikel": "Art. 23, Art. 25",
+   "seite": [
+    12
+   ],
+   "beleg": "Art. 23 Wohnzonen W2a: Baumassenziffer 1.7; Vollgeschosse 2; Dachgeschosse 1; Untergeschosse 0; Gebäudehöhe 8.1 m; Gesamtlänge 30; Grundabstand 5 m; Höchstmass 9 m. Art. 25: Fassadenlänge mehr als 12 m, 1/3 der Mehrlänge",
+   "hinweis": "Gebäudehöhe (altes Recht). Mehrlängenzuschlag: 1/3 der Mehrlänge ab 12 m Fassadenlänge, höchstens bis zum Höchstmass 9 m."
+  },
+  "W2b": {
+   "bmz": 1.8,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 8.1,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_max": 10,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "artikel": "Art. 23, Art. 25",
+   "seite": [
+    12
+   ],
+   "beleg": "Art. 23 Wohnzonen W2b: Baumassenziffer 1.8; Vollgeschosse 2; Dachgeschosse 1; Untergeschosse 1; Gebäudehöhe 8.1 m; Gesamtlänge 40; Grundabstand 5 m; Höchstmass 10 m. Art. 25: Fassadenlänge mehr als 12 m, 1/3 der Mehrlänge",
+   "hinweis": "Gebäudehöhe (altes Recht). Mehrlängenzuschlag: 1/3 der Mehrlänge ab 12 m Fassadenlänge, höchstens bis zum Höchstmass 10 m."
+  },
+  "W3": {
+   "bmz": 2.3,
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "gh": 11.4,
+   "laenge": 40,
+   "ga_k": 6,
+   "ga_max": 11,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "artikel": "Art. 23, Art. 25",
+   "seite": [
+    12
+   ],
+   "beleg": "Art. 23 Wohnzonen W3: Baumassenziffer 2.3; Vollgeschosse 3; Dachgeschosse 2; Untergeschosse 1; Gebäudehöhe 11.4 m; Gesamtlänge 40; Grundabstand 6 m; Höchstmass 11 m. Art. 25: Fassadenlänge mehr als 12 m, 1/3 der Mehrlänge",
+   "hinweis": "Gebäudehöhe (altes Recht). Mehrlängenzuschlag: 1/3 der Mehrlänge ab 12 m Fassadenlänge, höchstens bis zum Höchstmass 11 m."
+  },
+  "WG2": {
+   "bmz": 1.8,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "gh": 8.1,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_max": 10,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "artikel": "Art. 23, Art. 25",
+   "seite": [
+    12
+   ],
+   "beleg": "Art. 23 Wohnzonen WG2: Baumassenziffer 1.8; Vollgeschosse 2; Dachgeschosse 1; Untergeschosse 1; Gebäudehöhe 8.1 m; Gesamtlänge 40; Grundabstand 5 m; Höchstmass 10 m. Art. 25: Fassadenlänge mehr als 12 m, 1/3 der Mehrlänge",
+   "hinweis": "Gebäudehöhe (altes Recht). Mehrlängenzuschlag: 1/3 der Mehrlänge ab 12 m Fassadenlänge, höchstens bis zum Höchstmass 10 m. Gewerbe-Bonus: BMZ +1/5 bei mind. 1/3 gewerblicher Baumasse (Art. 29, nur WG2/WG3a)."
+  },
+  "WG3a": {
+   "bmz": 2.3,
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "gh": 11.4,
+   "laenge": 40,
+   "ga_k": 6,
+   "ga_max": 11,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "artikel": "Art. 23, Art. 25",
+   "seite": [
+    12
+   ],
+   "beleg": "Art. 23 Wohnzonen WG3a: Baumassenziffer 2.3; Vollgeschosse 3; Dachgeschosse 2; Untergeschosse 1; Gebäudehöhe 11.4 m; Gesamtlänge 40; Grundabstand 6 m; Höchstmass 11 m. Art. 25: Fassadenlänge mehr als 12 m, 1/3 der Mehrlänge",
+   "hinweis": "Gebäudehöhe (altes Recht). Mehrlängenzuschlag: 1/3 der Mehrlänge ab 12 m Fassadenlänge, höchstens bis zum Höchstmass 11 m. Gewerbe-Bonus: BMZ +1/5 bei mind. 1/3 gewerblicher Baumasse (Art. 29, nur WG2/WG3a)."
+  },
+  "WG3b": {
+   "bmz": 3.0,
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "gh": 11.4,
+   "ga_k": 6,
+   "ga_max": 11,
+   "mlz": [
+    0.3333,
+    12
+   ],
+   "artikel": "Art. 23, Art. 25",
+   "seite": [
+    12
+   ],
+   "beleg": "Art. 23 Wohnzonen WG3b: Baumassenziffer 3.0; Vollgeschosse 3; Dachgeschosse 2; Untergeschosse 1; Gebäudehöhe 11.4 m; Gesamtlänge frei; Grundabstand 6 m; Höchstmass 11 m. Art. 25: Fassadenlänge mehr als 12 m, 1/3 der Mehrlänge",
+   "hinweis": "Gebäudehöhe (altes Recht). Mehrlängenzuschlag: 1/3 der Mehrlänge ab 12 m Fassadenlänge, höchstens bis zum Höchstmass 11 m. Gebäude-/Gesamtlänge frei. In WG3b Wohnanteil höchstens 1/3 (Art. 29a)."
+  },
+  "Z": {
+   "bmz": 3.5,
+   "vg": 3,
+   "dg": 1,
+   "ug": 1,
+   "gh": 12.0,
+   "ga_k": 5,
+   "artikel": "Art. 22c",
+   "seite": 11,
+   "beleg": "Zentrumszonen Art. 22c: Baumassenziffer 3.5; Vollgeschosse 3; anrechenbare Dachgeschosse 1; anrechenbare Untergeschosse 1; Gebäudehöhe 12.0 m; Gebäude- und Gesamtlänge frei; Grundabstand 5 m",
+   "hinweis": "Gebäudehöhe (altes Recht). Gebäude-/Gesamtlänge frei. Erdgeschoss mind. 4.5 m hoch, nur publikumsorientierte Nutzung (Art. 22e)."
+  },
+  "K": {
+   "vg": 2,
+   "dg": 1,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "artikel": "Art. 7",
+   "seite": 6,
+   "beleg": "Art. 7 Grundmasse für Neubauten: Vollgeschosse max. 2; Dachgeschosse max. 1; Gesamt- und Gebäudelänge max. 30 m; Gebäudetiefe max. 14 m; Gebäudehöhe frei; Grenzabstand 3.50 m",
+   "hinweis": "Kernzone: Wohn-/Gewerbebauten max. 30 m lang, 14 m tief, Grenzabstand 3.50 m, keine Höhenbegrenzung. Gebäudegruppen gemäss Kernzonenplan: Sonderregeln (Art. 4, 5, 22b); Neubauten im Baubewilligungsverfahren."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Kernzone K: Gebäudegruppen mit Sonderbauvorschriften (Art. 22b, Kernzonenplan) und max. Gebäudegrundfläche nach Kernzonenplan (Art. 5) nicht erfasst",
+  "Kantonaler Datensatz kennt für W2a keine UG; BZO: 0 anrechenbare UG (erfasst)",
+  "Areal-/Sonderbauvorschriften nicht geprüft"
+ ]
+}

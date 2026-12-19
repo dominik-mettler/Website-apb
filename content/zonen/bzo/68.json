@@ -1,0 +1,121 @@
+{
+ "bfs": 68,
+ "name": "Rorbas",
+ "modus": "ergaenzen",
+ "docid": 8226,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=8226",
+ "stand": "Bauordnung Rorbas, festgesetzt 23.11.2016, genehmigt 4.10.2017 (in Kraft); altes Recht (Gebäudehöhe, BMZ)",
+ "artikel": "Art. 2.2.1.1",
+ "grosser_abstand": "vor der Hauptwohnseite, in der Regel längere, am meisten nach Süden gerichtete Gebäudeseite (Art. 2.2.1.5)",
+ "areal": "",
+ "gewerbe_bonus": "WG2.0/WG2.7: BMZ 2.4/3.0 bei min. 20 % dauerhaft gewerblicher Nutzung",
+ "laufend": "Teilrevision BZO (Festsetzung 18.6.2026, docid 17358) – nicht übernommen",
+ "zonen": {
+  "K": {
+   "gh": 7.5,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "ga_g": 7.0,
+   "artikel": "Art. 2.1.3.1",
+   "seite": 5,
+   "beleg": "2.1.3.1 Für andere Neubauten gelten folgende Masse: Gebäudehöhe max. m 7.50; kleiner Grundabstand min. m 3.50; grosser Grundabstand min. m 7.00; Gebäudelänge max. m 30.00; Gebäudetiefe max. m 16.00",
+   "hinweis": "Gebäudehöhe (altes Recht). Gebäudetiefe max. 16 m. Geschlossene Überbauung bis 20 m Gesamtbreite und 40 m Gesamtlänge (Art. 2.1.5.3). Schraffierte/schwarze Bauten im Kernzonenplan: Ersatz nur mit bisherigem Profil. Keine Ausnützungsziffer."
+  },
+  "W1.8": {
+   "bmz": 1.8,
+   "gh": 7.5,
+   "laenge": 25,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.1667,
+    16
+   ],
+   "artikel": "Art. 2.2.1.1",
+   "seite": [
+    9,
+    10
+   ],
+   "beleg": "2.2.1.1 Grundmasse: Gebäudehöhe max. m; Baumassenziffer für Hauptgebäude max. m3/m2; kleiner Grundabstand min. m; grosser Grundabstand min. m; Gebäudelänge max. m; Gesamtlänge max. m",
+   "hinweis": "Gebäudehöhe (altes Recht). Gesamtlänge max. 30 m (bei Anbau besonderer Gebäude); geschlossene Bauweise bis zur Gesamtlänge. Mehrlängenzuschlag: 1/6 der Mehrlänge bei Gebäudelängen über 16 m (Art. 2.2.3.3). Grosser Grundabstand vor der Hauptwohnseite (Südseite)."
+  },
+  "W2.0": {
+   "bmz": 2.0,
+   "gh": 7.5,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.1667,
+    16
+   ],
+   "artikel": "Art. 2.2.1.1",
+   "seite": [
+    9,
+    10
+   ],
+   "beleg": "2.2.1.1 Grundmasse: Gebäudehöhe max. m; Baumassenziffer für Hauptgebäude max. m3/m2; kleiner Grundabstand min. m; grosser Grundabstand min. m; Gebäudelänge max. m; Gesamtlänge max. m",
+   "hinweis": "Gebäudehöhe (altes Recht). Gesamtlänge max. 35 m (bei Anbau besonderer Gebäude); geschlossene Bauweise bis zur Gesamtlänge. Mehrlängenzuschlag: 1/6 der Mehrlänge bei Gebäudelängen über 16 m (Art. 2.2.3.3). Grosser Grundabstand vor der Hauptwohnseite (Südseite)."
+  },
+  "W2.7": {
+   "bmz": 2.7,
+   "gh": 10.5,
+   "laenge": 40,
+   "ga_k": 6,
+   "ga_g": 12,
+   "mlz": [
+    0.1667,
+    16
+   ],
+   "artikel": "Art. 2.2.1.1",
+   "seite": [
+    9,
+    10
+   ],
+   "beleg": "2.2.1.1 Grundmasse: Gebäudehöhe max. m; Baumassenziffer für Hauptgebäude max. m3/m2; kleiner Grundabstand min. m; grosser Grundabstand min. m; Gebäudelänge max. m; Gesamtlänge max. m",
+   "hinweis": "Gebäudehöhe (altes Recht). Gesamtlänge max. 40 m (bei Anbau besonderer Gebäude); geschlossene Bauweise bis zur Gesamtlänge. Mehrlängenzuschlag: 1/6 der Mehrlänge bei Gebäudelängen über 16 m (Art. 2.2.3.3). Grosser Grundabstand vor der Hauptwohnseite (Südseite)."
+  },
+  "WG2.0": {
+   "bmz": 2.0,
+   "gh": 7.5,
+   "gewerbe": true,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.1667,
+    16
+   ],
+   "artikel": "Art. 2.3.1.1",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "2.3.1.1 Grundmasse: Gebäudehöhe max. m; Baumassenziffer für Hauptgebäude max. m3/m2; bei min. 20 % dauerhaft gewerblicher Nutzung; kleiner Grundabstand min. m; grosser Grundabstand min. m; Gebäudelänge max. m 30; Gesamtlänge max. m 40",
+   "hinweis": "Gebäudehöhe (altes Recht). Bei mind. 20 % dauerhaft gewerblicher Nutzung BMZ 2.4 statt 2.0 m³/m². Gesamtlänge max. 40 m; geschlossene Bauweise bis Gesamtlänge. Mehrlängenzuschlag: 1/6 der Mehrlänge bei Gesamtlängen über 16 m (Art. 2.3.3.2). Mässig störende Betriebe zulässig."
+  },
+  "WG2.7": {
+   "bmz": 2.7,
+   "gh": 10.5,
+   "gewerbe": true,
+   "laenge": 30,
+   "ga_k": 6,
+   "ga_g": 12,
+   "mlz": [
+    0.1667,
+    16
+   ],
+   "artikel": "Art. 2.3.1.1",
+   "seite": [
+    11,
+    12
+   ],
+   "beleg": "2.3.1.1 Grundmasse: Gebäudehöhe max. m; Baumassenziffer für Hauptgebäude max. m3/m2; bei min. 20 % dauerhaft gewerblicher Nutzung; kleiner Grundabstand min. m; grosser Grundabstand min. m; Gebäudelänge max. m 30; Gesamtlänge max. m 40",
+   "hinweis": "Gebäudehöhe (altes Recht). Bei mind. 20 % dauerhaft gewerblicher Nutzung BMZ 3.0 statt 2.7 m³/m². Gesamtlänge max. 40 m; geschlossene Bauweise bis Gesamtlänge. Mehrlängenzuschlag: 1/6 der Mehrlänge bei Gesamtlängen über 16 m (Art. 2.3.3.2). Mässig störende Betriebe zulässig."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Laufende Teilrevision 2026 kann Masse ändern (Festsetzung 18.6.2026, Genehmigung/Inkraftsetzung nicht geprüft)"
+ ]
+}

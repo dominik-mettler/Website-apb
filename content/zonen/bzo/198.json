@@ -1,0 +1,304 @@
+{
+ "bfs": 198,
+ "name": "Uster",
+ "modus": "ersetzen",
+ "docid": 9309,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=9309",
+ "stand": "Bauordnung Stadt Uster, Stand 25.03.2022 (in Kraft)",
+ "artikel": "Art. 13–33, Art. 45",
+ "grosser_abstand": "",
+ "areal": "Art. 40/41: Arealfläche mind. 4000 m²; in Z3, Z5, W2, W3, W4 (sowie G3, I4, I5); zonengemässe Vollgeschosszahl +2 (nicht in W2); gebäudelänge frei; Ausnützungsverschiebung max. +1/5 pro Zonenteil",
+ "gewerbe_bonus": "Art. 33: Ausnützung +1/5 (ein Fünftel) bei dauernder Gewerbenutzung der Mehrfläche (mässig störend); in bezeichneten Gebieten, wenn Wohn- und Nichtwohnanteil je mind. 1/3 der Nutzfläche",
+ "laufend": "Teilrevision Nutzungsplanung, Festsetzung vom 13.4.2026 (docid 17301).",
+ "zonen": {
+  "L2/30": {
+   "az": 0.3,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "laenge": 30,
+   "ga_k": 5,
+   "mlz": [
+    0.333,
+    12
+   ],
+   "ga_max": 9,
+   "artikel": "Art. 29, Art. 45",
+   "seite": [
+    12,
+    17
+   ],
+   "beleg": "L2/30 W2/50 W3/50 W3/70 W4/70 W2/30 W2/40 Ausnützungsziffer max. 30/40% Gebäudelänge max. 30,0 m 40,0 m Grundabstand 5,0 m 4,0 m Mehrlängenzuschlag Höchstmass 9,0 m 9,0 m",
+   "hinweis": "Mehrlängenzuschlag 1/3 der Fassadenlänge über 12 m (Art. 45), höchstens bis zum Höchstmass."
+  },
+  "W2/30": {
+   "az": 0.3,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "laenge": 30,
+   "ga_k": 5,
+   "mlz": [
+    0.333,
+    12
+   ],
+   "ga_max": 9,
+   "artikel": "Art. 29, Art. 45",
+   "seite": [
+    12,
+    17
+   ],
+   "beleg": "L2/30 W2/50 W3/50 W3/70 W4/70 W2/30 W2/40 Ausnützungsziffer max. 30/40% Gebäudelänge max. 30,0 m 40,0 m Grundabstand 5,0 m 4,0 m Mehrlängenzuschlag Höchstmass 9,0 m 9,0 m",
+   "hinweis": "Mehrlängenzuschlag 1/3 der Fassadenlänge über 12 m (Art. 45), höchstens bis zum Höchstmass."
+  },
+  "W2/40": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "laenge": 30,
+   "ga_k": 5,
+   "mlz": [
+    0.333,
+    12
+   ],
+   "ga_max": 9,
+   "artikel": "Art. 29, Art. 45",
+   "seite": [
+    12,
+    17
+   ],
+   "beleg": "L2/30 W2/50 W3/50 W3/70 W4/70 W2/30 W2/40 Ausnützungsziffer max. 30/40% Gebäudelänge max. 30,0 m 40,0 m Grundabstand 5,0 m 4,0 m Mehrlängenzuschlag Höchstmass 9,0 m 9,0 m",
+   "hinweis": "Mehrlängenzuschlag 1/3 der Fassadenlänge über 12 m (Art. 45), höchstens bis zum Höchstmass."
+  },
+  "W2/40G": {
+   "az": 0.4,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "laenge": 30,
+   "ga_k": 5,
+   "mlz": [
+    0.333,
+    12
+   ],
+   "ga_max": 9,
+   "artikel": "Art. 29, Art. 45",
+   "seite": [
+    12,
+    17
+   ],
+   "beleg": "L2/30 W2/50 W3/50 W3/70 W4/70 W2/30 W2/40 Ausnützungsziffer max. 30/40% Gebäudelänge max. 30,0 m 40,0 m Grundabstand 5,0 m 4,0 m Mehrlängenzuschlag Höchstmass 9,0 m 9,0 m",
+   "gewerbe": true,
+   "hinweis": "Mehrlängenzuschlag 1/3 der Fassadenlänge über 12 m (Art. 45), höchstens bis zum Höchstmass. Mit Gewerbeerleichterung (Art. 33): +1/5 Ausnützung bei dauernder Gewerbenutzung der Mehrfläche."
+  },
+  "W2/50G": {
+   "az": 0.5,
+   "vg": 2,
+   "dg": 1,
+   "ug": 1,
+   "laenge": 40,
+   "ga_k": 4,
+   "mlz": [
+    0.333,
+    12
+   ],
+   "ga_max": 9,
+   "artikel": "Art. 29, Art. 45",
+   "seite": [
+    12,
+    17
+   ],
+   "beleg": "W2/50 Ausnützungsziffer 50% Gebäudelänge 40,0 m Grundabstand 4,0 m Höchstmass 9,0 m",
+   "gewerbe": true,
+   "hinweis": "Mehrlängenzuschlag 1/3 der Fassadenlänge über 12 m (Art. 45), höchstens bis zum Höchstmass. Mit Gewerbeerleichterung (Art. 33): +1/5 Ausnützung bei dauernder Gewerbenutzung der Mehrfläche."
+  },
+  "W3/50": {
+   "az": 0.5,
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "laenge": 40,
+   "ga_k": 5,
+   "mlz": [
+    0.333,
+    12
+   ],
+   "ga_max": 10,
+   "artikel": "Art. 29, Art. 45",
+   "seite": [
+    12,
+    17
+   ],
+   "beleg": "W3/50 Vollgeschosse 3 Dachgeschosse 2 Gebäudelänge 40,0 m Grundabstand 5,0 m Höchstmass 10,0 m",
+   "hinweis": "Mehrlängenzuschlag 1/3 der Fassadenlänge über 12 m (Art. 45), höchstens bis zum Höchstmass.",
+   "areal_vg_plus": 2
+  },
+  "W3/50G": {
+   "az": 0.5,
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "laenge": 40,
+   "ga_k": 5,
+   "mlz": [
+    0.333,
+    12
+   ],
+   "ga_max": 10,
+   "artikel": "Art. 29, Art. 45",
+   "seite": [
+    12,
+    17
+   ],
+   "beleg": "W3/50 Vollgeschosse 3 Dachgeschosse 2 Gebäudelänge 40,0 m Grundabstand 5,0 m Höchstmass 10,0 m",
+   "gewerbe": true,
+   "hinweis": "Mehrlängenzuschlag 1/3 der Fassadenlänge über 12 m (Art. 45), höchstens bis zum Höchstmass. Mit Gewerbeerleichterung (Art. 33): +1/5 Ausnützung bei dauernder Gewerbenutzung der Mehrfläche.",
+   "areal_vg_plus": 2
+  },
+  "W3/70G": {
+   "az": 0.7,
+   "vg": 3,
+   "dg": 1,
+   "ug": 1,
+   "laenge": 60,
+   "ga_k": 4,
+   "mlz": [
+    0.333,
+    12
+   ],
+   "ga_max": 10,
+   "artikel": "Art. 29, Art. 45",
+   "seite": [
+    12,
+    17
+   ],
+   "beleg": "W3/70 Ausnützungsziffer 70% Dachgeschosse 1 Gebäudelänge 60,0 m Grundabstand 4,0 m Höchstmass 10,0 m",
+   "gewerbe": true,
+   "hinweis": "Mehrlängenzuschlag 1/3 der Fassadenlänge über 12 m (Art. 45), höchstens bis zum Höchstmass. Mit Gewerbeerleichterung (Art. 33): +1/5 Ausnützung bei dauernder Gewerbenutzung der Mehrfläche.",
+   "areal_vg_plus": 2
+  },
+  "W4/70": {
+   "az": 0.7,
+   "vg": 4,
+   "dg": 2,
+   "ug": 1,
+   "laenge": 60,
+   "ga_k": 5,
+   "mlz": [
+    0.333,
+    12
+   ],
+   "ga_max": 12,
+   "artikel": "Art. 29, Art. 45",
+   "seite": [
+    12,
+    17
+   ],
+   "beleg": "W4/70 Vollgeschosse 4 Dachgeschosse 2 Gebäudelänge 60,0 m Grundabstand 5,0 m Höchstmass 12,0 m",
+   "hinweis": "Mehrlängenzuschlag 1/3 der Fassadenlänge über 12 m (Art. 45), höchstens bis zum Höchstmass.",
+   "areal_vg_plus": 2
+  },
+  "W4/70G": {
+   "az": 0.7,
+   "vg": 4,
+   "dg": 2,
+   "ug": 1,
+   "laenge": 60,
+   "ga_k": 5,
+   "mlz": [
+    0.333,
+    12
+   ],
+   "ga_max": 12,
+   "artikel": "Art. 29, Art. 45",
+   "seite": [
+    12,
+    17
+   ],
+   "beleg": "W4/70 Vollgeschosse 4 Dachgeschosse 2 Gebäudelänge 60,0 m Grundabstand 5,0 m Höchstmass 12,0 m",
+   "gewerbe": true,
+   "hinweis": "Mehrlängenzuschlag 1/3 der Fassadenlänge über 12 m (Art. 45), höchstens bis zum Höchstmass. Mit Gewerbeerleichterung (Art. 33): +1/5 Ausnützung bei dauernder Gewerbenutzung der Mehrfläche.",
+   "areal_vg_plus": 2
+  },
+  "Z3": {
+   "az": 1.0,
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "wohnanteil_min": 0.2,
+   "artikel": "Art. 26, Art. 28",
+   "seite": 11,
+   "beleg": "Ausnützungsziffer max. 100 % Vollgeschosse max. 3 Dachgeschosse max. 2 Untergeschosse max. 1 Wohnflächenanteil beträgt mindestens 20 %",
+   "hinweis": "Grenzabstände nach kantonalem Recht (§ 265 PBG), Art. 27. Wohnflächenanteil mind. 20 %.",
+   "areal_vg_plus": 2
+  },
+  "Z5": {
+   "az": 1.5,
+   "vg": 5,
+   "dg": 2,
+   "ug": 1,
+   "wohnanteil_min": 0.2,
+   "artikel": "Art. 26, Art. 28",
+   "seite": 11,
+   "beleg": "Ausnützungsziffer max. 100 % 150 % Vollgeschosse max. 3 5 Dachgeschosse max. 2 Untergeschosse max. 1 Wohnflächenanteil beträgt mindestens 20 %",
+   "hinweis": "Grenzabstände nach kantonalem Recht (§ 265 PBG), Art. 27; seitlicher Grenzbau innerhalb Bautiefe 20 m ohne Zustimmung der Nachbarn. Wohnflächenanteil mind. 20 %.",
+   "areal_vg_plus": 2
+  },
+  "K3": {
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "laenge": 35,
+   "ga_k": 3.5,
+   "artikel": "Art. 15",
+   "seite": 9,
+   "beleg": "Kernzone, Ober- und Niederuster, K3 Vollgeschosse max. 3 Dachgeschosse max. 2 Untergeschosse max. 1 Länge der Hauptfassade (längere Fassade) max. 35,0 m Grenzabstand min. 3,5 m",
+   "hinweis": "Länge = Hauptfassade (längere Fassade). Kantonale Abstandsvorschrift gegenüber brennbaren Aussenwänden gilt nicht (Art. 16)."
+  },
+  "K3/4": {
+   "dg": 2,
+   "ug": 1,
+   "ga_k": 3.5,
+   "artikel": "Art. 13, Art. 14",
+   "seite": 8,
+   "beleg": "Kernzone, Kirchuster, K3/4 Dachgeschosse max. 2 Untergeschosse max. 1 Grenzabstand min. 3,5 m",
+   "hinweis": "Vollgeschosse, Fassadenlänge und Wohnflächenanteil unterscheiden sich: nördlich der Zürich-/Florastrasse 4 VG, Hauptfassade max. 60 m, Wohnanteil 30 %; südlich 3 VG, max. 40 m, Wohnanteil 40 %. Für Kern Uster Süd Gestaltungsplan vorgeschrieben (Art. 14a)."
+  },
+  "D2": {
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "artikel": "Art. 19",
+   "seite": 9,
+   "beleg": "Dorfzone, D2 Vollgeschosse max. 2 Dachgeschosse max. 2 Untergeschosse max. 1 Länge der Hauptfassade (längere Fassade) min. 15,0 m max. 30,0 m Grenzabstand min. 3,5 m",
+   "hinweis": "Hauptfassade min. 15 m / max. 30 m, Gebäudetiefe min. 10 m / max. 14 m; Abweichungen für landwirtschaftliche Bauten. Kantonale Abstandsvorschrift gegenüber brennbaren Aussenwänden gilt nicht (Art. 20)."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Kein 'grosser Grundabstand' in der BZO geregelt (kantonale Regel gilt).",
+  "Teilrevision Schliifi Nord 2023 (docid 13067) ist ein privater Gestaltungsplan-Bericht, ändert keine Grundmasse.",
+  "W2/50G: BZO-Spalte W2/50, Kantonswert az 0.5 übereinstimmend."
+ ],
+ "ivhb": false,
+ "rechtsstand": "in_kraft",
+ "areal_min": 4000,
+ "areal_laenge": "frei",
+ "areal_artikel": "Art. 40/41",
+ "areal_zonen": [
+  "W2/30",
+  "W2/40",
+  "W2/40G",
+  "W2/50G",
+  "W3/50",
+  "W3/50G",
+  "W3/70G",
+  "W4/70",
+  "W4/70G",
+  "Z3",
+  "Z5"
+ ]
+}

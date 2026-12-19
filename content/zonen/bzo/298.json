@@ -1,0 +1,196 @@
+{
+ "bfs": 298,
+ "name": "Wiesendangen",
+ "modus": "ergaenzen",
+ "docid": 8239,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=8239",
+ "stand": "Bau- und Zonenordnung Wiesendangen vom 14.7.2018, Fassung vom 24. Mai 2025 (in Kraft; inkl. Teilrevision IVHB, genehmigt 6.3.2025, in Kraft 24.5.2025); neues Recht (Fassadenhöhe). Der Kantonsdatensatz mischt für KC altes Recht (Gebäudehöhe/Firsthöhe), diese Werte gelten nicht mehr.",
+ "artikel": "Art. 16, 20, 24, 25",
+ "grosser_abstand": "gilt für die Hauptwohnseite (Art. 25 Abs. 5)",
+ "areal": "Art. 49: Arealüberbauung in den Wohnzonen ab 3000 m²; BMZ +10 % (Minergie-P); arealinterne Abstände bis kantonales Mindestmass; Gebäudelänge frei",
+ "gewerbe_bonus": "",
+ "laufend": "Teilrevision Einzonung Arbeitsplatzgebiet (öffentliche Auflage 8.5.–7.7.2026, docid 17801) und Kant. Nutzungszonen/Waldgrenzen (docid 17280) – nicht übernommen.",
+ "zonen": {
+  "KA": {
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "fh": 7.0,
+   "fh_giebel": 13.0,
+   "artikel": "Art. 16/17",
+   "seite": 8,
+   "beleg": "Kernzone A (Wiesendangen) Vollgeschosse max. 2, Dachgeschosse max. 2, Anrechenbare Untergeschosse max. 1, Fassadenhöhe traufseitig max. 7.0, giebelseitig max. 13.0",
+   "hinweis": "Hauptgebäude müssen 2 Vollgeschosse aufweisen. Lage und Volumen richten sich nach dem Kernzonenplan; die kantonalrechtlichen Abstandsvorschriften sind unbeachtlich (Art. 17 Abs. 1)."
+  },
+  "KB": {
+   "bmz": 2.1,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "fh": 7.5,
+   "fh_giebel": 13.5,
+   "laenge": 32,
+   "ga_k": 3.5,
+   "mlz": [
+    0.25,
+    14
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 20",
+   "seite": 10,
+   "beleg": "Kernzone B Baumassenziffer max. 2.1, Vollgeschosse max. 2, Dachgeschosse max. 2, Anrechenbare Untergeschosse max. 1, Fassadenhöhe traufseitig max. 7.5, giebelseitig max. 13.5, Grundabstand min. 3.5, Gebäudelänge max. 32; mehr als 14 m Fassadenlänge ... Viertel der Mehrlänge, höchstens 5 m",
+   "hinweis": "Neubauten nur in den im Kernzonenplan bezeichneten Baubereichen (Art. 21/22 Um- und Ersatzbauten im bisherigen Profil)."
+  },
+  "KC": {
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "fh": 7.5,
+   "fh_giebel": 13.5,
+   "ga_k": 3.5,
+   "artikel": "Art. 24",
+   "seite": [
+    10,
+    11
+   ],
+   "beleg": "Kernzone C (Weiler Stegen): von der Kernzone B gelten Artikel 20 Abs. 1 bezüglich Geschossigkeit, Höhen und Grundabstand; KB: Vollgeschosse max. 2, Dachgeschosse max. 2, Untergeschosse max. 1, Fassadenhöhe traufseitig 7.5, giebelseitig 13.5, Grundabstand min. 3.5",
+   "unsicher": true,
+   "hinweis": "Werte aus der Kernzone B übernommen (Art. 24 Abs. 2). Bauten nur in den Baubereichen des Kernzonenplans; Gebäudelänge dort festgelegt. Der Kantonswert (Gebäudehöhe 7.5 / Firsthöhe 6.0) ist altes Recht und gilt nicht mehr."
+  },
+  "W1/1.3": {
+   "bmz": 1.3,
+   "vg": 1,
+   "dg": 2,
+   "ug": 1,
+   "fh": 6.0,
+   "fh_giebel": 11.0,
+   "fh_flach": 9.0,
+   "laenge": 25,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 25/27",
+   "seite": 12,
+   "beleg": "Wohnzone W1/1.3 Baumassenziffer 1.3, Vollgeschosse 1, Fassadenhöhe traufseitig 6.0, giebelseitig Schrägdach 11.0, Flachdach 9.0, Kl. Grundabstand 4, Gr. Grundabstand 8, Gebäudelänge 25; Mehrlängenzuschlag mehr als 20 m Fassadenlänge Viertel der Mehrlänge, höchstens 5 m",
+   "hinweis": "Grosser Grundabstand gilt für die Hauptwohnseite (Art. 25 Abs. 5). Mehrlängenzuschlag ab 20 m Fassadenlänge, max. 5 m. Arealüberbauung ab 3000 m²: BMZ +10 %, Länge frei (Art. 49). Zwei Gebäude dürfen bis zur maximalen Länge zusammengebaut werden (Art. 29)."
+  },
+  "W1/1.5": {
+   "bmz": 1.5,
+   "vg": 1,
+   "dg": 2,
+   "ug": 1,
+   "fh": 6.0,
+   "fh_giebel": 11.0,
+   "fh_flach": 9.0,
+   "laenge": 25,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 25/27",
+   "seite": 12,
+   "beleg": "Wohnzone W1/1.5 Baumassenziffer 1.5, Vollgeschosse 1, Fassadenhöhe traufseitig 6.0, giebelseitig Schrägdach 11.0, Flachdach 9.0, Kl. Grundabstand 4, Gr. Grundabstand 8, Gebäudelänge 25; Mehrlängenzuschlag mehr als 20 m Fassadenlänge Viertel der Mehrlänge, höchstens 5 m",
+   "hinweis": "Grosser Grundabstand gilt für die Hauptwohnseite (Art. 25 Abs. 5). Mehrlängenzuschlag ab 20 m Fassadenlänge, max. 5 m. Arealüberbauung ab 3000 m²: BMZ +10 %, Länge frei (Art. 49)."
+  },
+  "W2/1.6": {
+   "bmz": 1.6,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "fh": 7.5,
+   "fh_giebel": 12.5,
+   "fh_flach": 10.5,
+   "laenge": 30,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 25/27",
+   "seite": 12,
+   "beleg": "Wohnzone W2/1.6 Baumassenziffer 1.6, Vollgeschosse 2, Fassadenhöhe traufseitig 7.5, giebelseitig Schrägdach 12.5, Flachdach 10.5, Kl. Grundabstand 4, Gr. Grundabstand 8, Gebäudelänge 30; Mehrlängenzuschlag mehr als 20 m Fassadenlänge Viertel der Mehrlänge, höchstens 5 m",
+   "hinweis": "Grosser Grundabstand gilt für die Hauptwohnseite (Art. 25 Abs. 5). Mehrlängenzuschlag ab 20 m Fassadenlänge, max. 5 m. Arealüberbauung ab 3000 m²: BMZ +10 %, Länge frei (Art. 49)."
+  },
+  "W2/1.9": {
+   "bmz": 1.9,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "fh": 8.1,
+   "fh_giebel": 14.1,
+   "fh_flach": 11.1,
+   "laenge": 35,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 25/27",
+   "seite": 12,
+   "beleg": "Wohnzone W2/1.9 Baumassenziffer 1.9, Vollgeschosse 2, Fassadenhöhe traufseitig 8.1, giebelseitig Schrägdach 14.1, Flachdach 11.1, Kl. Grundabstand 4, Gr. Grundabstand 8, Gebäudelänge 35; Mehrlängenzuschlag mehr als 20 m Fassadenlänge Viertel der Mehrlänge, höchstens 5 m",
+   "hinweis": "Grosser Grundabstand gilt für die Hauptwohnseite (Art. 25 Abs. 5). Mehrlängenzuschlag ab 20 m Fassadenlänge, max. 5 m. Arealüberbauung ab 3000 m²: BMZ +10 %, Länge frei (Art. 49)."
+  },
+  "W2/2.4": {
+   "bmz": 2.4,
+   "vg": 2,
+   "dg": 2,
+   "ug": 1,
+   "fh": 8.1,
+   "fh_giebel": 14.1,
+   "fh_flach": 11.1,
+   "laenge": 35,
+   "ga_k": 4,
+   "ga_g": 8,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 25/27",
+   "seite": 12,
+   "beleg": "Wohnzone W2/2.4 Baumassenziffer 2.4, Vollgeschosse 2, Fassadenhöhe traufseitig 8.1, giebelseitig Schrägdach 14.1, Flachdach 11.1, Kl. Grundabstand 4, Gr. Grundabstand 8, Gebäudelänge 35; Mehrlängenzuschlag mehr als 20 m Fassadenlänge Viertel der Mehrlänge, höchstens 5 m",
+   "hinweis": "Grosser Grundabstand gilt für die Hauptwohnseite (Art. 25 Abs. 5). Mehrlängenzuschlag ab 20 m Fassadenlänge, max. 5 m. Arealüberbauung ab 3000 m²: BMZ +10 %, Länge frei (Art. 49)."
+  },
+  "W3/2.7": {
+   "bmz": 2.7,
+   "vg": 3,
+   "dg": 2,
+   "ug": 1,
+   "fh": 11.4,
+   "fh_giebel": 17.4,
+   "fh_flach": 14.4,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 10,
+   "mlz": [
+    0.25,
+    20
+   ],
+   "mlz_max": 5,
+   "artikel": "Art. 25/27",
+   "seite": 12,
+   "beleg": "Wohnzone W3/2.7 Baumassenziffer 2.7, Vollgeschosse 3, Fassadenhöhe traufseitig 11.4, giebelseitig Schrägdach 17.4, Flachdach 14.4, Kl. Grundabstand 5, Gr. Grundabstand 10, Gebäudelänge 40; Mehrlängenzuschlag mehr als 20 m Fassadenlänge Viertel der Mehrlänge, höchstens 5 m",
+   "hinweis": "Grosser Grundabstand gilt für die Hauptwohnseite (Art. 25 Abs. 5). Mehrlängenzuschlag ab 20 m Fassadenlänge, max. 5 m. Arealüberbauung ab 3000 m²: BMZ +10 %, Länge frei (Art. 49)."
+  }
+ },
+ "abweichungen_kanton": [
+  "KC: Kanton führt gh 7.5 / Firsthöhe 6.0 (altes Recht); BZO 2025 gilt Fassadenhöhe 7.5/13.5 (Art. 24 i.V.m. Art. 20)"
+ ],
+ "unsicher": [
+  "Gestaltungsplanpflicht-Gebiete (Art. 50, z. B. Lüss) nicht einzelnen Zonen zugeordnet",
+  "KC: Baumassenziffer 2.1 laut Kanton; BZO Art. 24 nennt sie nicht (nur Geschossigkeit, Höhen, Grundabstand)"
+ ],
+ "ivhb": true,
+ "rechtsstand": "in_kraft"
+}

@@ -1,0 +1,104 @@
+{
+ "bfs": 173,
+ "name": "Hittnau (ZH)",
+ "modus": "ergaenzen",
+ "docid": 12817,
+ "quelle": "https://oerebdocs.zh.ch/getDoc?docid=12817",
+ "stand": "Bau- und Zonenordnung Hittnau vom 11.11.2013, Inkraftsetzung 18.11.2014 (docid 12817, Stand ÖREB 1.5.2026); Teilrevision Mehrwertausgleich (Genehmigung 9.2.2026, docid 16749) ändert die Grundmasse nicht; altes Recht (Gebäudehöhe/Gesamthöhe) ; Rechtsstand: in Kraft laut ÖREB-Dokumentenverzeichnis (12817 inKraft, Stand 1.5.2026) und WFS rechtskräftig (Genehmigung 18.12.2014); laufende Verfahren nur Auflage/Nichtgenehmigung, Abruf 19.12.2026",
+ "rechtsstand": "in_kraft",
+ "artikel": "Art. 3.1",
+ "grosser_abstand": "gilt vor der Hauptfassade (Art. 3.2)",
+ "areal": "Art. 7.11: W 1.6, W 2.0, WG 2.3 ab 4000 m²; W 2.5, WG 2.9 ab 6000 m²; BMZ höchstens +1/10; Gebäude- und Gesamthöhe +3 m; Gebäude- und Gesamtlänge frei; Minergie-Standard",
+ "gewerbe_bonus": "Art. 3.1/3.4.2: Gewerbebonus 0.4 m³/m² in WG 2.3 und WG 2.9 (BMZ gewerblich 2.7 bzw. 3.3)",
+ "laufend": "Teilrevision Gewerbegebiet Hüsler (Auflage 12.12.2025–11.02.2026, nicht in Kraft); Teilrevision Windkraftanlagen (Nichtgenehmigung); beide ohne Wirkung auf Wohnzonen-Grundmasse",
+ "zonen": {
+  "W1.6": {
+   "bmz": 1.6,
+   "gh": 8.1,
+   "gesamthoehe": 14.5,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 8,
+   "artikel": "Art. 3.1",
+   "seite": 9,
+   "beleg": "W 1.6 ... Baumassenziffer 1.6 ... kleiner Grundabstand 5 m ... grosser Grundabstand 8 m ... Gebäudehöhe 8.1 m ... Gesamthöhe 14.5 m ... Gebäudelänge 30 m ... Gesamtlänge 40 m",
+   "hinweis": "Altes Recht (Gebäudehöhe/Gesamthöhe). Gesamtlänge max. 40 m. Geschosszahl im Rahmen der Höhen frei. Grosser Grundabstand vor der Hauptfassade (Art. 3.2)."
+  },
+  "W2.0": {
+   "bmz": 2.0,
+   "gh": 8.1,
+   "gesamthoehe": 14.5,
+   "laenge": 30,
+   "ga_k": 5,
+   "ga_g": 8,
+   "artikel": "Art. 3.1",
+   "seite": 9,
+   "beleg": "W 2.0 ... Baumassenziffer 2.0 ... kleiner Grundabstand 5 m ... grosser Grundabstand 8 m ... Gebäudehöhe 8.1 m ... Gesamthöhe 14.5 m ... Gebäudelänge 30 m ... Gesamtlänge 40 m",
+   "hinweis": "Altes Recht (Gebäudehöhe/Gesamthöhe). Gesamtlänge max. 40 m. Geschosszahl im Rahmen der Höhen frei. Grosser Grundabstand vor der Hauptfassade (Art. 3.2)."
+  },
+  "W2.5": {
+   "bmz": 2.5,
+   "gh": 10.5,
+   "gesamthoehe": 17.5,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 10,
+   "artikel": "Art. 3.1",
+   "seite": 9,
+   "beleg": "W 2.5 ... Baumassenziffer 2.5 ... kleiner Grundabstand 5 m ... grosser Grundabstand 10 m ... Gebäudehöhe 10.5 m ... Gesamthöhe 17.5 m ... Gebäudelänge 40 m ... Gesamtlänge 50 m",
+   "hinweis": "Altes Recht (Gebäudehöhe/Gesamthöhe). Gesamtlänge max. 50 m. Geschosszahl im Rahmen der Höhen frei. Grosser Grundabstand vor der Hauptfassade (Art. 3.2)."
+  },
+  "WG2.3": {
+   "bmz": 2.3,
+   "gh": 8.1,
+   "gesamthoehe": 15.1,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 8,
+   "artikel": "Art. 3.1/3.4",
+   "seite": [
+    9,
+    10
+   ],
+   "beleg": "WG 2.3 ... Baumassenziffer 2.3 ... kleiner Grundabstand 5 m ... grosser Grundabstand 8 m ... Gebäudehöhe 8.1 m ... Gesamthöhe 15.1 m ... Gebäudelänge 40 m ... Gesamtlänge 50 m",
+   "hinweis": "Altes Recht (Gebäudehöhe/Gesamthöhe). Gesamtlänge max. 50 m. Geschosszahl im Rahmen der Höhen frei. Grosser Grundabstand vor der Hauptfassade (Art. 3.2). Wohnanteil mind. 66 %; Gewerbebonus (Art. 3.4.2): BMZ 2.7 m³/m² für dauernd gewerblich genutzte Gebäudeteile.",
+   "gewerbe": true,
+   "wohnanteil_min": 0.66
+  },
+  "WG2.9": {
+   "bmz": 2.9,
+   "gh": 11.4,
+   "gesamthoehe": 18.4,
+   "laenge": 40,
+   "ga_k": 5,
+   "ga_g": 10,
+   "artikel": "Art. 3.1/3.4",
+   "seite": [
+    9,
+    10
+   ],
+   "beleg": "WG 2.9 ... Baumassenziffer 2.9 ... kleiner Grundabstand 5 m ... grosser Grundabstand 10 m ... Gebäudehöhe 11.4 m ... Gesamthöhe 18.4 m ... Gebäudelänge 40 m ... Gesamtlänge 50 m",
+   "hinweis": "Altes Recht (Gebäudehöhe/Gesamthöhe). Gesamtlänge max. 50 m. Geschosszahl im Rahmen der Höhen frei. Grosser Grundabstand vor der Hauptfassade (Art. 3.2). Wohnanteil mind. 66 %; Gewerbebonus (Art. 3.4.2): BMZ 3.3 m³/m² für dauernd gewerblich genutzte Gebäudeteile.",
+   "gewerbe": true,
+   "wohnanteil_min": 0.66
+  },
+  "K": {
+   "vg": 2,
+   "dg": 2,
+   "gh": 7.5,
+   "laenge": 30,
+   "ga_k": 3.5,
+   "ga_g": 5.0,
+   "artikel": "Art. 2.2",
+   "seite": 6,
+   "beleg": "Grundmasse für Neubauten 2.2 Vollgeschosse max. 2 Dachgeschosse max. 2 ... klein mind. 3.5 m ... gross mind. 5.0 m Gebäudehöhe max. 7.5 m Gebäudelänge max. 30.0 m Gesamtlänge max. 50.0 m",
+   "hinweis": "Altes Recht (Gebäudehöhe). Gesamtlänge max. 50 m. Nur Satteldächer. Grundmasse gelten nicht in der Kernzone Balchenstal (ausser Besonderen Gebäuden keine Neubauten). Zusätzlich Kernzonenplan/Gestaltungsvorschriften beachten."
+  }
+ },
+ "abweichungen_kanton": [],
+ "unsicher": [
+  "Kein Mehrlängenzuschlag in der BZO geregelt (Grundabstände nach Zone fix); allfällige kantonale Zuschläge nicht geprüft.",
+  "Kernzone: Masse nach Art. 2.2 nur für Neubauten; Kernzonenplan/Ergänzungsplan nicht ausgewertet.",
+  "Dokument ist eine Fassung von 2013/2014; ob später Änderungen ausserhalb der aufgelisteten Revisionen bestehen, wurde nicht geprüft (ÖREB listet nur Mehrwertausgleich 2026 als in Kraft)."
+ ]
+}
