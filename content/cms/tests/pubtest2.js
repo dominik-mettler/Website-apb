@@ -13,7 +13,7 @@ const ok = (n, c) => { console.log((c ? 'OK  ' : 'FAIL') + ' ' + n); if (!c) pro
   await p.route('**/assets/data/cms.json?t=*', r => liveAus ? r.continue() : r.fulfill({contentType: 'application/json', body: git(['show', LIVE + ':assets/data/cms.json'])}));
   await p.goto(U + 'cms.html');
   await p.evaluate(() => { localStorage.clear(); sessionStorage.clear(); sessionStorage.setItem('apb-cms', '76ca705cf50bdf7e8fadd4c47ebe6ee61c84d5c7ef99a57abb565d18ad04ef8d'); sessionStorage.setItem('apb-cms-token', 'github_pat_TESTTESTTESTTESTTESTTEST1234'); });
-  await p.reload(); await p.waitForSelector('.cms-liste button');
+  liveAus = false; await p.reload(); await p.waitForSelector('.cms-liste button'); liveAus = true;
   const publizieren = async () => { await p.click('[data-tab="veroeffentlichen"]'); await p.click('[data-pub]'); await p.waitForFunction(() => /Gespeichert\.|Nicht veröffentlicht/.test(document.querySelector('.cms-pub-log').textContent), null, {timeout: 20000}); };
   // 1. Veröffentlichen -> läuft -> fertig -> online
   await p.click('[data-id="333-kff"]'); await p.click('[data-k="sel"]'); await p.waitForTimeout(200);
