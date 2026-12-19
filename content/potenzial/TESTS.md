@@ -107,3 +107,19 @@ Befunde:
   - Angezeigt wird AZ 60 % und Grundabstand 6.0 m, mit dem Hinweis «Revision strenger bei: AZ, Grenzabstand klein».
   - Die GF der besten Variante sinkt von 3'468 m² auf 2'751 m². Die Logik greift also.
 - Rechenweg: zeigt je Feld «geltend X · Revision Y» und die massgebende Fassung (geprüft an C3591 und Kreuzackerstrasse).
+
+## Test mit dem vollständigen Kantonsstand (Zonen-Session 3c8b774, 160 Gemeinden), 19.12.2026
+- Es liefen 55 Parzellen: die 43 bisherigen und 12 neue Gemeinden. Die volle Tabelle steht im Scratchpad (tab6.md). JS-Fehler: keine.
+- Die bisherigen Parzellen sind stabil. Die Änderungen erklären sich aus der geltenden BZO von Uster:
+  - Hanfroosenweg 915 statt 966 m², Brunnenstrasse 3'931 statt 4'215 m², Winterthurerstrasse 518 statt 576 m².
+  - Seestrasse Z5 10'046 m² (81 %) statt 8'528 m² mit der früheren 12-m-Variante. Die 12-m-Variante entfällt, weil die geltende BZO keine Fassadenhöhe nennt.
+  - Guyer-Zeller-Strasse (Wetzikon ZA): Die geltende BZO hat keine Ziffer, daher keine Geschossfläche (siehe Befund unten).
+- **Befund:** 170 Wohn-, Kern- und Zentrumszonen haben im geprüften BZO-Text (`q: kt+bzo`) keine Dichteziffer, aber Geschoss- oder Höhenvorgaben. Das Tool meldete dort «keine Dichte erfasst».
+  - **Neu (`ohneZiffer()`):** Hier rechnet das Tool Baufeld × zulässige Vollgeschosse als Obergrenze, mit dem Hinweis «Die BZO setzt keine Dichteziffer … Obergrenze … Kernzonenplan/Ermessen».
+  - Wenn das Baufeld erst nach dem Raster bekannt ist, ergänzt das Tool die Werte nachträglich.
+  - Ergebnisse:
+    - Ossingen K1: 1'146 m², beste Variante 946 m².
+    - Wädenswil KA: 992 m², beste Variante 644 m².
+    - Bülach KB: 8'442 m² Obergrenze, beste Variante 1'040 m².
+    - Winterthur Z6 und Marthalen K: Baufeld zu klein.
+- **Offen:** Bei Parzellen in mehreren Zonen rechnet ein Zonenteil ohne Ziffer nur mit, wenn schon vor dem Raster eine Baufeldfläche bekannt ist (Baulinien). Sonst zählt dieser Teil 0.

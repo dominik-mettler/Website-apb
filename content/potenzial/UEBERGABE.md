@@ -113,3 +113,24 @@ Rechtsgrundlage: §§ 234 f. PBG. Eine festgesetzte, noch nicht genehmigte Revis
   - Höhen: geltend Gebäudehöhe, Revision Fassadenhöhe, mit denselben Zahlen laut Synopse. Trotzdem gilt «nicht vergleichbar», weil die Begriffe anders definiert sind.
   - Arealmindestfläche: In der geltenden BZO steht sie nur als Text (gleich 3000 bzw. 6000 m²), deshalb gilt der Zahlenwert der Revision. Das Resultat ändert sich nicht.
 - **Tests:** siehe TESTS.md, Abschnitt «Strengerer Wert je Regel».
+- Nachtrag (Test mit Zonen-Stand b68526f, 67 Gemeinden in bzo-laufend.json):
+  - Einträge ohne `rechtsstand: "festgesetzt"` stammen aus dem kantonalen Layer «laufende Änderungen» und enthalten nur die geänderten Zonen. Eingerechnet wird nur eine Zone mit `stand` «festgesetzt …». Fehlt eine Zone dort, gilt sie als unverändert, ohne Hinweis.
+  - Vollständige Erfassungen aus `L` (Uster, Wetzikon) melden fehlende Zonen.
+  - Mindestmasse, die nur in der Revision stehen, gelten nur, wenn sie > 0 sind. Der Strassenabstand (vorzone) der Revision gilt nicht, wenn die geltende BZO keinen nennt, denn vorzone 0 wäre eine Lockerung (Befund Seestrasse Uster Z5).
+  - Altikon (Festsetzung 5.5.2026): Die Grünflächenziffer 35 % aus der Revision ist als strenger eingerechnet.
+
+## Rechtsstand Egg, Greifensee, Mönchaltorf geklärt (19.12.2026)
+Alle drei Gemeinden sind jetzt `in_kraft` (vorher `pruefen`).
+
+| Gemeinde | Festsetzung | Genehmigung | In Kraft | Beleg |
+|---|---|---|---|---|
+| Egg | 2.9.2024 | 6.8.2025 (KS-0175/25) | 1.10.2025 | WFS-Felder; BZO-Text Art. 50 |
+| Greifensee | 26.11.2025 | 17.4.2026 (BDV 0071/25) | 10.7.2026 | WFS-Felder |
+| Mönchaltorf (BZO 2026) | 8.12.2025 | 22.5. und 16.9.2026 (BDV 0014/26, 0013/26) | im ÖREB-Auszug in Kraft | BZO-Text; ÖREB-Auszug |
+
+- **Quellen:**
+  - WFS: kantonaler Layer `ogd-0156_arv_basis_np_gn_zonenflaeche_f`, Felder festsetzungsdatum, genehmigungsdatum und inkraftsetzungsdatum, Abfrage vom 19.12.2026.
+  - ÖREB-Auszug: Parzelle CH834177107901 führt docid 5981 «Bauordnung Gemeinde Mönchaltorf (Stand 01.09.2026)» mit Status `inForce`.
+- **Mönchaltorf:** Der WFS zeigt noch die Zonenplan-Daten von 1993 bis 2010, weil die Revision den Zonenplan dort nicht neu erfasst hat. Massgebend für den Rechtsstand ist der ÖREB-Auszug. Ein Inkraftsetzungsdatum ist nicht publiziert gefunden worden.
+- Damit stehen keine Hand-Gemeinden mehr auf `pruefen`. Maur und Pfäffikon bleiben `teilweise` (Teile nicht genehmigt).
+- Die Zonen-Session muss `bzo.json` neu erzeugen, damit die neuen Stand-Texte übernommen werden.
