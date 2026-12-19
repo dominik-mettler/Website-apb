@@ -48,27 +48,82 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
   }
   function dateienLeeren() { return idbTun("readwrite", function (st) { st.clear(); }); }
   // Wurde inzwischen veröffentlicht (z. B. von jemand anderem oder das automatische Englisch)? Unberührtes nachführen, eigene Änderungen behalten.
+  // Zusammenführen Feld für Feld: Unberührtes übernimmt den neueren Stand, eigene Änderungen bleiben.
+  // Haben beide dasselbe Feld geändert, entscheidet die Person (Konflikt) – nie stillschweigend überschreiben.
+  var FELDNAME = { name: "Name", ort: "Ort", sub: "Untertitel", text: "Kurztext", year: "Jahr", status: "Status", cats: "Kategorien", sel: "Auswahl", versteckt: "Ausblenden", bilder: "Fotos", plaene: "Pläne", facts: "Fakten", desc: "Projektbeschrieb", quellen: "Nachweise", geo: "Standort", seo: "Suchmaschinen", hero: "Startbilder", leiste: "Projektauswahl", lehre: "Lehrstelle" };
   function nachfuehren(alt, neu, ziel) {
     var konflikt = [], J = JSON.stringify;
+    function drei(a, n, z, aufKonflikt) {   // liefert neuen Wert für z
+      if (J(z) === J(a)) return n;
+      if (J(n) === J(a) || J(n) === J(z)) return z;
+      aufKonflikt(); return z;
+    }
+    function objekt(a, n, z, pfad, ohneKonflikt) {   // Felder eines Objekts zusammenführen
+      a = a || {}; n = n || {}; var out = clone(z || {});
+      Object.keys(Object.assign({}, a, n, out)).forEach(function (k) {
+        var w = drei(a[k], n[k], out[k], function () { if (ohneKonflikt && ohneKonflikt.indexOf(k) > -1) return; konflikt.push({ pfad: pfad.concat([k]), fremd: n[k] === undefined ? null : clone(n[k]) }); });
+        if (w === undefined) delete out[k]; else out[k] = clone(w);
+      });
+      return out;
+    }
     ["projekte", "neu"].forEach(function (g) {
       var a = alt[g] || {}, n = neu[g] || {}, z = ziel[g] = ziel[g] || {};
       Object.keys(Object.assign({}, a, n, z)).forEach(function (id) {
-        if (J(z[id]) === J(a[id])) { if (n[id] === undefined) delete z[id]; else z[id] = clone(n[id]); }
-        else if (J(n[id]) !== J(a[id])) konflikt.push(id);
+        if (J(z[id]) === J(a[id])) { if (n[id] === undefined) delete z[id]; else z[id] = clone(n[id]); return; }
+        if (J(n[id]) === J(a[id])) return;
+        if (z[id] === undefined || n[id] === undefined) { konflikt.push({ pfad: [g, id], fremd: n[id] === undefined ? null : clone(n[id]) }); return; }
+        var en = objekt((a[id] || {}).en, n[id].en, z[id].en, [], Object.keys(Object.assign({}, n[id].en, z[id].en)));   // Englisch: eigene Korrekturen gehen vor, neue Übersetzungen dazu
+        z[id] = objekt(a[id], n[id], z[id], [g, id], ["en", "_desc_orig"]);
+        if (Object.keys(en).length) z[id].en = en;
       });
     });
-    ["aktuell", "stellen"].forEach(function (g) {
-      if (J(ziel[g]) === J(alt[g])) { if (neu[g] === undefined) delete ziel[g]; else ziel[g] = clone(neu[g]); }
-      else if (J(neu[g]) !== J(alt[g])) konflikt.push(g === "aktuell" ? "Aktuell" : "Stellen");
-    });
-    ["startseite", "seiten", "en_texte"].forEach(function (g) {
-      var a = alt[g] || {}, n = neu[g] || {}, z = ziel[g] = ziel[g] || {};
-      Object.keys(Object.assign({}, a, n, z)).forEach(function (k) {
-        if (J(z[k]) === J(a[k])) { if (n[k] === undefined) delete z[k]; else z[k] = clone(n[k]); }
-        else if (J(n[k]) !== J(a[k])) konflikt.push(g === "startseite" ? "Startseite" : g === "seiten" ? "Startseiten-Blöcke" : "Englisch");
+    function liste(a, n, z, g) {   // Listen mit id (Meldungen, Stellen)
+      var A = {}, N = {}, Z = {}; (a || []).forEach(function (x) { A[x.id] = x; }); (n || []).forEach(function (x) { N[x.id] = x; }); (z || []).forEach(function (x) { Z[x.id] = x; });
+      var reihe = (J((z || []).map(function (x) { return x.id; })) === J((a || []).map(function (x) { return x.id; })) ? (n || []) : (z || [])).map(function (x) { return x.id; });
+      Object.keys(N).forEach(function (id) { if (reihe.indexOf(id) < 0 && !(id in A)) reihe.push(id); });
+      var out = [];
+      Object.keys(Object.assign({}, A, N, Z)).forEach(function (id) { if (reihe.indexOf(id) < 0) reihe.push(id); });
+      reihe.forEach(function (id) {
+        var w = drei(A[id], N[id], Z[id], function () { konflikt.push({ pfad: [g, id], fremd: N[id] === undefined ? null : clone(N[id]) }); });
+        if (w !== undefined) out.push(clone(w));
       });
-    });
+      return out;
+    }
+    var stdA = aktStd();
+    if (alt.aktuell || neu.aktuell || ziel.aktuell) ziel.aktuell = liste(alt.aktuell || stdA, neu.aktuell || stdA, ziel.aktuell || stdA, "aktuell");
+    if (alt.stellen || neu.stellen || ziel.stellen) {
+      var sa = alt.stellen || {}, sn = neu.stellen || {}, sz = ziel.stellen || {}, std = clone(STD.stellen || []);
+      ziel.stellen = { liste: liste(sa.liste || std, sn.liste || std, sz.liste || std, "stellen"),
+        lehre: drei(sa.lehre, sn.lehre, sz.lehre, function () { konflikt.push({ pfad: ["lehre"], fremd: clone(sn.lehre || null) }); }) };
+      if (!ziel.stellen.lehre) delete ziel.stellen.lehre;
+    }
+    ["startseite", "seiten", "en_texte"].forEach(function (g) { ziel[g] = objekt(alt[g], neu[g], ziel[g], [g], g === "en_texte" ? Object.keys(Object.assign({}, neu[g], ziel[g])) : null); });
     return konflikt;
+  }
+  var KONF = (function () { try { return JSON.parse(localStorage.getItem("apb-cms-konflikte") || "[]"); } catch (e) { return []; } })();
+  function konflikteSpeichern() { try { localStorage.setItem("apb-cms-konflikte", JSON.stringify(KONF)); } catch (e) {} }
+  function konflikteDazu(k) {
+    k.forEach(function (x) { KONF = KONF.filter(function (y) { return JSON.stringify(y.pfad) !== JSON.stringify(x.pfad); }); KONF.push(x); }); konflikteSpeichern();
+  }
+  function konfliktText(x) {
+    var p = x.pfad, g = p[0];
+    if (g === "projekte" || g === "neu") return { name: (wert(p[1], "name") || p[1]), t: p[2] ? "«" + (FELDNAME[p[2]] || p[2]) + "» wurde inzwischen auch von jemand anderem geändert." : "wurde inzwischen von jemand anderem geändert oder entfernt.", tab: "projekte", sel: p[1] };
+    if (g === "aktuell") { var n = akt().filter(function (y) { return y.id === p[1]; })[0] || x.fremd || {}; return { name: n.titel || "Meldung", t: "wurde inzwischen auch von jemand anderem geändert.", tab: "aktuell", sel: p[1] }; }
+    if (g === "stellen") { var j = stl().liste.filter(function (y) { return y.id === p[1]; })[0] || x.fremd || {}; return { name: j.label || "Stelle", t: "wurde inzwischen auch von jemand anderem geändert.", tab: "stellen", sel: p[1] }; }
+    if (g === "lehre") return { name: "Lehrstelle", t: "wurde inzwischen auch von jemand anderem geändert.", tab: "stellen", sel: "__lehre" };
+    return { name: g === "startseite" ? "Startseite" : g === "seiten" ? "Startseiten-Blöcke" : "Englisch", t: "«" + (FELDNAME[p[1]] || p[1]) + "» wurde inzwischen auch von jemand anderem geändert.", tab: g === "en_texte" ? "veroeffentlichen" : "startseite" };
+  }
+  function konfliktLoesen(i, fremdNehmen) {
+    var x = KONF[i]; if (!x) return;
+    if (fremdNehmen) {
+      var p = x.pfad, g = p[0], f = x.fremd === null ? undefined : clone(x.fremd);
+      if (g === "projekte" || g === "neu") { if (p.length === 2) { if (f === undefined) delete DRAFT[g][p[1]]; else DRAFT[g][p[1]] = f; } else { var o = DRAFT[g][p[1]] = DRAFT[g][p[1]] || {}; if (f === undefined) delete o[p[2]]; else o[p[2]] = f; } }
+      else if (g === "aktuell") { var a = akt().filter(function (y) { return y.id !== p[1]; }); if (f) a.push(f); DRAFT.aktuell = aktSort(a); }
+      else if (g === "stellen") { var s2 = stl(), k = s2.liste.map(function (y) { return y.id; }).indexOf(p[1]); if (k > -1) { if (f) s2.liste[k] = f; else s2.liste.splice(k, 1); } else if (f) s2.liste.push(f); DRAFT.stellen = s2; }
+      else if (g === "lehre") { var s3 = stl(); s3.lehre = f || clone(STD.lehre); DRAFT.stellen = s3; }
+      else { DRAFT[g] = DRAFT[g] || {}; if (f === undefined) delete DRAFT[g][p[1]]; else DRAFT[g][p[1]] = f; }
+    }
+    KONF.splice(i, 1); konflikteSpeichern(); speichern(); pubTab();
   }
   function laden() {
     return fetch("assets/data/cms.json?t=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }).then(function (j) {
@@ -77,8 +132,8 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
       DRAFT = lokal || clone(PUB);
       ["projekte", "neu", "startseite", "seiten"].forEach(function (k) { if (!DRAFT[k]) DRAFT[k] = {}; });
       if (lokal && basis && JSON.stringify(basis) !== JSON.stringify(PUB)) {
-        var k = nachfuehren(basis, PUB, DRAFT);
-        speichern(); setTimeout(function () { meldung(k.length ? "Inzwischen wurde veröffentlicht. Achtung, auch anderswo geändert: " + k.map(function (id) { return byId[id] ? id + " " + byId[id].name : id; }).join(", ") + " – hier gilt deine Fassung." : "Entwurf auf den neuesten veröffentlichten Stand nachgeführt.", !!k.length); }, 300);
+        var k = nachfuehren(basis, PUB, DRAFT); konflikteDazu(k);
+        speichern(); setTimeout(function () { meldung(k.length ? "Inzwischen hat jemand anderes Dinge geändert, die Sie auch bearbeitet haben. Bitte unter «Veröffentlichen → Prüfung» entscheiden, welche Fassung gilt." : "Ihr Entwurf wurde auf den neuesten veröffentlichten Stand nachgeführt.", !!k.length); }, 300);
       }
       if (lokal) enUebernehmen(PUB, DRAFT);
       basisMerken();
@@ -751,6 +806,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
   function pruefen() {
     var out = [], sichtbar = function (id) { return !ov(id).versteckt && (byId[id] || istNeu(id)); };
     function f(stufe, id, t, w) { out.push(Object.assign({ stufe: stufe, id: id, t: t }, w)); }
+    KONF.forEach(function (x, i) { var k = konfliktText(x); f("fehler", null, k.t, { tab: k.tab, sel: k.sel, name: k.name, konflikt: i }); });
     alleIds().filter(function (id) { return geaendert(id) && !ov(id).versteckt; }).forEach(function (id) {
       var n = wert(id, "name"), bi = wert(id, "bilder").filter(function (x) { return !x.aus; }), fa = wert(id, "facts") || [], de = wert(id, "desc") || [];
       if (!String(n || "").trim()) f("fehler", id, "Name fehlt.");
@@ -801,7 +857,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
       sek("Änderungen im Entwurf", (ids.length || st || se || bereicheGeaendert().length ? "<ul class=\"cms-aend\">" + ids.map(function (id) { return "<li><b>" + esc(wert(id, "name")) + "</b> <small>" + esc(id) + (istNeu(id) ? " · neu" : "") + (ov(id).versteckt ? " · ausgeblendet" : "") + "</small></li>"; }).join("") +
         (st ? "<li><b>Startseite</b> <small>Startbilder / Auswahl-Leiste</small></li>" : "") + (se ? "<li><b>Startseite</b> <small>Blöcke</small></li>" : "") + bereicheGeaendert().map(function (b) { return "<li><b>" + b[1] + "</b> <small>" + b[2] + "</small></li>"; }).join("") + "</ul>" : '<p class="cms-hilfe">Keine Änderungen – alles ist veröffentlicht.</p>') +
         (u.length ? '<p class="cms-hilfe">' + u.length + " neue Bilddatei(en) werden mitgeschickt. Sie sind in diesem Browser gesichert, bis sie veröffentlicht sind – aber nur hier, nicht auf anderen Geräten.</p>" : "")) +
-      (offen ? sek("Prüfung", pr.length ? '<ul class="cms-pruef">' + pr.map(function (x) { return '<li class="' + x.stufe + '"><i>' + (x.stufe === "fehler" ? "Fehler" : "Hinweis") + "</i><span>" + (x.id || x.tab ? '<button type="button" class="cms-link" data-zu="' + esc(x.id || x.sel) + '" data-zu-tab="' + (x.tab || "projekte") + '">' + esc(x.name || wert(x.id, "name") || x.id) + "</button> " : "") + esc(x.t) + "</span></li>"; }).join("") + "</ul>" +
+      (offen ? sek("Prüfung", pr.length ? '<ul class="cms-pruef">' + pr.map(function (x) { return '<li class="' + x.stufe + '"><i>' + (x.stufe === "fehler" ? "Fehler" : "Hinweis") + "</i><span>" + (x.id || x.tab ? '<button type="button" class="cms-link" data-zu="' + esc(x.id || x.sel) + '" data-zu-tab="' + (x.tab || "projekte") + '">' + esc(x.name || wert(x.id, "name") || x.id) + "</button> " : "") + esc(x.t) + (x.konflikt != null ? ' <span class="cms-konf"><button type="button" class="cms-btn ghost" data-konf="' + x.konflikt + '" data-fremd="1">Neuere Fassung übernehmen</button><button type="button" class="cms-btn ghost" data-konf="' + x.konflikt + '">Meine Fassung behalten</button></span>' : "") + "</span></li>"; }).join("") + "</ul>" +
         (fehler ? '<p class="cms-hilfe">Fehler zuerst beheben – sonst würde die Website unvollständig.</p>' : "") : '<p class="cms-ok">✓ Alles in Ordnung.</p>') : "") +
       sek("Zugang zu GitHub", '<p class="cms-hilfe">Veröffentlichen schreibt einen Commit ins Repository; GitHub baut die Seite danach in rund 3 Minuten neu. Dafür braucht es einen persönlichen Zugangsschlüssel (Fine-grained Token) mit Zugriff nur auf <b>' + REPO.owner + "/" + REPO.name + '</b> und der Berechtigung <b>Contents: Read and write</b> – erstellen unter GitHub → Settings → Developer settings → Fine-grained tokens. Der Schlüssel bleibt nur in diesem Browser-Tab und ist nach dem Schliessen weg (Anleitung: content/cms/ANLEITUNG.md).</p>' +
         '<div class="cms-reihe"><label class="cms-feld breit"><span>Zugangsschlüssel</span><input class="cms-in" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…" data-tok value="' + esc(token()) + '"></label><button type="button" class="cms-btn ghost" data-tok-ok>Schlüssel übernehmen</button></div>' +
@@ -831,6 +887,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
     $("[data-weg-alle]", body).addEventListener("click", function () { if (!confirm("Den ganzen Entwurf verwerfen? Veröffentlichte Inhalte bleiben unverändert.")) return; DRAFT = clone(PUB); UPL = {}; dateienLeeren(); speichern(); pubTab(); });
     $("[data-pub]", body).addEventListener("click", veroeffentlichen);
     $("[data-vers]", body).addEventListener("click", versionen);
+    $$("[data-konf]", body).forEach(function (b) { b.addEventListener("click", function () { konfliktLoesen(+b.dataset.konf, !!b.dataset.fremd); }); });
   }
   function gh(pfad, opt) {
     opt = opt || {};
@@ -906,7 +963,9 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
     // nur Bilder mitschicken, die im Entwurf noch verwendet werden
     var benutzt = {}; alleIds().forEach(function (id) { wert(id, "bilder").concat(wert(id, "plaene")).forEach(function (x) { benutzt[x.src] = 1; }); }); akt().forEach(function (n) { if (n.bild) benutzt[n.bild] = 1; });
     var dateien = Object.keys(UPL).filter(function (p) { return benutzt[p.replace(/-orig\.(jpg|png)$/, "")]; });
-    var aus = clone(DRAFT), remote = null; aus._hinweis = PUB._hinweis || "Änderungen aus dem CMS (cms.html)."; aus.version = 1; aus.stand = new Date().toISOString();
+    var aus = null, remote = null, KF = { konflikt: true };
+    function ausMachen() { aus = clone(DRAFT); aus._hinweis = PUB._hinweis || "Änderungen aus dem CMS (cms.html)."; aus.version = 1; aus.stand = new Date().toISOString(); }
+    ausMachen();
     if (pruefen().some(function (x) { return x.stufe === "fehler"; })) { meldung("Zuerst die Fehler unter «Prüfung» beheben.", true); return; }
     knopf.disabled = true; log.innerHTML = ""; l("Verbinde mit GitHub …");
     var basis, baum;
@@ -914,11 +973,12 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
     gh("/contents/assets/data/cms.json?ref=" + encodeURIComponent(ziel())).then(function (j) {
       try { remote = JSON.parse(decodeURIComponent(escape(atob(String(j.content || "").replace(/\s/g, ""))))); } catch (e) { return; }
       if (JSON.stringify(remote) !== JSON.stringify(PUB)) {
-        var k = nachfuehren(PUB, remote, aus);
-        l(k.length ? "Achtung: inzwischen auch anderswo geändert – deine Fassung gilt: " + k.join(", ") : "Inzwischen Veröffentlichtes übernommen.");
+        var k = nachfuehren(PUB, remote, DRAFT); PUB = Object.assign({ projekte: {}, neu: {}, startseite: {}, seiten: {} }, remote); basisMerken(); speichern();
+        if (k.length) { konflikteDazu(k); throw KF; }
+        l("Inzwischen Veröffentlichtes übernommen."); ausMachen();
       }
       enUebernehmen(remote, aus);
-    }, function () {})
+    }, function (e) { if (e === KF) throw e; })
       .then(function () { return gh("/git/ref/heads/" + encodeURIComponent(ziel())); }).then(function (r) { basis = r.object.sha; return gh("/git/commits/" + basis); })
       .then(function (c) { baum = c.tree.sha; l(dateien.length ? dateien.length + " Bild(er) hochladen …" : "Änderungen vorbereiten …");
         return dateien.reduce(function (pr, pfad) { return pr.then(function (acc) { return b64(UPL[pfad]).then(function (d) { return gh("/git/blobs", { method: "POST", body: { content: d, encoding: "base64" } }); }).then(function (bl) { acc.push({ path: pfad, mode: "100644", type: "blob", sha: bl.sha }); l("✓ " + pfad.split("/").pop()); return acc; }); }); }, Promise.resolve([])); })
@@ -932,6 +992,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
         laufStarten({ sha: c.sha, stand: aus.stand, zeit: Date.now(), ziel: ziel() });
       })
       .catch(function (e) {
+        if (e === KF) { pubTab(); meldung("Nicht veröffentlicht: Jemand anderes hat inzwischen dieselben Dinge geändert. Bitte unter «Prüfung» entscheiden, welche Fassung gilt.", true); return; }
         l("Nicht veröffentlicht: " + fehlerText(e));
         knopf.disabled = false; meldung("Veröffentlichen hat nicht geklappt – Grund steht unten. Ihr Entwurf bleibt erhalten.", true);
       });
