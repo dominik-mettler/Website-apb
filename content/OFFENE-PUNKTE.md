@@ -51,3 +51,4 @@
 - Kernzonen Volketswil, Greifensee, Egg, Wetzikon noch ohne Werte; Kernzonenpläne parzellenscharf nicht abbildbar
 - Arealüberbauung als eigene Variante rechnen (heute nur Hebel mit Zahlen)
 - Details und Rechtsgrundlagen: `content/potenzial/BAURECHT-RECHENKERN.md`
+- Potenzial (Nachtrag 19.12.): Gebäudeabstand eigener Bauten jetzt nach § 271 PBG (gross + klein, ab 12 m Höhe § 270 Abs. 2 als Auslegung) – Frage 9 in `content/potenzial/UEBERGABE.md` an Thomas/Pia. Hanglage wird aus swissALTI3D angezeigt, gerechnet wird weiterhin eben. Gemischte Höhen (hoch vorne, niedrig hinten) noch nicht gerechnet. apb-Machbarkeitsstudien (2–3 PDF) für die Kalibrierung weiterhin offen.
