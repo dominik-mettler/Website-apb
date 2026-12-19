@@ -34,7 +34,7 @@
     return 0;
   }
   // § 255 Abs. 3 PBG (alt Abs. 2): Dach-, Attika- und Untergeschosse zählen nur, soweit sie je Geschoss GF max ÷ zulässige Vollgeschosse übersteigen. Baumassenziffer: alles Oberirdische zählt.
-  function dgFrei(z, k) { if (z.bmz) return 0; if (k.baufeldModus || z.uez) return Infinity; var vg = z.vg || k.geschosse; return vg && k.gf ? k.gf / vg : 0; }
+  function dgFrei(z, k) { if (z.bmz) return 0; if (k.baufeldModus || z.uez) return Infinity; var vg = z.vg_bzo || z.vg || k.geschosse; return vg && k.gf ? k.gf / vg : 0; }
 
   function t(de, en) { return EN && en ? en : de; }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
@@ -270,7 +270,7 @@
     rows.push([t("Gebäudetiefe", "Building depth"), TIEFE + " m · " + t("Punkthaus ", "point block ") + PUNKT + " × " + PUNKT + " m", "ann", t("Startwerte des Generators, im Entwurf veränderbar", "generator start values")]);
     var neu = ivhb(g);
     rows.push([t("Dach-/Attikageschoss", "Attic storey"), (neu ? Math.round((TIEFE - GH) / TIEFE * 100) + " % (Attika) / 65 % (DG)" : "60 % (Attika) / 55 % (DG)"), "ann", neu ? t("Harmonisierte BZO: Attika nur an den Traufseiten um ½ Höhe zurückversetzt (§ 275 Abs. 4 PBG), Kniestock bis 1.5 m (§ 275 Abs. 2 PBG)", "harmonised code: attic set back by half its height on the eaves sides only (§ 275 para. 4 PBG)") : t("Anteil der Geschossfläche des darunterliegenden Geschosses (BZO vor der Harmonisierung)", "share of the storey below")]);
-    if (k.dgPlus) rows.push([t("Dach/Attika anrechnungsfrei", "Attic not counted"), t("bis ", "up to ") + (isFinite(dgFrei(z, k)) ? zahl(dgFrei(z, k)) + " m² " + t("je Geschoss", "per storey") + " (" + zahl(k.gf) + " ÷ " + (z.vg || k.geschosse) + " VG)" : t("ohne Ziffer frei", "free")), "calc", t("§ 255 Abs. 3 PBG: Dach-, Attika- und Untergeschosse zählen nur, soweit sie je Geschoss die gleichmässig auf die Vollgeschosse verteilte Ausnützung übersteigen (VB.2020.00319)", "§ 255 para. 3 PBG: attic and basement floors count only above the per-storey share of the permitted floor area")]);
+    if (k.dgPlus) rows.push([t("Dach/Attika anrechnungsfrei", "Attic not counted"), t("bis ", "up to ") + (isFinite(dgFrei(z, k)) ? zahl(dgFrei(z, k)) + " m² " + t("je Geschoss", "per storey") + " (" + zahl(k.gf) + " ÷ " + (z.vg_bzo || z.vg || k.geschosse) + t(" zulässige VG)", " permitted storeys)") : t("ohne Ziffer frei", "free")), "calc", t("§ 255 Abs. 3 PBG: Dach-, Attika- und Untergeschosse zählen nur, soweit sie je Geschoss die gleichmässig auf die Vollgeschosse verteilte Ausnützung übersteigen (VB.2020.00319)", "§ 255 para. 3 PBG: attic and basement floors count only above the per-storey share of the permitted floor area")]);
     rows.push([t("Hauptnutzfläche", "Usable area"), "GF × " + Math.round(EFF * 100) + " %", "ann", t("Abzug für Wände, Erschliessung, Technik", "deduction for walls, circulation")]);
     var nw = NWF[standard];
     rows.push([t("Wohnungsgrössen", "Unit sizes"), "2.5: " + nw["2.5"] + " · 3.5: " + nw["3.5"] + " · 4.5: " + nw["4.5"] + " · 5.5: " + nw["5.5"] + " m²", "ann", t("Ausbaustandard ", "Standard ") + standard + t("; Mindestflächen gemäss WBS 2015 (BWO), Werte bis zur Kalibrierung mit apb-Studien vorläufig", "; minima per WBS 2015")]);
@@ -297,7 +297,7 @@
   function rwAktualisieren(v) {
     var box = root.querySelector(".pz-rw-box"); if (!box || !aktuell) return;
     var offen = box.querySelector("details") && box.querySelector("details").open;
-    box.innerHTML = rechenwegHTML(aktuell, aktuell.k, v); if (offen) box.querySelector("details").open = true;
+    box.innerHTML = rechenwegHTML((v && v.a2) || aktuell, (v && v.k2) || aktuell.k, v); if (offen) box.querySelector("details").open = true;
   }
   function hinweisKasten() {
     return '<div class="pz-was"><b>' + t("Ersteinschätzung – keine Bewilligungsprüfung", "Initial assessment – not a permit review") + "</b><p>" +
@@ -1720,7 +1720,7 @@
       }
       // § 270 Abs. 2 PBG: bis 12 m Höhe kein Zuschlag zum Mindestabstand – niedrigere Bauten dürfen enger stehen
       if (R && R.hoch && R.flaeche > 1500 && a.zone && !k.teilzonen) {
-        var z3 = JSON.parse(JSON.stringify(a.zone)); ["fh", "gh"].forEach(function (f) { if (z3[f]) z3[f] = Math.min(z3[f], 12); }); if (!z3.fh && !z3.gh) z3.fh = 12; if (z3.vg) z3.vg = Math.min(z3.vg, Math.floor((12 - SOCKEL) / GH));
+        var z3 = JSON.parse(JSON.stringify(a.zone)); ["fh", "gh"].forEach(function (f) { if (z3[f]) z3[f] = Math.min(z3[f], 12); }); if (!z3.fh && !z3.gh) z3.fh = 12; z3.vg_bzo = a.zone.vg || k.geschosse; if (z3.vg) z3.vg = Math.min(z3.vg, Math.floor((12 - SOCKEL) / GH));   // § 255 Abs. 3: Schwelle bleibt bei der zulässigen VG-Zahl der BZO
         var a3 = Object.assign({}, a, { zone: z3 }), k3 = kennwerte(a3), R5 = raster(a3, k3, umg, { gDir: R.gDir });
         var v5 = R5 && generieren(a3, k3, R5).sort(function (x, y) { return y.gf - x.gf; })[0], gB5 = Math.max.apply(null, vs.map(function (x) { return x.gf; }).concat([0]));
         if (v5 && v5.gf > gB5 + 5) {
@@ -1803,6 +1803,9 @@
       return Promise.all([oereb(p.egris_egrid), bzo()]);
     }).then(function (r) {
       var a = auswerten(r[0], r[1]); aktuell = a; meldung("");
+      var plz = (String(treffer.label || "").match(/\b(8\d{3})\b/) || [])[1];   // Ortsteil-Werte der BZO (z. B. Volketswil KII: AZ nach Ortsteil)
+      function nachPlz(zz) { return plz && zz && zz.az_plz && zz.az_plz[plz] != null ? Object.assign({}, zz, { az: zz.az_plz[plz] }) : zz; }
+      a.zone = nachPlz(a.zone); (a.teilzonen || []).forEach(function (tz) { tz.zone = nachPlz(tz.zone); }); a.plz = plz;
       a.k = kennwerte(a); render(a, a.k);
     }).catch(function (e) {
       meldung(t("Für diesen Ort konnte kein ÖREB-Auszug geladen werden (nur Kanton Zürich). ", "No PLR extract for this location (Canton of Zurich only). ") + "(" + e.message + ")", true);
