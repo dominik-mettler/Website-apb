@@ -13,6 +13,7 @@
 | Kantonaler Mindestabstand ab 12 m Höhe + Mehrhöhe | § 270 Abs. 2 PBG | hohe Zonen: weniger Fläche (Uster Z5 99 % → 87 %) |
 | Abstand zwischen eigenen Bauten: grosser + kleiner Abstand statt 2 × kleiner | § 271 PBG («beidseitig nötige Grenzabstände») | Zeilen/Siedlungen nicht mehr zu dicht |
 | Variante «Höhe bis 12 m»: ohne Zuschlag nach § 270 Abs. 2 enger stellen (Seestrasse Z5: 52 % → 62 %) | § 270 Abs. 2, § 271 PBG | Hebel 19 |
+| Gelände aus swissALTI3D: Höhen, mittleres Gefälle, Hanglage-Hinweis (auch im PDF) | § 5 ABV, § 275 Abs. 3 PBG | Hanglage nicht mehr stillschweigend eben |
 | Strassenabstand 6 m nur ohne Baulinie | § 265 PBG | Baufeld grösser an Strassen mit Baulinie |
 | Wald-/Gewässerabstandslinien, Gewässerraum | §§ 67, 262 PBG; Art. 41c GSchV | Baufeld korrekt beschnitten |
 | Grosser Grundabstand frei wählbar | Gossau Art. 26, Fällanden Art. 25 | Gossau: Baufeld +16 % (Testparzelle) |

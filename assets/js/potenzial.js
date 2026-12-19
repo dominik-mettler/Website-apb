@@ -312,6 +312,22 @@
     calc: [t("berechnet", "calculated"), t("Aus den obigen Werten berechnet – Formel siehe «Rechenweg und Annahmen»", "Calculated from the values above")] };
   function marke(src) { return src ? '<em class="pz-q pz-q-' + src + '" title="' + esc(QUELLE[src][1]) + '">' + esc(QUELLE[src][0]) + "</em>" : ""; }
   function zeile(l, v, q, inf, src) { var ik = iKnopf(inf), cut = ik.indexOf("<span"); if (src && v) v = v + " " + marke(src); return v == null || v === "" ? "" : '<div class="pz-kv"><span>' + esc(l) + (cut > 0 ? ik.slice(0, cut) : "") + "</span><b>" + v + "</b>" + (q ? "<small>" + q + "</small>" : "") + (cut > 0 ? ik.slice(cut) : "") + "</div>"; }
+  // Gelände aus dem amtlichen Höhenmodell (swisstopo swissALTI3D, DTM 2 m) entlang der Parzellengrenze
+  function gelaende(k) {
+    if (!k.ring || typeof fetch !== "function") return Promise.resolve(null);
+    var c = k.ring.concat([k.ring[0]]).map(function (p) { return [Math.round(p[0] * 10) / 10, Math.round(p[1] * 10) / 10]; });
+    return fetch("https://api3.geo.admin.ch/rest/services/profile.json?sr=2056&nb_points=80&geom=" + encodeURIComponent(JSON.stringify({ type: "LineString", coordinates: c })))
+      .then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+        if (!d || !d.length) return null;
+        var P = d.map(function (x) { return { h: x.alts.DTM2 != null ? x.alts.DTM2 : x.alts.COMB, x: x.easting, y: x.northing }; }).filter(function (q) { return q.h != null; });
+        if (P.length < 4) return null;
+        var n = P.length, mx = 0, my = 0, mh = 0; P.forEach(function (q) { mx += q.x / n; my += q.y / n; mh += q.h / n; });
+        var sxx = 0, syy = 0, sxy = 0, sxh = 0, syh = 0; P.forEach(function (q) { var x = q.x - mx, y = q.y - my, h = q.h - mh; sxx += x * x; syy += y * y; sxy += x * y; sxh += x * h; syh += y * h; });
+        var det = sxx * syy - sxy * sxy; if (Math.abs(det) < 1e-6) return null;   // Ausgleichsebene durch die Grenzpunkte = mittleres Gefälle
+        var ga = (sxh * syy - syh * sxy) / det, gb = (syh * sxx - sxh * sxy) / det, hs = P.map(function (q) { return q.h; });
+        return { min: Math.min.apply(null, hs), max: Math.max.apply(null, hs), dh: Math.max.apply(null, hs) - Math.min.apply(null, hs), gef: Math.hypot(ga, gb) * 100, fall: [-ga / (Math.hypot(ga, gb) || 1), -gb / (Math.hypot(ga, gb) || 1)] };
+      }).catch(function () { return null; });
+  }
   function render(a, k) {
     var z = a.zone, g = a.gem, re = a.re;
     var res = root.querySelector(".pz-res");
@@ -337,6 +353,7 @@
       if (z.az_bonus && g.gewerbe_bonus) werte += '<p class="pz-hint">' + esc(g.gewerbe_bonus) + "</p>";
       if (g.areal && (re.LandRegistryArea >= 2500 || a.eintraege.some(function (e) { return /Arealüberbauung zulässig/i.test(e.legende); }))) werte += '<p class="pz-hint">' + t("Arealüberbauung: ", "Special development: ") + esc(g.areal) + iKnopf(INFO.areal) + "</p>";
       if (rsText(g)) werte += '<p class="pz-hint warn">' + rsText(g) + "</p>";
+      werte += '<p class="pz-hint pz-gel" hidden></p>';
       werte += '<p class="muted small">' + t("Quelle: ", "Source: ") + '<a href="' + esc(g.quelle) + '" target="_blank" rel="noopener">BZO ' + esc(g.name) + "</a> · " + esc(g.stand) + "</p>";
     } else {
       werte = '<p class="pz-hint warn">' + (a.gem ? t("Diese Zone ist noch nicht in unserer Tabelle (nur Wohnzonen erfasst). ", "This zone is not yet in our table (residential zones only). ")
@@ -351,6 +368,18 @@
       '<div class="pz-ampel"><h4>' + t("ÖREB-Kataster", "PLR cadastre") + " " + marke("amt") + "</h4><ul>" + amp + "</ul><p class=\"muted small\">" + a.nicht + t(" weitere Themen nicht betroffen (z. B. Gewässerraum, Wald, belastete Standorte).", " further topics not affected.") + "</p></div></div>" +
       '<div class="pz-rw-box"></div>';
     res.hidden = false;
+    gelaende(k).then(function (gl) {
+      a.gel = gl; var el = res.querySelector(".pz-gel"); if (!gl || !el || aktuell !== a) return;
+      var hang = gl.gef >= 10, leicht = !hang && gl.gef >= 5;
+      el.classList.toggle("warn", hang); el.hidden = false;
+      el.innerHTML = t("Gelände: ", "Terrain: ") + zahl(gl.min, 1) + "–" + zahl(gl.max, 1) + t(" m ü. M. entlang der Grenze, Höhenunterschied ", " m a.s.l. along the boundary, difference ") + zahl(gl.dh, 1) + " m (" + t("ca. ", "approx. ") + zahl(gl.gef, 0) + t(" % mittleres Gefälle", " % mean slope") + (gl.gef >= 5 ? t(" nach ", " towards ") + seiteName(gl.fall) : "") + ") " + marke("amt") + ". " +
+        (hang ? t("Hanglage: Fassaden- und Gesamthöhe gelten ab massgebendem Terrain (§ 5 ABV), talseitig wird die Höhe früher erreicht. ", "Sloping site: heights are measured from the relevant terrain (§ 5 ABV). ") +
+          (ivhb(g) ? t("Ein Hanggeschoss gilt als Untergeschoss, wenn der Boden darüber im Mittel höchstens 2.5 m und nirgends mehr als 3 m über die Fassadenlinie ragt (§ 275 Abs. 3 PBG). ", "A slope storey counts as basement if the floor above protrudes on average max. 2.5 m, nowhere more than 3 m (§ 275 para. 3 PBG). ")
+            : t("Ein Untergeschoss ragt ganz oder teilweise in den gewachsenen Boden und zählt erst als Geschoss, wenn es mehrheitlich darüber liegt (§§ 275 Abs. 3, 276 Abs. 1 PBG, alte Fassung). ", "A basement counts as storey only if mostly above natural ground (old §§ 275, 276 PBG). ")) +
+          t("Das Tool rechnet eben – Geschosszahl und Volumen mit Schnitt prüfen.", "The tool assumes flat ground – check with a section.")
+          : leicht ? t("Leicht geneigt: talseitig die Fassadenhöhe ab massgebendem Terrain prüfen (§ 5 ABV); das Tool rechnet eben.", "Gently sloping: check facade height on the downhill side (§ 5 ABV); the tool assumes flat ground.")
+          : t("Weitgehend eben; die Annahme ebenes Gelände im Tool ist vertretbar.", "Largely flat; the tool's flat-terrain assumption is reasonable."));
+    });
     rwAktualisieren(null);
     aktuellR = null; letzteParzelle = null; letzte = null;
     zeichneParzelle(a, k);
@@ -1472,7 +1501,7 @@
           y3 += h; doc.setDrawColor.apply(doc, LINIE); doc.line(M, y3 - 2.4, W - M, y3 - 2.4); y3 += 1.5;
         });
         y3 += 4; y3 = abschnitt(M, y3, t("Nicht berücksichtigt", "Not considered"));
-        NICHT_BERUECKSICHTIGT.forEach(function (x) { doc.setFont("helvetica", "normal"); doc.setFontSize(8.2); doc.setTextColor.apply(doc, DUNKEL); var tx = doc.splitTextToSize("– " + x, W - 2 * M); y3 = platz(y3, tx.length * 3.8); doc.text(tx, M, y3); y3 += tx.length * 3.8 + 1; });
+        (a.gel ? [t("Gelände (amtlich, swissALTI3D): ", "Terrain (official, swissALTI3D): ") + zahl(a.gel.min, 1) + "–" + zahl(a.gel.max, 1) + t(" m ü. M., ca. ", " m a.s.l., approx. ") + zahl(a.gel.gef, 0) + t(" % mittleres Gefälle", " % mean slope") + (a.gel.gef >= 10 ? t(" – Hanglage: Höhen ab massgebendem Terrain (§ 5 ABV), im Tool eben gerechnet", " – sloping site, tool assumes flat ground") : "")] : []).concat(NICHT_BERUECKSICHTIGT).forEach(function (x) { doc.setFont("helvetica", "normal"); doc.setFontSize(8.2); doc.setTextColor.apply(doc, DUNKEL); var tx = doc.splitTextToSize("– " + x, W - 2 * M); y3 = platz(y3, tx.length * 3.8); doc.text(tx, M, y3); y3 += tx.length * 3.8 + 1; });
         y3 += 5; y3 = abschnitt(M, y3, t("Quellen", "Sources"));
         [t("Amtliche Vermessung: geodienste.ch (AV-WFS), swisstopo / geo.admin.ch – live abgefragt", "Official survey: geodienste.ch, swisstopo – live"),
          t("ÖREB-Kataster Kanton Zürich: maps.zh.ch/oereb – Auszug vom ", "PLR cadastre Canton of Zurich – extract of ") + (a.datum ? new Date(a.datum).toLocaleDateString("de-CH") : "") + " (" + t("offizieller Auszug: ", "official extract: ") + a.pdf + ")",
