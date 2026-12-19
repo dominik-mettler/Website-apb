@@ -150,7 +150,7 @@
       viewer.camera.changed.addEventListener(function () { if (modus === "modell") { avHoehe(); sc.requestRender(); } });
       // Projektgebäude in apb-Orange. Grundriss aus der amtlichen Vermessung (tools/projekt_volumen.py).
       // Bestehende Gebäude im swisstopo-Modell werden eingefärbt; Neubauten (fehlen im Modell, Stand 2013/14) als Volumen ergänzt.
-      var fokusBox = null, ersetzt = false;
+      var fokusBox = null, neuBox = null, ersetzt = false;
       // Bestand ausblenden (z. B. Gebäude auf einer untersuchten Parzelle): [lonMin, lonMax, latMin, latMax]
       var ausblend = null;
       var ausPoly = null;
@@ -162,21 +162,25 @@
       }
       setzeAusblenden(opts.ausblenden);
       api.ausblenden = setzeAusblenden;
-      if (focus && focus.vol && focus.vol.length) {
-        var teile = [];
-        focus.vol.forEach(function (v) {
+      // Projektseite: nur das Fokusprojekt; Gesamtansicht: alle Projekte mit Volumen, Neubauten erst aus der Nähe
+      var volListe = focus ? (focus.vol && focus.vol.length ? [focus] : []) : list.filter(function (p) { return p.vol && p.vol.length; });
+      if (volListe.length) {
+        var teile = [], neu = [], nah = focus ? undefined : new Cesium.DistanceDisplayCondition(0, MOBIL ? 2500 : 4000);
+        volListe.forEach(function (p) { p.vol.forEach(function (v) {
           var xs = v[0].map(function (q) { return q[0]; }), ys = v[0].map(function (q) { return q[1]; });
           var x0 = Math.min.apply(null, xs), x1 = Math.max.apply(null, xs), y0 = Math.min.apply(null, ys), y1 = Math.max.apply(null, ys);
-          teile.push("(${Longitude} > " + x0 + " && ${Longitude} < " + x1 + " && ${Latitude} > " + y0 + " && ${Latitude} < " + y1 + ")");
-          if ((v[2] || 0) >= 2013 && !focus.umg) {
-            ersetzt = true;
+          var b = "(${Longitude} > " + x0 + " && ${Longitude} < " + x1 + " && ${Latitude} > " + y0 + " && ${Latitude} < " + y1 + ")";
+          teile.push(b);
+          if ((v[2] || 0) >= 2013 && !p.umg) {
+            neu.push(b);
             viewer.entities.add({ polygon: {
               hierarchy: Cesium.Cartesian3.fromDegreesArray([].concat.apply([], v[0])),
               heightReference: Cesium.HeightReference.CLAMP_TO_GROUND, extrudedHeight: v[1], extrudedHeightReference: Cesium.HeightReference.RELATIVE_TO_GROUND,
-              material: Cesium.Color.fromCssColorString("#f15d30"), outline: false } });
+              material: Cesium.Color.fromCssColorString("#f15d30"), outline: false, distanceDisplayCondition: nah } });
           }
-        });
+        }); });
         fokusBox = teile.join(" || ");
+        if (neu.length) { ersetzt = true; neuBox = neu.join(" || "); }
       }
       // Lücke im swisstopo-Gebäudemodell: Ersatzumgebung aus amtlicher Vermessung + GWR (tools/umgebung_luecke.py)
       if (focus && focus.umg) {
@@ -215,7 +219,7 @@
         var st = { show: "true", color: { conditions: [] } };
         if (fokusBox) {
           st.color.conditions.push([fokusBox, "color('#f15d30', 1.0)"]);
-          if (ersetzt) st.show = "!(" + fokusBox + ")";
+          if (ersetzt) st.show = "!(" + neuBox + ")";
         }
         if (ausblend) st.show = st.show === "true" ? "!" + ausblend : "(" + st.show + ") && !" + ausblend;
         st.color.conditions.push(["true", basis]);
