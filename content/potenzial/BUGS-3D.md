@@ -38,7 +38,7 @@ Screenshots: `content/potenzial/bugs-3d/`.
 - **Wo:** Glattstrasse 1.5, 8154 Oberglatt (Parz. 1959, EGRID CH887789267722, 1'893'382 m²). Neu Hauptzone «Strassen (HLS)» (vorher Lk).
 - **Ist:** «Diese Zone ist noch nicht in unserer Tabelle (nur Wohnzonen erfasst)» und «Grosses Areal (1'893'382 m²): … Gestaltungsplan oder Arealüberbauung».
 - **Soll:** wie bei Gewässer/Landwirtschaft: «Strassen (HLS): keine Wohnzone», kein Arealhinweis.
-- **Status:** gemeldet 20.12.2026
+- **Status:** behoben – live (7560cd7/5883d09): «Strassen: keine Bauzone für Wohnen.»
 
 ## Frage Q1 – Wetzikon Parz. 10749: Bestand und Axo
 - Guyer-Zeller-Strasse 5 (WG2.9). Tool: Bestand MFH 716 m², 20 Whg. Im 3D steht rechts innerhalb der weissen Parzellenlinie ein graues Gebäude mit roter Kante (eigener Bestand nicht ausgeblendet oder Nachbar?). In der Axo ragt das Punkthaus links über die rote Strichlinie. Nicht eindeutig als Bug – bitte mit den Daten prüfen.
@@ -47,6 +47,20 @@ Screenshots: `content/potenzial/bugs-3d/`.
 ## Nachtest live 8594be8 (20.12.2026)
 - Gemischte Zonen: Uitikon 582 (W2a + Wald) → W2a, Dielsdorf 1960 (W2/3 + WG3/4) → W2/3 (grösster Anteil), Hinwil 2444 / Greifensee 919 → Lk, Fischenthal 3348 → neu «Gewässer» (vorher Lk; Flächenanteile nicht geprüft).
 - Uster B6799 Variante 2: Volumen jetzt klar sichtbar. Dielsdorf 1960: Gelände im Baufeld wirkt grob (Geländekachel unter oranger Fläche) – kein Fehler erkennbar, wahrscheinlich Software-WebGL.
+
+## B6 – Grosses Wohnareal: Volumen viel zu klein (nur ~18 % der zulässigen GF)
+- **Wo:** Im Langacher 5, 8606 Greifensee (Parz. 192, W3, 19'701 m², 4 MFH Baujahr 1967/68, 87 Whg.).
+- **Ist:** «Ersatzneubau bis ca. 1'960 m² (× 0.2)»; 6 Varianten, im 3D steht ein einzelner Riegel am oberen Parzellenrand, der Rest des Baufelds bleibt leer.
+- **Soll:** W3 Greifensee AZ 0.55 → ca. 10'800 m² anrechenbare GF (vor Abständen/Längen); mehrere Baukörper über das Areal, oder klarer Hinweis, dass nur ein Teil gerechnet wird.
+- **Schritte:** Adresse suchen, warten (Varianten nach ~11 s), Variante 1.
+- **Bild:** `bugs-3d/b6-greifensee-192.jpg`
+- **Status:** gemeldet 20.12.2026
+
+## Nachtest live 5883d09/7560cd7 (20.12.2026, Abend)
+- B3: Stäfa ohne CORS-Fehler (Profil mit ≤ 60 Punkten). B5 behoben.
+- Gleiserkennung: Winterthur HB (ST10149), Dübendorf (15922), Thalwil (10175) → Hinweis «Auf der Parzelle liegen Gleise … Bahngrund», keine Varianten. Ok.
+- Suche ausserhalb ZH: «An diesem Ort nicht gefunden – Treffer an anderen Orten im Kanton Zürich: …». Ok.
+- Grosses Areal Greifensee: Seite bleibt bedienbar (eine Blockade ~5 s beim Rechnen), aber B6.
 
 ## Nebenbefund
 - Jeder Seitenaufruf: 404 auf `assets/data/bzo-zh-neu.json` – behoben (Abruf entfernt), live kein 404 mehr.
