@@ -376,7 +376,7 @@
   // Gelände aus dem amtlichen Höhenmodell (swisstopo swissALTI3D, DTM 2 m) entlang der Parzellengrenze
   function gelaende(k) {
     if (!k.ring || typeof fetch !== "function") return Promise.resolve(null);
-    var c = k.ring.filter(function (q, i) { return i % Math.ceil(k.ring.length / 150) === 0; }).concat([k.ring[0]]).map(function (p) { return [Math.round(p[0] * 10) / 10, Math.round(p[1] * 10) / 10]; });
+    var c = k.ring.filter(function (q, i) { return i % Math.ceil(k.ring.length / 60) === 0; }).concat([k.ring[0]]).map(function (p) { return [Math.round(p[0] * 10) / 10, Math.round(p[1] * 10) / 10]; });
     return fetch("https://api3.geo.admin.ch/rest/services/profile.json?sr=2056&nb_points=80&geom=" + encodeURIComponent(JSON.stringify({ type: "LineString", coordinates: c })))
       .then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
         if (!d || !d.length) return null;

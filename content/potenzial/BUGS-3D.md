@@ -44,3 +44,4 @@
 | 25 | Grosse Parzellen (Haupt 4) | Ab 10 000 m² rechnet das Tool Varianten und zeigt oben eine Warnung zu Gestaltungsplan und Arealüberbauung. Erst ab 100 000 m² gibt es keine Volumenstudie (Rechenzeit). Geprüft: Werdwies, Bändlistrasse 10, 52 000 m², 6 Varianten. | behoben |
 | 26 | Hinweis-Ort (Haupt 3) | Bahn- und Grössenhinweise stehen jetzt direkt unter dem Kopf der Auswertung. | behoben |
 | 27 | Suche ausserhalb ZH (Haupt 1) | Gab es keinen Treffer im Kanton Zürich, blieb die Liste leer. Neu steht dort: «Keine Adresse im Kanton Zürich gefunden. Das Werkzeug deckt nur den Kanton Zürich ab.» | behoben |
+| 28 | Geländeprofil Stäfa (Zonen B3, Nachtest) | Auch 150 Punkte ergaben noch eine zu lange URL (CORS-Fehler). Neu sind es höchstens 60 Punkte, die URL ist rund 2300 Zeichen lang. Geprüft: Stäfa ohne Konsolenfehler. | behoben |
