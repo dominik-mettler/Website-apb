@@ -93,7 +93,7 @@
   /* ---------- Geometrie (LV95, Meter) ---------- */
   function flaeche(r) { var a = 0; for (var i = 0; i < r.length; i++) { var p = r[i], q = r[(i + 1) % r.length]; a += p[0] * q[1] - q[0] * p[1]; } return a / 2; }
   function vereinfachen(r) {
-    var o = r.slice(); if (o.length > 1 && o[0][0] === o[o.length - 1][0] && o[0][1] === o[o.length - 1][1]) o.pop();
+    var o = r.length > 400 ? r.filter(function (q, i) { return i % Math.ceil(r.length / 400) === 0; }) : r.slice(); if (o.length > 1 && o[0][0] === o[o.length - 1][0] && o[0][1] === o[o.length - 1][1]) o.pop();
     var geaendert = true;
     while (geaendert && o.length > 3) {
       geaendert = false;
@@ -179,7 +179,9 @@
     // Grundnutzung: Eintrag mit Zonencode in Klammern bevorzugen (grösster Flächenanteil); manche Gemeinden liefern Erklärungssätze
     var gn = beschr.filter(function (r) { return /Grundnutzung/.test(r.Theme.SubCode || "") && r.Theme.code === "ch.Nutzungsplanung"; });
     gn.sort(function (x, y) { var cx = /\([^)]{1,14}\)\s*$/.test(txt(x.LegendText)) ? 1 : 0, cy = /\([^)]{1,14}\)\s*$/.test(txt(y.LegendText)) ? 1 : 0; return (cy - cx) || ((y.AreaShare || 0) - (x.AreaShare || 0)); });
-    if (gn.length) zoneTxt = txt(gn[0].LegendText);
+    var gross = gn.filter(function (r) { return (r.AreaShare || 0) > 0.5 * (re.LandRegistryArea || 0); })[0];   // überwiegende Fläche gilt, auch ohne Zonenkürzel (z. B. Gewässer)
+    if (gross) gn = [gross].concat(gn.filter(function (r) { return r !== gross; }));
+    if (gn.length) zoneTxt = txt(gn[0].LegendText).replace(/\s*\(\)\s*$/, "");
     var m = zoneTxt.match(/\(([^)]{1,14})\)\s*$/), kurz = m ? m[1] : "";
     if (!kurz) { var m2 = zoneTxt.match(/\b((?:WG|W|L|E|Z|K)\s?\d+(?:[.\/]\d+)?[A-Z]?)\b/); kurz = m2 ? m2[1] : zoneTxt; }
     if (zoneTxt.length > 70) zoneTxt = zoneTxt.slice(0, 68) + " …";
@@ -194,7 +196,7 @@
     if (gem && !zone) Object.keys(gem.zonen).forEach(function (k) { if (!zone && zonePasst(k, kurz)) { zone = gem.zonen[k]; zoneKey = k; } });
     // Hauptzone: grösster Anteil unter den erfassten Bauzonen mit Wohnen (z. B. Dorfzone neben Landwirtschaftszone)
     var bau = teilzonen.filter(function (x) { return x.zone && x.zone.wohnen !== false; }).sort(function (x, y) { return y.anteil - x.anteil; })[0];
-    if (bau && (!zone || zone.wohnen === false)) { zone = bau.zone; zoneKey = bau.key; zoneTxt = bau.text; }
+    if (bau && (!zone || zone.wohnen === false) && bau.anteil >= Math.min(300, 0.1 * (re.LandRegistryArea || 0))) { zone = bau.zone; zoneKey = bau.key; zoneTxt = bau.text; }
     var eintraege = beschr.map(function (r) {
       var leg = txt(r.LegendText);
       return { thema: txt(r.Theme.Text), code: r.Theme.code || r.Theme.Code || "", sub: r.Theme.SubCode || "", legende: leg, farbe: ampelFarbe(r.Theme.code || "", r.Theme.SubCode, leg),
@@ -368,7 +370,7 @@
   // Gelände aus dem amtlichen Höhenmodell (swisstopo swissALTI3D, DTM 2 m) entlang der Parzellengrenze
   function gelaende(k) {
     if (!k.ring || typeof fetch !== "function") return Promise.resolve(null);
-    var c = k.ring.concat([k.ring[0]]).map(function (p) { return [Math.round(p[0] * 10) / 10, Math.round(p[1] * 10) / 10]; });
+    var c = k.ring.filter(function (q, i) { return i % Math.ceil(k.ring.length / 150) === 0; }).concat([k.ring[0]]).map(function (p) { return [Math.round(p[0] * 10) / 10, Math.round(p[1] * 10) / 10]; });
     return fetch("https://api3.geo.admin.ch/rest/services/profile.json?sr=2056&nb_points=80&geom=" + encodeURIComponent(JSON.stringify({ type: "LineString", coordinates: c })))
       .then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
         if (!d || !d.length) return null;
