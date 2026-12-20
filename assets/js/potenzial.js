@@ -152,6 +152,12 @@
     var u = "https://api3.geo.admin.ch/rest/services/api/MapServer/identify?geometryType=esriGeometryPoint&layers=all:ch.swisstopo-vd.amtliche-vermessung&tolerance=0&sr=4326&returnGeometry=false&imageDisplay=100,100,96&geometry=" + g + "&mapExtent=" + ext;
     return json(u).then(function (r) { var x = (r.results || [])[0]; if (!x) throw new Error("keine Parzelle"); return x.attributes || x.properties; });
   }
+  function gleise(ring) {   // Gleise (swissTLM3D, Bahn) innerhalb der Parzelle = Bahngrund
+    var r = ring.filter(function (q, i) { return i % Math.ceil(ring.length / 60) === 0; }); r = r.concat([r[0]]);
+    var xs = r.map(function (q) { return q[0]; }), ys = r.map(function (q) { return q[1]; });
+    return json("https://api3.geo.admin.ch/rest/services/api/MapServer/identify?geometryType=esriGeometryPolygon&tolerance=0&layers=all:ch.swisstopo.swisstlm3d-eisenbahnnetz&sr=2056&imageDisplay=100,100,96&returnGeometry=false&mapExtent=" + [Math.min.apply(null, xs), Math.min.apply(null, ys), Math.max.apply(null, xs), Math.max.apply(null, ys)].join(",") + "&geometry=" + encodeURIComponent(JSON.stringify({ rings: [r], spatialReference: { wkid: 2056 } })))
+      .then(function (d) { return (d.results || []).some(function (x) { return (x.attributes || {}).verkehrsmittel === 100; }); }).catch(function () { return false; });
+  }
   function oereb(egrid) { return json("https://maps.zh.ch/oereb/v2/extract/json?GEOMETRY=true&EGRID=" + encodeURIComponent(egrid)).then(function (r) { return r.GetExtractByIdResponse.Extract; }); }
   function bzo() {
     if (BZO) return Promise.resolve(BZO);
@@ -370,7 +376,7 @@
   // Gelände aus dem amtlichen Höhenmodell (swisstopo swissALTI3D, DTM 2 m) entlang der Parzellengrenze
   function gelaende(k) {
     if (!k.ring || typeof fetch !== "function") return Promise.resolve(null);
-    var c = k.ring.filter(function (q, i) { return i % Math.ceil(k.ring.length / 150) === 0; }).concat([k.ring[0]]).map(function (p) { return [Math.round(p[0] * 10) / 10, Math.round(p[1] * 10) / 10]; });
+    var c = k.ring.filter(function (q, i) { return i % Math.ceil(k.ring.length / 60) === 0; }).concat([k.ring[0]]).map(function (p) { return [Math.round(p[0] * 10) / 10, Math.round(p[1] * 10) / 10]; });
     return fetch("https://api3.geo.admin.ch/rest/services/profile.json?sr=2056&nb_points=80&geom=" + encodeURIComponent(JSON.stringify({ type: "LineString", coordinates: c })))
       .then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
         if (!d || !d.length) return null;
@@ -423,7 +429,7 @@
       var d = e.docs.filter(function (x) { return x.u; }).slice(0, 2).map(function (x) { return '<a href="' + esc(x.u) + '" target="_blank" rel="noopener">' + esc(x.t || "Dokument") + " ↗</a>"; }).join(" · ");
       return '<li class="a-' + e.farbe + '"><i aria-hidden="true"></i><div><b>' + esc(e.legende) + iKnopf(infoOereb(e)) + "</b><small>" + esc(e.thema) + (e.anteil && e.anteil < 100 ? " · " + e.anteil + " %" : "") + (e.laenge ? " · " + e.laenge + " m" : "") + "</small>" + (d ? "<small>" + d + "</small>" : "") + "</div></li>";
     }).join("");
-    res.innerHTML = kopf + hinweisKasten() + '<div class="pz-grid"><div class="pz-werte"><h4>' + t("1 · Baurecht &amp; Kennwerte", "1 · Zoning &amp; key figures") + "</h4>" + werte + "</div>" +
+    res.innerHTML = kopf + '<div class="pz-hint warn pz-areal" hidden></div>' + hinweisKasten() + '<div class="pz-grid"><div class="pz-werte"><h4>' + t("1 · Baurecht &amp; Kennwerte", "1 · Zoning &amp; key figures") + "</h4>" + werte + "</div>" +
       '<div class="pz-ampel"><h4>' + t("ÖREB-Kataster", "PLR cadastre") + " " + marke("amt") + "</h4><ul>" + amp + "</ul><p class=\"muted small\">" + a.nicht + t(" weitere Themen nicht betroffen (z. B. Gewässerraum, Wald, belastete Standorte).", " further topics not affected.") + "</p></div></div>" +
       '<div class="pz-rw-box"></div>';
     res.hidden = false;
@@ -1792,11 +1798,22 @@
     var box = root.querySelector(".pz-vol"); root.querySelector(".pz-mix").hidden = true; root.querySelector(".pz-edit").hidden = true;
     box.innerHTML = '<div class="pz-sek"><h4>' + t("2 · Volumen", "2 · Massing") + '</h4><p class="muted small">' + t("Strassen, Nachbarbauten und Bestand werden geladen, Varianten werden gerechnet …", "Loading streets, neighbours and existing buildings, computing options …") + "</p></div>"; box.hidden = false;
     if (!k.ring) return;
-    var areal = a.bahn ? t("Die Parzelle liegt mindestens teilweise auf Bahngrund (Eintrag im Kataster der belasteten Standorte im öffentlichen Verkehr). Bahnanlagen unterstehen dem Eisenbahngesetz: Bauten für den Bahnbetrieb bewilligt das BAV (Art. 18 EBG). Für andere Bauten gilt das kantonale Recht, die Bahn wird angehört und muss zustimmen, wenn Bahngrund beansprucht wird (Art. 18m EBG). Deshalb rechnet das Tool hier keine Varianten. Mit Bahn und Bauamt klären.", "The plot lies at least partly on railway land (contaminated sites register for public transport). Railway facilities are governed by the Railways Act (Art. 18, 18m EBG): no options are computed. Clarify with the railway and the building authority.")
-      : a.re.LandRegistryArea > 10000 ? t("Grosses Areal (", "Large site (") + zahl(a.re.LandRegistryArea) + t(" m²): Eine solche Fläche wird über einen Gestaltungsplan oder eine Arealüberbauung mit Erschliessung und Etappen entwickelt. Ein Volumen nach Regelbauweise wäre hier nicht aussagekräftig, deshalb rechnet das Tool keine Varianten. Die Kennwerte oben zeigen die Grössenordnung.", " m²): such sites are developed through a design plan; options by standard rules are not meaningful here. The figures above show the order of magnitude.") : "";
-    if (areal && !k.keinWohnen) { box.innerHTML = '<div class="pz-sek"><h4>' + t("2 · Volumen", "2 · Massing") + '</h4><p class="pz-hint warn">' + areal + "</p>" + keineLoesungHTML() + "</div>"; keineLoesungVerbinden(box); return; }
+    var mein = lauf, A = a.re.LandRegistryArea || 0;
+    function oben(txt) { var el = root.querySelector(".pz-areal"); if (el && aktuell === a) { el.innerHTML = txt; el.hidden = !txt; } }
+    function stopp(txt) { box.innerHTML = '<div class="pz-sek"><h4>' + t("2 · Volumen", "2 · Massing") + '</h4><p class="pz-hint warn">' + txt + "</p>" + keineLoesungHTML() + "</div>"; keineLoesungVerbinden(box); }
+    var EBG = t(" Bahnanlagen unterstehen dem Eisenbahngesetz: Bauten für den Bahnbetrieb bewilligt das BAV (Art. 18 EBG). Für andere Bauten gilt das kantonale Recht, die Bahn wird angehört und muss zustimmen, wenn Bahngrund beansprucht wird (Art. 18m EBG).", " Railway facilities are governed by the Railways Act (Art. 18, 18m EBG).");
+    if (k.keinWohnen) { oben(""); } else gleise(k.ring).then(function (gl) {
+      if (mein !== lauf || aktuell !== a) return;
+      if (gl) { var tx = t("Auf der Parzelle liegen Gleise (swissTLM3D): Bahngrund.", "Railway tracks on the plot (swissTLM3D): railway land.") + EBG + t(" Deshalb rechnet das Tool hier keine Varianten. Mit Bahn und Bauamt klären.", " No options are computed. Clarify with the railway and the building authority."); oben(tx); stopp(tx); return; }
+      var w = [];
+      if (a.bahn) w.push(t("Möglicherweise Bahngrund: Für die Parzelle gibt es einen Eintrag im Kataster der belasteten Standorte im öffentlichen Verkehr (Bahn, Bus, Schiff). Gleise liegen keine darauf.", "Possibly railway land: the plot is listed in the contaminated sites register for public transport; no tracks on it.") + EBG + t(" Eigentum und Nutzung mit dem Bauamt klären.", " Check ownership and use with the building authority."));
+      if (A > 10000) w.push(t("Grosses Areal (", "Large site (") + zahl(A) + t(" m²): Solche Flächen werden meist über einen Gestaltungsplan oder eine Arealüberbauung mit Erschliessung und Etappen entwickelt. Die Varianten zeigen nur, was die Regelbauweise auf der ganzen Fläche zulässt.", " m²): such sites are usually developed through a design plan; the options only show what standard rules allow on the whole plot."));
+      oben(w.map(function (x) { return "<p>" + x + "</p>"; }).join(""));
+      if (A > 100000) { stopp(t("Die Parzelle ist mit ", "At ") + zahl(A) + t(" m² zu gross für die automatische Volumenstudie.", " m² the plot is too large for the automatic study.")); return; }
+      volumenRechnen();
+    });
     if (k.keinWohnen) { box.innerHTML = '<div class="pz-sek"><h4>' + t("2 · Volumen", "2 · Massing") + '</h4><p class="pz-hint warn">' + t("In dieser Zone sind keine Wohnungen vorgesehen – deshalb kein Wohnungs-Volumen. Für eine Umzonung oder Sondernutzung ist eine Abklärung mit der Gemeinde nötig.", "No housing in this zone.") + "</p>" + keineLoesungHTML() + "</div>"; keineLoesungVerbinden(box); return; }
-    var mein = lauf;
+    function volumenRechnen() {
     umgebung(k.ring).then(function (umg) { return gwrLaden(umg).then(function () { return umg; }); }).then(function (umg) {
       if (mein !== lauf || aktuell !== a) return;
       var R = raster(a, k, umg);
@@ -1889,6 +1906,7 @@
       });
       if (vs.length) waehleV(0); else zeigeBestand();
     });
+    }
   }
 
   /* ---------- Ablauf ---------- */
@@ -1930,7 +1948,7 @@
       var nr = ++sucheNr;
       suche(v).then(function (rs) {
         if (nr !== sucheNr) return;   // ältere Antwort nach neuerer Eingabe
-        var info = rs.length && !rs[0].st ? t("Diese Strasse wurde nicht gefunden – ähnliche Treffer:", "Street not found – similar results:") : rs.length && !rs[0].ort ? t("An diesem Ort nicht gefunden – Treffer an anderen Orten im Kanton Zürich:", "Not found at this place – results elsewhere in the canton:") : rs.length && !rs[0].nm ? t("Diese Hausnummer wurde nicht gefunden – Treffer an derselben Strasse:", "House number not found – same street:") : "";
+        var info = !rs.length ? t("Keine Adresse im Kanton Zürich gefunden. Das Werkzeug deckt nur den Kanton Zürich ab.", "No address found in the Canton of Zurich. The tool covers the Canton of Zurich only.") : !rs[0].st ? t("Diese Strasse wurde nicht gefunden – ähnliche Treffer:", "Street not found – similar results:") : rs.length && !rs[0].ort ? t("An diesem Ort nicht gefunden – Treffer an anderen Orten im Kanton Zürich:", "Not found at this place – results elsewhere in the canton:") : rs.length && !rs[0].nm ? t("Diese Hausnummer wurde nicht gefunden – Treffer an derselben Strasse:", "House number not found – same street:") : "";
         liste.innerHTML = (info ? '<li class="pz-li-info muted small">' + info + "</li>" : "") + rs.map(function (r, i) { return '<li><button type="button" data-i="' + i + '"><span>' + esc(r.label) + "</span><small>" + (r.art === "parcel" ? t("Parzelle", "Plot") : t("Adresse", "Address")) + "</small></button></li>"; }).join("");
         Array.prototype.forEach.call(liste.querySelectorAll("button"), function (b) { b.addEventListener("click", function () { waehle(rs[+b.dataset.i]); }); });
       }).catch(function () {});
