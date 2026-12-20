@@ -42,6 +42,7 @@ Screenshots: `content/potenzial/bugs-3d/`.
 
 ## Frage Q1 – Wetzikon Parz. 10749: Bestand und Axo
 - Guyer-Zeller-Strasse 5 (WG2.9). Tool: Bestand MFH 716 m², 20 Whg. Im 3D steht rechts innerhalb der weissen Parzellenlinie ein graues Gebäude mit roter Kante (eigener Bestand nicht ausgeblendet oder Nachbar?). In der Axo ragt das Punkthaus links über die rote Strichlinie. Nicht eindeutig als Bug – bitte mit den Daten prüfen.
+- **Antwort Potenzial 20.12.2026: kein Fehler.** Alle 616 Volumen-Ecken liegen im Parzellenring; das graue Gebäude ist ein Nachbar ausserhalb, die rote Kante eine Baulinie; in der Axo verdeckt das Punkthaus die Strichlinie (Projektion).
 - **Bilder:** `bugs-3d/q1-wetzikon-10749-3d.png`, `bugs-3d/q1-wetzikon-10749-axo.png`
 
 ## Nachtest live 8594be8 (20.12.2026)
