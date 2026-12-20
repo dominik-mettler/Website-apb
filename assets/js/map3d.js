@@ -92,10 +92,11 @@
       return Cesium.sampleTerrainMostDetailed(t, [c]).then(function (r) { return r[0].height || 500; });
     }).catch(function () { return 500; });
   }
+  var flugNr = 0;   // nur der letzte Flugauftrag zählt (Bodenhöhe kommt asynchron)
   function fly(p, instant) {
-    var lon = p.geo[1], lat = p.geo[0];
+    var lon = p.geo[1], lat = p.geo[0], nr = ++flugNr;
     groundAt(lon, lat).then(function (h) {
-      if (!viewer) return;
+      if (!viewer || nr !== flugNr) return;
       p._h = h;
       var bs = new Cesium.BoundingSphere(Cesium.Cartesian3.fromDegrees(lon, lat, h), 40);
       var off = new Cesium.HeadingPitchRange(Cesium.Math.toRadians(-35), Cesium.Math.toRadians(-30), p.distanz || (p.geoExakt === false ? 1400 : 420));

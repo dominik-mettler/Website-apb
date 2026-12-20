@@ -143,9 +143,8 @@
   function oereb(egrid) { return json("https://maps.zh.ch/oereb/v2/extract/json?GEOMETRY=true&EGRID=" + encodeURIComponent(egrid)).then(function (r) { return r.GetExtractByIdResponse.Extract; }); }
   function bzo() {
     if (BZO) return Promise.resolve(BZO);
-    var neu = json(ROOT + "assets/data/bzo-zh-neu.json").catch(function () { return {}; });   // weitere Gemeinden (gleiches Format, BZO-FORMAT.md); geprüfte Daten gehen vor
-    var lauf = json(ROOT + "assets/data/bzo-laufend.json").catch(function () { return {}; });   // festgesetzte, nicht genehmigte Revisionen (§§ 234 f. PBG)
-    return Promise.all([json(ROOT + "assets/data/bzo.json"), neu, lauf]).then(function (r) { BZO = r[0]; LAUF = r[2] || {}; Object.keys(r[1] || {}).forEach(function (k) { if (!BZO[k] && r[1][k] && r[1][k].zonen) BZO[k] = r[1][k]; }); return BZO; });
+    var lf = json(ROOT + "assets/data/bzo-laufend.json").catch(function () { return {}; });   // festgesetzte, nicht genehmigte Revisionen (§§ 234 f. PBG)
+    return Promise.all([json(ROOT + "assets/data/bzo.json"), lf]).then(function (r) { BZO = r[0]; LAUF = r[1] || {}; return BZO; });
   }
 
   /* ---------- Auswertung ---------- */
@@ -449,7 +448,9 @@
   }
   function llArr(r, h) { var o = []; r.forEach(function (p) { var w = wgs(p[0], p[1]); o.push(w[0], w[1]); if (h != null) o.push(h); }); return o; }
   function zeichneParzelle(a, k) {
+    var mein = lauf;
     karte().then(function () {
+      if (mein !== lauf) return;
       ds.entities.removeAll();
       var C = C3, weiss = C.Color.WHITE, orange = C.Color.fromCssColorString("#f15d30");
       if (!k.ring) return;
@@ -480,10 +481,10 @@
         e.geo.forEach(function (gg) { var l = gg.Line || gg.line; if (!l || !l.coordinates) return;
           ds.entities.add({ polyline: { positions: C.Cartesian3.fromDegreesArray(llArr(l.coordinates)), width: 2, material: new C.PolylineDashMaterialProperty({ color: C.Color.fromCssColorString("#e5484d") }), clampToGround: true } })._pzArbeit = 1; });
       });
-      var bb = (k.bf || k.ring).map(function (p) { return wgs(p[0], p[1]); });
-      window.APB3D.ausblenden(bb);
+      var bb = k.ring.map(function (p) { return wgs(p[0], p[1]); });   // alle Bauten der Parzelle ausblenden (Ersatzneubau; Bestand bei Aufstockung zeichnet das Tool selbst)
+      window.APB3D.ausblenden(bb); if (window.APB_DEBUG) window.APB_DEBUG.cw = cw;
       window.APB3D.flyTo(cw[1], cw[0], Math.max(110, Math.min(520, Math.sqrt(a.re.LandRegistryArea) * 3.2)));
-      window.APB3D.boden(cw[0], cw[1]).then(function (h) { bodenH = h; if (letzte) zeigeVolumen(letzte.v, letzte.mix, letzte.opt); });
+      window.APB3D.boden(cw[0], cw[1]).then(function (h) { if (mein !== lauf) return; bodenH = h; if (letzte) zeigeVolumen(letzte.v, letzte.mix, letzte.opt); });
     });
   }
 
@@ -1288,6 +1289,7 @@
       axoCv.addEventListener("pointerdown", function (e) { zieh = { x: e.clientX, b: blick }; axoCv.setPointerCapture(e.pointerId); });
       var raf = 0;
       axoCv.addEventListener("pointermove", function (e) { if (!zieh) return; blick = ((zieh.b - (e.clientX - zieh.x) * 0.35) % 360 + 360) % 360; if (!raf) raf = requestAnimationFrame(function () { raf = 0; if (axoCv._malen) axoCv._malen(); }); });
+      axoCv.addEventListener("pointercancel", function () { zieh = null; });
       axoCv.addEventListener("pointerup", function () { zieh = null; var bb = document.querySelectorAll(".pz-blick button"); Array.prototype.forEach.call(bb, function (b2) { b2.setAttribute("aria-pressed", +b2.dataset.h === Math.round(blick)); }); });
       window.addEventListener("resize", function () { if (axoZustand) malen(); });
     }
@@ -1744,7 +1746,9 @@
     box.innerHTML = '<div class="pz-sek"><h4>' + t("2 · Volumen", "2 · Massing") + '</h4><p class="muted small">' + t("Strassen, Nachbarbauten und Bestand werden geladen, Varianten werden gerechnet …", "Loading streets, neighbours and existing buildings, computing options …") + "</p></div>"; box.hidden = false;
     if (!k.ring) return;
     if (k.keinWohnen) { box.innerHTML = '<div class="pz-sek"><h4>' + t("2 · Volumen", "2 · Massing") + '</h4><p class="pz-hint warn">' + t("In dieser Zone sind keine Wohnungen vorgesehen – deshalb kein Wohnungs-Volumen. Für eine Umzonung oder Sondernutzung ist eine Abklärung mit der Gemeinde nötig.", "No housing in this zone.") + "</p>" + keineLoesungHTML() + "</div>"; keineLoesungVerbinden(box); return; }
+    var mein = lauf;
     umgebung(k.ring).then(function (umg) { return gwrLaden(umg).then(function () { return umg; }); }).then(function (umg) {
+      if (mein !== lauf || aktuell !== a) return;
       var R = raster(a, k, umg);
       var gaFrei = feld(a, "grosser_abstand_frei"), RICHT = { S: [0, -1], W: [-1, 0], O: [1, 0], N: [0, 1] };
       if (gaFrei && (a.zone || {}).ga_g) (Array.isArray(gaFrei) ? gaFrei : ["S", "W", "O", "N"]).map(function (x) { return RICHT[x]; }).forEach(function (d) { var Rx = raster(a, k, umg, { gDir: d }); if (Rx && R && Rx.flaeche > R.flaeche + 1) R = Rx; });
@@ -1840,23 +1844,27 @@
   /* ---------- Ablauf ---------- */
   var status = root.querySelector(".pz-status");
   function meldung(m, fehler) { status.textContent = m || ""; status.classList.toggle("err", !!fehler); }
+  var lauf = 0;   // jede neue Auswahl verwirft noch laufende Antworten der vorherigen
   function waehle(treffer) {
+    var mein = ++lauf;
     root.querySelector(".pz-liste").innerHTML = "";
     root.querySelector(".pz-q").value = treffer.label;
     try { sessionStorage.setItem("apb-pz-letzte", JSON.stringify({ lat: treffer.lat, lon: treffer.lon, label: treffer.label })); } catch (e) {}
     meldung(t("Parzelle und ÖREB-Kataster werden abgefragt …", "Querying plot and PLR cadastre …"));
-    praesentation(false); gwrHoehen = null; gwrAttr = null; aktuellBestand = [];
+    praesentation(false); gwrHoehen = null; gwrAttr = null; aktuellBestand = []; letzte = null; aktuellR = null; aktuellUmg = null;
     root.querySelector(".pz-res").hidden = true; root.querySelector(".pz-vol").hidden = true; root.querySelector(".pz-mix").hidden = true; root.querySelector(".pz-edit").hidden = true;
     parzelleAn(treffer.lat, treffer.lon).then(function (p) {
       if (!p.egris_egrid) throw new Error("ohne EGRID");
       return Promise.all([oereb(p.egris_egrid), bzo()]);
     }).then(function (r) {
+      if (mein !== lauf) return;
       var a = auswerten(r[0], r[1]); aktuell = a; meldung("");
       var plz = (String(treffer.label || "").match(/\b(8\d{3})\b/) || [])[1];   // Ortsteil-Werte der BZO (z. B. Volketswil KII: AZ nach Ortsteil)
       function nachPlz(zz) { return plz && zz && zz.az_plz && zz.az_plz[plz] != null ? Object.assign({}, zz, { az: zz.az_plz[plz] }) : zz; }
       a.zone = strenger(a.gem, nachPlz(a.zone), a.zoneKey); (a.teilzonen || []).forEach(function (tz) { tz.zone = strenger(a.gem, nachPlz(tz.zone), tz.key); }); a.plz = plz;
       a.k = kennwerte(a); if (window.APB_DEBUG) window.APB_DEBUG.a = a; render(a, a.k);
     }).catch(function (e) {
+      if (mein !== lauf) return;
       meldung(t("Für diesen Ort konnte kein ÖREB-Auszug geladen werden (nur Kanton Zürich). ", "No PLR extract for this location (Canton of Zurich only). ") + "(" + e.message + ")", true);
     });
   }
