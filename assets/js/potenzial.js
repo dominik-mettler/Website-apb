@@ -206,7 +206,8 @@
     if (re.limit && re.limit.type === "MultiPolygon") grenze = re.limit.coordinates[0][0];
     var nichtBau = teilzonen.some(function (x) { return !x.zone || x.zone.wohnen === false; });
     var bauRinge = teilzonen.length > 1 && nichtBau ? [].concat.apply([], teilzonen.filter(function (x) { return x.zone && x.zone.wohnen !== false; }).map(function (x) { return x.ringe; })) : null;
-    return { datum: ex.CreationDate, teilzonen: teilzonen, bauRinge: bauRinge && bauRinge.length ? bauRinge : null, re: re, gem: gem, zone: zone, zoneKey: zoneKey, zoneTxt: zoneTxt, eintraege: eintraege, grenze: grenze, nicht: (ex.NotConcernedTheme || []).length, pdf: "https://maps.zh.ch/oereb/v2/extract/pdf?EGRID=" + re.EGRID };
+    var bahn = eintraege.some(function (e) { return e.code === "ch.BelasteteStandorteOeffentlicherVerkehr"; });   // Kataster belasteter Standorte öV: nur auf Bahngrund
+    return { bahn: bahn, datum: ex.CreationDate, teilzonen: teilzonen, bauRinge: bauRinge && bauRinge.length ? bauRinge : null, re: re, gem: gem, zone: zone, zoneKey: zoneKey, zoneTxt: zoneTxt, eintraege: eintraege, grenze: grenze, nicht: (ex.NotConcernedTheme || []).length, pdf: "https://maps.zh.ch/oereb/v2/extract/pdf?EGRID=" + re.EGRID };
   }
   function kennwerte(a) {
     var A = a.re.LandRegistryArea, z = a.zone || {}, k = { A: A };
@@ -509,7 +510,7 @@
       });
       var bb = k.ring.map(function (p) { return wgs(p[0], p[1]); });   // alle Bauten der Parzelle ausblenden (Ersatzneubau; Bestand bei Aufstockung zeichnet das Tool selbst)
       window.APB3D.ausblenden(bb); if (window.APB_DEBUG) window.APB_DEBUG.cw = cw;
-      window.APB3D.flyTo(cw[1], cw[0], Math.max(110, Math.min(520, Math.sqrt(a.re.LandRegistryArea) * 3.2)));
+      window.APB3D.flyTo(cw[1], cw[0], Math.max(110, Math.min(320, Math.sqrt(a.re.LandRegistryArea) * 3.2)));
       window.APB3D.boden(cw[0], cw[1]).then(function (h) { if (mein !== lauf) return; bodenH = h; if (letzte) zeigeVolumen(letzte.v, letzte.mix, letzte.opt); else if (letzteBestand) zeigeBestand(); });
     });
   }
@@ -1774,6 +1775,9 @@
     var box = root.querySelector(".pz-vol"); root.querySelector(".pz-mix").hidden = true; root.querySelector(".pz-edit").hidden = true;
     box.innerHTML = '<div class="pz-sek"><h4>' + t("2 · Volumen", "2 · Massing") + '</h4><p class="muted small">' + t("Strassen, Nachbarbauten und Bestand werden geladen, Varianten werden gerechnet …", "Loading streets, neighbours and existing buildings, computing options …") + "</p></div>"; box.hidden = false;
     if (!k.ring) return;
+    var areal = a.bahn ? t("Die Parzelle liegt mindestens teilweise auf Bahngrund (Eintrag im Kataster der belasteten Standorte im öffentlichen Verkehr). Bahnanlagen unterstehen dem Eisenbahngesetz: Bauten für den Bahnbetrieb bewilligt das BAV (Art. 18 EBG). Für andere Bauten gilt das kantonale Recht, die Bahn wird angehört und muss zustimmen, wenn Bahngrund beansprucht wird (Art. 18m EBG). Deshalb rechnet das Tool hier keine Varianten. Mit Bahn und Bauamt klären.", "The plot lies at least partly on railway land (contaminated sites register for public transport). Railway facilities are governed by the Railways Act (Art. 18, 18m EBG): no options are computed. Clarify with the railway and the building authority.")
+      : a.re.LandRegistryArea > 10000 ? t("Grosses Areal (", "Large site (") + zahl(a.re.LandRegistryArea) + t(" m²): Eine solche Fläche wird über einen Gestaltungsplan oder eine Arealüberbauung mit Erschliessung und Etappen entwickelt. Ein Volumen nach Regelbauweise wäre hier nicht aussagekräftig, deshalb rechnet das Tool keine Varianten. Die Kennwerte oben zeigen die Grössenordnung.", " m²): such sites are developed through a design plan; options by standard rules are not meaningful here. The figures above show the order of magnitude.") : "";
+    if (areal && !k.keinWohnen) { box.innerHTML = '<div class="pz-sek"><h4>' + t("2 · Volumen", "2 · Massing") + '</h4><p class="pz-hint warn">' + areal + "</p>" + keineLoesungHTML() + "</div>"; keineLoesungVerbinden(box); return; }
     if (k.keinWohnen) { box.innerHTML = '<div class="pz-sek"><h4>' + t("2 · Volumen", "2 · Massing") + '</h4><p class="pz-hint warn">' + t("In dieser Zone sind keine Wohnungen vorgesehen – deshalb kein Wohnungs-Volumen. Für eine Umzonung oder Sondernutzung ist eine Abklärung mit der Gemeinde nötig.", "No housing in this zone.") + "</p>" + keineLoesungHTML() + "</div>"; keineLoesungVerbinden(box); return; }
     var mein = lauf;
     umgebung(k.ring).then(function (umg) { return gwrLaden(umg).then(function () { return umg; }); }).then(function (umg) {
