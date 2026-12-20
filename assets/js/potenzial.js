@@ -75,7 +75,12 @@
   function zahl(n, d) { return Number(n).toLocaleString("de-CH", { maximumFractionDigits: d || 0, minimumFractionDigits: d || 0 }).replace(/,/g, "’"); }
   function norm(s) { return String(s || "").toLowerCase().replace(/\s*\(zh\)|\s+zh$/g, "").replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue").replace(/[^a-z0-9]/g, ""); }
   function el(h) { var d = document.createElement("div"); d.innerHTML = h; return d.firstElementChild; }
-  function json(u) { return fetch(u).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
+  function json(u, ms) {   // mit Zeitlimit: hängende Dienste sollen nicht endlos «werden geladen» zeigen
+    var ac = window.AbortController ? new AbortController() : null, to = ac ? setTimeout(function () { ac.abort(); }, ms || 20000) : 0;
+    return fetch(u, ac ? { signal: ac.signal } : undefined).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .catch(function (e) { throw e && e.name === "AbortError" ? new Error(t("Zeitüberschreitung", "timeout")) : e; })
+      .finally(function () { clearTimeout(to); });
+  }
 
   // LV95 -> WGS84 (Näherungsformel swisstopo, ~1 m)
   function wgs(E, N) {
@@ -125,15 +130,22 @@
   }
 
   /* ---------- Daten ---------- */
-  function suche(q) {
-    var u = "https://api3.geo.admin.ch/rest/services/api/SearchServer?type=locations&origins=address,parcel&sr=4326&limit=20&searchText=" + encodeURIComponent(q);
-    var w = q.toLowerCase().split(/[\s,]+/).filter(Boolean);
-    return json(u).then(function (r) {
-      return (r.results || []).map(function (x, i) {
-        var l = x.attrs.label.replace(/<[^>]+>/g, ""), t = l.toLowerCase().split(/[\s,]+/);
-        return { label: l, lat: x.attrs.lat, lon: x.attrs.lon, art: x.attrs.origin, s: w.filter(function (a) { return t.indexOf(a) >= 0; }).length * 100 - i };
-      }).sort(function (a, b) { return b.s - a.s; }).slice(0, 8);
-    });
+  function suche(q) {   // Strassenname vor Ort vor Hausnummer; Komma verwirrt den Suchdienst
+    q = q.replace(/,/g, " ").replace(/\s+/g, " ").trim();
+    var w = q.toLowerCase().split(" ").filter(Boolean), nr = w.filter(function (a) { return /^\d+[a-z]?$/.test(a); })[0], str = w.filter(function (a) { return !/^\d/.test(a); })[0];
+    function abfrage(text) {
+      return json("https://api3.geo.admin.ch/rest/services/api/SearchServer?type=locations&origins=address,parcel&sr=4326&limit=30&searchText=" + encodeURIComponent(text)).then(function (r) {
+        return (r.results || []).map(function (x, i) {
+          var l = x.attrs.label.replace(/<[^>]+>/g, ""), tk = l.toLowerCase().split(/[\s,]+/);
+          var st = !!str && tk.indexOf(str) >= 0, nm = !!nr && tk.indexOf(nr) >= 0;
+          return { label: l, lat: x.attrs.lat, lon: x.attrs.lon, art: x.attrs.origin, ok: st && nm, st: st || !str, nm: nm || !nr, s: (st ? 1000 : 0) + w.filter(function (a) { return a !== str && a !== nr && tk.indexOf(a) >= 0; }).length * 100 + (nm ? 50 : 0) - i };
+        }).sort(function (a, b) { return b.s - a.s; });
+      });
+    }
+    return abfrage(q).then(function (rs) {
+      if (str && nr && !rs.some(function (r) { return r.ok; })) return abfrage(str + " " + nr).then(function (r2) { return r2.concat(rs).sort(function (a, b) { return b.s - a.s; }); });   // z. B. Ort zuerst getippt
+      return rs;
+    }).then(function (rs) { var seen = {}; return rs.filter(function (r) { return !seen[r.label] && (seen[r.label] = 1); }).slice(0, 8); });
   }
   function parzelleAn(lat, lon) {
     var g = lon + "," + lat, ext = (lon - .001) + "," + (lat - .001) + "," + (lon + .001) + "," + (lat + .001);
@@ -433,18 +445,32 @@
   /* ---------- 3D (eingebettet, ganze Fläche rechts) ---------- */
   var aktuellHebel = [], V3 = null, C3 = null, ds = null, karteBereit = null, bodenH = 450, letzte = null, aktuellR = null, letzteParzelle = null, aktuellUmg = null, gwrHoehen = null, gwrAttr = null;
   function karte() {
-    if (karteBereit) return karteBereit;
+    if (karteBereit) return karteBereit.then(null, function () { return new Promise(function () {}); });   // bei Fehler: Aufrufer warten still, kein unbehandelter Fehler
     var host = document.querySelector("[data-pz-karte]");
-    karteBereit = new Promise(function (res) {
+    karteBereit = new Promise(function (res, rej) {
       function los() {
         window.APB3D.open({ container: host, ohneProjekte: true, center: [47.338, 8.72], zoom: 13,
           onKlick: function (lat, lon) { waehle({ lat: lat, lon: lon, label: t("Punkt in der Karte", "Point on map") }); } });
-        (function warte() { var v = window.APB3D._v(); if (v) { V3 = v; C3 = window.Cesium; ds = new C3.CustomDataSource("pz"); V3.dataSources.add(ds); res(); } else setTimeout(warte, 150); })();
+        var n = 0;
+        (function warte() { var v = window.APB3D._v(); if (v) { V3 = v; C3 = window.Cesium; ds = new C3.CustomDataSource("pz"); V3.dataSources.add(ds); kontextWache(v); res(); } else if (++n < 400) setTimeout(warte, 150); else fehler(); })();
+      }
+      function fehler() {   // 3D nicht verfügbar (kein WebGL, Netz): Rechnung läuft weiter, beim nächsten Versuch neu laden
+        karteBereit = null; rej(new Error("3D"));
+        if (host && !host.querySelector(".pz-3d-fehler")) host.insertAdjacentHTML("beforeend", '<p class="pz-hint warn pz-3d-fehler">' + t("Die 3D-Ansicht konnte nicht geladen werden (Verbindung oder WebGL). Die Berechnung ist davon nicht betroffen.", "The 3D view could not be loaded. The calculation is not affected.") + "</p>");
       }
       if (window.APB3D) return los();
-      var s = document.createElement("script"); s.src = window.APB_3D || ROOT + "assets/js/map3d.js"; s.onload = los; document.head.appendChild(s);
+      var s = document.createElement("script"); s.src = window.APB_3D || ROOT + "assets/js/map3d.js"; s.onload = los; s.onerror = fehler; document.head.appendChild(s);
     });
-    return karteBereit;
+    var p = karteBereit; p.catch(function () {});
+    return p.then(null, function () { return new Promise(function () {}); });
+  }
+  function kontextWache(v) {   // Handy: das Betriebssystem kann den WebGL-Kontext entziehen (App-Wechsel, Speicher) – dann neu laden, letzte Parzelle bleibt gespeichert
+    v.canvas.addEventListener("webglcontextlost", function (e) {
+      e.preventDefault();
+      var host = document.querySelector("[data-pz-karte]");
+      if (host && !host.querySelector(".pz-3d-neu")) host.insertAdjacentHTML("beforeend", '<div class="pz-hint warn pz-3d-fehler pz-3d-neu">' + t("Das Gerät hat die 3D-Ansicht zurückgesetzt (Speicher). ", "The device reset the 3D view (memory). ") + '<button type="button" class="btn">' + t("3D neu laden", "Reload 3D") + "</button></div>");
+      var b = host && host.querySelector(".pz-3d-neu button"); if (b) b.addEventListener("click", function () { location.reload(); });
+    }, false);
   }
   function llArr(r, h) { var o = []; r.forEach(function (p) { var w = wgs(p[0], p[1]); o.push(w[0], w[1]); if (h != null) o.push(h); }); return o; }
   function zeichneParzelle(a, k) {
@@ -484,7 +510,7 @@
       var bb = k.ring.map(function (p) { return wgs(p[0], p[1]); });   // alle Bauten der Parzelle ausblenden (Ersatzneubau; Bestand bei Aufstockung zeichnet das Tool selbst)
       window.APB3D.ausblenden(bb); if (window.APB_DEBUG) window.APB_DEBUG.cw = cw;
       window.APB3D.flyTo(cw[1], cw[0], Math.max(110, Math.min(520, Math.sqrt(a.re.LandRegistryArea) * 3.2)));
-      window.APB3D.boden(cw[0], cw[1]).then(function (h) { if (mein !== lauf) return; bodenH = h; if (letzte) zeigeVolumen(letzte.v, letzte.mix, letzte.opt); });
+      window.APB3D.boden(cw[0], cw[1]).then(function (h) { if (mein !== lauf) return; bodenH = h; if (letzte) zeigeVolumen(letzte.v, letzte.mix, letzte.opt); else if (letzteBestand) zeigeBestand(); });
     });
   }
 
@@ -905,7 +931,8 @@
   var PRAES_FARBE = { "2.5": "#a9bfcf", "3.5": "#b7c9a6", "4.5": "#e2c388", "5.5": "#d8a293", kern: "#8f8c85" };
   function zeigeVolumen(v, mix, opt) {
     opt = opt || {};
-    letzte = { v: v, mix: mix, opt: opt };
+    letzte = { v: v, mix: mix, opt: opt }; letzteBestand = false;
+    if (bodenH == null) return;   // Bodenhöhe der neuen Parzelle noch unterwegs – boden() zeichnet nach
     var P = !!opt.praes, X = opt.explo ? 2.8 : 0, PAL = P ? PRAES_FARBE : FARBE;
     karte().then(function () {
       var C = C3; ds.entities.values.filter(function (e) { return e._pzVol; }).forEach(function (e) { ds.entities.remove(e); });
@@ -1028,7 +1055,9 @@
     aktuellBestand.forEach(function (x) { var rr = llArr(x.ring); rr.push(rr[0], rr[1]);
       add({ polyline: { positions: C.Cartesian3.fromDegreesArray(rr), width: 2, material: new C.PolylineDashMaterialProperty({ color: C.Color.fromCssColorString("#6f6a62"), dashLength: 8 }), clampToGround: true } }); });
   }
+  var letzteBestand = false;
   function zeigeBestand() {                     // nur Bestand anzeigen (kein Neubau möglich)
+    letzteBestand = true; letzte = null; if (bodenH == null) return;
     karte().then(function () {
       var C = C3; ds.entities.values.filter(function (e) { return e._pzVol; }).forEach(function (e) { ds.entities.remove(e); });
       aktuellBestand.forEach(function (x) { var e = ds.entities.add({ polygon: { hierarchy: C.Cartesian3.fromDegreesArray(llArr(x.ring)), height: bodenH, extrudedHeight: bodenH + (x.geschosse || 2) * GH, material: C.Color.fromCssColorString("#b8b3aa") } }); e._pzVol = 1; });
@@ -1851,7 +1880,7 @@
     root.querySelector(".pz-q").value = treffer.label;
     try { sessionStorage.setItem("apb-pz-letzte", JSON.stringify({ lat: treffer.lat, lon: treffer.lon, label: treffer.label })); } catch (e) {}
     meldung(t("Parzelle und ÖREB-Kataster werden abgefragt …", "Querying plot and PLR cadastre …"));
-    praesentation(false); gwrHoehen = null; gwrAttr = null; aktuellBestand = []; letzte = null; aktuellR = null; aktuellUmg = null;
+    praesentation(false); gwrHoehen = null; gwrAttr = null; aktuellBestand = []; letzte = null; aktuellR = null; aktuellUmg = null; bodenH = null;
     root.querySelector(".pz-res").hidden = true; root.querySelector(".pz-vol").hidden = true; root.querySelector(".pz-mix").hidden = true; root.querySelector(".pz-edit").hidden = true;
     parzelleAn(treffer.lat, treffer.lon).then(function (p) {
       if (!p.egris_egrid) throw new Error("ohne EGRID");
@@ -1874,7 +1903,8 @@
     var v = q.value.trim(); if (v.length < 3) { liste.innerHTML = ""; return; }
     timer = setTimeout(function () {
       suche(v).then(function (rs) {
-        liste.innerHTML = rs.map(function (r, i) { return '<li><button type="button" data-i="' + i + '"><span>' + esc(r.label) + "</span><small>" + (r.art === "parcel" ? t("Parzelle", "Plot") : t("Adresse", "Address")) + "</small></button></li>"; }).join("");
+        var info = rs.length && !rs[0].st ? t("Diese Strasse wurde nicht gefunden – ähnliche Treffer:", "Street not found – similar results:") : rs.length && !rs[0].nm ? t("Diese Hausnummer wurde nicht gefunden – Treffer an derselben Strasse:", "House number not found – same street:") : "";
+        liste.innerHTML = (info ? '<li class="pz-li-info muted small">' + info + "</li>" : "") + rs.map(function (r, i) { return '<li><button type="button" data-i="' + i + '"><span>' + esc(r.label) + "</span><small>" + (r.art === "parcel" ? t("Parzelle", "Plot") : t("Adresse", "Address")) + "</small></button></li>"; }).join("");
         Array.prototype.forEach.call(liste.querySelectorAll("button"), function (b) { b.addEventListener("click", function () { waehle(rs[+b.dataset.i]); }); });
       }).catch(function () {});
     }, 250);

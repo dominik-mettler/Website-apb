@@ -72,7 +72,8 @@
     document.removeEventListener("keydown", onKey);
     var b = box; box = null;
     b.classList.remove("on");
-    setTimeout(function () { if (viewer) { viewer.destroy(); viewer = null; tileset = null; trees = null; edges = null; focusFeat = null; entities = {}; } b.remove(); }, 350);
+    var vAlt = viewer;
+    setTimeout(function () { if (viewer && viewer === vAlt) { viewer.destroy(); viewer = null; tileset = null; trees = null; edges = null; focusFeat = null; entities = {}; } b.remove(); }, 350);
     document.body.style.overflow = "";
     if (zurueck && zurueck.focus) zurueck.focus();
   }
@@ -86,11 +87,13 @@
   }
 
   var terrainReady = null;
-  function groundAt(lon, lat) {
+  function groundAt(lon, lat) {   // höchstens 6 s warten, sonst Höhe der geladenen Geländekacheln
     var c = Cesium.Cartographic.fromDegrees(lon, lat);
-    return (terrainReady || Promise.reject()).then(function (t) {
-      return Cesium.sampleTerrainMostDetailed(t, [c]).then(function (r) { return r[0].height || 500; });
-    }).catch(function () { return 500; });
+    function notfall() { var h = viewer && viewer.scene.globe.getHeight(c); return h != null ? h : 500; }
+    var mess = (terrainReady || Promise.reject()).then(function (t) {
+      return Cesium.sampleTerrainMostDetailed(t, [c]).then(function (r) { return r[0].height != null ? r[0].height : notfall(); });
+    }).catch(notfall);
+    return Promise.race([mess, new Promise(function (res) { setTimeout(function () { res(notfall()); }, 6000); })]);
   }
   var flugNr = 0;   // nur der letzte Flugauftrag zählt (Bodenhöhe kommt asynchron)
   function fly(p, instant) {
