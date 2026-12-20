@@ -95,6 +95,14 @@
     }).catch(notfall);
     return Promise.race([mess, new Promise(function (res) { setTimeout(function () { res(notfall()); }, 6000); })]);
   }
+  function groundMany(pts) {   // mehrere Punkte in einem Durchgang, null wo keine Höhe
+    var cs = pts.map(function (p) { return Cesium.Cartographic.fromDegrees(p[0], p[1]); });
+    function notfall() { return cs.map(function (c) { var h = viewer && viewer.scene.globe.getHeight(c); return h != null ? h : null; }); }
+    var mess = (terrainReady || Promise.reject()).then(function (t) {
+      return Cesium.sampleTerrainMostDetailed(t, cs).then(function (r) { return r.map(function (c) { return c.height != null ? c.height : null; }); });
+    }).catch(notfall);
+    return Promise.race([mess, new Promise(function (res) { setTimeout(function () { res(notfall()); }, 6000); })]);
+  }
   var flugNr = 0;   // nur der letzte Flugauftrag zählt (Bodenhöhe kommt asynchron)
   function fly(p, instant) {
     var lon = p.geo[1], lat = p.geo[0], nr = ++flugNr;
@@ -365,6 +373,7 @@
 
   api.open = open; api.close = close; api._v = function () { return viewer; };
   api.boden = function (lon, lat) { return groundAt(lon, lat); };
+  api.boeden = function (pts) { return groundMany(pts); };
   api.flyTo = function (lat, lon, dist) { if (viewer) fly({ geo: [lat, lon], geoExakt: true, distanz: dist }); };
   window.APB3D = api;
 })();
