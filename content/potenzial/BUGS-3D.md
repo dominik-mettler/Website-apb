@@ -19,20 +19,34 @@ Screenshots: `content/potenzial/bugs-3d/`.
 - **Ist:** Hauptthread blockiert: nach 60 s reagiert die Seite nicht mehr (kein `evaluate`, kein Screenshot möglich), auch nach 180 s nicht. Kein Ergebnis.
 - **Vermutung:** Raster/Variantenrechnung bzw. Umgebung (geodienste, BBox der ganzen Strasse) über die ganze Strassenparzelle. Vorschlag: Parzellen ausserhalb Bauzone oder mit > n Stützpunkten / > x m² vor der Volumenrechnung abfangen.
 - **Bild:** keins möglich (Seite eingefroren).
-- **Status:** behoben – Nachtest live 20.12.2026: Ergebnis nach 6 s, Seite reagiert.
+- **Status:** behoben – live 8594be8: Stäfa zeigt «Gewässer», kein Volumen, Seite reagiert.
 
 ## B3 – Gelände-Profil: URL zu lang → CORS-Fehler, kein Gefälle
 - **Wo:** Stäfa (oben): `profile.json`-Anfrage mit 12 556 Zeichen; geo.admin antwortet ohne CORS-Header → `Access to fetch … blocked`, Konsolenfehler.
 - **Soll:** Gefälle auch bei Parzellen mit vielen Stützpunkten.
 - **Ist:** Abfrage scheitert; Konsolenfehler; kein Geländehinweis.
 - **Vorschlag:** Ring vor `gelaende()` auf ≤ ~150 Punkte vereinfachen (jeden k-ten Punkt) oder POST.
-- **Status:** offen – Nachtest live 20.12.2026: CORS-Fehler auf `profile.json` weiterhin.
+- **Status:** behoben (beda086) – Nachtest live 8594be8: Stäfa ohne CORS-Fehler.
 
 ## B4 – Ausserhalb ZH: technische Fehlermeldung im Text
 - **Wo:** Sonnenbergstrasse 10, 8512 Wetzikon TG.
 - **Ist:** «Für diesen Ort konnte kein ÖREB-Auszug geladen werden (nur Kanton Zürich). (Failed to execute 'json' on 'Response': Unexpected end of JSON input)».
 - **Soll:** nur der erste Satz; technischer Teil in die Konsole.
 - **Status:** behoben – live: «… Das Tool deckt nur den Kanton Zürich ab.»
+
+## B5 – Autobahnparzelle: falscher Hinweistext
+- **Wo:** Glattstrasse 1.5, 8154 Oberglatt (Parz. 1959, EGRID CH887789267722, 1'893'382 m²). Neu Hauptzone «Strassen (HLS)» (vorher Lk).
+- **Ist:** «Diese Zone ist noch nicht in unserer Tabelle (nur Wohnzonen erfasst)» und «Grosses Areal (1'893'382 m²): … Gestaltungsplan oder Arealüberbauung».
+- **Soll:** wie bei Gewässer/Landwirtschaft: «Strassen (HLS): keine Wohnzone», kein Arealhinweis.
+- **Status:** gemeldet 20.12.2026
+
+## Frage Q1 – Wetzikon Parz. 10749: Bestand und Axo
+- Guyer-Zeller-Strasse 5 (WG2.9). Tool: Bestand MFH 716 m², 20 Whg. Im 3D steht rechts innerhalb der weissen Parzellenlinie ein graues Gebäude mit roter Kante (eigener Bestand nicht ausgeblendet oder Nachbar?). In der Axo ragt das Punkthaus links über die rote Strichlinie. Nicht eindeutig als Bug – bitte mit den Daten prüfen.
+- **Bilder:** `bugs-3d/q1-wetzikon-10749-3d.png`, `bugs-3d/q1-wetzikon-10749-axo.png`
+
+## Nachtest live 8594be8 (20.12.2026)
+- Gemischte Zonen: Uitikon 582 (W2a + Wald) → W2a, Dielsdorf 1960 (W2/3 + WG3/4) → W2/3 (grösster Anteil), Hinwil 2444 / Greifensee 919 → Lk, Fischenthal 3348 → neu «Gewässer» (vorher Lk; Flächenanteile nicht geprüft).
+- Uster B6799 Variante 2: Volumen jetzt klar sichtbar. Dielsdorf 1960: Gelände im Baufeld wirkt grob (Geländekachel unter oranger Fläche) – kein Fehler erkennbar, wahrscheinlich Software-WebGL.
 
 ## Nebenbefund
 - Jeder Seitenaufruf: 404 auf `assets/data/bzo-zh-neu.json` – behoben (Abruf entfernt), live kein 404 mehr.
