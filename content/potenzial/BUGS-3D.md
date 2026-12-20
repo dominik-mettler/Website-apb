@@ -10,7 +10,7 @@ Screenshots: `content/potenzial/bugs-3d/`.
 - **Ist:** `li.h-drin/.h-bed/.h-nein` reichen bis x = 426–569 px; Texte und Zahlen rechts abgeschnitten, die ganze Seite lässt sich seitlich schieben.
 - **Ursache (vermutet):** `.pz-hebel-l li { grid-template-columns: 1fr auto }` – `1fr` hat min-content-Breite; lange Titel/Badges («HIER NICHT», «MIT VORAUSSETZUNG») und Zahlen («+ 639 m³ (BMZ +0.7) · +1 VG …») erzwingen die Breite. Vorschlag: `minmax(0,1fr) auto`, Badge umbrechen lassen, `overflow-wrap:anywhere` für Kleintext.
 - **Bild:** `bugs-3d/bug1-gossau-375.png`
-- **Status:** gemeldet 20.12.2026
+- **Status:** behoben (4844ab8). Nachtest live 20.12.2026: 36 von 36 Parzellen scrollWidth 375, alle `details` offen, keine Konsolenfehler.
 
 ## B2 – Seite friert ein bei sehr grosser/komplexer Parzelle (Strassenparzelle)
 - **Wo:** Seestrasse 20.1, 8712 Stäfa (Adresspunkt liegt auf der Strassenparzelle 1580001, EGRID CH570877117688, Polygon mit 1423 Stützpunkten). Gleiches passiert bei jedem Klick auf eine Strasse.
@@ -19,20 +19,23 @@ Screenshots: `content/potenzial/bugs-3d/`.
 - **Ist:** Hauptthread blockiert: nach 60 s reagiert die Seite nicht mehr (kein `evaluate`, kein Screenshot möglich), auch nach 180 s nicht. Kein Ergebnis.
 - **Vermutung:** Raster/Variantenrechnung bzw. Umgebung (geodienste, BBox der ganzen Strasse) über die ganze Strassenparzelle. Vorschlag: Parzellen ausserhalb Bauzone oder mit > n Stützpunkten / > x m² vor der Volumenrechnung abfangen.
 - **Bild:** keins möglich (Seite eingefroren).
+- **Status:** behoben – Nachtest live 20.12.2026: Ergebnis nach 6 s, Seite reagiert.
 
 ## B3 – Gelände-Profil: URL zu lang → CORS-Fehler, kein Gefälle
 - **Wo:** Stäfa (oben): `profile.json`-Anfrage mit 12 556 Zeichen; geo.admin antwortet ohne CORS-Header → `Access to fetch … blocked`, Konsolenfehler.
 - **Soll:** Gefälle auch bei Parzellen mit vielen Stützpunkten.
 - **Ist:** Abfrage scheitert; Konsolenfehler; kein Geländehinweis.
 - **Vorschlag:** Ring vor `gelaende()` auf ≤ ~150 Punkte vereinfachen (jeden k-ten Punkt) oder POST.
+- **Status:** offen – Nachtest live 20.12.2026: CORS-Fehler auf `profile.json` weiterhin.
 
 ## B4 – Ausserhalb ZH: technische Fehlermeldung im Text
 - **Wo:** Sonnenbergstrasse 10, 8512 Wetzikon TG.
 - **Ist:** «Für diesen Ort konnte kein ÖREB-Auszug geladen werden (nur Kanton Zürich). (Failed to execute 'json' on 'Response': Unexpected end of JSON input)».
 - **Soll:** nur der erste Satz; technischer Teil in die Konsole.
+- **Status:** behoben – live: «… Das Tool deckt nur den Kanton Zürich ab.»
 
 ## Nebenbefund
-- Jeder Seitenaufruf: 404 auf `assets/data/bzo-zh-neu.json` (abgefangen, aber Konsolenfehler).
+- Jeder Seitenaufruf: 404 auf `assets/data/bzo-zh-neu.json` – behoben (Abruf entfernt), live kein 404 mehr.
 
 ## Geprüft ohne Befund
 - 62 Parzellen geladen (Hang, Ecke, Wald/Gewässer, < 300 m², > 10 000 m², Kernzone, Zone ohne Ziffer, Uster/Wetzikon mit festgesetzter Revision, MFH-Umgebung, Altstadt-Grenzbau, ausserhalb ZH). Keine `pageerror`-Ausnahmen, 3D lädt überall (ausser B2).
