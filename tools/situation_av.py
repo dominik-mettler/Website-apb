@@ -4,12 +4,12 @@ Ersetzt die alten Lagegrafiken der früheren Website (letztes Galeriebild: Proje
 treppiger Ausschnitt). Daten: geodienste.ch WFS LCSF (Gebäude, Strassen, Gewässer) in LV95.
 Projektgebäude: EGID aus content/volumen.json; content/situation-auswahl.json {id: [EGID, ...]} ersetzt sie.
 Ergebnis: assets/img/projects/<id>/situation.webp (2400×1600) und situation-s.webp, Darstellung wie die apb-Pläne
-(weiss, Nachbarn grau, Projekt dunkel, Nordpfeil, Massstabsbalken mit Inter gesetzt).
+(weiss, Nachbarn grau, Projekt dunkel; ohne Nordpfeil und Massstab).
 projekte_einbauen.py nimmt das alte Galeriebild (ALT) heraus und hängt den Plan als «Situation» an.
 Aufruf: python3 tools/situation_av.py [id ...]
 """
 import json, math, os, ssl, sys, urllib.parse, urllib.request
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw
 
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 CTX = ssl.create_default_context(cafile='/root/.ccr/ca-bundle.crt') if os.path.exists('/root/.ccr/ca-bundle.crt') else None
@@ -17,7 +17,6 @@ CTX = ssl.create_default_context(cafile='/root/.ccr/ca-bundle.crt') if os.path.e
 ALT = {'313-gbw': 29, '308-mzu': 8, '292-mlw': 14, '289-mtf': 2, '281-mzv': 15, '278-seh': 10, '270-bsb': 8,
        '254-mad': 7, '241-mrn': 8, '180-mwu': 13, '304-sth': 11, '306-gzm': 6}
 W, H, SS = 2400, 1600, 2
-FONT = '/usr/share/fonts/opentype/inter/Inter-Medium.otf'
 PROJEKT = (20, 20, 20)
 
 def get(u): return json.load(urllib.request.urlopen(u, context=CTX, timeout=90))
@@ -127,20 +126,6 @@ def zeichne(pid, egids, vol, auswahl, stil=None, ziel=None):
     im = im.resize((W, H), Image.LANCZOS); d = ImageDraw.Draw(im)
     for r in ((0, 0, W, RAND), (0, H - RAND, W, H), (0, 0, RAND, H), (W - RAND, 0, W, H)): d.rectangle(r, fill='white')
     d.rectangle((RAND, RAND, W - RAND, H - RAND), outline=(60, 60, 60), width=2)
-    fnt, ink = ImageFont.truetype(FONT, 52), (30, 30, 30)
-    # Nordpfeil und Massstab in einem weissen Feld unten rechts (für 375 px gross genug)
-    feld = next(s for s in (10, 20, 25, 50) if s * W / breite >= 90); fw = feld * W / breite
-    x1, y1 = W - RAND - 60, H - RAND - 60
-    bx = x1 - 170 - 2 * fw
-    d.rectangle((bx - 50, y1 - 230, x1 + 20, H - RAND - 2), fill='white')
-    for i in range(2):
-        d.rectangle([bx + i * fw, y1 - 22, bx + (i + 1) * fw, y1], fill=ink if i == 0 else 'white', outline=ink, width=3)
-    d.text((bx - d.textlength('0', font=fnt) / 2, y1 - 92), '0', font=fnt, fill=ink)
-    z = '%d m' % (2 * feld); d.text((bx + 2 * fw - d.textlength(str(2 * feld), font=fnt) / 2, y1 - 92), z, font=fnt, fill=ink)
-    ax = x1 - 40
-    d.polygon([(ax, y1 - 200), (ax - 30, y1 - 40), (ax, y1 - 70)], fill=ink)
-    d.polygon([(ax, y1 - 200), (ax + 30, y1 - 40), (ax, y1 - 70)], fill='white', outline=ink, width=3)
-    d.text((ax - d.textlength('N', font=fnt) / 2, y1 - 30), 'N', font=fnt, fill=ink)
     if ziel: im.save(ziel); return {e for e, _ in proj}, round(breite)
     out = os.path.join(R, 'assets/img/projects', pid)
     im.save(os.path.join(out, 'situation.webp'), 'WEBP', quality=90, method=6)

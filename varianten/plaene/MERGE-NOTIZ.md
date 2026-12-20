@@ -47,3 +47,6 @@ Gebaute Dateien (`*.html`, `data.js`, `data-en.js`, `01-m.webp`) sind nicht comm
 
 ## Offen
 - Live-Prüfung nach Merge und Build.
+
+## Nachtrag: ohne Nordpfeil und Massstab
+Auf Wunsch von Dominik entfernt (Nordpfeil, Massstabsbalken, weisses Legendenfeld). Rand und Rahmen bleiben. Alle 12 neu erzeugt, lokal bei 375 und 1280 px geprüft: Plan lädt, keine Konsolenfehler.
