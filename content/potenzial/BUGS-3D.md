@@ -55,7 +55,7 @@ Screenshots: `content/potenzial/bugs-3d/`.
 - **Soll:** W3 Greifensee AZ 0.55 → ca. 10'800 m² anrechenbare GF (vor Abständen/Längen); mehrere Baukörper über das Areal, oder klarer Hinweis, dass nur ein Teil gerechnet wird.
 - **Schritte:** Adresse suchen, warten (Varianten nach ~11 s), Variante 1.
 - **Bild:** `bugs-3d/b6-greifensee-192.jpg`
-- **Status:** behoben (1c8402b, live 0f77723). Nachtest: Greifensee 192 «Ersatzneubau bis ca. 11'370 m²», erste Variante Zeilenbebauung, 7 Baukörper im Areal auf dem Gelände (`bugs-3d/b6-greifensee-192-nach.jpg`). Vorher/nachher 18 Parzellen: grosse Areale grösser (Dielsdorf 1960: 1'352 → 2'028 m², Zürich AR6474: 3'229 → 5'023 m², Wallisellen 10360: 858 → 1'248 m²), 14 kleinere Parzellen unverändert (GF, erste Variante, Anzahl).
+- **Status:** behoben (1c8402b, live 0f77723). Nachtest: Greifensee 192 «Ersatzneubau bis ca. 11'370 m²», erste Variante Zeilenbebauung, 7 Baukörper im Areal auf dem Gelände (`bugs-3d/b6-greifensee-192-nach.jpg`). Vorher/nachher 18 Parzellen: grosse Areale grösser (Dielsdorf 1960: 1'352 → 2'028 m², Zürich AR6474: 3'229 → 5'023 m², Wallisellen 10360: 858 → 1'248 m²), 14 kleinere Parzellen unverändert (GF, erste Variante, Anzahl). 11'370 m² liegt über AZ 0.55 × 19'701 = 10'836 m²: laut Potenzial inkl. anrechnungsfreiem Dach-/Attikageschoss (§ 255 Abs. 3 PBG), anrechenbar 9'048 m²; vergleichbar mit «Heute ca. 11'439 m²» (GWR). Kein Fehler.
 
 ## Nachtest live 5883d09/7560cd7 (20.12.2026, Abend)
 - B3: Stäfa ohne CORS-Fehler (Profil mit ≤ 60 Punkten). B5 behoben.
