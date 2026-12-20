@@ -134,11 +134,11 @@
     q = q.replace(/,/g, " ").replace(/\s+/g, " ").trim();
     var w = q.toLowerCase().split(" ").filter(Boolean), nr = w.filter(function (a) { return /^\d+[a-z]?$/.test(a); })[0], str = w.filter(function (a) { return !/^\d/.test(a); })[0];
     function abfrage(text) {
-      return json("https://api3.geo.admin.ch/rest/services/api/SearchServer?type=locations&origins=address,parcel&sr=4326&limit=30&searchText=" + encodeURIComponent(text)).then(function (r) {
-        return (r.results || []).map(function (x, i) {
-          var l = x.attrs.label.replace(/<[^>]+>/g, ""), tk = l.toLowerCase().split(/[\s,]+/);
-          var st = !!str && tk.indexOf(str) >= 0, nm = !!nr && tk.indexOf(nr) >= 0;
-          return { label: l, lat: x.attrs.lat, lon: x.attrs.lon, art: x.attrs.origin, ok: st && nm, st: st || !str, nm: nm || !nr, s: (st ? 1000 : 0) + w.filter(function (a) { return a !== str && a !== nr && tk.indexOf(a) >= 0; }).length * 100 + (nm ? 50 : 0) - i };
+      return json("https://api3.geo.admin.ch/rest/services/api/SearchServer?type=locations&origins=address,parcel&sr=2056&limit=50&searchText=" + encodeURIComponent(text)).then(function (r) {
+        return (r.results || []).filter(function (x) { return !/ ch [a-z]{2}$/.test(x.attrs.detail || "") || / ch zh$/.test(x.attrs.detail); }).map(function (x, i) {
+          var l = x.attrs.label.replace(/<[^>]+>/g, ""), tk = l.toLowerCase().split(/[\s,]+/), hn = parseInt((l.match(/\s(\d+)/) || [])[1], 10);
+          var st = !!str && tk.indexOf(str) >= 0, nm = !!nr && tk.indexOf(nr) >= 0, rest = w.filter(function (a) { return a !== str && a !== nr; });
+          return { label: l, lat: x.attrs.lat, lon: x.attrs.lon, art: x.attrs.origin, ok: st && nm, st: st || !str, nm: nm || !nr, ort: !rest.length || rest.some(function (a) { return tk.indexOf(a) >= 0; }), s: (st ? 1000 : 0) + w.filter(function (a) { return a !== str && a !== nr && tk.indexOf(a) >= 0; }).length * 100 + (nm ? 50 : 0) - (nr && !nm && hn ? Math.min(40, Math.abs(hn - parseInt(nr, 10))) : 0) - i / 10 };
         }).sort(function (a, b) { return b.s - a.s; });
       });
     }
@@ -206,7 +206,8 @@
     if (re.limit && re.limit.type === "MultiPolygon") grenze = re.limit.coordinates[0][0];
     var nichtBau = teilzonen.some(function (x) { return !x.zone || x.zone.wohnen === false; });
     var bauRinge = teilzonen.length > 1 && nichtBau ? [].concat.apply([], teilzonen.filter(function (x) { return x.zone && x.zone.wohnen !== false; }).map(function (x) { return x.ringe; })) : null;
-    return { datum: ex.CreationDate, teilzonen: teilzonen, bauRinge: bauRinge && bauRinge.length ? bauRinge : null, re: re, gem: gem, zone: zone, zoneKey: zoneKey, zoneTxt: zoneTxt, eintraege: eintraege, grenze: grenze, nicht: (ex.NotConcernedTheme || []).length, pdf: "https://maps.zh.ch/oereb/v2/extract/pdf?EGRID=" + re.EGRID };
+    var bahn = eintraege.some(function (e) { return e.code === "ch.BelasteteStandorteOeffentlicherVerkehr"; });   // Kataster belasteter Standorte öV: nur auf Bahngrund
+    return { bahn: bahn, datum: ex.CreationDate, teilzonen: teilzonen, bauRinge: bauRinge && bauRinge.length ? bauRinge : null, re: re, gem: gem, zone: zone, zoneKey: zoneKey, zoneTxt: zoneTxt, eintraege: eintraege, grenze: grenze, nicht: (ex.NotConcernedTheme || []).length, pdf: "https://maps.zh.ch/oereb/v2/extract/pdf?EGRID=" + re.EGRID };
   }
   function kennwerte(a) {
     var A = a.re.LandRegistryArea, z = a.zone || {}, k = { A: A };
@@ -509,8 +510,10 @@
       });
       var bb = k.ring.map(function (p) { return wgs(p[0], p[1]); });   // alle Bauten der Parzelle ausblenden (Ersatzneubau; Bestand bei Aufstockung zeichnet das Tool selbst)
       window.APB3D.ausblenden(bb); if (window.APB_DEBUG) window.APB_DEBUG.cw = cw;
-      window.APB3D.flyTo(cw[1], cw[0], Math.max(110, Math.min(520, Math.sqrt(a.re.LandRegistryArea) * 3.2)));
-      window.APB3D.boden(cw[0], cw[1]).then(function (h) { if (mein !== lauf) return; bodenH = h; if (letzte) zeigeVolumen(letzte.v, letzte.mix, letzte.opt); else if (letzteBestand) zeigeBestand(); });
+      window.APB3D.flyTo(cw[1], cw[0], Math.max(110, Math.min(320, Math.sqrt(a.re.LandRegistryArea) * 3.2)));
+      var rp = k.ring.filter(function (q, i) { return i % Math.ceil(k.ring.length / 24) === 0; });
+      Promise.all([window.APB3D.boden(cw[0], cw[1]), window.APB3D.boeden ? window.APB3D.boeden(rp.map(function (q) { return wgs(q[0], q[1]); })) : []]).then(function (hh) {
+        if (mein !== lauf) return; var h = hh[0]; hangE = ebene(rp, hh[1], c); bodenH = h; if (letzte) zeigeVolumen(letzte.v, letzte.mix, letzte.opt); else if (letzteBestand) zeigeBestand(); });
     });
   }
 
@@ -937,7 +940,7 @@
     karte().then(function () {
       var C = C3; ds.entities.values.filter(function (e) { return e._pzVol; }).forEach(function (e) { ds.entities.remove(e); });
       function add(o) { var e = ds.entities.add(o); e._pzVol = 1; return e; }
-      var b0 = bodenH, R = aktuellR;
+      var b0 = hBei(mitte(v.teile.map(function (p) { return p.c; }))), R = aktuellR;
       function zOf(g) { return b0 + g * GH + g * X; }
       ds.entities.values.forEach(function (e) { if (e._pzArbeit) e.show = !P; });
       if (P && aktuell && aktuell.k && aktuell.k.ring) {      // Grundstück als helle Modellplatte mit feiner Kante
@@ -955,7 +958,8 @@
       var strasseKanten = R ? R.kanten.filter(function (e) { return e.strasse; }) : [];
       if (!P && !v.bestandN) bestandUmriss(add, C);
       v.teile.forEach(function (p, ti) {
-        var r = ecken(p), H = v.n * GH, cz = p.c;
+        var r = ecken(p), H = v.n * GH, cz = p.c, s0 = sockelUnter(r);
+        if (s0 < b0 - 0.4) add({ polygon: { hierarchy: C.Cartesian3.fromDegreesArray(llArr(r)), height: s0, extrudedHeight: b0, material: C.Color.fromCssColorString(P ? "#d9d5cc" : "#a8a397") } });   // Hang: Sockel bis zum Gelände
         // Körper (oder Wohnungen geschossweise)
         if (mix && mix.teile[ti]) {
           mix.teile[ti].forEach(function (st) { st.felder.forEach(function (f) {
@@ -1055,12 +1059,24 @@
     aktuellBestand.forEach(function (x) { var rr = llArr(x.ring); rr.push(rr[0], rr[1]);
       add({ polyline: { positions: C.Cartesian3.fromDegreesArray(rr), width: 2, material: new C.PolylineDashMaterialProperty({ color: C.Color.fromCssColorString("#6f6a62"), dashLength: 8 }), clampToGround: true } }); });
   }
-  var letzteBestand = false;
+  var letzteBestand = false, hangE = null;
+  function ebene(pts, hs, c) {                  // Ausgleichsebene durch die Grenzpunkte (Neigung), Höhe im Zentrum = bodenH
+    var P = pts.map(function (q, i) { return { x: q[0] - c[0], y: q[1] - c[1], h: hs[i] }; }).filter(function (q) { return q.h != null; });
+    if (P.length < 4) return null;
+    var n = P.length, mx = 0, my = 0, mh = 0; P.forEach(function (q) { mx += q.x / n; my += q.y / n; mh += q.h / n; });
+    var sxx = 0, syy = 0, sxy = 0, sxh = 0, syh = 0; P.forEach(function (q) { var x = q.x - mx, y = q.y - my, h = q.h - mh; sxx += x * x; syy += y * y; sxy += x * y; sxh += x * h; syh += y * h; });
+    var det = sxx * syy - sxy * sxy; if (Math.abs(det) < 1e-6) return null;
+    var ga = (sxh * syy - syh * sxy) / det, gb = (syh * sxx - sxh * sxy) / det;
+    return Math.hypot(ga, gb) > 1.5 ? null : { c: c, ga: ga, gb: gb };
+  }
+  function hBei(p) { return bodenH + (hangE ? hangE.ga * (p[0] - hangE.c[0]) + hangE.gb * (p[1] - hangE.c[1]) : 0); }
+  function sockelUnter(r) { return Math.min.apply(null, r.map(hBei)) - 0.3; }   // tiefster Geländepunkt unter der Grundfläche
+  function mitte(r) { return r.reduce(function (s, q) { return [s[0] + q[0] / r.length, s[1] + q[1] / r.length]; }, [0, 0]); }
   function zeigeBestand() {                     // nur Bestand anzeigen (kein Neubau möglich)
     letzteBestand = true; letzte = null; if (bodenH == null) return;
     karte().then(function () {
       var C = C3; ds.entities.values.filter(function (e) { return e._pzVol; }).forEach(function (e) { ds.entities.remove(e); });
-      aktuellBestand.forEach(function (x) { var e = ds.entities.add({ polygon: { hierarchy: C.Cartesian3.fromDegreesArray(llArr(x.ring)), height: bodenH, extrudedHeight: bodenH + (x.geschosse || 2) * GH, material: C.Color.fromCssColorString("#b8b3aa") } }); e._pzVol = 1; });
+      aktuellBestand.forEach(function (x) { var e = ds.entities.add({ polygon: { hierarchy: C.Cartesian3.fromDegreesArray(llArr(x.ring)), height: sockelUnter(x.ring), extrudedHeight: hBei(mitte(x.ring)) + (x.geschosse || 2) * GH, material: C.Color.fromCssColorString("#b8b3aa") } }); e._pzVol = 1; });
       V3.scene.requestRender();
     });
   }
@@ -1774,6 +1790,9 @@
     var box = root.querySelector(".pz-vol"); root.querySelector(".pz-mix").hidden = true; root.querySelector(".pz-edit").hidden = true;
     box.innerHTML = '<div class="pz-sek"><h4>' + t("2 · Volumen", "2 · Massing") + '</h4><p class="muted small">' + t("Strassen, Nachbarbauten und Bestand werden geladen, Varianten werden gerechnet …", "Loading streets, neighbours and existing buildings, computing options …") + "</p></div>"; box.hidden = false;
     if (!k.ring) return;
+    var areal = a.bahn ? t("Die Parzelle liegt mindestens teilweise auf Bahngrund (Eintrag im Kataster der belasteten Standorte im öffentlichen Verkehr). Bahnanlagen unterstehen dem Eisenbahngesetz: Bauten für den Bahnbetrieb bewilligt das BAV (Art. 18 EBG). Für andere Bauten gilt das kantonale Recht, die Bahn wird angehört und muss zustimmen, wenn Bahngrund beansprucht wird (Art. 18m EBG). Deshalb rechnet das Tool hier keine Varianten. Mit Bahn und Bauamt klären.", "The plot lies at least partly on railway land (contaminated sites register for public transport). Railway facilities are governed by the Railways Act (Art. 18, 18m EBG): no options are computed. Clarify with the railway and the building authority.")
+      : a.re.LandRegistryArea > 10000 ? t("Grosses Areal (", "Large site (") + zahl(a.re.LandRegistryArea) + t(" m²): Eine solche Fläche wird über einen Gestaltungsplan oder eine Arealüberbauung mit Erschliessung und Etappen entwickelt. Ein Volumen nach Regelbauweise wäre hier nicht aussagekräftig, deshalb rechnet das Tool keine Varianten. Die Kennwerte oben zeigen die Grössenordnung.", " m²): such sites are developed through a design plan; options by standard rules are not meaningful here. The figures above show the order of magnitude.") : "";
+    if (areal && !k.keinWohnen) { box.innerHTML = '<div class="pz-sek"><h4>' + t("2 · Volumen", "2 · Massing") + '</h4><p class="pz-hint warn">' + areal + "</p>" + keineLoesungHTML() + "</div>"; keineLoesungVerbinden(box); return; }
     if (k.keinWohnen) { box.innerHTML = '<div class="pz-sek"><h4>' + t("2 · Volumen", "2 · Massing") + '</h4><p class="pz-hint warn">' + t("In dieser Zone sind keine Wohnungen vorgesehen – deshalb kein Wohnungs-Volumen. Für eine Umzonung oder Sondernutzung ist eine Abklärung mit der Gemeinde nötig.", "No housing in this zone.") + "</p>" + keineLoesungHTML() + "</div>"; keineLoesungVerbinden(box); return; }
     var mein = lauf;
     umgebung(k.ring).then(function (umg) { return gwrLaden(umg).then(function () { return umg; }); }).then(function (umg) {
@@ -1880,7 +1899,7 @@
     root.querySelector(".pz-q").value = treffer.label;
     try { sessionStorage.setItem("apb-pz-letzte", JSON.stringify({ lat: treffer.lat, lon: treffer.lon, label: treffer.label })); } catch (e) {}
     meldung(t("Parzelle und ÖREB-Kataster werden abgefragt …", "Querying plot and PLR cadastre …"));
-    praesentation(false); gwrHoehen = null; gwrAttr = null; aktuellBestand = []; letzte = null; aktuellR = null; aktuellUmg = null; bodenH = null;
+    praesentation(false); gwrHoehen = null; gwrAttr = null; aktuellBestand = []; letzte = null; aktuellR = null; aktuellUmg = null; bodenH = null; hangE = null;
     root.querySelector(".pz-res").hidden = true; root.querySelector(".pz-vol").hidden = true; root.querySelector(".pz-mix").hidden = true; root.querySelector(".pz-edit").hidden = true;
     parzelleAn(treffer.lat, treffer.lon).then(function (p) {
       if (!p.egris_egrid) throw new Error("ohne EGRID");
@@ -1894,16 +1913,22 @@
       a.k = kennwerte(a); if (window.APB_DEBUG) window.APB_DEBUG.a = a; render(a, a.k);
     }).catch(function (e) {
       if (mein !== lauf) return;
-      meldung(t("Für diesen Ort konnte kein ÖREB-Auszug geladen werden (nur Kanton Zürich). ", "No PLR extract for this location (Canton of Zurich only). ") + "(" + e.message + ")", true);
+      var m = String(e && e.message || "");
+      if (e instanceof TypeError || e instanceof ReferenceError) { if (window.console) console.error(e); }   // Programmfehler sichtbar lassen
+      meldung(/Zeitüberschreitung|fetch|network|Load failed/i.test(m) ? t("Ein Geodienst antwortet gerade nicht. Bitte in einer Minute nochmals versuchen.", "A geodata service is not responding. Please try again in a minute.")
+        : /keine Parzelle/.test(m) ? t("An dieser Stelle wurde keine Parzelle gefunden.", "No plot found at this location.")
+        : t("Für diesen Ort konnte kein ÖREB-Auszug geladen werden. Das Tool deckt nur den Kanton Zürich ab.", "No PLR extract for this location. The tool covers the Canton of Zurich only."), true);
     });
   }
-  var form = root.querySelector(".pz-such"), q = root.querySelector(".pz-q"), liste = root.querySelector(".pz-liste"), timer = null;
+  var form = root.querySelector(".pz-such"), q = root.querySelector(".pz-q"), liste = root.querySelector(".pz-liste"), timer = null, sucheNr = 0;
   q.addEventListener("input", function () {
     clearTimeout(timer);
     var v = q.value.trim(); if (v.length < 3) { liste.innerHTML = ""; return; }
     timer = setTimeout(function () {
+      var nr = ++sucheNr;
       suche(v).then(function (rs) {
-        var info = rs.length && !rs[0].st ? t("Diese Strasse wurde nicht gefunden – ähnliche Treffer:", "Street not found – similar results:") : rs.length && !rs[0].nm ? t("Diese Hausnummer wurde nicht gefunden – Treffer an derselben Strasse:", "House number not found – same street:") : "";
+        if (nr !== sucheNr) return;   // ältere Antwort nach neuerer Eingabe
+        var info = rs.length && !rs[0].st ? t("Diese Strasse wurde nicht gefunden – ähnliche Treffer:", "Street not found – similar results:") : rs.length && !rs[0].ort ? t("An diesem Ort nicht gefunden – Treffer an anderen Orten im Kanton Zürich:", "Not found at this place – results elsewhere in the canton:") : rs.length && !rs[0].nm ? t("Diese Hausnummer wurde nicht gefunden – Treffer an derselben Strasse:", "House number not found – same street:") : "";
         liste.innerHTML = (info ? '<li class="pz-li-info muted small">' + info + "</li>" : "") + rs.map(function (r, i) { return '<li><button type="button" data-i="' + i + '"><span>' + esc(r.label) + "</span><small>" + (r.art === "parcel" ? t("Parzelle", "Plot") : t("Adresse", "Address")) + "</small></button></li>"; }).join("");
         Array.prototype.forEach.call(liste.querySelectorAll("button"), function (b) { b.addEventListener("click", function () { waehle(rs[+b.dataset.i]); }); });
       }).catch(function () {});
