@@ -22,3 +22,14 @@
 | 3 | 3D beim Adresswechsel | Volumen und Baufeld der vorherigen Parzelle wurden kurz neu gezeichnet: `letzte` und `aktuellR` blieben stehen, und `boden().then` zeichnete das alte Volumen nach. Neu setzt `waehle` beides sowie `aktuellUmg` zurück. | behoben |
 | 4 | Konsole | Gelegentlich CORS-Fehler bei einer Kachel von `ch.kantone.cadastralwebmap-farbe` (z. B. 3/4/2). Die Kachel liefert bei erneuter Abfrage 200, der Fehler ist also vorübergehend beim Server. | extern, beobachten |
 | 5 | Konsole | «GPU stall due to ReadPixels» kommt nur vom Software-WebGL im Testbrowser. Auf echten Geräten nicht relevant. | kein Fehler |
+| 6 | Kameraflug | Ein älterer Flug konnte nach einem neueren landen. Neu zählt `flugNr` in `map3d.js` mit, nur der letzte Flug zählt. | behoben |
+| 7 | Gebäude ausblenden | Ausgeblendet wurde nur ein Rechteck um das Zentrum. Neu dient der ganze Parzellenring als Polygon. Offen bleibt: Parzellen mit Loch oder mehreren Teilen werden nur mit dem Aussenring erfasst. | behoben |
+| 8 | Axo (Touch) | Bei `pointercancel` blieb das Ziehen hängen. | behoben |
+| 9 | Suche (Live 2) | Kommas brachen die Suche, Hausnummern trafen falsche Strassen. Neu: Kommas weg, Treffer mit passender Strasse zuerst, sonst zweite Abfrage «Strasse Nr». Gibt es Strasse oder Nummer nicht, steht ein Hinweis über den ähnlichen Treffern. | behoben |
+| 10 | Hängende Abfragen | `json()` hatte keine Zeitgrenze. Neu bricht es nach 20 s mit «Zeitüberschreitung» ab. | behoben |
+| 11 | 3D lädt nicht | Scheiterte `map3d.js` oder Cesium, wartete die Seite endlos. Neu erscheint nach höchstens 60 s ein Hinweis, und die Rechnung läuft weiter (geprüft mit blockiertem Skript: keine Seitenfehler). | behoben |
+| 12 | Bodenhöhe | `sampleTerrain` konnte ohne Antwort hängen. Neu gilt nach 6 s die Globushöhe als Ersatz. `bodenH` wird beim Adresswechsel zurückgesetzt, damit kein Volumen auf der Höhe der alten Parzelle steht. Auch der Bestand wird nach dem Eintreffen der Höhe nachgezeichnet. | behoben |
+| 13 | Schliessen/Öffnen | Ein Timer von `close()` konnte einen neuen Viewer treffen. | behoben |
+| 14 | Handy: WebGL-Kontext verloren | Neu erscheint ein Hinweis mit der Schaltfläche «3D neu laden». Die letzte Parzelle wird wiederhergestellt. | behoben |
+| 15 | Bahnareal / grosse Parzellen (Live 3) | Varianten auf Bahnareal; die Kamera rahmt grosse Parzellen schlecht. | offen |
+| 16 | Hang (Live 4, Review 8) | Volumen und Bestand stehen auf der Höhe im Zentrum statt auf dem tiefsten Punkt unter dem Fussabdruck. | offen |
