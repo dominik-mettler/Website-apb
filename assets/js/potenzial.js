@@ -717,7 +717,7 @@
   }
   function bestandHTML(a, k, b, vs) {
     if (!b.length) return "";
-    var gfE = b.reduce(function (s2, x) { return s2 + (x.gf || 0); }, 0), whgE = b.reduce(function (s2, x) { return s2 + (x.wohnungen || 0); }, 0), best = vs && vs[0];
+    var gfE = b.reduce(function (s2, x) { return s2 + (x.gf || 0); }, 0), whgE = b.reduce(function (s2, x) { return s2 + (x.wohnungen || 0); }, 0), best = vs && vs.filter(function (v) { return v.max; })[0] || vs && vs[0];
     var zeilen = b.slice(0, 4).map(function (x) {
       return "<li><b>" + esc(GKLAS[x.klasse] || t("Gebäude", "Building")) + "</b> · " + zahl(x.flaeche) + " m² " + t("Grundfläche", "footprint") + (x.geschosse ? " · " + x.geschosse + " " + (x.geschosse === 1 ? t("Geschoss", "storey") : t("Geschosse", "storeys")) : "") + (x.jahr ? " · " + t("Baujahr ", "built ") + x.jahr : "") + (x.wohnungen ? " · " + x.wohnungen + " " + (x.wohnungen === 1 ? t("Wohnung", "apartment") : t("Wohnungen", "apartments")) : "") + "</li>";
     }).join("");
@@ -859,7 +859,7 @@
         // Mehrere parallele Zeilen (grosse Parzellen): gleiche Richtung, Abstand nach § 271 PBG
         var zr = [r], vq = [-Math.sin(ang), Math.cos(ang)];
         [-1, 1].forEach(function (sg) {
-          for (var nr = 1; nr <= 4 && zr.length < 5; nr++) {
+          for (var nr = 1; nr <= 7 && zr.length < 8; nr++) {
             var off = nr * (r.T + gapZw(r, r, vq)), c2 = [r.c[0] + vq[0] * off * sg, r.c[1] + vq[1] * off * sg], best2 = null;
             for (var sh = 0; sh <= r.L / 2 && !best2; sh += 2) [sh, -sh].forEach(function (d2) { if (best2) return; var q2 = maxLaenge([c2[0] + Math.cos(ang) * d2, c2[1] + Math.sin(ang) * d2], r.T, ang, 14, Lmax); if (q2 && zr.every(function (x) { return abstandTeile(x, q2) >= gapZw(x, q2) - 0.01; })) best2 = q2; });
             if (!best2) break; zr.push(best2);
@@ -915,7 +915,10 @@
     });
     var NAMEN = { siedlung: t("Siedlung", "Estate"), zeilen: t("Zeilenbebauung", "Parallel rows"), zeile: t("Zeile / Riegel", "Row / slab"), punkt: t("Punkthaus", "Point block"), winkel: t("Winkel", "L-shape"), hof: t("Hof / U-Form", "Courtyard / U"), kombi: t("Riegel + Punkt", "Slab + point"), villa: t("Kleines MFH / Stadtvilla", "Small apartment house") };
     var beste = {};
-    kand.forEach(function (v) { v.dach = dach; v.name = NAMEN[v.typ]; if (opt && opt.nCap) v.nCap = opt.nCap; bewerten(v, a, k, R); if (v.ok && (!beste[v.typ] || v.score > beste[v.typ].score)) beste[v.typ] = v; });
+    kand.forEach(function (v) { v.dach = dach; v.name = NAMEN[v.typ]; if (opt && opt.nCap) v.nCap = opt.nCap; bewerten(v, a, k, R); });
+    var ausMax = Math.max.apply(null, kand.filter(function (v) { return v.ok; }).map(function (v) { return Math.min(1, v.aus); }).concat([0.01]));
+    kand.forEach(function (v) { if (v.ok) v.score = Math.round(v.score * (0.25 + 0.75 * Math.min(1, v.aus) / ausMax)); });   // grosse Areale: Varianten, die nur einen Bruchteil ausnützen, nach hinten
+    kand.forEach(function (v) { if (v.ok && (!beste[v.typ] || v.score > beste[v.typ].score)) beste[v.typ] = v; });
     // Stadtvilla nur, wo sonst nichts Sinnvolles passt (kleine Parzellen) – sonst verdrängt sie effizientere Typen
     if (beste.villa && Object.keys(beste).length > 1 && k.gf >= 600) delete beste.villa;
     var liste = Object.keys(beste).map(function (x) { return beste[x]; }).sort(function (x, y) { return y.score - x.score; }).slice(0, 5);
@@ -1831,7 +1834,7 @@
         if (wb) wb.insertAdjacentHTML("afterend", zeile(t("Dichte", "Density"), esc(k.dichte), "", INFO.gf, "bzo") + zeile(t("Geschossfläche max.", "Max. floor area"), "ca. " + zahl(k.gf) + " m²", t("Baufeld × Vollgeschosse (Obergrenze)", "envelope × storeys (upper bound)"), INFO.gf, "calc") + '<p class="pz-hint">' + t("Die BZO setzt für diese Zone keine Dichteziffer. Das Tool rechnet die Kapazität aus Baufeld × zulässige Vollgeschosse – eine Obergrenze. Die bewilligbare Fläche hängt besonders in Kern- und Zentrumszonen stark von Gestaltung, Kernzonenplan und Ermessen der Baubehörde ab.", "No density ratio in the code: envelope × storeys as upper bound.") + "</p>");
         rwAktualisieren(null);
       }
-      var vs = generieren(a, k, R), bestand = bestandListe(k, umg); aktuellBestand = bestand;
+      var vs = generieren(a, k, R), bestand = bestandListe(k, umg); aktuellBestand = bestand; if (window.APB_DEBUG) window.APB_DEBUG.vs = vs;
       // BZO-Hebel: Grenzabstand kleiner je weggelassenes Vollgeschoss (z. B. Uster Art. 45, Greifensee Art. 27) bzw. je 3 m weniger Höhe
       var z0 = a.zone || {}, red = feld(a, "abstand_red_vg") || feld(a, "abstand_red_3m"), vgZ0 = z0.vg || k.geschosse;
       if (red && vgZ0 > 1 && /^(W|L)/.test(a.zoneKey || "")) for (var w0 = 1; w0 <= Math.min(2, vgZ0 - 1); w0++) {
