@@ -350,8 +350,9 @@
       };
       api.bild = function () {                         // aktuelles Bild als PNG (Daten-URL)
         return new Promise(function (res) {
-          var fn = function () { sc.postRender.removeEventListener(fn); try { res(sc.canvas.toDataURL("image/png")); } catch (e) { res(null); } };
+          var fertig = false, fn = function () { if (fertig) return; fertig = true; sc.postRender.removeEventListener(fn); try { res(sc.canvas.toDataURL("image/png")); } catch (e) { res(null); } };
           sc.postRender.addEventListener(fn); sc.requestRender();
+          setTimeout(function () { if (!fertig) { fertig = true; sc.postRender.removeEventListener(fn); res(null); } }, 5000);   // kein Bild statt hängendem PDF
         });
       };
 
