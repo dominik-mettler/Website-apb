@@ -200,6 +200,7 @@
     }).filter(function (x, i, arr) { return arr.findIndex(function (y) { return y.code === x.code; }) === i; });
     if (gem) Object.keys(gem.zonen).forEach(function (k) { if (norm(k) === norm(kurz)) { zone = gem.zonen[k]; zoneKey = k; } });
     if (gem && !zone) Object.keys(gem.zonen).forEach(function (k) { if (!zone && zonePasst(k, kurz)) { zone = gem.zonen[k]; zoneKey = k; } });
+    if (!zone && /strasse|verkehr|\bHLS\b|gewässer|wald|landwirtschaft|freihalte|reserve|bahn/i.test(zoneTxt)) zone = { wohnen: false, q: "kt", hinweis: zoneTxt.replace(/\s*\([^)]*\)\s*$/, "") + t(": keine Bauzone für Wohnen.", ": not a residential building zone.") };   // Nichtbauzone ohne Tabelleneintrag
     // Hauptzone: grösster Anteil unter den erfassten Bauzonen mit Wohnen (z. B. Dorfzone neben Landwirtschaftszone)
     var bau = teilzonen.filter(function (x) { return x.zone && x.zone.wohnen !== false; }).sort(function (x, y) { return y.anteil - x.anteil; })[0];
     if (bau && (!zone || zone.wohnen === false) && bau.anteil >= Math.min(300, 0.1 * (re.LandRegistryArea || 0))) { zone = bau.zone; zoneKey = bau.key; zoneTxt = bau.text; }
