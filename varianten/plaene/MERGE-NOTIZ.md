@@ -36,5 +36,14 @@ Gebaute Dateien (`*.html`, `data.js`, `data-en.js`, `01-m.webp`) sind nicht comm
 ## Ungenutzte alte Lagegrafiken (nur aufgelistet, nicht gelöscht)
 `assets/img/projects/`: 318-epu/22, 319-sag/13, 321-pbv/18, 324-kbg/15, 325-kjw/13, 326-shu/08, 327-sdu/13, 329-sam/08 (je .jpg, -s.jpg, -s.webp) – diese Projekte zeigen Bilder aus `p2/`.
 
+## Nachtrag Gestaltung (Dominik: Variante B)
+- `tools/situation_av.py`, Stil B (Grauwert) als Standard:
+  - Nachbarn grau mit feiner Kontur, Projekt weiss mit feinem Schlagschatten (Länge aus der GWR-Höhe)
+  - Projektparzelle gestrichelt (AV RESF), Wald und Gewässer dezent
+  - Rand mit Rahmen, Nordpfeil und Massstab (Inter) gross genug fürs Handy
+- Varianten A und C bleiben im Werkzeug (`VARIANTE=A|C`), Vergleich: `varianten-vergleich.webp`
+- 12 Pläne neu, geprüft bei 375 und 1280 px, keine Konsolenfehler
+- 3D-Gesamtansicht: alle Projektgebäude orange (`assets/js/map3d.js`, Neubauten erst aus der Nähe)
+
 ## Offen
-- Live-Prüfung des 3D-Nachtrags nach Merge und Build.
+- Live-Prüfung nach Merge und Build.
