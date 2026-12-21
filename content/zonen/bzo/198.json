@@ -263,7 +263,8 @@
    "artikel": "Art. 13, Art. 14",
    "seite": 8,
    "beleg": "Kernzone, Kirchuster, K3/4 Dachgeschosse max. 2 Untergeschosse max. 1 Grenzabstand min. 3,5 m",
-   "hinweis": "Vollgeschosse, Fassadenlänge und Wohnflächenanteil unterscheiden sich: nördlich der Zürich-/Florastrasse 4 VG, Hauptfassade max. 60 m, Wohnanteil 30 %; südlich 3 VG, max. 40 m, Wohnanteil 40 %. Für Kern Uster Süd Gestaltungsplan vorgeschrieben (Art. 14a)."
+   "hinweis": "Vollgeschosse, Fassadenlänge und Wohnflächenanteil unterscheiden sich: nördlich der Zürich-/Florastrasse 4 VG, Hauptfassade max. 60 m, Wohnanteil 30 %; südlich 3 VG, max. 40 m, Wohnanteil 40 %. Für Kern Uster Süd Gestaltungsplan vorgeschrieben (Art. 14a). Länge 40 m = südlicher Teil (passend zu 3 VG); nördlich 60 m.",
+   "laenge": 40
   },
   "D2": {
    "vg": 2,

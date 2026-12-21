@@ -153,7 +153,8 @@
     14
    ],
    "beleg": "WG4/ 85% ... Ausnützungsziffer 85 ... Vollgeschosse 4 ... Dachgeschosse 2 ... Gebäudelänge 55 ... Gebäudehöhe 13.5 ... Firsthöhe 7.0 ... Grenzabstand 5.0; Mehrlängenzuschlag Art. 28: mehr als 15 m, 1/4, höchstens 6 m",
-   "hinweis": "Dachgeschosse: 2 bei Schräg- und Flachdächern. Kein Mehrlängenzuschlag für dauernd gewerblich genutzte Erd-/Untergeschosse. Mehrlängenzuschlag Art. 28 (Seite 14): Fassaden über 15 m, Grundabstand +1/4 der Mehrlänge, max. +6 m; Grenzabstand je weggelassenes Vollgeschoss −1 m (kantonales Mindestmass § 270 PBG vorbehalten)."
+   "hinweis": "Dachgeschosse: 2 bei Schräg- und Flachdächern. Kein Mehrlängenzuschlag für dauernd gewerblich genutzte Erd-/Untergeschosse. Mehrlängenzuschlag Art. 28 (Seite 14): Fassaden über 15 m, Grundabstand +1/4 der Mehrlänge, max. +6 m; Grenzabstand je weggelassenes Vollgeschoss −1 m (kantonales Mindestmass § 270 PBG vorbehalten). Zusätzliche anrechenbare Untergeschosse: «–» (Art. 14, nur W2/25% hat 1*).",
+   "ug": 0
   },
   "Z4/75%": {
    "az": 0.75,
