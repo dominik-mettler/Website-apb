@@ -50,3 +50,31 @@ Gebaute Dateien (`*.html`, `data.js`, `data-en.js`, `01-m.webp`) sind nicht comm
 
 ## Nachtrag: ohne Nordpfeil und Massstab
 Auf Wunsch von Dominik entfernt (Nordpfeil, Massstabsbalken, weisses Legendenfeld). Rand und Rahmen bleiben. Alle 12 neu erzeugt, lokal bei 375 und 1280 px geprüft: Plan lädt, keine Konsolenfehler.
+
+## Schlussprüfung (live, 21.12.)
+**Situationspläne (12):**
+- Bei 375 und 1280 px mit DPR 2 werden 1200 px Bildbreite auf 322–353 CSS-px angezeigt, also rund 3,4-fach und scharf auf Retina.
+- Die Versionen stimmen mit dem Repo überein (md5). Es gibt keine Konsolenfehler.
+- Strichstärken und Grauwerte sind einheitlich, weil alle Pläne mit dem gleichen Werkzeug und Stil gezeichnet sind. Schrift ist keine mehr im Plan.
+
+**Galerien (47 Projekte, 398 Bilder, 70 Pläne):**
+- Es gibt keine doppelten Bilder (md5 und Ähnlichkeitswert) und keine falsche Reihenfolge der Pläne.
+- Alle Pläne haben das Format 1200×800 mit weissem Grund und keiner Farbe.
+
+Hinweise an den Haupt-Branch, nicht im Umfang dieses Branchs, nichts geändert:
+- **Sehr blasse Linien in den Original-apb-Plänen:** 347-gtv und 333-kff (Situation), 318-epu (Ansicht Süd und West), 319-sag p6, 325-kjw p6. Das geht nur mit besseren Vorlagen. Nachzeichnen ist nicht erlaubt.
+- **Kleine Schnitte und Ansichten auf dem Blatt** (Zeichnung belegt 20–29 % der Fläche): 319-sag p4/6/7, 321-pbv p4/5, 318-epu p4, 325-kjw p6, 329-sam p4, 333-kff p4/6.
+- **Doppelte Beschriftungen:** 333-kff zweimal «Schnitt» (p4/p5), 325-kjw zweimal «Querschnitt» (p3/p4).
+- **Galeriebilder mit einfarbigem Rand:** 251-asch 04 (oben 40 %) und 06 (13 %), 275-bsaf 03 (11 %), 258-bpa 09, 309-mpg 09, 218-mfl 02.
+- **Alt-Texte:** 224 Galeriebilder haben nur «<Name> – Bild N», weil ihnen die Bildlegende fehlt. Die Pläne haben als Alt-Text nur die Bildlegende (z. B. «Situation»).
+- **Projekt 261 doppelt:** Es ist zweimal in content/basis.json (261-swn und 261-10-swn, gleiche Daten).
+
+**3D (alle 47 Projekte, dazu Sichtprüfung bei 8):**
+- Kein Pin liegt mehr als 40 m vom Schwerpunkt seines Volumens entfernt. Kein Ring ist entartet.
+- Die orangen Volumen sitzen auf den richtigen Gebäuden (241, 266, 281, 292, 304, 308, 334, 344). Es gibt keine Konsolenfehler.
+- 7 Pins liegen ausserhalb ihres Volumens:
+  - 266: Pin aus swissNAMES3D (Schulareal).
+  - 334 und 344: Pin mit der Situation abgeglichen.
+  - 245, 275, 319, 329: höchstens 21 m entfernt.
+  - Keiner davon ist nachweislich falsch, darum habe ich nichts geändert.
+- 5 Projekte haben kein Volumen: 318, 320, 338, 341, 347.
