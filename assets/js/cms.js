@@ -30,7 +30,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
   var tab = "projekte", aktuell = null, medienFilter = { q: "", art: "", projekt: "", aus: false };
 
   /* ---------- Entwurf ---------- */
-  function speichern() { try { localStorage.setItem(KEY, JSON.stringify(DRAFT)); } catch (e) { meldung("Entwurf konnte im Browser nicht gespeichert werden (Speicher voll?).", true); } status(); }
+  function speichern() { try { localStorage.setItem(KEY, JSON.stringify(DRAFT)); } catch (e) { meldung("Der Entwurf konnte in diesem Browser nicht gespeichert werden – der Speicher ist vermutlich voll. Bitte jetzt veröffentlichen oder unter «Veröffentlichen» den Entwurf als Datei sichern.", true); } status(); }
   function basisMerken() { try { localStorage.setItem(KEY + "-basis", JSON.stringify(PUB)); } catch (e) {} }
   // Neue Bilder überleben Neuladen und Absturz: IndexedDB statt nur Arbeitsspeicher
   var IDB = null;
@@ -673,7 +673,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
       c.getContext("2d").drawImage(src, r.x / sk, r.y / sk, sw, sh, 0, 0, c.width, c.height);
       c.toBlob(function (b) { zu(); fertig(b, [c.width, c.height]); }, "image/jpeg", 0.9); void tw;
     });
-    im.onload = start; im.onerror = function () { zu(); meldung("Bild konnte nicht geladen werden.", true); if (abbruch) abbruch(); }; im.src = url;
+    im.onload = start; im.onerror = function () { zu(); meldung("Das Bild liess sich nicht öffnen. Bitte als JPG oder PNG speichern und nochmals hochladen.", true); if (abbruch) abbruch(); }; im.src = url;
   }
 
   /* ================= Medien ================= */
@@ -786,7 +786,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
     function set(neu) { DRAFT.startseite = Object.assign({}, DRAFT.startseite); DRAFT.startseite[l] = neu; speichern(); startTab(); }
     sortierbar(ul, function (ord) { set(ord.map(function (i) { return ids[i]; })); });
     $$("[data-weg]", ul).forEach(function (b) { b.addEventListener("click", function () { var n = ids.slice(); n.splice(+b.dataset.weg, 1); if (n.length < (l === "hero" ? 1 : 2)) { meldung("Mindestens " + (l === "hero" ? 1 : 2) + " Projekte.", true); return; } set(n); }); });
-    $('[data-add="' + l + '"]', body).addEventListener("change", function (e) { var v = e.target.value; if (!v) return; if (ids.indexOf(v) > -1) { meldung("Ist schon drin."); return; } if (ids.length >= max) { meldung("Höchstens " + max + " Projekte.", true); return; } set(ids.concat([v])); });
+    $('[data-add="' + l + '"]', body).addEventListener("change", function (e) { var v = e.target.value; if (!v) return; if (ids.indexOf(v) > -1) { meldung("Dieses Projekt ist schon in der Liste."); return; } if (ids.length >= max) { meldung("Höchstens " + max + " Projekte.", true); return; } set(ids.concat([v])); });
   }
 
   /* ================= Aktuell (Meldungen) ================= */
@@ -1114,7 +1114,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
       tab = b.dataset.zuTab; if (tab === "aktuell") aktSel = b.dataset.zu; else if (tab === "stellen") stlSel = b.dataset.zu; else aktuell = b.dataset.zu; zeichnen();
     }); });
     $("[data-exp]", body).addEventListener("click", function () { var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(DRAFT, null, 2)], { type: "application/json" })); a.download = "cms-entwurf-" + new Date().toISOString().slice(0, 10) + ".json"; a.click(); if (u.length) meldung("Hinweis: neue Bilder sind in der Datei nicht enthalten.", true); });
-    $("[data-imp]", body).addEventListener("change", function (e) { var f = e.target.files[0]; if (!f) return; f.text().then(function (t) { try { var j = JSON.parse(t); if (!j.projekte) throw 0; DRAFT = j; speichern(); meldung("Entwurf geladen."); pubTab(); } catch (x) { meldung("Datei ist kein CMS-Entwurf.", true); } }); });
+    $("[data-imp]", body).addEventListener("change", function (e) { var f = e.target.files[0]; if (!f) return; f.text().then(function (t) { try { var j = JSON.parse(t); if (!j.projekte) throw 0; DRAFT = j; speichern(); meldung("Entwurf geladen."); pubTab(); } catch (x) { meldung("Diese Datei ist kein CMS-Entwurf. Bitte eine Datei wählen, die mit «Entwurf als Datei sichern» erstellt wurde.", true); } }); });
     $("[data-weg-alle]", body).addEventListener("click", function () { if (!confirm("Den ganzen Entwurf verwerfen? Veröffentlichte Inhalte bleiben unverändert.")) return; DRAFT = clone(PUB); UPL = {}; dateienLeeren(); speichern(); pubTab(); });
     $("[data-pub]", body).addEventListener("click", veroeffentlichen);
     $("[data-vers]", body).addEventListener("click", versionen);
@@ -1190,7 +1190,7 @@ document.addEventListener("DOMContentLoaded", function () {   // erst nach data.
   function veroeffentlichen() {
     var log = $(".cms-pub-log", body), knopf = $("[data-pub]", body);
     function l(t) { log.insertAdjacentHTML("beforeend", "<p>" + esc(t) + "</p>"); }
-    if (!token()) { meldung("Bitte zuerst den GitHub-Schlüssel eintragen und «Übernehmen».", true); return; }
+    if (!token()) { meldung("Bitte zuerst den Zugangsschlüssel eintragen und «Schlüssel übernehmen» drücken.", true); return; }
     // nur Bilder mitschicken, die im Entwurf noch verwendet werden
     var benutzt = {}; alleIds().forEach(function (id) { wert(id, "bilder").concat(wert(id, "plaene")).forEach(function (x) { benutzt[x.src] = 1; }); }); akt().forEach(function (n) { if (n.bild) benutzt[n.bild] = 1; });
     var dateien = Object.keys(UPL).filter(function (p) { return benutzt[p.replace(/-orig\.(jpg|png)$/, "")]; });

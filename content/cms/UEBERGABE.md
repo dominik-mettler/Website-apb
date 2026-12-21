@@ -87,3 +87,11 @@ Siehe `content/cms/ANLEITUNG.md`, Abschnitt «Einmalig einzurichten»: fein eing
 3. Nach dem Push auf der Live-Seite: `node content/cms/tests/test.js https://dominik-mettler.github.io/Website-apb/` und CMS einmal öffnen.
 4. Falls in `tools/build.py` parallel an Karriere/Büro/Startseite-Kennzahlen gearbeitet wurde: meine Fassung nehmen und die Änderung
    in `tools/cms_inhalte.py` (Standardlisten `TEAM_STD`, `KENNZAHLEN_STD`, Stellen) nachtragen.
+
+## Letzter Durchgang (21.12.2026)
+- Live geprüft (1280/375): Login inkl. falsches Passwort, Projekt bearbeiten → Entwurf, Foto-Upload mit Zuschnitt und Alt-Pflicht,
+  Schlüssel nur in `sessionStorage`, Veröffentlichen mit ungültigem Schlüssel → klare Meldung, Entwurf bleibt; GitHub-API dabei abgefangen (keine Schreibzugriffe), kein Überlauf, keine JS-Fehler.
+- Behoben: Meldungen standen oben im CMS (`style.css`, absolut) – nach Scrollen unsichtbar, auf dem Handy über den Tabs. Jetzt in `cms.css` fest am unteren Rand.
+- Meldungen präzisiert (Speicher voll, Bild nicht lesbar, falsche Entwurfsdatei, Projekt schon in der Liste, Schlüssel fehlt).
+- Für die Haupt-Session (nicht `cms*`, daher nicht geändert): Login-Text in `tools/build.py` (Zeile ~811) nennt nur «Projekte, Bilder, Pläne und Startseite»
+  und «Testversion» – heute auch Aktuell, Stellen, Büro. Vorschlag: «Projekte, Aktuell, Stellen, Büro und Startseite bearbeiten. Zugangsdaten erhalten Sie von apb architekten.» («Testversion» nur streichen, wenn Dominik das so will.)
