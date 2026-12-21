@@ -188,7 +188,8 @@ PLAN = {
     'Grundriss Dachgeschoss': 'Attic floor plan', 'Grundriss Erdgeschoss': 'Ground-floor plan', 'Grundriss Erdgeschoss – Pflegeabteilung': 'Ground-floor plan – care unit',
     'Grundriss Erdgeschoss – links neuer Trakt E, rechts bestehender Trakt D': 'Ground-floor plan – new wing E on the left, existing wing D on the right',
     'Längsschnitt': 'Longitudinal section', 'Querschnitt': 'Cross-section', 'Querschnitt durch das Treppenhaus': 'Cross-section through the staircase',
-    'Schnitt': 'Section', 'Situation': 'Site plan',
+    'Querschnitt 1': 'Cross-section 1', 'Querschnitt 2': 'Cross-section 2',
+    'Schnitt': 'Section', 'Schnitt 1': 'Section 1', 'Schnitt 2': 'Section 2', 'Situation': 'Site plan',
 }
 def plan(v): return PLAN.get(v)
 

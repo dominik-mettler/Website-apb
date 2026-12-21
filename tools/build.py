@@ -808,7 +808,7 @@ cms_body = """
     <h1 class="display" data-split>CMS</h1>
     <form class="pz-login" data-cms-login autocomplete="on" novalidate>
       <h2 class="pz-h">Anmelden</h2>
-      <p class="muted">Projekte, Bilder, Pläne und Startseite bearbeiten. Testversion – Zugangsdaten erhalten Sie von apb architekten.</p>
+      <p class="muted">Projekte, Aktuell, Stellen, Büro und Startseite bearbeiten. Testversion – Zugangsdaten erhalten Sie von apb architekten.</p>
       <label class="pz-f"><span>Benutzername</span><input name="u" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" required></label>
       <label class="pz-f"><span>Passwort</span><input name="p" type="password" autocomplete="current-password" required></label>
       <p class="pz-err" role="alert" hidden>Benutzername oder Passwort stimmt nicht.</p>

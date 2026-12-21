@@ -30,8 +30,8 @@ SEL = {
    ('333-KFF-Situation.pdf', 'Situation'),
    ('333-KFF-GR-EG.pdf', 'Grundriss Erdgeschoss – Pflegeabteilung'),
    ('333-KFF-GR-OG.pdf', 'Grundriss 2. Obergeschoss – Veranstaltungsbereich mit Mehrzweckraum'),
-   ('333-KFF-QS02.pdf', 'Schnitt'),
-   ('333-KFF-QS04.pdf', 'Schnitt'),
+   ('333-KFF-QS02.pdf', 'Schnitt 1'),
+   ('333-KFF-QS04.pdf', 'Schnitt 2'),
    ('333-KFF-FA-Sued-Ost.pdf', 'Ansicht Südost'),
  ]),
  '329-sam': ('329-SAM', [

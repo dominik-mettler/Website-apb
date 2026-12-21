@@ -53,3 +53,9 @@
 - Grosse Areale: ab 10 000 m² Varianten mit Warnung, ab 100 000 m² keine Volumenstudie – von Dominik bestätigt (21.12.2026)
 - Details und Rechtsgrundlagen: `content/potenzial/BAURECHT-RECHENKERN.md`
 - Potenzial (Nachtrag 19.12.): Gebäudeabstand eigener Bauten jetzt nach § 271 PBG (gross + klein, ab 12 m Höhe § 270 Abs. 2 als Auslegung) – Frage 9 in `content/potenzial/UEBERGABE.md` an Thomas/Pia. Hanglage wird aus swissALTI3D angezeigt, gerechnet wird weiterhin eben. Gemischte Höhen (hoch vorne, niedrig hinten) noch nicht gerechnet. apb-Machbarkeitsstudien (2–3 PDF) für die Kalibrierung weiterhin offen.
+
+## Geklärt 22.12. (Punkte aus Pläne-Notiz / CMS-Übergabe)
+- 261-swn und 261-10-swn sind zwei Projekte (Trakt B 2007, ca. 850'000 Fr. / Erweiterung 2016, ca. 3,7 Mio. Fr., eigene Bilder und Datenblattseiten) – kein Duplikat, beide bleiben.
+- Doppelte Planlegenden: 333-kff «Schnitt 1/2», 325-kjw «Querschnitt 1/2» (A/B aus den Plänen nicht ablesbar; Originale QS02/QS04 bzw. QS01/QS02).
+- «Galeriebilder mit Rand» (251-asch 04/06, 275-bsaf 03, 258-bpa 09, 309-mpg 09, 218-mfl 02): kein klarer Rand – Nebelhimmel, dunkles Dach bzw. weisser Kartengrund mit Inhalt bis zum Bildrand. Nicht beschnitten.
+- CMS-Login-Text nennt jetzt Projekte, Aktuell, Stellen, Büro und Startseite. «Testversion» bleibt, bis Dominik anders entscheidet.
