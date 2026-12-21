@@ -9,6 +9,11 @@
   font-style: normal;
   font-display: swap;
 }
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial"), local("Helvetica"), local("Liberation Sans");
+  ascent-override: 90.4%; descent-override: 22.5%; line-gap-override: 0%; size-adjust: 107.1%;
+}
 
 :root {
   /* Edles Schwarz: warmes Tiefschwarz, gebrochenes Weiss, ein Akzent */
@@ -31,7 +36,7 @@
   --head: 100px;
   --ease: cubic-bezier(.2, .7, .1, 1);
   --ease-io: cubic-bezier(.7, 0, .2, 1);
-  --f: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --f: "Inter", "Inter Fallback", "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -70,6 +75,12 @@ h1, h2, h3, h4, p { margin: 0; }
 }
 .eyebrow::before { content: "///"; letter-spacing: 0; color: var(--accent); font-weight: 600; }
 .eyebrow.plain::before { content: none; }
+h1, h2, h3, h4, .display, .h1, .h2, .h3, .claim, .statement, .p-intro .sub, .value p { text-wrap: balance; }
+p, li, dd, figcaption, blockquote { text-wrap: pretty; hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 8 4 4; -webkit-hyphenate-limit-before: 4; -webkit-hyphenate-limit-after: 4; -webkit-hyphenate-limit-lines: 2; }
+.claim, .statement, .c-block, .finder-q, .hero-title p { hyphens: manual; -webkit-hyphens: manual; }
+.value p { hyphenate-limit-chars: 24 8 8; }
+.menu li, .nav li { hyphens: manual; -webkit-hyphens: manual; }
+dd, td, th, .facts, .tabnum { font-variant-numeric: tabular-nums; }
 .display {
   font-size: clamp(44px, 8.4vw, 148px);
   font-weight: 500; line-height: 1; letter-spacing: -.045em;
@@ -523,7 +534,7 @@ body.head-hidden .toolbar { top: 0; }
 .p-hero h1 { margin-top: 14px; font-size: clamp(40px, 7vw, 120px); font-weight: 500; letter-spacing: -.045em; line-height: 1; }
 .p-hero h1 .ort { display: block; color: rgba(255,255,255,.62); }
 .p-crumbs { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-top: 22px; padding-bottom: 22px; font-size: 14px; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
-.p-crumbs nav { display: flex; gap: 8px; color: var(--mute); }
+.p-crumbs nav { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px; color: var(--mute); }
 .p-crumbs nav a:hover { color: var(--ink); }
 .p-pn { display: flex; gap: 22px; }
 .p-pn a { display: inline-flex; align-items: center; gap: 10px; font-weight: 500; }
