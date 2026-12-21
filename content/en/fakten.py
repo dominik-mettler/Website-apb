@@ -31,13 +31,12 @@ EXAKT = {
     "ca. 18'300 m³ GV (SIA 416, Arealentwicklung 1. + 2. Etappe)": 'approx. 18,300 m³ building volume (SIA 416, site development phases 1 + 2)',
     'Realisiert': 'Completed', 'Nicht realisiert': 'Not built',
     'MINERGIE-P (ZH-769-P)': 'MINERGIE-P (ZH-769-P)',
-    'Tot.: 2.6 Mio. Fr. (BKP 1-9) Erw.:1.5 Mio. Fr. (BKP 1-9)': 'Total: CHF 2.6 million (BKP 1–9), extension: CHF 1.5 million (BKP 1–9)',
-    'Fassadenfläche ca. 8\'000 m2': 'Façade area approx. 8,000 m²',
+    'Tot.: 2.6 Mio. Fr. (BKP 1–9) Erw.: 1.5 Mio. Fr. (BKP 1–9)': 'Total: CHF 2.6 million (BKP 1–9), extension: CHF 1.5 million (BKP 1–9)',
+    'Fassadenfläche ca. 8\'000 m²': 'Façade area approx. 8,000 m²',
     "ca. 8'700 m³ GV, ca. 2'540 m² GF (nach 2. Etappe)": 'approx. 8,700 m³ building volume, approx. 2,540 m² gross floor area (after phase 2)',
     'Oktober 2023 (2. Etappe)': 'October 2023 (phase 2)',
-    '1456 m³ (Bestand), 337 m³ (Neubau) (SIA 416)': '1,456 m³ existing, 337 m³ new build (SIA 416)',
-    'Erweiterung 815 m3 (GV), 225 m2 (GF) (SIA 416)': 'Extension: 815 m³ building volume, 225 m² floor area (SIA 416)',
-    'ca. 8\'700 m3 GV, ca. 2\'540 m2 GF (nach 2. Etappe)': 'approx. 8,700 m³ building volume, approx. 2,540 m² floor area (after phase 2)',
+    "1'456 m³ (Bestand), 337 m³ (Neubau) (SIA 416)": '1,456 m³ existing, 337 m³ new build (SIA 416)',
+    'Erweiterung 815 m³ (GV), 225 m² (GF) (SIA 416)': 'Extension: 815 m³ building volume, 225 m² floor area (SIA 416)',
 }
 
 BAUHERR = {
@@ -60,7 +59,7 @@ BAUHERR = {
     'RAK AG Immobilien- und Baugesellschaft, Uster': 'RAK AG Immobilien- und Baugesellschaft, Uster',
     'Röm.-Kath. Kirchgemeinde Dübendorf': 'Roman Catholic Parish of Dübendorf',
     'Röm.-Kath. Kirchgemeinde Pfäffikon ZH': 'Roman Catholic Parish of Pfäffikon ZH',
-    'Römisch - Katholische Kirchgemeinde Dübendorf': 'Roman Catholic Parish of Dübendorf',
+    'Römisch-Katholische Kirchgemeinde Dübendorf': 'Roman Catholic Parish of Dübendorf',
     'SBB AG': 'SBB AG (Swiss Federal Railways)',
     'SBB AG Zürich': 'SBB AG (Swiss Federal Railways), Zurich',
     'SBB AG, Bern': 'SBB AG (Swiss Federal Railways), Bern',
@@ -86,7 +85,7 @@ def wert(v):
     if v in BAUHERR: return BAUHERR[v]
     s = v
     # Kennwerte
-    s = re.sub(r"([\d']+) Fr\./m3 \(BKP 2/m3 (?:GV|SIA 416)\), ([\d']+) Fr\./m2 \(BKP 2/m2 GF\)",
+    s = re.sub(r"([\d']+) Fr\./m[3³] \(BKP 2/m[3³] (?:GV|SIA 416)\), ([\d']+) Fr\./m[2²] \(BKP 2/m[2²] GF\)",
                r"CHF \1/m³ building volume, CHF \2/m² floor area (BKP 2)", s)
     # Beträge
     s = re.sub(r"(\d[\d.]*)\s*Mio\.?\s*Fr\.?", r"CHF \1 million", s)
@@ -95,8 +94,8 @@ def wert(v):
     s = s.replace('(BKP 1-9)', '(BKP 1–9)').replace('(BKP 1-5)', '(BKP 1–5)')
     s = s.replace(' (gemäss KV)', ' (per cost estimate)').replace('inkl. MwSt.', 'incl. VAT')
     # Flächen und Volumen
-    s = re.sub(r"m3 \(GV\)|m3 GV", "m³ building volume", s)
-    s = re.sub(r"m2 \(GF\)|m2 GF", "m² floor area", s)
+    s = re.sub(r"m[3³] \(GV\)|m[3³] GV", "m³ building volume", s)
+    s = re.sub(r"m[2²] \(GF\)|m[2²] GF", "m² floor area", s)
     s = s.replace('m3', 'm³').replace('m2', 'm²')
     # Zeit
     for d, e in MON: s = re.sub(r'\b' + re.escape(d) + r'(?=[\s\-–,]|$)', e, s)

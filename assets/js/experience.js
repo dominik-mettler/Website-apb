@@ -134,7 +134,7 @@
     var hi = 0;
     function swap() {
       var p = D.projects.filter(function (q) { return q.id === heroIds[hi % heroIds.length]; })[0];
-      big.style.backgroundImage = "url(" + img(p, p.id === "333-kff" ? 1 : 1) + ")";
+      big.style.backgroundImage = "url(" + img(p, 1, innerWidth < 900) + ")";
       if (cap) cap.innerHTML = "Im «30»: <br>" + esc(p.name) + ", " + esc(p.ort);
       hi++;
     }
@@ -289,7 +289,7 @@
       var pr, gr;
       if (!w.length) { pr = PI.filter(function (x) { return x.p.sel; }); gr = GI.slice(0, 6); }
       else {
-        var score = function (x) { var s = 0; w.forEach(function (t) { if (x.nm.indexOf(t) === 0) s += 6; else if (x.nm.indexOf(" " + t) > -1) s += 4; else if (x.nm.indexOf(t) > -1) s += 3; else s += 1; }); return s; };
+        var score = function (x) { var s = 0; w.forEach(function (t) { if (x.nm.indexOf(t) === 0) s += 6; else if (x.nm.indexOf(" " + t) > -1) s += 4; else if (x.nm.indexOf(t) > -1) s += 3; else if (unscharf(x.nm, t)) s += 3; else if (suchTreffer(x.nm, t)) s += 2; else s += 1; }); return s; };
         var ok = function (x) { return w.every(function (t) { return suchTreffer(x.hay, t); }); };
         pr = PI.filter(ok).sort(function (a, b) { return score(b) - score(a) || (b.p.year || 0) - (a.p.year || 0); });
         gr = GI.filter(ok).sort(function (a, b) { return score(b) - score(a); });

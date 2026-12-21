@@ -173,6 +173,8 @@ def seite(fn):
 # ---------------------------------------------------------------- Projektdaten
 def daten():
     P = lade('projekte'); F = lade('fakten')
+    import typo_de   # Schlüssel wie die DE-Daten normalisieren (projekte_einbauen.py), sonst greifen sie nicht
+    for d in (F.EXAKT, F.BAUHERR, F.CAP, F.PLAN): d.update({typo_de.text(k): v for k, v in list(d.items())})
     s = open(os.path.join(R, 'assets/js/data.js'), encoding='utf-8').read()
     D = json.loads(s[s.index('{'):s.rindex('}') + 1])
     for p in D['projects']:

@@ -922,6 +922,7 @@ a.bar::before { content: ""; position: absolute; left: -1.5px; right: -1.5px; bo
 .scrub { display: grid; grid-template-columns: repeat(31, minmax(0,1fr)); gap: 2px; align-items: end; height: 70px; }
 .scrub button { height: calc(6px + var(--n) * 12px); background: var(--line); transition: background .3s; position: relative; }
 .scrub button.nil { height: 3px; }
+.scrub button::before { content: ""; position: absolute; left: -1px; right: -1px; bottom: 0; height: 70px; }
 .scrub button.past { background: var(--ink-2); }
 .scrub button.on { background: var(--accent); }
 .scrub button:hover { background: var(--ink); }
