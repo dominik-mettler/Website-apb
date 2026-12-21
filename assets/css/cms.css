@@ -70,3 +70,4 @@ details.cms-hilfe summary { cursor: pointer; color: var(--ink); }
 }
 .cms-in:focus-visible { box-shadow: 0 0 0 2px var(--accent); }
 .cms-tabs button:focus-visible, .cms-btn:focus-visible, .cms-mini button:focus-visible, .cms-chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.cms-meldung { position: fixed; top: auto; bottom: max(16px, env(safe-area-inset-bottom)); z-index: 60; width: max-content; max-width: min(560px, calc(100% - 32px)); line-height: 1.45; }
