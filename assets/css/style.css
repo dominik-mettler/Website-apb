@@ -1753,7 +1753,7 @@ li.aus .cms-thumb img { opacity: .3; filter: grayscale(1); }
 .pz-hebel-l li.h-bed { border-left-color: #e2b04a; }
 .pz-hebel-l li.h-nein { opacity: .6; }
 .pz-hebel-l b { font-weight: 500; }
-.pz-hebel-l em { font-style: normal; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--mute); margin-left: 8px; }
+.pz-hebel-l em { white-space: nowrap; font-style: normal; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--mute); margin-left: 8px; }
 .pz-hebel-l span { font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--ink); }
 .pz-hebel-l small { grid-column: 1 / -1; color: var(--ink-2); line-height: 1.45; overflow-wrap: anywhere; }
 .pz-hebel-l li > div { overflow-wrap: anywhere; }
