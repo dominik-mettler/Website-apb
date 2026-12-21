@@ -71,3 +71,14 @@ Screenshots: `content/potenzial/bugs-3d/`.
 - 18 Parzellen mit Varianten durch den ganzen Ablauf (3D → Variante 2 → Axo → PDF): Variantenwechsel wirkt, eigene Bauten ausgeblendet, Nachbarn sichtbar, Volumen auf Gelände/im Baufeld, Axo im PDF = Axo im Tool (Stichprobe 3 PDFs).
 - Unklar, nicht als Bug gemeldet: Wetzikon Guyer-Zeller-Strasse 5 (Parz. 10749): Punkthaus in der Axo teilweise ausserhalb der gestrichelten Linie – Parzelle ist ein langer Streifen, Ausschnitt nicht eindeutig. Uster Z5 (B6799) und Dielsdorf (1960): Gelände in Variante 2 grob/holprig (Kachel-Nachladen?).
 - Viele Kleinparzellen/Kernzonen: «Baufeld zu klein» → keine Varianten (fachlich plausibel, nicht geprüft).
+
+## Breitentest 2 (live, 21./22.12.2026)
+32 neue Adressen in 32 bisher nicht getesteten Gemeinden (Hang, Kern, Industrie, Misch, Ecke, Spitz, MFH, EFH; durch Geokodierung teils anderer Fall als geplant). Mobil 375 px ohne Überlauf, keine Konsolenfehler, Axo lesbar, Neubauten am Hang auf dem Gelände, Industrie zeigt korrekt «keine Wohnungen», Kernzonen ohne Dichte zeigen korrekt «keine Geschossfläche».
+
+### B7 – Zollikon, Höhestrasse 10, Parzelle 6802 (W 2.10, 830 m²)
+- **Ist:** beiger Block ca. 8–10 Geschosse hoch auf/neben dem schmalen Parzellenstreifen; Baufeld 254 m², 0 Varianten (`bugs-3d/b7-zollikon-6802.jpg`).
+- **Soll:** kein überhohes Volumen in W2 bzw. Erklärung.
+- **Status:** an Potenzial gemeldet (Verdacht).
+
+### Q2 – Hombrechtikon, Drusbergstrasse 10, Parzelle 7271 (W 2/30, 1'176 m²)
+- Baufeld nur 166 m², 0 Varianten; Wald und Bachtobel angrenzend – plausibel, falls Wald-/Gewässerabstand eingerechnet (`bugs-3d/q2-hombrechtikon-7271.jpg`). Frage an Potenzial.
