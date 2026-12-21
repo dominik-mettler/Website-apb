@@ -1,9 +1,75 @@
 # Testbefunde Website apb architekten ag
 
-Stand 19.12.2026 (Nachtrag Uster-BZO 06:10) · Commit `4cb197b` (gleicher Stand wie `claude/apb-website-redesign-jmiwyv`)
+Stand 19.12.2026 (Nachtrag Uster-BZO 06:10) · Nachtest live 21.12.2026 (Abschnitt «Nachtest» direkt unten) · Commit `4cb197b` (gleicher Stand wie `claude/apb-website-redesign-jmiwyv`)
 Lokal: frisch gebaut nach `CLAUDE.md`, Abweichung zum Repo nur `sitemap.xml` (lastmod). Live: https://dominik-mettler.github.io/Website-apb/
 Werkzeuge: Playwright/Chromium (375, 768, 900, 1280 px, iPhone 13, iPad Mini/Pro emuliert), axe-core 4 (WCAG 2.0/2.1/2.2 A/AA), ÖREB-Kataster ZH (JSON), BZO-PDFs von oerebdocs.zh.ch.
 Punkte aus `content/OFFENE-PUNKTE.md` (z. B. fehlende Projektbeschriebe, Referenzblätter, englisches Gegenlesen) sind hier nicht wiederholt.
+
+---
+
+## Nachtest 21.12.2026 (live, Stand `23c154c`)
+
+Nur live geprüft: https://dominik-mettler.github.io/Website-apb/ · 124 Seiten (DE + EN, ohne CMS/Potenzial/Präsentation) bei 375, 768 und 1280 px, dazu axe-core, Ladezeit (iPhone 13, gedrosselt) und Textprüfung per Skript. Zeilennummern beziehen sich auf `23c154c`.
+
+### Stand der alten Befunde
+
+| Befund | Live |
+|---|---|
+| K1 Menü schliessen | behoben (375/768, Klick und Esc, Fokus zurück auf Menü-Knopf) |
+| M1/M2 Galerie per Tastatur, Fokus im Dialog | behoben; Fokus geht in den Dialog und zurück, EN «Image gallery» |
+| M3 Tippfehler-Suche | behoben, Rangfolge aber schwach → N3 |
+| M4 Fokus im Suchfeld (Startseite) | behoben |
+| M5 Slideshow | behoben (Pause-Knopf, steht bei «Bewegung reduzieren») |
+| M10 Ladezeit | Projektseite 333: LCP 2.2 s (vorher 5.4 s). Chronik unverändert 3.7 s → N4 |
+| k4 30-Jahre-Balken | Anker `#j1996` … vorhanden; Trefferfläche per `::before` vergrössert |
+| k6, k8, k9, k10, k12 | behoben |
+| M6 | bewusst offen (laut Haupt-Session) |
+| M7–M9, k1–k3, k13, k14 | nicht nachgetestet (Potenzial/CMS, nicht Teil dieses Auftrags) |
+
+Ohne Befund: keine JS-Fehler, keine Überbreite, keine kaputten Bilder oder Links (ein 503 auf `275-bsaf/06-s.webp` war vorübergehend, beim zweiten Abruf 200), Weiterleitungen 261/261-10 funktionieren, kein Doppel-Leerzeichen im sichtbaren Text, keine falschen Anführungszeichen in EN (dort “…” korrekt).
+
+### N1 · mittel · EN zeigt deutsche Kennwerte/Kosten (Projekt 306 Maur, Übersicht Öffentliche Bauten, Umbau)
+- Seiten: `en/projekt-306-gemeindehaus-maur.html`, `en/oeffentliche-bauten.html`, `en/umbau-sanierung.html` (auch im JSON-LD), alle Breiten.
+- Ist: «Key figures: Erweiterung 815 m³ (GV), 225 m² (GF) (SIA 416)» und «Cost: Tot.: CHF 2.6 million (BKP 1–9) Erw.:CHF 1.5 million (BKP 1–9)».
+- Soll: die geprüften Übersetzungen aus `content/en/fakten.py`.
+- Ursache: `tools/projekte_einbauen.py` Z. 322–324 (`_ent`) macht seit dem Fix von k11 aus `m3/m2` → `m³/m²` und aus `BKP 1-9` → `BKP 1–9`. Die Schlüssel in `content/en/fakten.py` stehen noch in der alten Form und greifen nicht mehr:
+  - Z. 34: `'Tot.: 2.6 Mio. Fr. (BKP 1-9) Erw.:1.5 Mio. Fr. (BKP 1-9)'`
+  - Z. 39: `'Erweiterung 815 m3 (GV), 225 m2 (GF) (SIA 416)'`
+- Vorschlag: Schlüssel an die neue Schreibweise anpassen (`BKP 1–9`, `m³`, `m²`), oder in `tools/englisch.py` beim Nachschlagen in `F` die Schlüssel ebenfalls durch `_ent` schicken, damit das nicht wieder passiert. Danach `englisch.py` laufen lassen und die Liste «fehlend» prüfen.
+- Gleich: auf der DE-Seite 306 «Tot.: … Erw.:1.5 Mio. Fr.» – Leerzeichen nach «Erw.:» fehlt; lesbarer wäre «Total 2.6 Mio. Fr. (BKP 1–9), davon Erweiterung 1.5 Mio. Fr. (BKP 1–9)» (dann auch Schlüssel Z. 34 anpassen).
+- EN 311 Breiti: «8,350 m³ (GV), 2,542 m² (GF)» – deutsche Abkürzungen GV/GF, sonst überall «building volume / floor area». Fehlt als Eintrag in `fakten.py`.
+
+### N2 · klein · Schweizer Typografie in DE-Projekttexten
+Quelle aller Stellen: `content/datenblaetter/seiten.json` bzw. `content/basis.json`. Am einfachsten zentral in `tools/projekte_einbauen.py`, Liste `FIX` (Z. 316) bzw. `_ent()` (Z. 318 ff.). **Achtung:** Jede Änderung am DE-Text kann einen Schlüssel in `content/en/fakten.py` brechen (siehe N1) – dort mitziehen (z. B. Z. 63 `'Römisch - Katholische …'`).
+- **ß:** Projekt 198 Oberuster: «zeitgemäßen Einrichtungen» → «zeitgemässen». FIX-Eintrag `('zeitgemäß', 'zeitgemäss')`.
+- **Gerade Anführungszeichen statt «»:** 016 Kirchturm: `der "Kirche St. Katharina von Siena"` (`basis.json` Z. 3534); 180 Wilstrasse: `Mehrfamilienhaus "Wilstrasse"` (`basis.json` Z. 3427). → «…».
+- **Bindestrich mit Leerzeichen statt Gedankenstrich (–), 18 Stellen**, u. a. Ausführungszeiträume «Juli 2013 - Oktober 2014» (304), «Oktober 2015 - Aug. 2016» (261-10), «März 2015 - März 2016», «Juli 2020 - Juli 2021», «07/2024 - 11/2024»; Zimmerzahlen «3.5 - 4.5 Zimmer» (281), «3.5 - 5.5 Zimmer» (292); Satzeinschübe «Aufstockung - in der Höhe…», «Erweiterung - dreigeschossiger…» (306), «Dachgeschossen - einem Hauptgebäude…»; Falschschreibungen: «Römisch - Katholische Kirchgemeinde» → «Römisch-Katholische», «Aufenthalts - und Lagerbereich» (270) → «Aufenthalts- und Lagerbereich». Vorschlag in `_ent`: `re.sub(r'(\d|\w\.?) - (\d|[A-ZÄÖÜ])', r'\1 – \2', o)` plus die zwei Einzelkorrekturen per `FIX`.
+- **Tausender-Apostroph uneinheitlich:** 311 Breiti «8'350 m³ (GV), 2542 m² (GF)», 292 Lediweg «7'861 m³ (GV), 2198 m² (GF)», 324 Böschacher «1456 m³ (Bestand)» → «2'542», «2'198», «1'456». (Schlüssel `fakten.py` Z. 38 mitziehen.)
+- **Tippfehler:** 200 Hegger «im Ergeschoss» → «Erdgeschoss»; 281 Zürcherstrasse «Kindergrippe» → «Kinderkrippe»; 218 Lorenallee (DE+EN) «Gerber Patrick Haustechnik, Schwezenbach» → «Schwerzenbach». Alle per `FIX`.
+
+### N3 · klein · Suche: unscharfe Treffer werden nicht nach Nähe sortiert
+- Seite: Such-Overlay (alle Seiten), DE, 1280 px.
+- Schritte: Lupe → «Pflegezentrm» bzw. «Kindergarden» tippen.
+- Ist: «Pflegezentrum Im Grund» steht erst an 5. Stelle (vor ihm Kinderhospiz, Wüeri, Bahnhof Wädenswil, Im Eich); bei «Kindergarden» steht Schulhaus Aussergass vor den drei Kindergärten.
+- Ursache: `assets/js/experience.js` Z. 292 `score()` gibt jedem unscharfen Treffer nur +1, egal ob im Namen oder irgendwo im Text; dann entscheidet das Jahr.
+- Vorschlag: in `score()` vor dem `else s += 1` ergänzen `else if (suchTreffer(x.nm, t)) s += 3;` – unscharfer Treffer im Namen zählt dann fast wie ein exakter.
+
+### N4 · klein · Chronik lädt auf dem Handy das Vollbild (M10 Rest)
+- Seite: `chronik.html`, iPhone 13 gedrosselt: LCP 3.7 s, grösste Datei `333-kff/01.webp` (228 KB) als Hintergrund der «30».
+- Ursache: `assets/js/experience.js` Z. 137 `img(p, p.id === "333-kff" ? 1 : 1)` – ohne `small`, also immer Vollbild (der Ausdruck `? 1 : 1` ist zudem wirkungslos).
+- Vorschlag: `img(p, 1, innerWidth < 900)` (lädt `-s.webp`, ca. 55 KB).
+
+### N5 · klein · Chronik: Jahres-Leiste mit sehr kleinen Klickflächen
+- Seite: `chronik.html` und `en/chronik.html`, 1280 px (axe `target-size`, 20 Knöpfe).
+- Ist: «Zum Jahr 2003» 10 × 6 px, «2006» 10 × 18 px; auf der Startseite ist das bei den 30-Jahre-Balken schon mit `a.bar::before` gelöst, hier nicht.
+- Vorschlag: `assets/css/style.css` nach Z. 912: `.scrub button::before { content: ""; position: absolute; left: -1px; right: -1px; bottom: 0; height: 70px; }` (gleiches Muster wie Z. 877, keine Typografie).
+
+### N6 · klein · Verwaiste Wörter in Titeln
+Geprüft per Wortposition im Browser. Ort-Zeilen («Uster» in grau) sind gewollt und nicht gezählt. Echte Einzelwörter auf der letzten Zeile:
+- DE Projekt-H1, 375 px: 016 «Kirchturm St. / Katharina», 261-10 «Schulanlage Wüeri / Erweiterung» (auch 1280), 263 «Pflegezentrum Im / Grund», 300 «Bahnhof SBB & / Arztpraxen»; dieselben Namen auch als «Nächstes Projekt»-H2 auf der Nachbarseite.
+- DE Übersichten: `schulbau.html` H1 «… und am / Zürichsee», `umbau-sanierung.html` H1 «… und / Erweiterung», `oeffentliche-bauten.html` H1 «… für / Gemeinden» (375 und 1280), `wohnungsbau.html` H2 «… realisierte / Wohnbauten», `oeffentliche-bauten.html` H2 «… öffentliche / Bauten» (375).
+- EN, 1280 px: rund 10 Projekt-H1, deren Name auf «Building/School/Complex/Shop» endet, z. B. «Wilstrasse Apartment / Building», «Tolackerstrasse Commercial / Building», «SBB Railway Station & / Shop»; `en/wohnungsbau.html` H1 «… Canton of / Zurich»; `en/umbau-sanierung.html` H1 «… and / extension».
+- Vorschlag: `h1, h2, h3 { text-wrap: balance; }` in `assets/css/style.css` behebt alle Stellen auf einmal (Chrome/Edge/Firefox/Safari 17.5+, ältere Browser ignorieren es). Gehört formal zur Typografie → mit dem Typografie-Audit abstimmen. Ohne CSS: in `tools/build.py`/`main.js` beim Ausgeben von Titeln das letzte Leerzeichen durch `&nbsp;` ersetzen.
 
 ---
 
