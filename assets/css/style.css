@@ -1757,6 +1757,6 @@ li.aus .cms-thumb img { opacity: .3; filter: grayscale(1); }
 .pz-hebel-l span { font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--ink); }
 .pz-hebel-l small { grid-column: 1 / -1; color: var(--ink-2); line-height: 1.45; overflow-wrap: anywhere; }
 .pz-hebel-l li > div { overflow-wrap: anywhere; }
-@media (max-width: 600px) { .pz-hebel-l li { grid-template-columns: minmax(0, 1fr); } .pz-hebel-l span { white-space: normal; } .pz-hebel-l em { display: inline-block; margin-left: 0; } }
+@media (max-width: 600px) { .pz-hebel-l li { grid-template-columns: minmax(0, 1fr); } .pz-hebel-l span { white-space: normal; } .pz-hebel-l em { display: block; margin: 2px 0 0; } }
 .pz-hebel-l small.r { color: var(--mute); font-size: 12px; }
 .pz-lim { color: var(--mute); font-size: 12px; }
