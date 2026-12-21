@@ -72,7 +72,8 @@
     document.removeEventListener("keydown", onKey);
     var b = box; box = null;
     b.classList.remove("on");
-    setTimeout(function () { if (viewer) { viewer.destroy(); viewer = null; tileset = null; trees = null; edges = null; focusFeat = null; entities = {}; } b.remove(); }, 350);
+    var vAlt = viewer;
+    setTimeout(function () { if (viewer && viewer === vAlt) { viewer.destroy(); viewer = null; tileset = null; trees = null; edges = null; focusFeat = null; entities = {}; } b.remove(); }, 350);
     document.body.style.overflow = "";
     if (zurueck && zurueck.focus) zurueck.focus();
   }
@@ -86,16 +87,27 @@
   }
 
   var terrainReady = null;
-  function groundAt(lon, lat) {
+  function groundAt(lon, lat) {   // höchstens 6 s warten, sonst Höhe der geladenen Geländekacheln
     var c = Cesium.Cartographic.fromDegrees(lon, lat);
-    return (terrainReady || Promise.reject()).then(function (t) {
-      return Cesium.sampleTerrainMostDetailed(t, [c]).then(function (r) { return r[0].height || 500; });
-    }).catch(function () { return 500; });
+    function notfall() { var h = viewer && viewer.scene.globe.getHeight(c); return h != null ? h : 500; }
+    var mess = (terrainReady || Promise.reject()).then(function (t) {
+      return Cesium.sampleTerrainMostDetailed(t, [c]).then(function (r) { return r[0].height != null ? r[0].height : notfall(); });
+    }).catch(notfall);
+    return Promise.race([mess, new Promise(function (res) { setTimeout(function () { res(notfall()); }, 6000); })]);
   }
+  function groundMany(pts) {   // mehrere Punkte in einem Durchgang, null wo keine Höhe
+    var cs = pts.map(function (p) { return Cesium.Cartographic.fromDegrees(p[0], p[1]); });
+    function notfall() { return cs.map(function (c) { var h = viewer && viewer.scene.globe.getHeight(c); return h != null ? h : null; }); }
+    var mess = (terrainReady || Promise.reject()).then(function (t) {
+      return Cesium.sampleTerrainMostDetailed(t, cs).then(function (r) { return r.map(function (c) { return c.height != null ? c.height : null; }); });
+    }).catch(notfall);
+    return Promise.race([mess, new Promise(function (res) { setTimeout(function () { res(notfall()); }, 6000); })]);
+  }
+  var flugNr = 0;   // nur der letzte Flugauftrag zählt (Bodenhöhe kommt asynchron)
   function fly(p, instant) {
-    var lon = p.geo[1], lat = p.geo[0];
+    var lon = p.geo[1], lat = p.geo[0], nr = ++flugNr;
     groundAt(lon, lat).then(function (h) {
-      if (!viewer) return;
+      if (!viewer || nr !== flugNr) return;
       p._h = h;
       var bs = new Cesium.BoundingSphere(Cesium.Cartesian3.fromDegrees(lon, lat, h), 40);
       var off = new Cesium.HeadingPitchRange(Cesium.Math.toRadians(-35), Cesium.Math.toRadians(-30), p.distanz || (p.geoExakt === false ? 1400 : 420));
@@ -338,8 +350,9 @@
       };
       api.bild = function () {                         // aktuelles Bild als PNG (Daten-URL)
         return new Promise(function (res) {
-          var fn = function () { sc.postRender.removeEventListener(fn); try { res(sc.canvas.toDataURL("image/png")); } catch (e) { res(null); } };
+          var fertig = false, fn = function () { if (fertig) return; fertig = true; sc.postRender.removeEventListener(fn); try { res(sc.canvas.toDataURL("image/png")); } catch (e) { res(null); } };
           sc.postRender.addEventListener(fn); sc.requestRender();
+          setTimeout(function () { if (!fertig) { fertig = true; sc.postRender.removeEventListener(fn); res(null); } }, 5000);   // kein Bild statt hängendem PDF
         });
       };
 
@@ -361,6 +374,7 @@
 
   api.open = open; api.close = close; api._v = function () { return viewer; };
   api.boden = function (lon, lat) { return groundAt(lon, lat); };
+  api.boeden = function (pts) { return groundMany(pts); };
   api.flyTo = function (lat, lon, dist) { if (viewer) fly({ geo: [lat, lon], geoExakt: true, distanz: dist }); };
   window.APB3D = api;
 })();
