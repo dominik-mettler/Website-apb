@@ -59,3 +59,15 @@
 - Doppelte Planlegenden: 333-kff «Schnitt 1/2», 325-kjw «Querschnitt 1/2» (A/B aus den Plänen nicht ablesbar; Originale QS02/QS04 bzw. QS01/QS02).
 - «Galeriebilder mit Rand» (251-asch 04/06, 275-bsaf 03, 258-bpa 09, 309-mpg 09, 218-mfl 02): kein klarer Rand – Nebelhimmel, dunkles Dach bzw. weisser Kartengrund mit Inhalt bis zum Bildrand. Nicht beschnitten.
 - CMS-Login-Text nennt jetzt Projekte, Aktuell, Stellen, Büro und Startseite. «Testversion» bleibt, bis Dominik anders entscheidet.
+
+## Fakten-Widersprüche (Thomas/Pia klären)
+Aus dem Korrektorat vom 22.12.2026, nicht geändert:
+- 258 Bahnhof Zürich-Altstetten: «Baujahr 1966» / «Bau-Ikone von 1966» gegen «Der Bahnhof Altstetten von 1968».
+- 270 Bonstetten: «Januar–Oktober 2008, 6 Monate» (Zeitraum: 10 Monate).
+- 200 Kindergarten Hegger: «März–August 2002, 4 Monate» (Zeitraum: rund 6 Monate).
+- 326 Hasenbühl: Fertigstellung «ca. 2024», Bauzeit bis Oktober 2020.
+- 321 Pfarreizentrum Volketswil: Fertigstellung «ca. 2019», Bauzeit bis Juni 2020.
+- 306 Gemeindehaus Maur: Fertigstellung 2015, Bauzeit bis Dezember 2014.
+- 309 Pfisterhölzli: Fertigstellung 2015, Bauzeit bis Juni 2014.
+- 258 Altstetten und 251 Schmerikon: Fertigstellung 2008, Bauzeit bis November 2007.
+- Schreibweisen prüfen: «Biasca Engeneering AG» (292), «Suisseplan Plan AG» (261), «Bahnhofsstrasse 6, Wald» (313).

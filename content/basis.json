@@ -228,8 +228,8 @@
 "nr": "327",
 "name": "Musikschulhaus Dorf",
 "ort": "Uster",
-"sub": "Umbau und Sanierung eines Primarschulhaus in ein Musikschulhaus",
-"text": "Umbau und Sanierung des kommunal geschützten Primarschulhaus aus dem Jahr 1890 in ein Musikschulhaus.",
+"sub": "Umbau und Sanierung eines Primarschulhauses in ein Musikschulhaus",
+"text": "Umbau und Sanierung des kommunal geschützten Primarschulhauses aus dem Jahr 1890 in ein Musikschulhaus.",
 "facts": [
 [
 "Verfahren",
@@ -332,7 +332,7 @@
 "name": "Schulhaus Hasenbühl",
 "ort": "Uster",
 "sub": "Umbau und Sanierung des Primarschulhauses in Etappen",
-"text": "Umbau und Sanierung des kantonal geschützten Primarschulhauses aus dem Jahr 1913 in mehren Etappen.",
+"text": "Umbau und Sanierung des kantonal geschützten Primarschulhauses aus dem Jahr 1913 in mehreren Etappen.",
 "facts": [
 [
 "Verfahren",
@@ -994,8 +994,8 @@
 "nr": "318",
 "name": "EFH Pündtstrasse",
 "ort": "Uster",
-"sub": "Neubau einer Stadtvilla in monolitischer Bauweise. MINERGIE-P.",
-"text": "Neubau einer 3-geschossigen Stadtvilla in monolitischer Bauweise und in MINERGIE-P-Standard.",
+"sub": "Neubau einer Stadtvilla in monolithischer Bauweise. MINERGIE-P.",
+"text": "Neubau einer 3-geschossigen Stadtvilla in monolithischer Bauweise und im MINERGIE-P-Standard.",
 "facts": [
 [
 "Verfahren",
@@ -1304,7 +1304,7 @@
 "nr": "312",
 "name": "Gemeindehaus",
 "ort": "Küsnacht",
-"sub": "Umbau, ernergetische Sanierung und interne Umorganisation",
+"sub": "Umbau, energetische Sanierung und interne Umorganisation",
 "text": "Umbau und energetische Fassadensanierung eines Gemeindehauses aus den 50er Jahren mit interner Umorganisation der Abteilungen.",
 "facts": [
 [
@@ -1814,7 +1814,7 @@
 "name": "Schulanlage Tobel",
 "ort": "Hombrechtikon",
 "sub": "Neubau Schulgebäude in monolithischer Bauweise",
-"text": "Neubau Schulgebäude mit Lehrerzimmer und Fachpädagogischen Räumen für die Schulanlage Tobel in monolithischer Bauweise.",
+"text": "Neubau Schulgebäude mit Lehrerzimmer und fachpädagogischen Räumen für die Schulanlage Tobel in monolithischer Bauweise.",
 "facts": [
 [
 "Verfahren",
@@ -1913,7 +1913,7 @@
 "name": "Bahnhof SBB & Arztpraxen",
 "ort": "Wädenswil",
 "sub": "Umbau und Sanierung eines denkmalgeschützten Bahnhofgebäudes",
-"text": "Umbau und Sanierung eines Denkmalgeschützten Bahnhofsgebäudes (Baujahr 1934) mit Arztpraxen und Convenience Shop.",
+"text": "Umbau und Sanierung eines denkmalgeschützten Bahnhofsgebäudes (Baujahr 1934) mit Arztpraxen und Convenience Shop.",
 "facts": [
 [
 "Verfahren",
@@ -2180,8 +2180,8 @@
 "nr": "289",
 "name": "MFH Teienstrasse",
 "ort": "Feldmeilen",
-"sub": "Neubau Terrassenhaus mit idealer Aussicht auf den Zürich-See",
-"text": "Neubau eines Terrassenhauses mit 3 Eigentumswohnungen mit hervorragender Aussicht auf den Zürich-See.",
+"sub": "Neubau Terrassenhaus mit idealer Aussicht auf den Zürichsee",
+"text": "Neubau eines Terrassenhauses mit 3 Eigentumswohnungen mit hervorragender Aussicht auf den Zürichsee.",
 "facts": [
 [
 "Verfahren",
@@ -2244,7 +2244,7 @@
 "name": "MFH Zürcherstrasse",
 "ort": "Volketswil",
 "sub": "Neubau Überbauung mit Gebäuden für Wohnen, Büro, Gewerbe und Kinderkrippe",
-"text": "Neubau von 2 Mehrfamilienhäusern, Neubau eines Gewerbebaus und Totalentkernung und Umbau eines Ortbildgeschützten Gebäudes aus dem 19. Jahrhundert.",
+"text": "Neubau von 2 Mehrfamilienhäusern, Neubau eines Gewerbebaus und Totalentkernung und Umbau eines ortsbildgeschützten Gebäudes aus dem 19. Jahrhundert.",
 "facts": [
 [
 "Verfahren",
@@ -2455,7 +2455,7 @@
 "name": "Bahnhof SBB & Shop",
 "ort": "Affoltern",
 "sub": "Neubau S-Bahnstation mit Convenience-Shop auf MINERGIE-Niveau",
-"text": "Neubau einer S-Bahnstation mit grossen Perrondach und Convenience-Shop auf MINERGIE-Niveau in Zürich Affoltern.",
+"text": "Neubau einer S-Bahnstation mit grossem Perrondach und Convenience-Shop auf MINERGIE-Niveau in Zürich Affoltern.",
 "facts": [
 [
 "Verfahren",
@@ -2877,7 +2877,7 @@
 "name": "Bahnhof SBB",
 "ort": "Zürich-Altstetten",
 "sub": "Umbau einer denkmalgeschützten Bau-Ikone von 1966",
-"text": "Umbau der Verkaufs- und Büroräumlichkeiten der SBB im denkmalgeschützten Bahnhofs Zürich-Altstetten (Baujahr 1966) von Max Vogt.",
+"text": "Umbau der Verkaufs- und Büroräumlichkeiten der SBB im denkmalgeschützten Bahnhof Zürich-Altstetten (Baujahr 1966) von Max Vogt.",
 "facts": [
 [
 "Verfahren",
@@ -3047,7 +3047,7 @@
 "name": "Convenience Shop",
 "ort": "Schmerikon",
 "sub": "Neubau Pavillon & Convenience-Shop in Beton- / Holzbauweise",
-"text": "Neubau eines Convenience-Shops als Pavillion in kombinierter Beton- und Holzbauweise mit hinterlüfteter Glasfassade in unmittelbarer Seenähe.",
+"text": "Neubau eines Convenience-Shops als Pavillon in kombinierter Beton- und Holzbauweise mit hinterlüfteter Glasfassade in unmittelbarer Seenähe.",
 "facts": [
 [
 "Verfahren",
@@ -3127,7 +3127,7 @@
 "name": "Convenience Shop",
 "ort": "Niederweningen",
 "sub": "Neubau Convenience-Shop in Beton- / Holzbauweise",
-"text": "Neubau eines Convenience-Shops als Pavillion in kombinierter Beton- und Holzbauweise mit hinterlüfteter Scobalitfassade in Niederweningen.",
+"text": "Neubau eines Convenience-Shops als Pavillon in kombinierter Beton- und Holzbauweise mit hinterlüfteter Scobalitfassade in Niederweningen.",
 "facts": [
 [
 "Verfahren",
@@ -3361,7 +3361,7 @@
 "name": "MFH Lorenallee",
 "ort": "Uster",
 "sub": "Neubau Gebäude-Solitär mit 18 exklusiven Eigentumswohnungen",
-"text": "Neubau eines langgestreckten Gebäude-Solitärs mit 18 exklusiven Eigentums-Wohnungen.",
+"text": "Neubau eines langgestreckten Gebäude-Solitärs mit 18 exklusiven Eigentumswohnungen.",
 "facts": [
 [
 "Verfahren",

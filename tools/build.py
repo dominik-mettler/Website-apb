@@ -475,8 +475,8 @@ leist = f'''
         <div class="acc-panel"><div><div class="acc-inner">
           <div class="a"><p style="color:var(--ink-2);margin-bottom:28px;max-width:34em">Die Interessen und Anforderungen öffentlicher Auftraggeber unterscheiden sich von denen der privaten Bauherren und Investoren. apb architekten bietet beiden Gruppen massgeschneiderte Leistungen.</p>
             <div data-tabs><div class="tabs" role="tablist" aria-label="Bauherrenberatung"><button type="button" role="tab" id="tb-oe" aria-controls="pb-oe">Öffentliche Bauherren</button><button type="button" role="tab" id="tb-pr" aria-controls="pb-pr">Private Bauherren</button></div>
-              <div class="tab-panel" id="pb-oe" role="tabpanel" aria-labelledby="tb-oe">{ticks(["Erstellung von Studienaufträgen und Kostenschätzungen für öffentliche Bauvorhaben","Beratung betreffend der baugesetzlichen Vorgaben","Erarbeiten von Projektablaufplänen","Erstellung von Projektierungs- und Baukreditgenehmigungs-Dossiers","Erstellen von Ausschreibungsunterlagen für allfällige weitere Planerwahlverfahren","Bewertung und Auswahl der Bewerber"])}</div>
-              <div class="tab-panel" id="pb-pr" role="tabpanel" aria-labelledby="tb-pr">{ticks(["Hilfe bei der Suche geeigneter Grundstücke","Machbarkeitsstudien für Neubauten und Umbauten bestehender Liegenschaften","Analysen zum Gebäudezustand und Beratung zu energetischen Förderungen","Beratung betreffend der baugesetzlichen Vorgaben","Kostenschätzungen"])}</div></div></div>
+              <div class="tab-panel" id="pb-oe" role="tabpanel" aria-labelledby="tb-oe">{ticks(["Erstellung von Studienaufträgen und Kostenschätzungen für öffentliche Bauvorhaben","Beratung betreffend die baugesetzlichen Vorgaben","Erarbeiten von Projektablaufplänen","Erstellung von Projektierungs- und Baukreditgenehmigungs-Dossiers","Erstellen von Ausschreibungsunterlagen für allfällige weitere Planerwahlverfahren","Bewertung und Auswahl der Bewerber"])}</div>
+              <div class="tab-panel" id="pb-pr" role="tabpanel" aria-labelledby="tb-pr">{ticks(["Hilfe bei der Suche geeigneter Grundstücke","Machbarkeitsstudien für Neubauten und Umbauten bestehender Liegenschaften","Analysen zum Gebäudezustand und Beratung zu energetischen Förderungen","Beratung betreffend die baugesetzlichen Vorgaben","Kostenschätzungen"])}</div></div></div>
           <div class="b"><div class="media" style="aspect-ratio:4/5"><img src="assets/img/projects/306-gzm/01-s.webp" alt="Gemeindehaus Maur" loading="lazy"></div><p class="small muted" style="margin-top:10px">Gemeindehaus Maur – Planerwahl, 1. Rang</p></div>
         </div></div></div>
       </div>
@@ -627,7 +627,7 @@ jitems = ''
 for j in STELLEN:
     label = j['label']
     badge = '<span class="badge offen">Offene Stelle</span>' if j.get('offen') else '<span class="badge">Initiativbewerbung</span>'
-    notiz = '' if j.get('offen') else '<p class="notice">Leider sind wir zur Zeit nicht aktiv auf der Suche nach einer Besetzung für diese Stellenposition. Auf Ihre interessante Initiativ-Bewerbung melden wir uns jedoch gerne, sobald wir wieder diese Stelle zu besetzen haben.</p>'
+    notiz = '' if j.get('offen') else '<p class="notice">Leider sind wir zurzeit nicht aktiv auf der Suche nach einer Besetzung für diese Stellenposition. Auf Ihre interessante Initiativ-Bewerbung melden wir uns jedoch gerne, sobald wir wieder diese Stelle zu besetzen haben.</p>'
     body = ''.join(f'<p>{html.escape(x, quote=False)}</p>' for x in j['abschnitte'])
     mail = f'mailto:info@apb-architekten.ch?subject={html.escape("Bewerbung " + label + (" – Ref. " + j["ref"] if j.get("ref") else ""))}'
     jitems += f'''<div class="acc-item" id="{j['id']}">
@@ -679,8 +679,8 @@ karr = f'''
       <h3 class="eyebrow plain" style="margin-bottom:14px">Bewerbungsunterlagen per Post</h3>
       <ol class="process" style="grid-template-columns:repeat(2,minmax(0,1fr))">
         <li>Anschreiben (zwingend handschriftlich)</li>
-        <li>Lebenslauf (handschriftlich oder maschinengeschrieben) mit Foto, inkl. Angabe einer Referenzauskunft (z.B. Name des Klassenlehrers und Telefonnummer)</li>
-        <li>Eignungstests wie z.B. Stellwerkstest, Multicheck oder ähnliches</li>
+        <li>Lebenslauf (handschriftlich oder maschinengeschrieben) mit Foto, inkl. Angabe einer Referenzauskunft (z. B. Name des Klassenlehrers und Telefonnummer)</li>
+        <li>Eignungstests wie z. B. Stellwerkstest, Multicheck oder ähnliches</li>
         <li>Alle Zeugnisse der letzten Schuljahre (Sek./Gymi.)</li>
         <li>Unterlagen aus Schnupperlehren/Zeichenunterricht etc. (nicht zwingend, nur sofern vorhanden)</li>
       </ol>
@@ -846,7 +846,7 @@ imp = '''
 <h2 id="datenschutz">Datenschutzerklärung</h2>
 <p>Die Betreiber dieser Seiten nehmen den Schutz Ihrer persönlichen Daten sehr ernst. Wir behandeln Ihre personenbezogenen Daten vertraulich und entsprechend der gesetzlichen Datenschutzvorschriften sowie dieser Datenschutzerklärung.</p>
 <p>Die Nutzung unserer Webseite ist in der Regel ohne Angabe personenbezogener Daten möglich. Soweit auf unseren Seiten personenbezogene Daten (beispielsweise Name, Anschrift oder E-Mail-Adressen) erhoben werden, erfolgt dies, soweit möglich, stets auf freiwilliger Basis. Diese Daten werden ohne Ihre ausdrückliche Zustimmung nicht an Dritte weitergegeben.</p>
-<p>Wir weisen darauf hin, dass die Datenübertragung im Internet (z.B. bei der Kommunikation per E-Mail) Sicherheitslücken aufweisen kann. Ein lückenloser Schutz der Daten vor dem Zugriff durch Dritte ist nicht möglich.</p>
+<p>Wir weisen darauf hin, dass die Datenübertragung im Internet (z. B. bei der Kommunikation per E-Mail) Sicherheitslücken aufweisen kann. Ein lückenloser Schutz der Daten vor dem Zugriff durch Dritte ist nicht möglich.</p>
 <h2>Kontaktformular</h2>
 <p>Wenn Sie uns per Kontaktformular Anfragen zukommen lassen, werden Ihre Angaben aus dem Anfrageformular inklusive der von Ihnen dort angegebenen Kontaktdaten zwecks Bearbeitung der Anfrage und für den Fall von Anschlussfragen bei uns gespeichert. Diese Daten geben wir nicht ohne Ihre Einwilligung weiter.</p>
 <h2>Kartendienst</h2>

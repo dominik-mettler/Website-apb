@@ -167,7 +167,8 @@ def seite(fn):
             s.insert_after(i18)
         elif s.string and 'window.APB_3D="assets/' in s.string:
             s.string = s.string.replace('window.APB_3D="assets/', 'window.APB_3D="../assets/')
-    out = str(soup)
+    # Englische Reihenfolge der Kennzahl: «CHF 200 million»
+    out = re.sub(r'(<span data-count="\d+">\d+</span>)<small>CHF million</small>', r'<small>CHF </small>\1<small> million</small>', str(soup))
     open(os.path.join(EN, fn), 'w', encoding='utf-8').write(out)
 
 # ---------------------------------------------------------------- Projektdaten

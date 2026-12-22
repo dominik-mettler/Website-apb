@@ -13,6 +13,7 @@ SCHLUESSEL = {'Status': 'Status', 'Bearbeitung': 'Scope of services', 'Bauherr':
               '2. Etappe Aufstockung': 'Phase 2: additional storey', 'Kennwerte': 'Cost benchmarks', 'Auszeichnung': 'Award'}
 
 EXAKT = {
+    'Thomas Schinkhof (PL Lichtplanung)': 'Thomas Schinkhof (project lead, lighting design)',
     'SIA-Phasen 2.1 Vorstudie bis 5.3 Inbetriebnahme': 'SIA stages 2.1 (preliminary study) to 5.3 (commissioning)',
     'SIA-Phasen 2.1 und 3.1 bis 5.3': 'SIA stages 2.1 and 3.1 to 5.3',
     'SIA-Phasen 3.1 Vorprojekt bis 5.3 Inbetriebnahme': 'SIA stages 3.1 (preliminary design) to 5.3 (commissioning)',
@@ -142,13 +143,13 @@ ROLLEN = {
     'HLKS': 'HVAC & plumbing', 'HLKS Ingenieur': 'HVAC & plumbing engineer', 'HLKS Koordination': 'HVAC & plumbing coordination', 'HLKS-Ingenieur': 'HVAC & plumbing engineer',
     'HLKS-Ingenieur, Bauphysik': 'HVAC & plumbing engineer, building physics', 'HLS': 'Heating, ventilation & plumbing', 'HLS Ingenieur': 'Heating, ventilation & plumbing engineer',
     'HLS-Ingenieur': 'Heating, ventilation & plumbing engineer', 'Haustechnik': 'Building services', 'Heizung': 'Heating', 'Heizung/Lüftung': 'Heating / ventilation',
-    'Heizungingenieur': 'Heating engineer', 'Heizungs-/Sanitäringenieur': 'Heating / plumbing engineer', 'Holzbau': 'Timber construction', 'Holzbauingenieur': 'Timber engineer',
+    'Heizungsingenieur': 'Heating engineer', 'Heizungs-/Sanitäringenieur': 'Heating / plumbing engineer', 'Holzbau': 'Timber construction', 'Holzbauingenieur': 'Timber engineer',
     'Holzbauingenieur, Brandschutz': 'Timber engineer, fire safety', 'Innenarch.': 'Interior architecture', 'Innenarchitekt/Lichtplanung': 'Interior architect / lighting design',
     'Innenarchitektur / Lichtplanung': 'Interior architecture / lighting design', 'Innenausbau': 'Interior fit-out', 'Kanalisation': 'Sewerage',
     'Klimaanlage': 'Air conditioning', 'L/K-Ingenieur': 'Ventilation / air-conditioning engineer', 'L/K/K': 'Ventilation, air conditioning & refrigeration',
     'Landschaftsarchitekt': 'Landscape architect', 'Landschaftsarchitektur': 'Landscape architecture', 'Lichtplaner': 'Lighting designer', 'Lichtplanung': 'Lighting design',
     'Lüftung': 'Ventilation', 'Lüftungsingenieur': 'Ventilation engineer', 'Projektleiter': 'Project manager', 'Projektleiterin': 'Project manager',
-    'Projektleitung': 'Project management', 'Sanitär': 'Plumbing', 'Sanitär-/Lüftungingenieur': 'Plumbing / ventilation engineer', 'Sanitäringenieur': 'Plumbing engineer',
+    'Projektleitung': 'Project management', 'Sanitär': 'Plumbing', 'Sanitär-/Lüftungsingenieur': 'Plumbing / ventilation engineer', 'Sanitäringenieur': 'Plumbing engineer',
     'Shop': 'Shop', 'Stv': 'Deputy',
 }
 def rolle(a, fehlend, wo):
