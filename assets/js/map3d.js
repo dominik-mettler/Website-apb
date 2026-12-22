@@ -249,19 +249,24 @@
         tileset = ts; sc.primitives.add(ts);
         ts.colorBlendMode = Cesium.Cesium3DTileColorBlendMode.REPLACE;
         ts.style = gebStil();
-        ts.initialTilesLoaded.addEventListener(function () { var l = box && box.querySelector(".m3d-load"); if (l) l.classList.add("done"); markiere(); });
+        ts.initialTilesLoaded.addEventListener(function () { var l = box && box.querySelector(".m3d-load"); if (l) l.classList.add("done"); if (!MOBIL) ladeBaeume(); markiere(); });
         ts.allTilesLoaded.addEventListener(markiere);
         sc.requestRender();
       }).catch(function () { var l = box && box.querySelector(".m3d-load"); if (l) l.innerHTML = "3D-Gebäude konnten nicht geladen werden."; });
-      // Bäume (swissTLM3D Vegetation): als ruhige, grüngraue Kugeln/Kegel
-      Cesium.Cesium3DTileset.fromUrl("https://3d.geo.admin.ch/ch.swisstopo.vegetation.3d/v1/tileset.json", { maximumScreenSpaceError: MOBIL ? 24 : 8, cacheBytes: MOBIL ? 24 * 1024 * 1024 : 256 * 1024 * 1024, maximumCacheOverflowBytes: MOBIL ? 8 * 1024 * 1024 : 256 * 1024 * 1024, shadows: Cesium.ShadowMode.DISABLED }).then(function (ts) {
-        if (!viewer) return;
-        trees = ts; sc.primitives.add(ts);
-        ts.colorBlendMode = Cesium.Cesium3DTileColorBlendMode.MIX; ts.colorBlendAmount = 0.75;
-        ts.style = new Cesium.Cesium3DTileStyle({ color: "color('#a9bb98', 1.0)" });
-        sc.requestRender();
-      }).catch(function () { var bb = box && box.querySelector(".m3d-b"); if (bb) bb.hidden = true; });
-      setTimeout(function () { var l = box && box.querySelector(".m3d-load"); if (l) l.classList.add("done"); }, 9000);
+      var baeumeLaden = false;
+      function ladeBaeume() {
+        if (baeumeLaden || !viewer || viewer.scene !== sc) return; baeumeLaden = true;
+        Cesium.Cesium3DTileset.fromUrl("https://3d.geo.admin.ch/ch.swisstopo.vegetation.3d/v1/tileset.json", { maximumScreenSpaceError: MOBIL ? 24 : 8, cacheBytes: MOBIL ? 24 * 1024 * 1024 : 256 * 1024 * 1024, maximumCacheOverflowBytes: MOBIL ? 8 * 1024 * 1024 : 256 * 1024 * 1024, shadows: Cesium.ShadowMode.DISABLED }).then(function (ts) {
+          if (!viewer || viewer.scene !== sc) return;
+          trees = ts; sc.primitives.add(ts);
+          var praes = modus === "praes";
+          ts.colorBlendMode = Cesium.Cesium3DTileColorBlendMode.MIX; ts.colorBlendAmount = praes ? 1.0 : 0.75;
+          ts.style = new Cesium.Cesium3DTileStyle({ color: praes ? "color('#f4f2ec', 1.0)" : "color('#a9bb98', 1.0)" });
+          var bb = box && box.querySelector(".m3d-b"); if (bb) bb.setAttribute("aria-pressed", "true");
+          sc.requestRender();
+        }).catch(function () { var bb = box && box.querySelector(".m3d-b"); if (bb) bb.hidden = true; });
+      }
+      setTimeout(function () { if (!viewer || viewer.scene !== sc) return; var l = box && box.querySelector(".m3d-load"); if (l) l.classList.add("done"); if (!MOBIL) ladeBaeume(); }, 45000);
       function markiere() {}
 
       list.forEach(function (p) {
@@ -317,7 +322,8 @@
         });
       });
       var bb = box.querySelector(".m3d-b");
-      bb.addEventListener("click", function () { if (!trees) return; trees.show = !trees.show; bb.setAttribute("aria-pressed", trees.show); sc.requestRender(); });
+      if (MOBIL) bb.setAttribute("aria-pressed", "false");
+      bb.addEventListener("click", function () { if (!trees) { ladeBaeume(); return; } trees.show = !trees.show; bb.setAttribute("aria-pressed", trees.show); sc.requestRender(); });
       grundlage("modell");
       // Präsentation: Axonometrie (Parallelprojektion), weisses Modell ohne Luftbild/Himmel, Bäume als weisse Kugeln
       var vorher = null;

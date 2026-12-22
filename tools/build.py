@@ -600,7 +600,13 @@ chronik = '''
   </div>
 </div>
 '''
-page('chronik.html', 'chronik.html', '30 Jahre apb architekten – Chronik 1996–2026', 'Chronik der apb architekten ag von der Gründung 1996 bis zum 30-Jahr-Jubiläum 2026: Meilensteine und realisierte Projekte.', chronik, 'chronik')
+def _exp_img(p, small):
+    v = '?v=' + p['fv'] if p.get('fv') else ''
+    if p.get('files'): return p['files'][0] + ('-s.webp' if small else '.jpg') + v
+    return (p.get('base') or 'assets/img/projects/%s/' % p['id']) + '01' + ('-s.webp' if small else '.jpg') + v
+_c30 = _P['333-kff']
+C30_PRELOAD = _pl % (_exp_img(_c30, True), '(max-width: 899px)') + _pl % (_exp_img(_c30, False), '(min-width: 900px)')
+page('chronik.html', 'chronik.html', '30 Jahre apb architekten – Chronik 1996–2026', 'Chronik der apb architekten ag von der Gründung 1996 bis zum 30-Jahr-Jubiläum 2026: Meilensteine und realisierte Projekte.', chronik, 'chronik', extra_head=C30_PRELOAD)
 
 # ---------------------------------------------------------------- AKTUELL (Seite)
 _jahre = sorted({n['datum'][:4] for n in AKTUELL}, reverse=True)
