@@ -78,7 +78,7 @@ Screenshots: `content/potenzial/bugs-3d/`.
 ### B7 – Zollikon, Höhestrasse 10, Parzelle 6802 (W 2.10, 830 m²)
 - **Ist:** beiger Block ca. 8–10 Geschosse hoch auf/neben dem schmalen Parzellenstreifen; Baufeld 254 m², 0 Varianten (`bugs-3d/b7-zollikon-6802.jpg`).
 - **Soll:** kein überhohes Volumen in W2 bzw. Erklärung.
-- **Status:** an Potenzial gemeldet (Verdacht).
+- **Status:** kein Fehler – amtlicher Bestand (GWR: MFH 1992, 6 Geschosse ≈ 18 m), Gelände fällt ca. 2 m.
 
 ### Q2 – Hombrechtikon, Drusbergstrasse 10, Parzelle 7271 (W 2/30, 1'176 m²)
-- Baufeld nur 166 m², 0 Varianten; Wald und Bachtobel angrenzend – plausibel, falls Wald-/Gewässerabstand eingerechnet (`bugs-3d/q2-hombrechtikon-7271.jpg`). Frage an Potenzial.
+- Baufeld nur 166 m², 0 Varianten; Wald und Bachtobel angrenzend – plausibel, falls Wald-/Gewässerabstand eingerechnet (`bugs-3d/q2-hombrechtikon-7271.jpg`). Bestätigt: Gewässer-/Waldabstandslinie und Gewässerraum eingerechnet. Texte «zu klein …» (nennt ÖREB-Linien) und «nicht betroffen (z. B. Gewässerraum, Wald)» korrigiert (Potenzial e08bcb5); live am 22.12. 01:05 noch alter Text – Nachtest nach Merge.
