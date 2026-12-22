@@ -762,7 +762,7 @@ potenzial = """
        <div class="pz-voll">
         <aside class="pz-side" aria-label="Potenzial-Werkzeug">
         <div class="pz-top"><span class="pz-badge">Beta</span><button type="button" class="btn ghost pz-out" data-pz-out>Abmelden</button></div>
-        <h2 class="pz-h2" tabindex="-1">Was steht auf dieser Parzelle drin?</h2>
+        <h1 class="pz-h2" tabindex="-1">Was steht auf dieser Parzelle drin?</h1>
         <div class="pz-tool" data-pz-tool>
           <form class="pz-such" role="search" autocomplete="off">
             <label class="pz-f"><span>Adresse oder Parzelle – oder direkt in die Karte klicken</span><input class="pz-q" type="search" placeholder="z. B. Seestrasse 110a Uster · Uster B5618" aria-describedby="pz-st"></label>
