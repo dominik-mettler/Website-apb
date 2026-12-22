@@ -81,4 +81,4 @@ Screenshots: `content/potenzial/bugs-3d/`.
 - **Status:** kein Fehler – amtlicher Bestand (GWR: MFH 1992, 6 Geschosse ≈ 18 m), Gelände fällt ca. 2 m.
 
 ### Q2 – Hombrechtikon, Drusbergstrasse 10, Parzelle 7271 (W 2/30, 1'176 m²)
-- Baufeld nur 166 m², 0 Varianten; Wald und Bachtobel angrenzend – plausibel, falls Wald-/Gewässerabstand eingerechnet (`bugs-3d/q2-hombrechtikon-7271.jpg`). Bestätigt: Gewässer-/Waldabstandslinie und Gewässerraum eingerechnet. Texte «zu klein …» (nennt ÖREB-Linien) und «nicht betroffen (z. B. Gewässerraum, Wald)» korrigiert (Potenzial e08bcb5); live am 22.12. 01:05 noch alter Text – Nachtest nach Merge.
+- Baufeld nur 166 m², 0 Varianten; Wald und Bachtobel angrenzend – plausibel, falls Wald-/Gewässerabstand eingerechnet (`bugs-3d/q2-hombrechtikon-7271.jpg`). Bestätigt: Gewässer-/Waldabstandslinie und Gewässerraum eingerechnet. Texte «zu klein …» (nennt ÖREB-Linien) und «nicht betroffen (z. B. Gewässerraum, Wald)» korrigiert (Potenzial e08bcb5); Nachtest live (165b6b3) ok: «… Abstandslinien bzw. Gewässerraum aus dem ÖREB»; «33 weitere Themen nicht betroffen.» ohne Beispiele.
