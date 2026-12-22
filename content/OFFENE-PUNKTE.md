@@ -71,3 +71,5 @@ Aus dem Korrektorat vom 22.12.2026, nicht geändert:
 - 309 Pfisterhölzli: Fertigstellung 2015, Bauzeit bis Juni 2014.
 - 258 Altstetten und 251 Schmerikon: Fertigstellung 2008, Bauzeit bis November 2007.
 - Schreibweisen prüfen: «Biasca Engeneering AG» (292), «Suisseplan Plan AG» (261), «Bahnhofsstrasse 6, Wald» (313).
+
+- Entscheide Dominik 22.12.2026: Silbentrennung im Fliesstext bleibt; «Testversion» im CMS-Login bleibt; Intro 3,5 s.
