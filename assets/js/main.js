@@ -77,7 +77,7 @@
       lastY = y;
     }
   }
-  if (header) { window.addEventListener("scroll", onScroll, { passive: true }); onScroll(); }
+  if (header) { window.addEventListener("scroll", onScroll, { passive: true }); onScroll(); header.addEventListener("focusin", function () { header.classList.remove("is-hidden"); document.body.classList.remove("head-hidden"); }); }
 
   /* ---------- mobile menu ---------- */
   var menuBtn = $(".menu-btn");

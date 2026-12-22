@@ -34,6 +34,8 @@
     if (!box || !root.classList.contains("intro")) return;
     if (getComputedStyle(box).position !== "fixed") { root.classList.remove("intro"); return; }
     var yr = $(".intro-year b", box), t0 = null, done = false;
+    var inert = [].filter.call(document.body.children, function (e) { return e !== box && !e.inert; });
+    inert.forEach(function (e) { e.inert = true; });
     function count(t) {
       if (!t0) t0 = t;
       var k = Math.min(1, Math.max(0, (t - t0 - 1100) / 1300)); k = 1 - Math.pow(1 - k, 3);
@@ -46,6 +48,8 @@
       yr.textContent = Y1;
       store("apb-intro", "1");
       box.classList.add("out");
+      inert.forEach(function (e) { e.inert = false; });
+      box.inert = true;
       setTimeout(function () { root.classList.remove("intro"); }, 1000);
     }
     var timer = setTimeout(finish, 3000);
@@ -321,6 +325,10 @@
     document.addEventListener("keydown", function (e) {
       var typing = /input|textarea|select/i.test((document.activeElement || {}).tagName || "");
       if (e.key === "Escape" && box.classList.contains("on")) { close(); return; }
+      if (e.key === "Tab" && box.classList.contains("on")) {
+        var f = $$("input, button, a[href]", box).filter(function (x) { return x.offsetParent; }), i = f.indexOf(document.activeElement);
+        if (e.shiftKey && i <= 0) { e.preventDefault(); f[f.length - 1].focus(); } else if (!e.shiftKey && (i === f.length - 1 || i < 0)) { e.preventDefault(); f[0].focus(); }
+      }
       if ((e.key === "/" && !typing) || (e.key.toLowerCase() === "k" && (e.metaKey || e.ctrlKey))) { e.preventDefault(); open(); }
     });
   }
