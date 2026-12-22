@@ -409,7 +409,7 @@
       werte += zeile(t("Geschossfläche max.", "Max. floor area"), k.gf ? "ca. " + zahl(k.gf) + " m²" : "", k.bm ? t("Baumasse ", "Building volume ") + zahl(k.bm) + " m³ ÷ " + GH + " m" : "", INFO.gf, "calc");
       werte += zeile(t("+ Dach/Attika", "+ attic"), k.dgPlus ? "ca. " + zahl(k.dgPlus) + " m²" : "", k.dgPlus ? t("nicht anrechenbar (§ 255 Abs. 3 PBG) – zusätzlich zur Geschossfläche", "not chargeable (§ 255 para. 3 PBG) – on top of the floor area") : "", INFO.dgfrei, "calc");
       werte += (zeile(t("Baufeld", "Building envelope"), k.bfA ? "ca. " + zahl(k.bfA) + " m²" : t("nicht berechenbar", "not computable"), k.fuss && k.bfA ? (k.fuss <= k.bfA ? t("Fussabdruck ", "Footprint ") + zahl(k.fuss) + " m² " + t("passt", "fits") : t("Fussabdruck ", "Footprint ") + zahl(k.fuss) + " m² > " + t("Baufeld – Höhe/Länge begrenzt", "envelope – limited by height/length")) : "", INFO.baufeld, "calc")).replace('<div class="pz-kv">', '<div class="pz-kv" data-kv="bf">');
-      werte += zeile(t("Wohnungen", "Apartments"), k.whg ? "ca. " + k.whg : "", k.whg ? t("Ø ", "avg ") + zahl(k.schnitt) + " m² NWF · " + t("Ausbaustandard ", "standard ") + standard + " · HNF ≈ " + Math.round(EFF * 100) + " % GF" : "", INFO.whg, "ann");
+      werte += zeile(t("Wohnungen", "Apartments"), k.whg ? '<span class="pz-whg">ca. ' + k.whg + "</span>" : "", k.whg ? '<span class="pz-whg-q"></span>' + t("Ø ", "avg ") + zahl(k.schnitt) + " m² NWF · " + t("Ausbaustandard ", "standard ") + standard + " · HNF ≈ " + Math.round(EFF * 100) + " % GF" : "", INFO.whg, "ann");
       if (k.teilzonen) werte += '<p class="pz-hint warn">' + t("Die Parzelle liegt in mehreren Zonen: ", "The plot lies in several zones: ") + k.teilzonen.map(function (x) { return esc(x.code) + " " + zahl(x.anteil) + " m²" + (x.erfasst ? " → " + zahl(x.gf) + " m² GF" : t(" (nicht erfasst / keine Bauzone: 0)", " (not covered: 0)")); }).join(" · ") + t(". Geschossfläche anteilig gerechnet; Höhe, Geschosse und Abstände nach der Hauptzone ", ". Floor area weighted; height and distances per main zone ") + esc(a.zoneKey || "") + ".</p>";
       if (z.hinweis) werte += '<p class="pz-hint' + (z.wohnen === false ? " warn" : "") + '">' + esc(z.hinweis) + "</p>";
       if (k.baufeldModus) werte += '<p class="pz-hint">' + (k.baufeldAuto ? t("Die BZO setzt für diese Zone keine Dichteziffer (BZO-Text geprüft). ", "The code sets no density ratio for this zone. ") : "") + t("Ohne Dichteziffer rechnet das Tool die Kapazität aus Baufeld × zulässige Vollgeschosse – eine Obergrenze. Die tatsächlich bewilligbare Fläche hängt besonders in Kern- und Zentrumszonen stark von Gestaltung, Kernzonenplan und Ermessen der Baubehörde ab.", "Without a density ratio the tool uses envelope × storeys; in core zones the authority's discretion matters.") + "</p>";
@@ -704,7 +704,7 @@
     if (k.hoehe) { var aH = Math.floor((k.hoehe - nE * GH) / GH + 1e-6); if (aH < add) add = aH; if (aH <= 0) grenzen.push([aH, t("die Fassadenhöhe (max. ", "the facade height (max. ") + zahl(k.hoehe, 1) + t(" m) ist erreicht", " m) is reached")]); }
     if (!k.baufeldModus && k.gf) { var aG = Math.floor((k.gf - gfE) / fp + 1e-6); if (aG < add) add = aG; if (aG <= 0) grenzen.push([aG, t("die Ausnützung ist mit heute ca. ", "the density is used up with approx. ") + zahl(gfE) + t(" m² von ", " m² of ") + zahl(k.gf) + t(" m² ausgeschöpft", " m²")]); }
     add = Math.max(0, add);
-    var teil = obb(h.ring), abstandOk = R ? R.passt(teil) : true;
+    var box = obb(h.ring), abstandOk = R ? R.passt(box) : true, sk = Math.sqrt(Math.min(1, fp / (box.L * box.T))), teil = { c: box.c, ang: box.ang, L: box.L * sk, T: box.T * sk, A: fp };
     var steil = z.dachform === "sattel", dgA = dachAnteil(z, steil ? "sattel" : "attika", a.gem), frei = dgFrei(z, k);
     function anrD() { return Math.max(0, fp * dgA - frei); }
     var nurDach = !add && dgA && nE <= vgZ && (!k.gf || k.baufeldModus || k.gf - gfE >= anrD(nE));
@@ -713,15 +713,16 @@
     if (res.moeglich) {
       var v = { typ: "aufstockung", name: nurDach ? (steil ? t("Dachgeschoss ausbauen (Steildach)", "Attic conversion (pitched roof)") : t("Dachaufbau (Attika)", "Roof extension (attic)")) : t("Aufstockung +", "Extension +") + add + t(" Geschoss" + (add > 1 ? "e" : ""), " storey" + (add > 1 ? "s" : "")),
         teile: [teil], bestandN: nE, n: nE + add, dach: steil ? "sattel" : (dgA ? "attika" : "flach"), fest: true, score: null };
-      v.fuss = teil.L * teil.T; v.dg = dgA && (!k.gf || k.baufeldModus || k.gf - gfE - add * fp >= anrD(nE + add)) ? dgA : 0;
+      v.fuss = fp; v.dg = dgA && (!k.gf || k.baufeldModus || k.gf - gfE - add * fp >= anrD(nE + add)) ? dgA : 0;
       v.gf = gfE + v.fuss * (add + v.dg); v.neuGF = v.fuss * (add + v.dg); v.aus = k.gf && !k.baufeldModus ? Math.min(1.2, v.gf / k.gf) : 1;
       res.v = v;
     }
     return res;
   }
+  function bestV(vs) { return vs && (vs.filter(function (v) { return v.max; })[0] || vs[0]); }
   function bestandHTML(a, k, b, vs) {
     if (!b.length) return "";
-    var gfE = b.reduce(function (s2, x) { return s2 + (x.gf || 0); }, 0), whgE = b.reduce(function (s2, x) { return s2 + (x.wohnungen || 0); }, 0), best = vs && vs.filter(function (v) { return v.max; })[0] || vs && vs[0];
+    var gfE = b.reduce(function (s2, x) { return s2 + (x.gf || 0); }, 0), whgE = b.reduce(function (s2, x) { return s2 + (x.wohnungen || 0); }, 0), best = bestV(vs);
     var zeilen = b.slice(0, 4).map(function (x) {
       return "<li><b>" + esc(GKLAS[x.klasse] || t("Gebäude", "Building")) + "</b> · " + zahl(x.flaeche) + " m² " + t("Grundfläche", "footprint") + (x.geschosse ? " · " + x.geschosse + " " + (x.geschosse === 1 ? t("Geschoss", "storey") : t("Geschosse", "storeys")) : "") + (x.jahr ? " · " + t("Baujahr ", "built ") + x.jahr : "") + (x.wohnungen ? " · " + x.wohnungen + " " + (x.wohnungen === 1 ? t("Wohnung", "apartment") : t("Wohnungen", "apartments")) : "") + "</li>";
     }).join("");
@@ -731,7 +732,7 @@
       '<div class="pz-modus" role="group" aria-label="' + t("Vorgehen", "Approach") + '"><button type="button" data-m="ersatz" aria-pressed="true">' + t("Ersatzneubau", "Replacement") + '</button><button type="button" data-m="auf" aria-pressed="false">' + t("Aufstockung prüfen", "Check extension") + '</button></div><div class="pz-auf"></div></div>';
   }
   function aufstockungAnzeigen(a, k, R, b, box, ersatzZeigen) {
-    var r = aufstockungPruefen(a, k, R, b); if (r.v) r.v.abstandOk = r.abstandOk; r.ersatzGF = (aufstockungAnzeigen.vs || [])[0] ? aufstockungAnzeigen.vs[0].gf : 0; var ziel = box.querySelector(".pz-auf"), liste = box.querySelector(".pz-var"), why = box.querySelector(".pz-why"), go = box.querySelector(".pz-go");
+    var r = aufstockungPruefen(a, k, R, b); if (r.v) r.v.abstandOk = r.abstandOk; r.ersatzGF = (aufstockungAnzeigen.vs || [])[0] ? bestV(aufstockungAnzeigen.vs).gf : 0; var ziel = box.querySelector(".pz-auf"), liste = box.querySelector(".pz-var"), why = box.querySelector(".pz-why"), go = box.querySelector(".pz-go");
     if (!r.moeglich) {
       ziel.innerHTML = '<div class="pz-hint warn"><b>' + t("Aufstockung nicht möglich", "Extension not possible") + "</b><br>" + esc(r.grenzen.join("; ") || t("die Zonenvorschriften lassen kein weiteres Geschoss zu", "zoning allows no further storey")) + ".<br>" +
         (liste ? (r.ersatzGF && r.ersatzGF < r.gfE * 0.95 ? t("Der Bestand nutzt mehr Fläche, als heute zulässig wäre (Bestandesgarantie § 357 PBG). Ein Ersatzneubau wäre mit ca. ", "The existing building uses more than permitted today. A replacement would be smaller with approx. ") + zahl(r.ersatzGF) + t(" m² kleiner – sinnvoll sind eher Umbau und Sanierung im Bestand.", " m².") : t("Sie können aber einen Ersatzneubau umsetzen – die Varianten zeigen bis zu ca. ", "A replacement building is possible – up to approx. ") + zahl(r.ersatzGF || k.gf || 0) + t(" m² Geschossfläche.", " m² floor area.")) : t("Auch ein Ersatzneubau ist auf dieser Parzelle nur eingeschränkt möglich.", "Replacement is limited on this plot.")) +
@@ -1119,15 +1120,23 @@
           var kernJetzt = punkt ? (felder.length === 1) : (felder.length === 0 && L > 24) || seit >= 24;
           if (kernJetzt && !felder.some(function (f) { return f.typ === "kern" && punkt; })) { var kb = Math.min(5.5, L - pos); felder.push({ typ: "kern", a: pos, b: pos + kb }); pos += kb; seit = 0; continue; }
           var typ = naechster(), br = punkt ? nwf[typ] / (T * 0.5) : nwf[typ] / ((T - 1.2) * 0.88);
-          if (pos + br > L + 0.5) { if (L - pos >= 5) br = L - pos; else { if (felder.length) felder[felder.length - 1].b = L; break; } }
+          if (pos + br > L + 0.5) {
+            var platz = (L - pos) * (punkt ? T * 0.5 : (T - 1.2) * 0.88), klein = L - pos >= 5 && Object.keys(nwf).filter(function (x) { return nwf[x] <= platz && ziel[x]; }).sort(function (x, y) { return nwf[y] - nwf[x]; })[0];
+            if (klein) { typ = klein; br = L - pos; } else { if (felder.length) felder[felder.length - 1].b = L; break; }
+          }
           felder.push({ typ: typ, a: pos, b: Math.min(L, pos + br) }); pos += br; seit += br; zaehl[typ]++; total++; flaecheSum += nwf[typ];
         }
         stock.push({ g: g, felder: felder.map(function (f) { var s0 = f.a / L, s1 = f.b / L; f.r = [[a0[0] + u[0] * s0, a0[1] + u[1] * s0], [a0[0] + u[0] * s1, a0[1] + u[1] * s1], [a0[0] + u[0] * s1 + w[0], a0[1] + u[1] * s1 + w[1]], [a0[0] + u[0] * s0 + w[0], a0[1] + u[1] * s0 + w[1]]]; return f; }) });
       }
       return stock;
     });
-    if (v.dg && v.dach === "attika") v.teile.forEach(function () { zaehl["4.5"]++; total++; flaecheSum += nwf["4.5"]; });
-    if (v.dg && v.dach !== "attika") v.teile.forEach(function (p) { var k2 = Math.max(1, Math.round(p.L * p.T * 0.55 * EFF / nwf["3.5"])); zaehl["3.5"] += k2; total += k2; flaecheSum += k2 * nwf["3.5"]; });
+    if (v.dg) v.teile.forEach(function (p) {
+      var rest = p.L * p.T * v.dg * EFF;
+      for (;;) {
+        var typ = naechster(); if (nwf[typ] > rest) typ = Object.keys(nwf).filter(function (x) { return nwf[x] <= rest && ziel[x]; }).sort(function (x, y) { return nwf[y] - nwf[x]; })[0];
+        if (!typ) break; zaehl[typ]++; total++; flaecheSum += nwf[typ]; rest -= nwf[typ];
+      }
+    });
     return { teile: teile, zaehl: zaehl, total: total, nwf: flaecheSum };
   }
   /* ---------- Axo-Renderer: freigestelltes Modell als Architekturgrafik (Canvas) ---------- */
@@ -1398,7 +1407,7 @@
       '<div class="pz-blick">' + [[225, "SW"], [135, "SO"], [315, "NW"], [45, "NO"]].map(function (b2) { return '<button type="button" data-h="' + b2[0] + '" aria-pressed="' + (blick === b2[0]) + '">' + t("von ", "from ") + b2[1] + "</button>"; }).join("") + "</div></div>" +
       '<p class="muted small">' + t("Anteile ergeben immer 100 % – die übrigen passen sich an.", "Shares always add up to 100 %.") + '</p><div class="pz-regler">' + regler + "</div>" +
       '<table class="pz-tab"><thead><tr><th>' + t("Typ", "Type") + "</th><th>" + t("Anz.", "No.") + "</th><th>Ø NWF</th><th>Total</th></tr></thead><tbody>" + zeilen + "</tbody><tfoot><tr><td>Total</td><td>" + m.total + "</td><td></td><td>" + zahl(m.nwf) + " m²</td></tr></tfoot></table>" +
-      '<p class="muted small">' + t("Geschossfläche ", "Floor area ") + zahl(v.gf) + " m² · NWF/GF " + Math.round(m.nwf / v.gf * 100) + " % · " + t("Ausbaustandard ", "Standard ") + standard + ". " + t("Wohnungen durchgesteckt (Wohnen Süd, Schlafen Nord). Werte vorläufig – Kalibrierung mit apb-Studien folgt.", "Provisional values.") + "</p>" +
+      '<p class="muted small">' + (v.neuGF ? t("Neue Geschossfläche ", "New floor area ") + zahl(v.neuGF) : t("Geschossfläche ", "Floor area ") + zahl(v.gf)) + " m² · NWF/GF " + Math.round(m.nwf / (v.neuGF || v.gf) * 100) + " % · " + (!m.total ? t("Die neue Fläche reicht nicht für eine eigene Wohnung – sie erweitert bestehende Wohnungen. ", "The new area is too small for a separate unit – it extends existing ones. ") : "") + t("Ausbaustandard ", "Standard ") + standard + ". " + t("Wohnungen durchgesteckt (Wohnen Süd, Schlafen Nord). Werte vorläufig – Kalibrierung mit apb-Studien folgt.", "Provisional values.") + "</p>" +
       '<div class="pz-anfrage-box"><b>' + t("Interesse geweckt?", "Interested?") + "</b><p>" + t("Senden Sie uns den Entwurf – wir prüfen ihn und besprechen mit Ihnen die nächsten Schritte.", "Send us the draft – we will review it and discuss the next steps.") + '</p><button type="button" class="btn pz-anfrage">' + t("Entwurf senden / Gespräch vereinbaren", "Send draft / arrange a meeting") + '<span class="arr"></span></button></div>' +
       '<div class="pz-knoepfe"><button type="button" class="btn ghost pz-pdf">' + t("Potenzialstudie als PDF", "Potential study as PDF") + '</button><button type="button" class="btn ghost pz-mix-aus">' + t("← Zurück zum Entwerfen", "← Back to design") + "</button></div></div>";
     box.hidden = false;
@@ -1890,6 +1899,7 @@
       var liste = vs.length ? '<div class="pz-ersatz"><p class="muted small">' + (bestand.length ? t("Ersatzneubau – der Bestand wird abgebrochen. ", "Replacement – existing buildings are demolished. ") : "") + t("Varianten nach Punktzahl der Setzung sortiert (0–100)", "Options sorted by siting score (0–100)") + iKnopf(INFO.score) + "</p><p class=\"muted small\">" + t("Zulässiges Baufeld ca. ", "Permitted envelope approx. ") + zahl(R.flaeche) + " m² · " + (sk ? t("Strassenseite erkannt – Vorzone ", "Street side detected – forecourt ") + ((a.zone || {}).vorzone != null ? a.zone.vorzone : VORZONE) + " m" : t("keine Strasse direkt angrenzend", "no adjacent street")) + '</p>' + (R.baulinienIgnoriert ? '<p class="pz-hint warn">' + t("Die Baulinien konnten nicht eindeutig einer Strassenseite zugeordnet werden – das Baufeld ist ohne sie gerechnet. Baulinien im ÖREB-Auszug prüfen.", "Building lines could not be assigned; envelope computed without them.") + "</p>" : "") + '<ul class="pz-var">' + vs.map(function (v, i) {
         return '<li><button type="button" data-i="' + i + '" aria-pressed="' + (i === 0) + '"><b>' + esc(v.name) + '</b><span class="sc">' + v.score + ' <i>' + t("Punkte", "points") + "</i></span><small>" + (v.max ? '<em class="pz-max">' + t("max. Fläche", "max. area") + "</em> " : "") + v.teile.length + " " + t("Baukörper", "volumes") + " · " + v.n + " " + (v.n === 1 ? t("Geschoss", "storey") : t("Geschosse", "storeys")) + (v.dg ? " + " + (v.dach === "attika" ? "Attika" : "DG") : "") + " · GF\u00a0" + zahl(v.gf) + "\u00a0m² · " + Math.round(v.aus * 100) + "\u00a0%" + (v.limit ? '<br><span class="pz-lim">' + t("begrenzt durch ", "limited by ") + esc(v.limit.join(" + ")) + "</span>" : "") + "</small><span class=\"bar\"><i style=\"width:" + v.score + '%"></i></span></button></li>';
       }).join("") + '</ul><div class="pz-why"></div><button type="button" class="btn pz-go">' + t("Dieses Volumen entwerfen", "Refine this massing") + '<span class="arr"></span></button></div>' : leer;
+      if (vs.length) { var bw = bestV(vs), wz = root.querySelector(".pz-whg"), wq = root.querySelector(".pz-whg-q"); k.whg = mixRechnen(bw).total; if (wz) wz.textContent = t("bis ca. ", "up to approx. ") + k.whg; if (wq) wq.textContent = t("Variante «", "option «") + bw.name + t("» (grösste Fläche) · ", "» (largest area) · "); }
       aktuellHebel = hebelListe(a, k, R, umg, vs);
       box.innerHTML = kopf + liste + hebelHTML(aktuellHebel) + "</div>"; keineLoesungVerbinden(box);
       var gew = vs[0]; aufstockungAnzeigen.vs = vs;
