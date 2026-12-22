@@ -52,7 +52,7 @@
       box.inert = true;
       setTimeout(function () { root.classList.remove("intro"); }, 1000);
     }
-    var timer = setTimeout(finish, 3000);
+    var timer = setTimeout(finish, 2500);
     box.addEventListener("click", function () { clearTimeout(timer); finish(); });
     document.addEventListener("keydown", function k(e) { if (e.key === "Escape" || e.key === "Enter" || e.key === " ") { clearTimeout(timer); finish(); document.removeEventListener("keydown", k); } });
   }
