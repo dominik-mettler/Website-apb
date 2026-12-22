@@ -230,7 +230,7 @@ def daten():
     def pf(o):
         if isinstance(o, str): return '../' + o if o.startswith('assets/') else o
         if isinstance(o, list): return [pf(x) for x in o]
-        if isinstance(o, dict): return {k: pf(v) for k, v in o.items()}
+        if isinstance(o, dict): return {k: (v if k == 'umg' else pf(v)) for k, v in o.items()}
         return o
     D = pf(D)
     D['lang'] = 'en'
